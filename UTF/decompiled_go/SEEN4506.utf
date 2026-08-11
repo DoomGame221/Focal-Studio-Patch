@@ -1,0 +1,326 @@
+// Resources for SEEN4506.TXT
+
+#character '杏'
+#character '椋'
+#character '＊Ｂ'
+#character '杏＆椋'
+#character 'ことみ'
+#character '女子Ａ'
+#character '女子Ｂ'
+#character '古Í'
+#character '全員'
+#character '椋＆渚＆ことみ'
+
+<0000> May 6 (Tue.)
+<0001> The long slope to the school gates.
+<0002> I'm among the many students on their way to school.
+<0003> It strikes me that I've been a model student these past few days.
+<0004> If you'd asked me at the beginning of the term, I'd have said that this would be impossible.
+<0005> Once you get used to it, it's not hard at all.
+<0006> I arrive at the school gates.
+<0007> Amidst the numerous female uniforms, I spy two that I recognize.
+<0008> They notice me too and come running down to meet me.
+<0009> \{杏}'Morning.
+<0010> \{椋}Good morning.
+<0011> \{\m{B}}Yeah, good morning.
+<0012> \{\m{B}}It's rare to see you two coming to school together.
+<0013> \{杏}It's just a coincidence.
+<0014> \{杏}It's more rare to see you at school on time.
+<0015> \{\m{B}}Leave me alone.
+<0016> \{杏}So what happened yesterday?
+<0017> \{\m{B}}Huh?
+<0018> \{杏}You had a date with Kotomi, didn't you? Just the two of you.
+<0019> \{\m{B}}...How'd you know that?
+<0020> \{杏}Heh heh. I knew it.
+<0021> Crap. She tricked me.
+<0022> Kyou looks at me with a smug smile, claiming victory.
+<0023> This is mortifying.
+<0024> \{椋}So, how was Kotomi-chan acting?
+<0025> \{\m{B}}What do you mean?
+<0026> \{椋}Um... was she mad about Sunday?
+<0027> \{\m{B}}Don't worry about it. She said it was as fun as being with just me.
+<0028> \{杏}Oh my. If she's saying that, then you two have a long way to go.
+<0029> \{\m{B}}...
+<0030> I can't say anything back because I agree with her.
+<0031> \{杏}So where did you go? The movie theater? An amusement park? Karaoke?
+<0032> \{\m{B}}The school library.
+<0033> \{杏＆椋}...
+<0034> \{杏}I get it. That's a joke. Always faithful to the fundamentals, I see.
+<0035> \{椋}Um... you can go into the library during a holiday?
+<0036> \{\m{B}}About that...
+<0037> Just as I'm about to explain, the bell rings.
+<0038> The students around us start to walk quickly.
+<0039> \{杏}We'll talk later.
+<0040> \{\m{B}}Are you guys going to the drama club room after school?
+<0041> \{杏}Of course. I'm going to start training the club president today.
+<0042> \{\m{B}}You really can't expect her to play the straight man.
+<0043> \{杏}That's not it. I'm going to make her realize that she's actually the club president. It IS the drama club, you know?
+<0044> We all forget it sometimes, but we're nothing but outsiders hanging out in the drama club room.
+<0045> Like Kyou says, it might be a good idea to help out with the drama club.
+<0046> \{\m{B}}Just don't go overboard.
+<0047> \{\m{B}}What about you, Fujibayashi?
+<0048> \{椋}I have my class rep work, so I'll be there after that's done.
+<0049> \{\m{B}}Then I'll probably show up, too.
+<0050> \{杏}"Probably" isn't good enough. You're "definitely" going to show up.
+<0051> She points that out while grinning.
+<0052> The long, long classes finally end and lunchtime arrives.
+<0053> Compared to getting to school on time, sitting through entire classes is an even bigger pain.
+<0054> Considering how fun the break was only further accentuates what a hellhole this place is.
+<0055> Normal people do this day in and day out.
+<0056> And they'll continue to do so until they graduate.
+<0057> \{\m{B}}...
+<0058> What a depressing thought.
+<0059> Being together with everyone might be harder for me than for Kotomi.
+<0060> After eating the bread I bought from the student store, I stand up from my seat and leave the classroom.
+<0061> I usually just sleep until afternoon classes start, but something's been bothering me.
+<0062> I stop in front of Class A.
+<0063> Luckily, the sliding door is already open.
+<0064> I pretend to stop for a second in the hallway as I glance inside the classroom.
+<0065> A few people are talking amongst their own cliques.
+<0066> A surprising number of students are studying at their desks.
+<0067> Kotomi is eating lunch by herself.
+<0068> She doesn't usually eat slowly, but today it seems like she doesn't have an appetite or something.
+<0069> The people around her aren't ignoring her, exactly.
+<0070> She's usually not around, so they probably just don't know how to deal with her.
+<0071> Even so...
+<0072> I get the desire to go in and take her away.
+<0073> I manage to suppress that impulse and adjust my position to prevent Kotomi from seeing me.
+<0074> \{ことみ}Thank you for the food.
+<0075> She whispers that and starts packing up her lunch box.
+<0076> At that moment, the girl sitting closest to Kotomi stands up from her seat.
+<0077> She must have been waiting for the chance to talk to her.
+<0078> \{女子Ａ}Um, Ichinose-san, do you have a minute?
+<0079> \{ことみ}?
+<0080> \{女子Ａ}Can you show me how to do this part?
+<0081> She holds out her notebook and mechanical pencil.
+<0082> \{ことみ}??
+<0083> \{女子Ａ}It's about Question 3...
+<0084> \{ことみ}Oh, um...
+<0085> She finally understands the situation.
+<0086> She takes the pencil and looks at the indicated question.
+<0087> \{ことみ}You first do x = a cos(theta)...
+<0088> She writes out the formulas quickly and easily.
+<0089> \{ことみ}This becomes this and then this... So the answer is pi/9.
+<0090> \{女子Ａ}Oh, I get it...
+<0091> \{ことみ}There are other ways to solve it, but they might count it as wrong on a test if you don't do it this way.
+<0092> The other girls are watching this exchange.
+<0093> \{女子Ｂ}Ichinose-san is amazing...
+<0094> \{ことみ}Um...
+<0095> \{女子Ａ}Hey, wasn't it Ichinose-san who was playing the violin in the front courtyard before?
+<0096> \{ことみ}?!
+<0097> \{女子Ｂ}Wow! Ichinose-san, you can play the violin?!
+<0098> \{女子Ａ}Hmm... I was passing by, and it wasn't so much playing as it was...
+<0099> \{女子Ｂ}Haha, what do you mean?
+<0100> \{ことみ}...
+<0101> \{ことみ}That's very embarrassing...
+<0102> Laughter erupts around Kotomi's desk.
+<0103> I turn around and return to my own class.
+<0104> I think I'll have a good nap during the afternoon classes.
+<0105> After school.
+<0106> By the time I arrive at the drama club room, everyone else is already there.
+<0107> \{ことみ}This bends~
+<0108> In the middle of the room, Kotomi is performing her usual gag.
+<0109> After she finishes bending her elbow, she picks up a mic from somewhere.
+<0110> \{ことみ}This bends~
+<0111> She says that while twirling the cord.
+<0112> \{ことみ}This comes off~
+<0113> She pulls the cord from the mic.
+<0114> Looks like she's adding some variety. \p
+<0115> Whether it's funny or not is an entirely different matter.
+<0116> Kotomi is on a roll.
+<0117> She places both hands on her chin and pulls off her head.
+<0118> *Pop*
+<0119> \{ことみ}This comes off~
+<0120> \{\m{B}}What the...?! Are you actually a robo─
+<0121> \{ことみ}Of course it doesn't come off~
+<0122> \{杏}Good job, Kotomi. Your retort counter was perfectly timed!
+<0123> \{\m{B}}Wait, I just heard a popping noise...
+<0124> *Pop*
+<0125> *Pop*
+<0126> *Pop*
+<0127> \{\m{B}}...
+<0128> I slowly turn around to look.
+<0129> In the corner of the room is the evil club president using a cassette player, one of the drama club props.
+<0130> \{古Í}How was the timing on that?
+<0131> \{杏}You get a passing grade.
+<0132> \{古Í}I see. Thank you very much.
+<0133> \{椋}Nagisa-chan and Kotomi-chan are both getting better...
+<0134> She's playing the role of the audience by clapping and saying her thoughts.
+<0135> \{古Í}Hehe. I'm happy I get to practice with everyone like this.
+<0136> It's good that you're happy, Club President, but have you noticed that you've turned into the sound effects person for a comedy show?
+<0137> \{\m{B}}Well, whatever. As long as everyone's happy.
+<0138> \{杏}I think it's time for some tea.
+<0139> \{\m{B}}Why are you saying that while looking at me?
+<0140> \{椋}Oh, please wait a moment...
+<0141> As I wait, five drink packs are lined up on the table.
+<0142> \{椋}It's a treat from the three of us today.
+<0143> \{杏}They're kinda warm because you're late.
+<0144> \{古Í}Pick the one you want, 
+<0145> -san.
+<0146> \{ことみ}Please choose.
+<0147> \{\m{B}}Don't mind if I do.
+<0148> I feel a little bashful since I'm being watched. I reach out to take the oolong tea.
+<0149> \{\m{B}}Wait, a treat from the THREE of you?
+<0150> I count heads.
+<0151> Fujibayashi, Furukawa, Kotomi... and Kyou.
+<0152> \{杏}I didn't have any spare change on me. Don't worry about it.
+<0153> She says that matter-of-factly and takes a pack anyway.
+<0154> \{\m{B}}Hold on. Let me take a look inside your wallet.
+<0155> \{杏}Don't be so lewd, you pervert!
+<0156> \{\m{B}}...
+<0157> \{杏}So today's topic is about how we should proceed with the drama club.
+<0158> \{古Í}Excuse me?!
+<0159> \{\m{B}}The club president is the one most surprised at the topic.
+<0160> \{椋}Um... about that...
+<0161> \{杏}Yes, Ryou Fujibayashi. You have the floor.
+<0162> \{椋}If it's all right with you, I'd like to be a member of the club...
+<0163> \{杏}Are you insane...?
+<0164> \{\m{B}}Don't say stuff that'd discourage new members right off the bat!
+<0165> \{杏}I'm kidding.
+<0166> \{杏}I guess it's fastest if everyone here just joins...
+<0167> She smugly nods to herself.
+<0168> \{\m{B}}I wonder why we never thought of that in the first place.
+<0169> The main person in question, Furukawa, still doesn't understand the situation.
+<0170> She's glancing around uneasily during this sudden but very important meeting.
+<0171> \{\m{B}}You said that you can officially register as a club once you have three members, right?
+<0172> \{\m{B}}With Furukawa as the club president, the members will be Fujibayashi and... you know, I wouldn't mind joining too.
+<0173> Kotomi previously turned it down. Kyou can just be a bystander.
+<0174> \{杏}We'll need a teacher as an advisor, too.
+<0175> \{\m{B}}That's after we actually have members for it.
+<0176> \{\m{B}}So how about it, Club President?
+<0177> \{古Í}Um, what? Uhh...
+<0178> She's thinking about it after the fact.
+<0179> If Furukawa agrees to this, the reformation of the drama club will make a huge leap forward.
+<0180> But...
+<0181> \{古Í}I'm really happy that you're making this offer, Ryou-chan and 
+<0182> -san...
+<0183> \{古Í}But I don't think that makes the drama club a proper club just yet.
+<0184> The club room is quiet as everyone stares at Furukawa.
+<0185> \{\m{B}}You're unexpectedly strict about these things, huh?
+<0186> That's one of Furukawa's best qualities, but also one of her failings.
+<0187> And everyone knows that once she makes up her mind, nothing will change it.
+<0188> \{\m{B}}Then just work at it slowly. I'll help you out...
+<0189> \{杏}Too naive! You're way too naive!
+<0190> \{杏}It's because you're so complacent that this place is only filled with outsiders.
+<0191> \{\m{B}}Can I say "you're one to talk"?
+<0192> \{杏}I'd just say "right back at you."
+<0193> \{\m{B}}...
+<0194> \{杏}Anyway, you have to practice more and become famous! And then fill up the 
+<0195> \ with fans!
+<0196> \{古Í}Um, I don't think I want to go that far...
+<0197> \{椋}I think you can do it if you try hard enough.
+<0198> Fujibayashi gives her approval without anything to back it up.
+<0199> \{ことみ}The building has a capacity of 14,951 people.
+<0200> The reason is strange, but Kotomi happily gives her approval, too.
+<0201> \{杏}What are you doing, Club President?! This is where we get excited with some touching music playing in the background!
+<0202> \{古Í}Okay...!
+<0203> The club president/sound effects person frantically leaps at the cassette player.
+<0204> *Swirl* *Swirl* *Swirl* 
+<0205> *Click*
+<0206> ......
+<0207> *Pop*
+<0208> \{全員}...
+<0209> This is how we spend the afternoon.
+<0210> .........
+<0211> ......
+<0212> ...
+<0213> \{\m{B}}The days seem to be going by faster.
+<0214> \{杏}Isn't it supposed to be the opposite? The days are getting longer.
+<0215> \{ことみ}The culmination altitude rises until the summer solstice occurs, increasing the hours of sunlight.
+<0216> \{\m{B}}That's not the point here...
+<0217> \{椋}You're saying that time passes faster when you're with everyone?
+<0218> \{古Í}I think so, too.
+<0219> Spring is fading and summer is approaching.
+<0220> The sunset seems to grow more colorful with each passing day.
+<0221> Slow paces, ordinary conversations.
+<0222> We quickly arrive at the usual intersection.
+<0223> \{ことみ}I had a lot of fun today.
+<0224> \{\m{B}}You've been saying that a lot recently.
+<0225> \{ことみ}??
+<0226> \{杏}Well, it's true that there hasn't been a boring day recently.
+<0227> \{\m{B}}I think I heard that before, too.
+<0228> \{杏}What's wrong with that? It's true, isn't it?
+<0229> \{\m{B}}I guess so.
+<0230> \{\m{B}}I wonder what's gonna happen tomorrow...
+<0231> \{椋}Um... would you like me to tell tomorrow's fortune for you?
+<0232> \{\m{B}}Not for me. Do it for her.
+<0233> \{ことみ}...
+<0234> She shakes her head.
+<0235> \{\m{B}}Looks like you traumatized her the last time.
+<0236> \{椋}Um...
+<0237> \{杏}Well, you know...
+<0238> Does she have a bad memory of it?
+<0239> \{\m{B}}Just tell a fortune for everyone here as a group. Then we won't have anything to be afraid of.
+<0240> \{椋}All right, let me try that...
+<0241> She takes out her playing cards.
+<0242> She awkwardly tries to shuffle the deck.
+<0243> \{椋}Whoops...
+<0244> *Flap* *Flap* *Flap*
+<0245> The cards fall out of her hands and flutter away in the wind.
+<0246> \{椋＆渚＆ことみ}...
+<0247> \{\m{B}}Don't just look at them! Get them!
+<0248> \{杏}Oh, geez!
+<0249> We split up and grab at the cards.
+<0250> \{杏}Why do we have to go through so much trouble for some fortune telling?!
+<0251> Out of breath, Kyou picks up the last card.
+<0252> \{\m{B}}Is that all of them?
+<0253> If we missed any, they're long gone.
+<0254> \{杏}If we get a weird result because of this, it'll be horrible.
+<0255> \{椋}I don't know what to tell you...
+<0256> Feeling the pressure, Fujibayashi draws three cards.
+<0257> \{椋}This is...
+<0258> \{\m{B}}What is it?
+<0259> \{椋}Um... I don't know exactly, but...
+<0260> She's being ambiguous.
+<0261> While everyone is watching, Fujibayashi thinks for a long time.
+<0262> Then she gives her usual modest smile.
+<0263> \{椋}Something good will happen tomorrow.
+<0264> \{古Í}That's good.
+<0265> \{ことみ}Yes. It's very good.
+<0266> \{杏}That's a bad omen...
+<0267> \{\m{B}}What do you mean?
+<0268> \{椋}...
+<0269> A crow is cawing as it flies off.
+<0270> \{ことみ}Bye, everyone. See you tomorrow.
+<0271> \{古Í}Yes. See you tomorrow.
+<0272> \{椋}Kotomi-chan, see you tomorrow.
+<0273> \{杏}See you tomorrow~
+<0274> Many hands wave goodbye.
+<0275> Three long shadows move slowly away.
+<0276> \{\m{B}}Let's go.
+<0277> \{ことみ}Yeah.
+<0278> And...
+<0279> This is when I get to be alone with Kotomi.
+<0280> Our shoulders occasionally touch as we walk down the city streets.
+<0281> I look at Kotomi next to me.
+<0282> She turns to me as if she has something to say.
+<0283> \{ことみ}
+<0284> -kun, um...
+<0285> \{\m{B}}What?
+<0286> \{ことみ}If you'd like, that is...
+<0287> \{ことみ}Can we hold hands?
+<0288> I hold out my hand in answer.
+<0289> *Grip*
+<0290> Our palms touch and I can feel her warmth.
+<0291> I gently strengthen my grip, as if to envelop her slender fingers.
+<0292> There are so many things I should be saying right now.
+<0293> The things that gentleman said...
+<0294> It feels like there are multiple knots in my stomach that I can't unravel.
+<0295> There's also the fact that I like Kotomi.
+<0296> But because I don't want to ruin our time together...
+<0297> I keep quiet as we walk along.
+<0298> The world loses its color as the darkness settles in.
+<0299> Like a child playing hide-and-seek, the presence of something forgotten brings on the night.
+<0300> We stop at the familiar intersection.
+<0301> This is the path to Kotomi's house.
+<0302> The boundary that separates the two of us.
+<0303> Our entwined hands unlink.
+<0304> Like a custom of her departure, I return the bag I'm carrying for her.
+<0305> It isn't as heavy as it used to be.
+<0306> That's because there's no need for her to hole up in the library and read all day long.
+<0307> \{ことみ}
+<0308> -kun, see you tomorrow.
+<0309> She gently smiles.
+<0310> \{\m{B}}Yeah. See you tomorrow.
+<0311> ...See you tomorrow.
+<0312> I sincerely wish that tomorrow will be another good day for Kotomi.

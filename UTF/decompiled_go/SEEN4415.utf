@@ -1,0 +1,207 @@
+// Resources for SEEN4415.TXT
+
+#character '＊Ｂ'
+#character '少女'
+
+<0000> I leave the classroom and head over to the old building.
+<0001> I tiptoe my way down the hallway.
+<0002> Most of the classrooms here aren't used anymore.
+<0003> They'd give a culture club one of these rooms if they applied for it, but for now they're just being left as-is.
+<0004> I sneak into one of the empty classrooms unnoticed.
+<0005> I find a chair and sit down, placing my whole weight on it.
+<0006> Beyond the curtainless windows, I see the same sky as always.
+<0007> \{\m{B}}I go to the trouble of being truant and all I do is kill time...
+<0008> The air of the empty room absorbs my muttering.
+<0009> When will my life change?
+<0010> Will there come a day when it will change?
+<0011> Someone I knew said that once...
+<0012> That guy must be really effeminate, I think to myself. Then I realize I was the one who said it.
+<0013> I close my eyes.
+<0014> How great things would be if you could fast-forward time.
+<0015> .........
+<0016> ......
+<0017> ...
+<0018> Feeling the unrelenting sun on my face, I open my eyes.
+<0019> I've had enough of being in an empty room.
+<0020> I get up and leave the classroom.
+<0021> I aimlessly walk down the stairs.
+<0022> A sliding door down the hallway catches my eye.
+<0023> It's the library.
+<0024> A sign that reads "Closed" hangs from the door.
+<0025> Upon closer inspection, the door is slightly ajar.
+<0026> It grabs my attention, though I couldn't say why.
+<0027> I open the door and step inside.
+<0028> Tall bookshelves and reading tables line the room.
+<0029> A faint breeze carries the fragrance of dust and paper.
+<0030> The curtains flow and flutter as if they're breathing.
+<0031> Beyond that, I see a silhouette.
+<0032> It's a quiet female student wearing a childish hair ornament.
+<0033> The emblem on her chest shows that she's a 3rd year like me.
+<0034> For some reason, she's sitting on the floor.
+<0035> Maybe she feels sick.
+<0036> I walk closer and notice that she's immersed in a book.
+<0037> Is she playing hooky, too?
+<0038> Sunohara and I are the only ones who'd be outside the classroom at this time of day.
+<0039> She doesn't notice me and continues reading.
+<0040> But then she suddenly stops turning the pages.
+<0041> She found something.
+<0042> She takes out a pair of scissors.
+<0043> She positions the blades on a page and stops for a few seconds.
+<0044> It's almost as if she's meditating.
+<0045> And then...
+<0046> *Snip* *Snip* *Snip*
+<0047> She cuts through the book without any more hesitation.
+<0048> \{\m{B}}Hey, wait.
+<0049> I run up to her without thinking.
+<0050> \{少女}?
+<0051> She stops and looks at my face.
+<0052> She's barefoot for some reason.
+<0053> Her campus shoes and socks lay on the floor.
+<0054> Surrounding her is a mountain of books and a bag that probably belongs to her.
+<0055> Now that I look more closely, there's even a cushion that she brought from somewhere.
+<0056> Her glare and the relaxed way she's sitting make everything seem unbalanced.
+<0057> \{\m{B}}That book belongs to the library.
+<0058> \{少女}??
+<0059> She's thinking of something.
+<0060> *Snip* *Snip* *Snip*
+<0061> \{少女}Here.
+<0062> She cuts off the corner of the page she extracted from the book and hands it to me.
+<0063> \{少女}The ones on the end taste better.
+<0064> She's talking about the paper like it's a slice of cake or meat.
+<0065> \{\m{B}}You eat this?
+<0066> I accept the piece of paper, but I hold it up and question her.
+<0067> \{少女}I don't eat it. I'm not a goat.
+<0068> \{\m{B}}I thought so.
+<0069> \{少女}Do you want to eat paper?
+<0070> \{\m{B}}I don't want to eat it either.
+<0071> \{少女}You're not hungry?
+<0072> \{\m{B}}I'm starting to get hungry.
+<0073> \{少女}Me too.
+<0074> \{\m{B}}...
+<0075> We're making conversation, but nothing seems to make sense.
+<0076> \{\m{B}}Anyway...
+<0077> \{\m{B}}I don't think it's good to cut up the school's books.
+<0078> It's out of character for me, but I lecture her.
+<0079> *Snip* *Snip*
+<0080> She's not listening.
+<0081> \{少女}?
+<0082> \{\m{B}}Never mind. Do what you want.
+<0083> I drop the piece of paper she gave me on the floor.
+<0084> Since I'm here anyway, I glance at the books around her.
+<0085> The thickest book says "Astrophysics: From Past to Future" on the cover.
+<0086> It's one of those books where I wouldn't understand a single word.
+<0087> These books seem too specialized and expensive for a library like this.
+<0088> Looking more closely at the one she's holding, it's stamped "Property of Prefectural Library."
+<0089> \{\m{B}}...
+<0090> It isn't the school's book after all.
+<0091> \{\m{B}}Hey...
+<0092> I scratch my head.
+<0093> \{\m{B}}Didn't your parents ever tell you to take care of public property?
+<0094> \{少女}??
+<0095> She's deep in thought again.
+<0096> She takes a box from her bag and pops open the lid.
+<0097> \{少女}Lunch.
+<0098> \{\m{B}}...
+<0099> \{少女}Very delicious lunch.
+<0100> I didn't ask.
+<0101> \{少女}I made it myself.
+<0102> \{少女}Today's menu is rolled omelet with soup stock, meat and potato stew, spinach, and boiled beans.
+<0103> \{少女}I'm proud of this section here.
+<0104> She points at the contents of the container.
+<0105> \{\m{B}}It does look good.
+<0106> If I remember correctly, no food or drink is allowed in the library.
+<0107> Never mind that, we should be in class right now.
+<0108> \{少女}Want some?
+<0109> \{\m{B}}Look here...
+<0110> \{少女}The one today isn't made of clay.
+<0111> \{\m{B}}You usually eat lunches made of clay?
+<0112> \{少女}No. You'll get a tummy ache.
+<0113> \{少女}You want to eat clay?
+<0114> \{\m{B}}I don't want to eat clay either.
+<0115> \{少女}You're not hungry?
+<0116> \{\m{B}}I'm starting to get hungry.
+<0117> \{少女}Me too.
+<0118> Our conversation isn't going anywhere and almost seems to be repeating itself.
+<0119> \{\m{B}}Hold on. I'm...
+<0120> \{少女}Want some?
+<0121> She looks straight into my eyes and asks me again.
+<0122> \{少女}Want some...?
+<0123> There's a hint of loneliness in her voice.
+<0124> The breeze from the window floats across her childish hair ornament.
+<0125> It makes me feel guilty for some reason.
+<0126> Eat
+<0127> Refuse
+<0128> \{\m{B}}I'll take a little.
+<0129> She nods with a sigh of relief.
+<0130> \{少女}Let us eat.
+<0131> \{少女}Let's eat.
+<0132> She puts her hands together and bows.
+<0133> \{少女}Say "Ah."
+<0134> \{\m{B}}Ah.
+<0135> \{\m{B}}...Hey! I can't do this! It's embarrassing and we just met!
+<0136> \{少女}???
+<0137> She doesn't seem to understand what's embarrassing about it.
+<0138> \{\m{B}}Geez...
+<0139> The way this girl is acting is unworldly.
+<0140> \{少女}Um...
+<0141> \{少女}But I only have one pair of chopsticks.
+<0142> \{少女}What should I do...?
+<0143> I pluck a piece of the stew and toss it into my mouth.
+<0144> I chew thoroughly.
+<0145> It's cold, but well-seasoned.
+<0146> Considering this is handmade, I think she's a great cook.
+<0147> \{少女}Oh...
+<0148> She's about to say something as she looks at my face again.
+<0149> \{少女}Good?
+<0150> \{\m{B}}It's okay.
+<0151> She smiles faintly.
+<0152> \{少女}Want more?
+<0153> I hear the lunch bell ring.
+<0154> In fifteen minutes, this place will be crowded with students trying to study.
+<0155> She doesn't have much in that lunch box anyway. I can't bring myself to take more.
+<0156> \{\m{B}}No thanks.
+<0157> The moment I say that, she looks at me peculiarly.
+<0158> \{少女}You're full?
+<0159> \{\m{B}}No, it's not that.
+<0160> It feels strange taking lunch from someone I don't know.
+<0161> After staring at me for a while, the girl speaks up with determination.
+<0162> \{少女}Then I'll eat.
+<0163> \{\m{B}}You don't need to declare it each and every time...
+<0164> \{少女}Let us eat.
+<0165> \{少女}Let's eat.
+<0166> She puts her hands together and bows.
+<0167> \{少女}First is the omelet.
+<0168> She cuts it in half with her chopsticks.
+<0169> *Munch* *Munch*
+<0170> *Gulp*
+<0171> \{少女}Very delicious.
+<0172> \{少女}Next is the meat and potato stew.
+<0173> She halves that, too.
+<0174> *Munch* *Munch*
+<0175> *Gulp*
+<0176> \{少女}It's very, very delicious.
+<0177> \{少女}And next is...
+<0178> She reaches for the white rice.
+<0179> \{少女}Just kidding. Now for the pickled ume.
+<0180> She fakes me out.
+<0181> \{少女}This is hard to split...
+<0182> \{少女}So can I eat it first?
+<0183> \{\m{B}}Do what you want.
+<0184> \{少女}Okay.
+<0185> She picks up the small ume with her chopsticks and puts it in her mouth.
+<0186> \{少女}It's very salty.
+<0187> She says that with a straining voice.
+<0188> She takes out the seed and holds it up to me for some reason.
+<0189> Apparently, she's showing it off to me.
+<0190> \{少女}See? It's not clay.
+<0191> \{\m{B}}...
+<0192> I don't understand a single thing about her.
+<0193> I hear the lunch bell ring.
+<0194> In fifteen minutes, this place will be crowded with students trying to study.
+<0195> \{\m{B}}Sorry I bothered you.
+<0196> After saying that, I turn my back to her.
+<0197> \{少女}Um...
+<0198> I know she's hesitant about saying something.
+<0199> \{少女}See you tomorrow.
+<0200> That's all I hear.
+<0201> I raise my left hand in answer before leaving the library.

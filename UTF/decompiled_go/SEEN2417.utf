@@ -1,0 +1,370 @@
+// Resources for SEEN2417.TXT
+
+#character '春原'
+#character '＊Ｂ'
+#character '声'
+#character '智代'
+
+<0000> \{春原}Yo, you're late!
+<0001> \{\m{B}}...
+<0002> \{\m{B}}You are here earlier than me? This cannot be...
+<0003> \{\m{B}}This must be a dream. Here, let me try punching your cheek.
+<0004> \{春原}"Pinch" your own cheek!
+<0005> \{\m{B}}But wouldn't that hurt if this was actually real?
+<0006> \{春原}It'd hurt for me too!
+<0007> \{\m{B}}So anyway, why are you here?
+<0008> \{春原}Well, I can't just remain stained with dishonor like this.
+<0009> \{\m{B}}Huh? Which stain do you mean?
+<0010> \{春原}Why are you making it sound as though I've got a lot of them?!
+<0011> \{春原}Of course, the stain of losing to a woman.
+<0012> \{\m{B}}Ah, that one...
+<0013> \{春原}Today, I'll prove that she's a man.
+<0014> \{\m{B}}And you came here this early just for that...?
+<0015> \{\m{B}}So? How are you going to prove it?
+<0016> \{春原}I'll ask her questions that'll make her inadvertently give up the fact that she's a man.
+<0017> \{\m{B}}For example?
+<0018> \{春原}For example, 'Hey, could you lend me a razor sometime,' or something.
+<0019> This guy actually thinks that's a casual question.
+<0020> \{\m{B}}So, how do you plan on smuggling something like that into a natural conversation?
+<0021> \{春原}It'll work out, one way or another.
+<0022> \{春原}You just watch.
+<0023> Go and watch
+<0024> Stay in the classroom
+<0025> Sunohara leaves the classroom in high spirits.
+<0026> \{声}E-Erm... 
+<0027> -kun...
+<0028> Leaving my bag, I follow after Sunohara.
+<0029> \{\m{B}}Hm...? Did someone call me just now?
+<0030> \{\m{B}}Well, whatever.
+<0031> Sunohara leaves the classroom in high spirits.
+<0032> .........
+<0033> ......
+<0034> ...
+<0035> \{春原}What, aren't you coming?!
+<0036> He came back.
+<0037> \{\m{B}}I didn't say I would, did I?
+<0038> \{春原}Tch... I get it already. I'll just go alone.
+<0039> \{\m{B}}You'll tell me all about it later, right?
+<0040> \{春原}Yeah, don't worry about it.
+<0041> Once again, he leaves the classroom.
+<0042> \{智代}Despite appearances, I'm actually quite busy.
+<0043> \{春原}Uhmm... I didn't come to pick a fight with you today.
+<0044> \{智代}What?
+<0045> \{春原}How about we go for a stroll and talk for a bit?
+<0046> \{智代}...
+<0047> Tomoyo directs her eyes at me, as though to ask "What's this guy up to?"
+<0048> "I have no idea," I reply with a shrug.
+<0049> \{智代}We don't need to walk, do we? Let's just talk here.
+<0050> \{春原}Huh? Here? Well, all right...
+<0051> \{春原}Erm, let's see...
+<0052> \{智代}Spit it out already.
+<0053> \{春原}This morning, right? I, like, totally overslept! 'twas horrible! Teehee!
+<0054> \{智代}Aren't you being rather out of character right now?
+<0055> \{春原}And when I, like, tried shaving? It actually turned out the blade was chipped, y'know! Man, that gave me an ouchie.
+<0056> \{智代}I see.
+<0057> \{春原}So I'm, like, really sorry for asking, but could you perhaps, like, lend me your razor?
+<0058> \{智代}And why do I have to lend you a razor?
+<0059> \{春原}Yes! She fell for it!
+<0060> \{春原}You heard it too! Right, 
+<0061> ?
+<0062> \{\m{B}}Yeah, I heard it all right, but...
+<0063> \{智代}What? What's this all about?
+<0064> \{春原}You said "I" just now, didn't you?!
+<0065> \{智代}Is there something wrong with that?
+<0066> \{春原}In other words, it means that you own a razor. And in that case...
+<0067> \{智代}Of course I don't own one.
+<0068> \{春原}Huh?
+<0069> \{智代}When I said "I," what I meant was, "Where do I have any kind of obligation to lend you any of my belongings?"
+<0070> \{智代}More importantly...
+<0071> \{春原}More importantly?
+<0072> \{智代}Don't you know it's rude to ask that of a lady?!
+<0073> \{春原}I almost died there!
+<0074> \{\m{B}}You... you look a bit strange...
+<0075> \{春原}Huh, what do you mean?
+<0076> \{\m{B}}You're a bit dented...
+<0077> \{春原}I'm not dented at all! I'm always firm and strong!
+<0078> \{智代}This was self-defense.
+<0079> \{春原}Liar!
+<0080> \{\m{B}}Yup. It was self-defense.
+<0081> \{春原}Hey, don't get swayed to her side like that!
+<0082> \{智代}Don't get on my nerves too much.
+<0083> \{智代}Or I might end up hurting you...
+<0084> With that, Tomoyo turns and returns to the classroom.
+<0085> \{\m{B}}So your plan was a bust, huh?
+<0086> \{春原}Dammit...!
+<0087> \{智代}You really are a persistent one, aren't you...
+<0088> \{春原}No, I'm not up to anything this time. I just came to see you.
+<0089> \{智代}I don't believe you...
+<0090> \{春原}I mean, you're surprisingly beautiful, after all.
+<0091> \{智代}Where on earth did that come from?
+<0092> \{春原}No, really, you're a sight for sore eyes!
+<0093> \{春原}Woah, it's already this late?! It's almost time for my next class!
+<0094> \{智代}Yeah. It'd be best for you to hurry and head back.
+<0095> \{春原}Ah!
+<0096> \{春原}Oh, no! I forgot the boobs I need for my next class!
+<0097> \{春原}Tomoyo, please lend me your boobs!
+<0098> \{智代}Why?
+<0099> \{春原}Yes! She fell for it!
+<0100> \{春原}You asked me "why," which means that you can lend them out, right?! That means you can take them off, right?!
+<0101> \{智代}Of course I can't just take them off...
+<0102> \{春原}Huh?
+<0103> \{智代}More importantly...
+<0104> \{春原}More importantly?
+<0105> \{智代}What the hell class uses breasts?!
+<0106> \{春原}I almost died there!
+<0107> \{\m{B}}...
+<0108> \{\m{B}}Are you... Sunohara?
+<0109> \{春原}Why wouldn't I be!
+<0110> \{春原}Don't ask something so weird.
+<0111> \{\m{B}}Well, no, it's because you kind of look like someone else...
+<0112> \{春原}What're you saying? Are you still half-asleep?
+<0113> \{春原}Tch, let's head back to class.
+<0114> \{\m{B}}It was in self-defense.
+<0115> \{智代}Yup.
+<0116> \{春原}What's up with this Tomo-Tomo duo?!
+<0117> \{春原}You...!
+<0118> \{春原}...
+<0119> \{智代}...What.
+<0120> \{春原}Uhmm...
+<0121> \{春原}...
+<0122> \{春原}UWAAAAAAAAAAAH!!
+<0123> You couldn't even think of anything witty to part with...
+<0124> \{春原}Dammit, I'm not finding anything I can use...
+<0125> \{\m{B}}You know, I think... you should seriously go to the hospital.
+<0126> \{春原}Huh? Why?
+<0127> \{\m{B}}I don't even know how you can ask me that question with a straight face...
+<0128> \{春原}Anyway, just wait and see! Next break I'll show her...!
+<0129> \{\m{B}}Yeah... I'm sure I'll see something that's frightening in a lot of ways...
+<0130> \{\m{B}}A word of advice: stop right now... while you still look like a human being.
+<0131> \{春原}I can't just back off now.
+<0132> \{\m{B}}...Because you're just moments away from turning into something truly freaky.
+<0133> \{\m{B}}Wait, you are Sunohara, right...?
+<0134> \{春原}What? Of course I am. The same old Sunohara as always!
+<0135> \{\m{B}}I see. That's good, then...
+<0136> \{\m{B}}All right then, you are the same old Sunohara as always.
+<0137> \{春原}Yup!
+<0138> That's because she's a girl.
+<0139> \{春原}Anyway, just wait and see! Next break I'll show her...!
+<0140> \{\m{B}}Looking forward to it.
+<0141> You'll just end up flying around in the air, anyway.
+<0142> \{\m{B}}Sunohara.
+<0143> \{春原}Hm?
+<0144> \{\m{B}}Have A Nice Lech!
+<0145> \{春原}Yeah!
+<0146> \{智代}Haven't I told you to stop this already?
+<0147> \{春原}No, this time it's different.
+<0148> \{智代}You always say that, yet it always ends the same.
+<0149> \{春原}This time will be different...
+<0150> \{春原}THIS TIME...!!
+<0151> ...Because he looks seriously creepy.
+<0152> Sunohara suddenly lunges at Tomoyo.
+<0153> Tomoyo kicks him.
+<0154> \{春原}Ay, caramba!
+<0155> \{\m{B}}(Why Spanish...)
+<0156> Tomoyo kicks Sunohara against the wall with full force.
+<0157> \{智代}Are you okay...? Now look what happened... I instinctively kicked you for real...
+<0158> \{智代}It hurts, right? So just stop this already.
+<0159> \{春原}Phpht.
+<0160> After spitting out some phlegm mixed with blood, he slowly gets back up.
+<0161> \{春原}Heh, come with me for a bit, Tomoyo.
+<0162> \{智代}For what?
+<0163> \{春原}Don't worry about it. It won't be far.
+<0164> \{智代}...
+<0165> \{春原}Come on, let's go.
+<0166> Sunohara starts walking.
+<0167> \{智代}What a hopeless guy...
+<0168> Tomoyo follows after him.
+<0169> They walk straight ahead for a while, and then turn a corner.
+<0170> And right there... was the men's room.
+<0171> Far away, I can see Sunohara flying in the air.
+<0172> \{智代}Just what are you two trying to do?
+<0173> She returns, dragging along Sunohara, who now resembles a tattered dust cloth.
+<0174> \{智代}On top of everything else, you even tried to bring me into the men's room...
+<0175> \{智代}There are limits to how far you can go with your harassment, you know.
+<0176> \{\m{B}}Apparently he wanted to check.
+<0177> \{智代}Check what?
+<0178> \{\m{B}}Whether you're a woman or not.
+<0179> \{智代}...
+<0180> \{智代}I see...
+<0181> \{智代}This has to be the first time someone has ever said something so humiliating to me...
+<0182> \{\m{B}}I'm not a part of this, though. The only one who wanted to check is this guy.
+<0183> \{春原}Even though you totally wanted to know too...!
+<0184> \{\m{B}}Woah...
+<0185> \{\m{B}}Why would I even care? Not to mention it's obvious she's a girl to begin with...
+<0186> \{春原}But you even wished me good lech...!
+<0187> Your eyes and mouth are in pretty crazy spots on your face right now, you know...
+<0188> \{春原}Wait, good lech?! Not good luck?!
+<0189> \{\m{B}}No, well. You're going to be far more surprised once you look at yourself in a mirror...
+<0190> \{春原}Even though you totally wanted to know too...!
+<0191> \{\m{B}}Why would I even care? Not to mention it's obvious she's a girl to begin with...
+<0192> \{春原}But you even wished me good lech...!
+<0193> \{春原}Wait, good lech?! Not good luck?!
+<0194> \{\m{B}}That's right. All I was hoping for from the start was to see your pervertedness in action.
+<0195> \{春原}You tricked me!
+<0196> \{\m{B}}Well, sorry about that. But haven't you had your fun now?
+<0197> I say, trying to appease Tomoyo.
+<0198> \{智代}...
+<0199> \{智代}I can't take it anymore...
+<0200> \{\m{B}}Huh?
+<0201> \{智代}If that's what you think, just having you check it for yourself should do, right?
+<0202> \{智代}Come.
+<0203> Tomoyo grabs my hand.
+<0204> \{\m{B}}What's this about...?
+<0205> \{智代}I wouldn't ever want him to do it, but you I can at least tolerate.
+<0206> Overcome by anger, she pulls me along.
+<0207> She takes me all the way to someplace deserted, and then finally lets go of my arm.
+<0208> \{\m{B}}Now, just calm down already.
+<0209> \{智代}How could I just calm down...?!
+<0210> \{智代}Do you know how much of a shock that was to me...?
+<0211> \{智代}Here I thought that at least in this school I was behaving like a normal schoolgirl...
+<0212> \{\m{B}}That's what you're so concerned about?
+<0213> \{智代}Huh...?
+<0214> \{\m{B}}In the past, you were incredibly wild.
+<0215> \{\m{B}}Compared to back then, you've actually gotten pretty meek.
+<0216> \{智代}You knew?
+<0217> \{\m{B}}Just the rumors. Are they all really true?
+<0218> \{智代}I don't know what kind of rumors you've heard, but they're probably mostly true.
+<0219> \{智代}I was so ferocious for the longest time...
+<0220> \{\m{B}}Yeah.
+<0221> \{智代}But I'm no longer that person.
+<0222> \{智代}I'd intended to change who I am...
+<0223> But... we found out that she actually didn't change.
+<0224> \{\m{B}}(Well, I guess that would be quite the shock to her...)
+<0225> \{\m{B}}Didn't you go on a rampage on the schoolgrounds the other day? You should stop doing things like that.
+<0226> \{智代}That was something that couldn't be avoided.
+<0227> \{智代}Those people, they were looking for me...
+<0228> \{\m{B}}Why? What did you do to them?
+<0229> \{智代}Nothing. I didn't do anything.
+<0230> \{智代}I just warned them, because they were hanging out right in the middle of the street.
+<0231> \{智代}Isn't that the natural thing to do?
+<0232> \{\m{B}}I don't think it's something a normal schoolgirl would do...
+<0233> \{智代}But they were being a complete nuisance! Other people, even elderly people, were being bothered by them.
+<0234> \{\m{B}}Yeah, I get it, I get it...
+<0235> \{智代}And when I told them off, they took note of my school uniform and turned up at the school.
+<0236> \{智代}If I left them as is, they'd just have continued to wait for me, and bother all the other students in the process...
+<0237> \{智代}And so, that's why I had to fight them.
+<0238> \{智代}You see? I had no choice, did I?
+<0239> \{\m{B}}I still think a normal schoolgirl would have just left it to the teachers.
+<0240> \{智代}But that would be bad, too. I'm the one who started this, even if it was originally for the sake of helping others.
+<0241> \{\m{B}}*Sigh*
+<0242> What am I supposed to say to someone like this?
+<0243> \{\m{B}}You have one tough road ahead of you...
+<0244> That's all I could think of.
+<0245> \{智代}What do you mean?
+<0246> \{\m{B}}What you think of as normal is completely off from the common sense of an ordinary schoolgirl.
+<0247> \{智代}...
+<0248> \{智代}It may not seem like it, but I'd actually been trying really hard...
+<0249> \{智代}Though, I'd have liked it if you had been less blunt about it.
+<0250> \{智代}Despite everything, I'm pretty sensitive, you know.
+<0251> \{\m{B}}Sorry about that. I've got a bad mouth.
+<0252> \{\m{B}}But... what are you actually even trying to accomplish by working so hard to behave yourself?
+<0253> \{智代}That's a good question!
+<0254> Her mood makes a 180, and suddenly her eyes light up.
+<0255> \{智代}It is not like what that idiot was saying, to get popular with men or something...
+<0256> \{智代}I have a goal.
+<0257> \{智代}Well, I wouldn't call it my ultimate goal in life, but...
+<0258> \{智代}...you could call it my current objective.
+<0259> \{\m{B}}Quit beating around the bush. What is it?
+<0260> \{智代}Okay. I want to join the student council.
+<0261> \{\m{B}}...
+<0262> \{\m{B}}Cuban parcel?
+<0263> \{智代}You think I'd want to join something like that?
+<0264> \{智代}And isn't that far too small to enter to begin with?
+<0265> \{\m{B}}Yeah, I guess so.
+<0266> \{智代}No, not a Cuban parcel. Although they do sound similar.
+<0267> \{\m{B}}A package, then?
+<0268> \{智代}Isn't that also too small?
+<0269> \{\m{B}}A crate, then?
+<0270> \{智代}Yeah. I could get in a crate.
+<0271> She seems satisfied.
+<0272> \{智代}No, wait...
+<0273> \{\m{B}}Your reaction was pretty slow there.
+<0274> \{智代}Stop it with the jokes.
+<0275> \{智代}What I'm entering is the student council.
+<0276> \{\m{B}}...
+<0277> \{\m{B}}Seriously...?
+<0278> \{智代}Why are you making that face?
+<0279> \{\m{B}}What face?
+<0280> \{智代}That "I don't want to have anything to do with someone like that" face.
+<0281> \{\m{B}}How about this, then?
+<0282> \{智代}That's an "I don't want to have anything to do with someone like that, and am desperately trying to hide it" face.
+<0283> \{\m{B}}I guess I just can't bring myself to lie.
+<0284> \{智代}I see...
+<0285> She openly drops her shoulders, as if to show her disappointment.
+<0286> \{\m{B}}Hm? What's wrong?
+<0287> \{智代}For some reason... it's easy talking to you.
+<0288> \{\m{B}}We don't talk at all. Isn't it mostly Sunohara you talk to?
+<0289> \{智代}Yeah, I guess you're right...
+<0290> \{智代}I guess it's the atmosphere you give off.
+<0291> \{智代}There's something about you that my classmates or those guys who came earlier don't have. Something that somehow makes it easy to talk to you.
+<0292> \{\m{B}}Why, thank you.
+<0293> \{智代}Being told that someone like that doesn't want anything to do with me... It makes me feel dejected.
+<0294> \{\m{B}}It's good you're feeling dejected, though.
+<0295> \{智代}That's a pretty strange thing to say.
+<0296> \{\m{B}}I mean, in this school I'm a bad student.
+<0297> \{\m{B}}If you're feeling down because of something that a bad student like me said... then that must just mean you're a good student, no?
+<0298> \{智代}I see... So you were actually a bad student.
+<0299> \{\m{B}}Even after becoming a third-year student, I'm still fooling around like this. Don't you think that's bad?
+<0300> \{智代}I had thought it was strange...
+<0301> \{智代}I'd never thought there would have been students like you in this school, other than myself.
+<0302> \{智代}I guess that's why I feel so calm around you...
+<0303> \{\m{B}}Well, I'm not as bad as you were long ago, but I guess we really are cut from the same cloth.
+<0304> \{智代}...
+<0305> \{\m{B}}But, for all purposes...
+<0306> \{\m{B}}If you're aiming for the student council, you'd best stay away from people like me.
+<0307> \{\m{B}}It'd be bad if any of the teachers caught you hanging out with shady people.
+<0308> \{智代}Don't teachers have nothing to do with the student council?
+<0309> \{\m{B}}Well, that might be, but...
+<0310> \{\m{B}}For me, just the thought of being acquainted with someone from the student council horrifies me.
+<0311> \{智代}Well, I'm not a part of it yet.
+<0312> \{\m{B}}I know.
+<0313> I start walking.
+<0314> \{\m{B}}But I'm not going to go out of my way to make friends with you, either.
+<0315> \{智代}Where're you going?
+<0316> \{\m{B}}Where? I'm heading back. The bell's gonna ring if you don't hurry, too.
+<0317> \{智代}But you haven't checked yet.
+<0318> \{\m{B}}Check what? \p
+<0319> Wait, you don't mean...?
+<0320> \{智代}That's right. Whether I'm a girl or not.
+<0321> \{智代}You can just touch me and confirm it.
+<0322> \{\m{B}}Are you really serious?
+<0323> \{智代}Of course. This is what I want.
+<0324> \{智代}That was the most humiliated I'd ever been, you know.
+<0325> \{\m{B}}No, but... No matter how you look at it, you're a girl.
+<0326> \{智代}Maybe you're wrong?
+<0327> \{\m{B}}Am I?
+<0328> \{智代}Well, no. You're not, but...
+<0329> \{智代}It'd leave a bad aftertaste if you were to just come to terms here without actually checking.
+<0330> \{智代}I can't agree with it.
+<0331> \{\m{B}}Let's just pretend for Sunohara's sake that I touched you and leave it at that.
+<0332> \{智代}I don't want to make you lie like that.
+<0333> \{\m{B}}So you want me to touch you?
+<0334> \{智代}Of course not!
+<0335> \{\m{B}}What a complicated person.
+<0336> \{智代}Complicated...
+<0337> \{智代}That's right, a woman's heart is supposed to be complicated. Don't you think this is feminine of me?
+<0338> I ignore her and walk away.
+<0339> \{智代}Hey, 
+<0340> . I asked you something.
+<0341> \{智代}A woman's heart is complicated, right?
+<0342> \{\m{B}}Yeah, I guess so.
+<0343> \{智代}So that means that I'm feminine right now.
+<0344> \{\m{B}}Yeah, I guess so.
+<0345> \{智代}You're making fun of me, aren't you?
+<0346> \{\m{B}}...
+<0347> I stopped walking, and pinched her cheek.
+<0348> \{智代}What're you doing...?
+<0349> \{\m{B}}Soft and warm. It's the real deal.
+<0350> \{智代}...Of course it is.
+<0351> \{春原}How was it, 
+<0352> ?
+<0353> \{\m{B}}More importantly, why don't you go to a hospital already...
+<0354> \{\m{B}}And by the way, it was soft and warm. The real deal.
+<0355> \{春原}Seriously?!
+<0356> \{春原}Daaaaammiiiiiit!!
+<0357> \{春原}Man, I don't know whether I'm frustrated for knowing she's a woman, or whether I'm frustrated as a man!
+<0358> \{\m{B}}That's not what you should be worrying about right now, though...
+<0359> \{\m{B}}It was soft and warm. The real deal.
+<0360> \{春原}Seriously?!
+<0361> \{春原}Daaaaammiiiiiit!!
+<0362> \{春原}Man, I don't know whether I'm frustrated now knowing she's a woman, or whether I'm frustrated as a man!

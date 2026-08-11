@@ -1,0 +1,882 @@
+// Resources for SEEN7000.TXT
+
+#character '＊Ｂ'
+#character '秋生'
+#character '早苗'
+#character '渚'
+#character 'ガキども'
+#character '芳野'
+#character '声'
+#character '田村'
+#character '主婦'
+
+<0000> Once June arrived, I got a work location close to the Furukawa household.
+<0001> Using a spare moment during my break, I visit their house so I can see Sanae-san.
+<0002> Sanae
+<0003> The old man is talking to someone in front of the store.
+<0004> It's a young man wearing a suit, looking to be around the same age as me.
+<0005> I guess I'll wait a bit.
+<0006> Before long, he gives the old man a very deep bow, and takes his leave.
+<0007> I then make my appearance, as if replacing him.
+<0008> \{\m{B}}'Sup.
+<0009> \{秋生}...What, it's you?
+<0010> \{秋生}Don't scare me like that. I almost thought you were Sanae.
+<0011> \{\m{B}}What, got something on your conscience again?
+<0012> \{秋生}Not really.
+<0013> \{秋生}So, what'd you come here for, you little punk?
+<0014> \{秋生}You're even still in your work clothes.
+<0015> \{\m{B}}Nah, it's not like I came here for anything specific.
+<0016> \{秋生}Tch... Just window-shopping, eh?
+<0017> \{\m{B}}So where's Sanae-san?
+<0018> \{秋生}She's off at a Neighborhood Association meeting.
+<0019> \{\m{B}}Guess I came at a bad time, huh?
+<0020> \{秋生}Tch, what, you were trying for Sanae...?
+<0021> \{秋生}Why don't you stop with "Sanae" this and "Sanae" that, and come see your dear little Akio once in a while instead?
+<0022> \{\m{B}}...You want me to say that?
+<0023> \{秋生}Yeah, I'd quite like that.
+<0024> \{\m{B}}Let's try it out, then.
+<0025> I turn on my heel and leave the storefront.
+<0026> I then redo my arrival from there.
+<0027> \{\m{B}}'Sup.
+<0028> \{秋生}...What, it's you?
+<0029> \{秋生}Don't scare me like that. I almost thought you were Sanae.
+<0030> \{\m{B}}Well, it's not. It's me. It's 
+<0031> .
+<0032> \{秋生}So, what'd you come here for, you little punk?
+<0033> \{\m{B}}I was just wondering if... my dear little Akio was staying healthy...
+<0034> \{\m{B}}Wait, don't make me say something so ridiculous!
+<0035> \{秋生}Tch... I'm embarrassed here, too, you know!
+<0036> \{\m{B}}So where's Sanae-san?
+<0037> \{秋生}She's off at a Neighborhood Association meeting.
+<0038> \{\m{B}}Guess I came at the best possible time then, huh?
+<0039> \{秋生}You bastard... I'm supposed to be her husband, you know.
+<0040> \{\m{B}}That doesn't matter...
+<0041> \{\m{B}}Let's explore together fully today... how healthy your body really is...!
+<0042> \{秋生}All riiiight! Guess I'll work naked today!
+<0043> \{秋生}No wait, that's dumb! My customers would just all freak out and run away!
+<0044> \{\m{B}}You're the one who said it.
+<0045> \{秋生}Whatever, let's get back to the point.
+<0046> \{\m{B}}Yeah... I feel like I'm at my limit here, too...
+<0047> \{秋生}So, you gonna come in and wait for Sanae?
+<0048> \{\m{B}}Nah, I don't have that much time. I'll just leave in a bit.
+<0049> \{秋生}I see... well, you do what you want, then.
+<0050> The old man goes back inside the store.
+<0051> I follow after him.
+<0052> \{秋生}Phew...
+<0053> \{秋生}I'm thirsty... you go tend the store for a bit.
+<0054> \{\m{B}}Don't ask me to do something like that.
+<0055> \{秋生}It's just for a moment.
+<0056> \{\m{B}}Even so, you still shouldn't be asking me.
+<0057> He ignores me and goes back into the house anyway.
+<0058> Before he does, he places something on the register.
+<0059> I inadvertently find myself looking at it.
+<0060> They were documents of A4 paper, stapled together.
+<0061> ...Tamura cram school, opening tour.
+<0062> That was the title.
+<0063> \{\m{B}}...A cram school?
+<0064> \{秋生}Why the hell are you reading other people's stuff without their permission?
+<0065> The old man came back, holding a bottle of tea in his hand.
+<0066> \{\m{B}}What's this about an opening tour for a cram school?
+<0067> The old man lines up two glasses on the register, and silently pours us tea.
+<0068> \{\m{B}}Hey, old man?
+<0069> \{秋生}Here.
+<0070> He hands one of the glasses to me.
+<0071> \{\m{B}}A-Ah... thanks.
+<0072> We both stand next to each other as we sip our tea.
+<0073> \{秋生}Phew... Sanae's tea is delicious.
+<0074> \{\m{B}}Agreed.
+<0075> \{秋生}...
+<0076> \{\m{B}}So, what's this about a cram school?
+<0077> \{秋生}You little...
+<0078> \{秋生}Trying to stick your nose in my private business... how much of a woman are you?
+<0079> \{\m{B}}That's not it.
+<0080> \{\m{B}}It's just that this house is really important to me.
+<0081> \{\m{B}}That's all.
+<0082> \{秋生}Tch... that's a damn good thing you said there.
+<0083> \{秋生}...You'd better not tell anyone about this, all right?
+<0084> \{\m{B}}Okay.
+<0085> \{秋生}Well, you probably came across them plenty of times when you were living here...
+<0086> \{秋生}Sanae has her own private school here.
+<0087> \{\m{B}}Ah.
+<0088> \{秋生}It's because there wasn't actually a proper cram school around here.
+<0089> \{秋生}But there's gonna be one now.
+<0090> \{\m{B}}Close by?
+<0091> \{秋生}Yeah, you could walk there from here.
+<0092> \{秋生}And he came here to say hi earlier. The teacher, I mean. And he had this with him.
+<0093> \{秋生}He knew Sanae was having a cram school here.
+<0094> \{\m{B}}What'd he say?
+<0095> \{秋生}He first requested that Sanae come work for him.
+<0096> \{秋生}And he then asked if she'd bring her students with her.
+<0097> \{秋生}In other words, he wanted to absorb both Sanae and her students into his own school.
+<0098> \{\m{B}}That's kinda... a dick move, isn't it...?
+<0099> \{秋生}No. I'm sure what you're imagining is off the mark here.
+<0100> \{\m{B}}Why?
+<0101> \{秋生}That guy was...
+<0102> Sanae's student.
+<0103> \{\m{B}}Huh...?
+<0104> \{秋生}I told you before, didn't I? Sanae used to be a teacher.
+<0105> \{秋生}He was one of her students from back then.
+<0106> \{秋生}Apparently he promised Sanae when he graduated.
+<0107> \{秋生}"Someday, I want to teach the children here in this town just like you."
+<0108> \{秋生}And so he left town, studied at university, and got his teaching license...
+<0109> \{秋生}Then he came back to this town.
+<0110> \{秋生}Wonderful, ain't it?
+<0111> \{秋生}So if you consider who he is, this just means that the dream he vowed in front of Sanae will become true.
+<0112> \{秋生}And the way he spoke, he also just wants the children to be taught in a better environment.
+<0113> \{秋生}The bastard's being considerate of the town, and even cherishes its children.
+<0114> \{秋生}He still hasn't come face to face with Sanae, though...
+<0115> \{秋生}So what do you think Sanae'll say when she hears it?
+<0116> \{\m{B}}Would she go...?
+<0117> \{秋生}Of course she wouldn't go. If she went away, we'd go out of business.
+<0118> \{秋生}People only come all the way here because she's here.
+<0119> \{秋生}Don't tell me you didn't notice even that.
+<0120> \{\m{B}}Yeah... I guess you're right.
+<0121> I didn't think that was all there was to it, but I also didn't want to spoil how the old man thinks Sanae-san is necessary in the store.
+<0122> \{秋生}Not to mention, she likes bread.
+<0123> \{秋生}Since that's what we've been working so hard on together up until today.
+<0124> \{秋生}So of course she won't leave.
+<0125> \{\m{B}}So...
+<0126> \{秋生}Yeah.
+<0127> \{秋生}She might just... hand over her students instead.
+<0128> I could see that happening, too.
+<0129> \{\m{B}}But... doesn't Sanae-san want to keep teaching?
+<0130> \{秋生}Yeah. Naturally.
+<0131> \{秋生}But you know her. She's not the selfish type...
+<0132> That's right.
+<0133> I have similar worries myself all the time.
+<0134> Because Nagisa is exactly the same as her.
+<0135> That's why I understand the inner conflicts the old man must be having right now.
+<0136> \{秋生}So, then... what to do now?
+<0137> He finally says with a smile, as if trying to blow away the dark atmosphere.
+<0138> The next day, I slip out during my break, and head off to the Furukawa household.
+<0139> I hope I'll at least be able to see Sanae-san today.
+<0140> The grade school kids form a group and walk toward me.
+<0141> After passing them by, I finally notice Sanae-san waving in front of the store.
+<0142> \{\m{B}}(So these are Sanae-san's students...)
+<0143> I take a closer look. I think I know some of them.
+<0144> \{早苗}My, 
+<0145> -san.
+<0146> \{早苗}Good afternoon.
+<0147> \{\m{B}}'Sup.
+<0148> \{\m{B}}Did you just finish your class?
+<0149> \{早苗}Yes. How about you, 
+<0150> -san? Are you still busy working?
+<0151> \{\m{B}}Yes. We just happen to be in the neighborhood, so I went and slipped out during my break time.
+<0152> \{\m{B}}I figured my fatigue would all but vanish if I just got to talk to you a bit, Sanae-san.
+<0153> \{早苗}I'll talk to you any time you want, if a little old lady like me is good enough for you.
+<0154> \{\m{B}}You're not an old lady at all. I only ever feel like I'm talking to a girl just a little older than me.
+<0155> \{早苗}A girl? I'm happy to hear that.
+<0156> Sanae-san really never changes.
+<0157> She always seems like a schoolgirl who's suddenly become a housewife.
+<0158> \{\m{B}}Tch... I'm pretty jealous.
+<0159> \{早苗}What do you mean?
+<0160> \{\m{B}}Of how they get to have you for a teacher.
+<0161> \{早苗}Did you want me to teach you, too, 
+<0162> -san?
+<0163> \{\m{B}}Of course.
+<0164> \{早苗}Thank you very much. But I think you might be a bit big for that now.
+<0165> \{早苗}I only teach up to a high school level.
+<0166> \{\m{B}}That's pretty amazing in itself, though.
+<0167> \{早苗}It's not amazing at all.
+<0168> \{早苗}Besides, there's no need for you to study anymore, 
+<0169> -san.
+<0170> \{\m{B}}Well, not for any exams, at least...
+<0171> \{早苗}I don't have anything to teach other than school exams, you know?
+<0172> \{\m{B}}...
+<0173> ──"Hey, Sanae. You want to teach him?"
+<0174> I suddenly recall the old man's words.
+<0175> \{\m{B}}(If I remember right, he made that joke back when Nagisa called me infertile...)
+<0176> Yeah, if there's one thing she could teach me, it's...
+<0177> \{\m{B}}NOOOOOOOoooooooooooo!
+<0178> \{早苗}Yes?
+<0179> I'm sorry. I am the worst guy alive.
+<0180> I apologize to her in my heart.
+<0181> \{\m{B}}Haha... that's true. It's unfortunate, really.
+<0182> \{早苗}Besides, that will come to an end real soon, anyway.
+<0183> ......
+<0184> ...Huh?
+<0185> \{\m{B}}What did you say just now?
+<0186> \{早苗}I said it's going to come to an end. My cram school.
+<0187> \{早苗}There's an actual proper cram school being founded close by.
+<0188> \{早苗}The children I'm teaching right now are going to be transferred there.
+<0189> \{\m{B}}I-Is that so...
+<0190> Hearing this so suddenly, I should probably be surprised right about now...
+<0191> However, I...
+<0192> only think of her as pitiful, when I consider how she's just resigning herself.
+<0193> \{早苗}You don't look very good.
+<0194> \{\m{B}}Well, of course I don't...
+<0195> \{\m{B}}I mean, how can you decide something important like that so easily...?
+<0196> \{早苗}It wasn't an easy decision.
+<0197> \{早苗}It may not look like it, but I was really troubled.
+<0198> Why are you saying this to me with a smile...
+<0199> Though that's who Sanae-san is.
+<0200> \{早苗}But... I thought it best this way.
+<0201> \{\m{B}}Even if... even if that guy hadn't made that promise with you?
+<0202> \{早苗}...So you knew.
+<0203> \{\m{B}}I'm sorry. I heard about it from the old man.
+<0204> \{\m{B}}Why do you even have to quit?
+<0205> \{\m{B}}There are plenty of children around. You shouldn't have to turn over your students like that.
+<0206> \{早苗}But it's the parents that are being thoughtful for me.
+<0207> \{\m{B}}Huh...?
+<0208> \{早苗}I'm a baker.
+<0209> \{\m{B}}Yes... That's right...
+<0210> \{早苗}I opened my school here in the spare moments I had off from the job.
+<0211> \{早苗}So by sending their children to a different cram school, the parents are also making things easier for me.
+<0212> \{\m{B}}But you enjoy doing this, right, Sanae-san? Have you told them this?
+<0213> \{早苗}Yes, of course I have.
+<0214> \{\m{B}}Then why won't they understand...?
+<0215> Sanae-san... seems like she would be bad at applying pressure on people like that.
+<0216> But...\p
+<0217> that's right. The old man.
+<0218> \{\m{B}}The old man's here, too. He would have told them whatever needed to be said.
+<0219> \{早苗}
+<0220> -san.
+<0221> She suddenly calls my name.
+<0222> \{\m{B}}Y-Yes...?
+<0223> \{早苗}Please listen, 
+<0224> -san.
+<0225> She's being like Nagisa.
+<0226> \{\m{B}}Yes... I'll listen.
+<0227> When she talks to me like that, I automatically find myself becoming obedient.
+<0228> \{早苗}Even someone like me was being helpful.
+<0229> She says, looking straight at me.
+<0230> \{早苗}But if things could become such that someone like me wouldn't be necessary anymore...
+<0231> \{早苗}I think that would be best.
+<0232> \{\m{B}}...
+<0233> \{\m{B}}Are you really... all right with that, Sanae-san?
+<0234> \{早苗}Yes. I've had more than enough already.
+<0235> She's talking as if she's been the one who's been selfish all this time.
+<0236> \{\m{B}}...
+<0237> It was already about time for me to head back.
+<0238> I guess it's impossible to convince her in such a short time.
+<0239> Even if I did have longer, though...
+<0240> it doesn't seem like I'll ever be able to persuade Sanae-san; she had already made up her mind.
+<0241> I don't have the confidence I can.
+<0242> I fully realize my own powerlessness.
+<0243> I've known her for a long time now, and have watched her up close from right beside her... but I still don't feel I know her enough.
+<0244> Maybe I'm the one who's out of it here.
+<0245> \{\m{B}}Say, Nagisa. There's something I want to talk about.
+<0246> That same evening, I bring up the subject over dinner.
+<0247> \{渚}Yes, what is it?
+<0248> She puts down her chopsticks, and assumes an inquisitive posture.
+<0249> \{\m{B}}No, you don't need to put down your chopsticks. We can talk while eating.
+<0250> \{渚}Okay.
+<0251> She takes her chopsticks again, popping a boiled lotus root into her mouth.
+<0252> \{\m{B}}So, I went over to your parents' house this afternoon.
+<0253> \{渚}Was there something you needed to do there?
+<0254> \{\m{B}}Not really, I just slipped away during my break, since I happened to be working nearby.
+<0255> \{渚}Is that so.
+<0256> \{\m{B}}And so I had a talk with Sanae-san.
+<0257> \{渚}Okay. Please tell me what you talked about.
+<0258> \{\m{B}}Yeah, I'd like you to hear this.
+<0259> I tell her about what Sanae-san decided to do about the new cram school that's opening up.
+<0260> \{渚}I didn't know.
+<0261> \{渚}You're unfair, 
+<0262> -kun. Keeping my family's problems all to yourself...
+<0263> \{渚}I'd want you to come consult me immediately.
+<0264> \{\m{B}}Ah, sorry 'bout that...
+<0265> \{渚}Ah... no, I didn't mean to accuse you or anything.
+<0266> \{渚}I'd just like to think along with you.
+<0267> \{\m{B}}I guess you're right... Since it'd be sad for Sanae-san if she had to just turn over all her students like this.
+<0268> \{渚}...
+<0269> \{渚}You like my mother, 
+<0270> -kun.
+<0271> \{\m{B}}Yeah, I do. Of course I do. She's your mother.
+<0272> \{\m{B}}Or wait... you're not telling me you're jealous, are you?
+<0273> \{渚}Ah... no, it's definitely not like that.
+<0274> \{渚}
+<0275> -kun, let's try our best.
+<0276> \{\m{B}}Er, I'm not sure what we're supposed to be trying our best for here, though...
+<0277> \{渚}That's right. We should think of something.
+<0278> For a while, we eat while groaning in thought.
+<0279> \{渚}How does something like this sound?
+<0280> \{\m{B}}Oh, you thought of something?
+<0281> \{渚}Yes. We can just have a talk with Mom's students.
+<0282> \{渚}They probably don't want to leave Mom's cram school either, so I'm sure they'll support us.
+<0283> \{\m{B}}So, you want to go to their parents' houses and try convincing them that way?
+<0284> \{渚}Yes, that's right.
+<0285> \{\m{B}}Indeed... It may be a simple plan, but it does seem like it'd have the best results.
+<0286> \{渚}Let's do that, then. Can you make some time, 
+<0287> -kun?
+<0288> \{\m{B}}Let's see...　Yeah, I think I can take a day off soon enough.
+<0289> My next day off.
+<0290> We start moving at noon.
+<0291> It was a Saturday, so those kids should be heading home right about now.
+<0292> \{渚}I went and borrowed the register from my dad.
+<0293> \{渚}With this, we can go visit them door-to-door.
+<0294> \{\m{B}}Still, though...
+<0295> \{\m{B}}It's gonna be real obvious that we're pulling the strings here, if we go visit every single one of those kids' parents.
+<0296> \{渚}Ah, that's right. That's a blind spot.
+<0297> \{\m{B}}So let's grab just one, and gather them together from there.
+<0298> \{渚}Ah, 
+<0299> -kun, you're smart.
+<0300> Nagisa calls one of the students with a public telephone.
+<0301> She comes out of the booth.
+<0302> \{\m{B}}How'd it go?
+<0303> \{渚}Yes. I just phoned everyone, and they're going to all gather up.
+<0304> Then, 30 minutes later.
+<0305> The area around us had become really lively.
+<0306> \{ガキども}So what is it? We're busy, you know.
+<0307> \{ガキども}Do you think these two're going out?
+<0308> ...T-These kids.
+<0309> \{ガキども}Are you going out with this guy, lady?
+<0310> What's with your language?
+<0311> \{渚}Ah... no... I wouldn't say that...
+<0312> \{ガキども}So you're not going out?
+<0313> \{渚}No... we're going out...
+<0314> \{ガキども}You go, lady! Woo woo!
+<0315> The kids instantly get excited.
+<0316> \{\m{B}}Shut up already, you little punks!
+<0317> \{ガキども}What's with this guy? He's got confidence now just because he got a girlfriend?
+<0318> \{ガキども}She's only going out with you out of pity, you know? Or haven't you noticed?
+<0319> \{\m{B}}You little shits, try saying that one more time... we'll see if your mouth still works after that...!
+<0320> \{渚}
+<0321> -kun, you shouldn't get so mad at a child.
+<0322> \{\m{B}}Can you really call these guys children?!
+<0323> \{ガキども}We still definitely count as kids legally, you know.
+<0324> \{\m{B}}Just how old are you supposed to be, you little punk?!
+<0325> \{ガキども}Nacchan's in trouble!!
+<0326> *SMACK*\shake{2}
+<0327> \{\m{B}}Hey! I wasn't talking to Nacchan, you know! Don't make up trouble all on your own!
+<0328> \{\m{B}}Or actually, are you still using that same trick from one year ago?!
+<0329> \{\m{B}}Just go drop out already! Seriously!
+<0330> \{渚}
+<0331> -kun, please calm down.
+<0332> \{ガキども}That's right, it's just as the lady says.
+<0333> Weren't you the one going "Woo woo!" earlier?
+<0334> \{渚}So, you see, the reason I had you all come together like this is...
+<0335> Once Nagisa feels the kids have quieted down enough, she starts talking.
+<0336> \{渚}...because of my mother.
+<0337> \{渚}I'm sure you've already heard about it from my mother, but you're all going to be transferred to a new cram school.
+<0338> \{渚}Isn't that right?
+<0339> \{ガキども}Yes, that's right.
+<0340> Nagisa, I bet you could teach these kids, too.
+<0341> \{渚}And, well, that's something that happened because your mothers don't want to inconvenience my mother.
+<0342> \{渚}But my mother wants to keep on teaching you all.
+<0343> \{渚}You all want her to keep teaching you, too, right?
+<0344> \{ガキども}Well, yes, but...
+<0345> \{渚}What's wrong? Is there a problem somewhere?
+<0346> \{ガキども}Well... Sanae-san's been looking tired lately, so...
+<0347> \{渚}Huh...?
+<0348> At that comment, Nagisa is at a loss for words.
+<0349> \{ガキども}Yeah, it was almost like she's been suffering sleep deprivation...
+<0350> \{ガキども}Yeah...
+<0351> So it wasn't just the parents that were being considerate; the kids were, too...
+<0352> I can't imagine Sanae-san being so tired that even brats like these get worried about her, though.
+<0353> I look at Nagisa's face.
+<0354> \{渚}I never noticed...
+<0355> \{\m{B}}Noticed what?
+<0356> \{渚}All you need to do is think about it a little. We were just being silly.
+<0357> \{\m{B}}Again, what are you talking about...?
+<0358> \{渚}When I left, a lot of responsibilities fell down to Mom.
+<0359> \{渚}The bakery, the housework, the cram school...
+<0360> And she's even undertaking work with the Neighborhood Association along with all that...?
+<0361> I think the old man told me she was off at one of their meetings at some point.
+<0362> It's just as Nagisa says. You'll realize it if you just think about it a little.
+<0363> Even I hadn't thought that far.
+<0364> No housewife could do all that work all by herself.
+<0365> If that's the case, I'm partly responsible, too.
+<0366> I went and took Nagisa away from her.
+<0367> Still, Sanae-san didn't say even one thing about it.
+<0368> She made sure that we wouldn't feel the least bit indebted to her.
+<0369> And then we went and dug up her troubles... and even found out about things she didn't want us to know...
+<0370> She probably really didn't want Nagisa and me to know about this.
+<0371> All I need to do is just look back. Even when we were in school, she was already so busy, she couldn't even make lunchboxes for Nagisa.
+<0372> And when I started working at Furukawa Bread, she was probably happy to finally have the time to do those things...
+<0373> Given Sanae-san's personality, she probably even sacrificed her dreams from long ago to take care of Nagisa.
+<0374> She may have kept on running this cram school all this time even while feeling inferior about it.
+<0375> And now we have this.
+<0376> She must have thought it would be a good opportunity to quit.
+<0377> \{ガキども}Well... even we want Sanae-sensei to teach us.
+<0378> \{ガキども}Ta-chan, that's not something we should be saying out loud.
+<0379> ...Like I said, how old are you?
+<0380> We split off from the kids and head back to the storefront of Furukawa Bread.
+<0381> \{渚}Thank you very much, Dad.
+<0382> \{秋生}No prob.
+<0383> Nagisa gives the old man the register.
+<0384> \{秋生}Though it's amazing to see you two being able to go this far for someone else.
+<0385> \{渚}We really want to help somehow, though.
+<0386> \{秋生}I know. I'm grateful for that.
+<0387> \{秋生}So? You think you might be able to do something?
+<0388> \{渚}No, we're... a bit stumped.
+<0389> \{秋生}Oh?
+<0390> \{\m{B}}Hey, old man?
+<0391> \{\m{B}}Wouldn't Sanae-san be able to continue her school if you just did more yourself?
+<0392> I just said what I wanted to say.
+<0393> \{秋生}What? You think I've just been watching her with a finger in my mouth without doing anything?
+<0394> \{渚}No, not you at least, Dad.
+<0395> \{秋生}No, I did watch her with my finger in my mouth.
+<0396> \{\m{B}}WHY YOUUUUU!
+<0397> I reflexively grab him by his cuff and shout.
+<0398> \{秋生}Hey, now, calm down.
+<0399> \{秋生}I wouldn't care one bit, even if she devoted herself fully to her school.
+<0400> \{秋生}But you know... we bake our bread together...
+<0401> \{秋生}That's always been our most precious job. It's what's kept our family together.
+<0402> \{秋生}You understand, right, Nagisa?
+<0403> \{渚}Yes...
+<0404> \{渚}Of course Mom wouldn't want to stop doing that.
+<0405> \{秋生}Yeah... asking her would be useless.
+<0406> \{秋生}And we're already doing everything together, other than this one thing...
+<0407> \{秋生}So it's a pretty difficult problem we have here.
+<0408> \{\m{B}}So you're all right with this...?
+<0409> \{秋生}Oh?
+<0410> \{\m{B}}The person you love... can't do what she really wants to do.
+<0411> \{秋生}'Course I don't want that.
+<0412> \{秋生}But you see, with that personality of hers...
+<0413> \{秋生}the result can't possibly be any good if we try forcing anything.
+<0414> \{秋生}Well, I doubt the likes of you would understand.
+<0415> That's true... the old man should be the one to understand Sanae-san the most.
+<0416> One week passes after that.
+<0417> Tomorrow is the day of the final lesson of the Furukawa cram school.
+<0418> At this point, there's nothing that can be done anymore.
+<0419> I know this full well.
+<0420> But still...
+<0421> \{芳野}Hey, where're you going? What about lunch?
+<0422> \{\m{B}}I'm fine without!
+<0423> Once my break arrives, I direct myself to Furukawa Bread.
+<0424> ......
+<0425> Unlike usual, the old man isn't here, and the only one attending the store is Sanae-san.
+<0426> \{\m{B}}'Sup.
+<0427> \{早苗}Hello.
+<0428> \{\m{B}}Where's the old man?
+<0429> \{早苗}He took his bat and went off somewhere.
+<0430> \{\m{B}}At a time like this? God, what a careless guy...
+<0431> \{早苗}At a time like this? Whatever do you mean?
+<0432> \{\m{B}}Huh? No, well...
+<0433> I find myself lost for words when she asks me.
+<0434> Is Sanae-san playing dumb here?
+<0435> Or does she just not know how worried I am about her...?
+<0436> \{早苗}
+<0437> -san, you've been coming over quite often lately, haven't you?
+<0438> \{\m{B}}Y-Yeah...
+<0439> \{早苗}Are you keeping it a secret from Nagisa?
+<0440> \{\m{B}}Well, yeah... since she'd end up thinking I'm skipping out of work or something...
+<0441> \{早苗}For you to go that far just to come see me...
+<0442> \{早苗}Could it be you love me?
+<0443> *Ba-dump*
+<0444> My chest starts throbbing.
+<0445> How should I answer her...?
+<0446> I do
+<0447> No, it's not like that...
+<0448> \{\m{B}}Yes... I love you.
+<0449> I truly... think that's the case.
+<0450> Though Nagisa'd probably misunderstand, so I feel bad...
+<0451> But those are my honest feelings.
+<0452> I love Sanae-san.
+<0453> \{早苗}Thank you very much.
+<0454> \{早苗}I love you, too, 
+<0455> -san.
+<0456> \{\m{B}}Haha... thank you.
+<0457> So it's mutual...\p
+<0458> is what I was thinking as I thanked her.
+<0459> We both professed our love for each other.
+<0460> It was truly as if Sanae-san were still just a schoolgirl.
+<0461> And I felt nostalgic... as if I'd gone back to my school days...
+<0462> ...and to that embarrassed feeling.
+<0463> Sanae-san walks right up in front of me.
+<0464> And after smiling at me...
+<0465> She puts her arms around me and holds me tightly.
+<0466> \{\m{B}}Sanae-san...
+<0467> \{\m{B}}My clothes are all dirty...
+<0468> \{早苗}I'm wearing an apron, so you don't need to worry.
+<0469> \{\m{B}}...
+<0470> Sanae-san's body feels... warm.
+<0471> I put my nose to the nape of her neck.
+<0472> It's an incredibly nice smell.
+<0473> Ah... Nagisa would definitely misunderstand if she saw this...
+<0474> Or actually, would it really be a misunderstanding...?
+<0475> We're really doing something we shouldn't be doing...
+<0476> Yeah, it'd probably be bad if we don't let go soon.
+<0477> However, Sanae-san only embraces me even stronger than before.
+<0478> And then, she strokes my head with both hands.
+<0479> Almost...\p
+<0480> as if she's comforting a child.
+<0481> \{早苗}There is nothing I can teach you, but I can at least do this.
+<0482> \{早苗}Even so, you're quite a big child, aren't you?
+<0483> I feel so ashamed of myself...
+<0484> \{早苗}Is it all right if I ask you about your mother?
+<0485> \{\m{B}}Yes...
+<0486> \{早苗}What kind of person was she?
+<0487> \{\m{B}}I don't remember her at all.
+<0488> \{\m{B}}She's been gone ever since I can remember...
+<0489> \{早苗}I was just hoping I could make you feel similar, if even just a little...
+<0490> \{\m{B}}Yeah, I do actually remember one thing.
+<0491> \{早苗}What is it?
+<0492> \{\m{B}}She'd often kiss me.
+<0493> \{早苗}Really, now?
+<0494> Probably because I said it playfully, she takes it as a joke and laughs.
+<0495> \{\m{B}}No, she really would!
+<0496> I've turned back into an impertinent child again.
+<0497> \{早苗}What a hopeless boy.
+<0498> She takes her hands off my head, and comes face to face with me.
+<0499> \{早苗}Where would she kiss you?
+<0500> She asks, her breath tingling on the tip of my nose.
+<0501> \{\m{B}}Yeah. My mouth.
+<0502> God, I'm an annoying brat.
+<0503> I'm just like those kids.
+<0504> Still, this is what I want.
+<0505> I'm certain that at least in regards to Sanae-san...
+<0506> that I'd lose out on a lot if I didn't.
+<0507> \{早苗}You're a bit too big for me to give you a kiss on the mouth, 
+<0508> -san.
+<0509> \{早苗}So...
+<0510> *Smooch*
+<0511> I feel a slightly wet and warm sensation on the tip of my nose.
+<0512> Sanae-san stands on tiptoe and gives me a kiss on the nose.
+<0513> I wonder how long we stood like that, embracing each other.
+<0514> It feels like an eternity.
+<0515> Even after we parted, I could feel Sanae-san's smell lingering at the place we had come together.
+<0516> \{早苗}Keep this a secret from Akio-san, okay?
+<0517> \{\m{B}}Haha, of course... He'd kill me otherwise.
+<0518> Even though I came here because I was worried about her...
+<0519> I was the one who ended up being comforted.
+<0520> Though, I wonder if that's just due to our age difference.
+<0521> Or maybe it's just her tolerance as a parent speaking.
+<0522> ...Tolerance that I'd never experienced myself.
+<0523> I left the store behind.
+<0524> \{声}Um, 
+<0525> -san!
+<0526> A voice from behind me.
+<0527> I look back to see that Sanae-san has come all the way outside the store.
+<0528> \{\m{B}}Yes?
+<0529> \{早苗}Do your best with your job, okay?
+<0530> \{\m{B}}Okay.
+<0531> \{\m{B}}You too, Sanae-san...
+<0532> \{\m{B}}Do your best, and please don't quit.
+<0533> That's all I could say.
+<0534> There's a lot I wanted to say...
+<0535> and my chest feels all jumbled right now...
+<0536> but that was the only thing I was able to say.
+<0537> \{早苗}Yes?
+<0538> \{\m{B}}Just remember those words. That's all I want.
+<0539> \{\m{B}}Remember that I agree too.
+<0540> \{\m{B}}Just like the old man and Nagisa.
+<0541> \{早苗}...
+<0542> \{早苗}I will!
+<0543> Sanae-san's smile.
+<0544> I leave, but not before responding with a smile that gives hers a run for its money.
+<0545> And when I do...
+<0546> \{芳野}Hey.
+<0547> Yoshino-san is standing there.
+<0548> \{芳野}It seemed strange that you kept disappearing so much recently. So this is what that was about...
+<0549> \{芳野}It seems we still have some time left, so how about you introduce me?
+<0550> \{\m{B}}Yes?
+<0551> \{芳野}What're you playing innocent for?
+<0552> \{芳野}I'm talking about your girlfriend.
+<0553> \{\m{B}}Wait, who?
+<0554> \{芳野}Didn't you come to see her here?
+<0555> \{\m{B}}(Gaaah...)
+<0556> My entire body erupts into a cold sweat.
+<0557> \{\m{B}}(Don't tell me... he even saw us embracing each other inside the store...!?)
+<0558> \{芳野}You are still only an apprentice.
+<0559> \{芳野}As a man who is teaching you, I should also take care of your life itself, so to speak.
+<0560> \{芳野}Your girlfriend probably wants to meet someone who fulfills such a role in your life.
+<0561> \{芳野}And I want her to put her faith in me, also.
+<0562> \{芳野}I want her to rest assured, knowing I'm the one she entrusted her beloved to.
+<0563> \{芳野}That's why I said you should introduce us.
+<0564> \{\m{B}}N-No...
+<0565> I sense a presence behind me.
+<0566> \{早苗}Hello. Nice to meet you.
+<0567> \{\m{B}}(GAAAAAH!)
+<0568> \{早苗}Is this a colleague of yours, 
+<0569> -san?
+<0570> \{芳野}Hello. Nice to meet you. My name is Yoshino.
+<0571> I am literally in hell right now...
+<0572> \{芳野}I'm the one currently looking after this guy.
+<0573> \{早苗}I'm Sanae Furukawa. I work here at the bakery.
+<0574> \{早苗}Please take good care of 
+<0575> -san in the future as well, okay?
+<0576> \{芳野}Yes. Of course I will.
+<0577> Well, I could just unravel the misunderstanding by saying, "This person is actually my girlfriend's mom," but...
+<0578> if he did see what we were doing inside, then...
+<0579> \{\m{B}}(He'll definitely think we're in some kind of forbidden relationship...)
+<0580> All I can do is stand there in silence, an unpleasant sweat emanating from all over my body all the while.
+<0581> \{\m{B}}(Please, finish this already...)
+<0582> \{\m{B}}(Yoshino-san's supposed to be bad at conversing to begin with... so I'm sure this should finish soon...)
+<0583> \{芳野}Furukawa-san...
+<0584> \{\m{B}}(Wait, YOSHINO-SAN is starting a conversation from his side?!)
+<0585> \{早苗}Yes, what is it?
+<0586> \{芳野}A man like him needs someone like you.
+<0587> He's starting on the worst possible subject I could imagine...
+<0588> \{芳野}Nothing good can come of people like us living all by themselves.
+<0589> \{芳野}We'd spend our whole lives falling into ruts...
+<0590> \{芳野}However, as long as you're here, he'll be able to work earnestly and hard, and earn an income.
+<0591> \{芳野}Even if it's for your own sake...
+<0592> \{芳野}It will be for his sake as well.
+<0593> \{早苗}That's a really great thing, isn't it?
+<0594> \{芳野}That's right. It's a wonderful thing.
+<0595> \{芳野}So, please, stay with him...
+<0596> \{芳野}Stay with 
+<0597> ...
+<0598> \{芳野}And please let him live his life, in order to make you happy.
+<0599> \{早苗}Huh?
+<0600> \{早苗}
+<0601> -san is living to make me happy?
+<0602> \{芳野}Of course.
+<0603> Yoshino-san affirmed her in my place!
+<0604> \{早苗}Really!? Thank you very much!
+<0605> \{早苗}But it must be hard on you, 
+<0606> -san. Will it really be all right?
+<0607> \{早苗}I wouldn't mind if you just forgot about someone like me.
+<0608> \{芳野}Huh?
+<0609> \{早苗}So, rather than me...
+<0610> \{早苗}Please make Nagisa happy instead, okay?
+<0611> \{芳野}...
+<0612> \{芳野}...Quick question, Furukawa-san.
+<0613> \{早苗}Okay.
+<0614> \{芳野}Erm...
+<0615> Who exactly is... Nagisa-san?
+<0616> \{早苗}Oh, yes. She's the girl living with 
+<0617> -san.
+<0618> \{芳野}Then... you are...?
+<0619> \{早苗}Yes. I'm that girl's mother.
+<0620> \{芳野}...
+<0621> I see Yoshino-san's face growing pale before my eyes.
+<0622> \{芳野}
+<0623> ...
+<0624> \{\m{B}}Y-Yes...?
+<0625> \{芳野}Go live on your own, and lose your footing in life...
+<0626> Leaving those final words, he goes away with the wind.
+<0627> \{早苗}What a wonderful senior you have there.
+<0628> \{\m{B}}Yeah, though he's probably going to turn into a terrifying senior starting today...
+<0629> \{\m{B}}No... it's not like I love you or anything...
+<0630> \{早苗}So you didn't...?
+<0631> \{\m{B}}No, of course I love you, but...
+<0632> \{\m{B}}But if I said that kind of thing out loud, Nagisa would misunderstand...
+<0633> \{早苗}Ah, that's true.
+<0634> \{早苗}I'm sorry for asking you something so silly.
+<0635> \{\m{B}}No, not at all...
+<0636> After that, we continue talking incessantly.
+<0637> About how she paid Isogai-san from next door a visit when she started her cooking classes.
+<0638> And how she was a bit shocked that Isogai-san was able to bake bread even better than herself, even though she's an actual baker...
+<0639> In the end, I wasn't able to bring up the school.
+<0640> It was because Sanae-san looked like she didn't mind losing the school at all.
+<0641> Or at least, she didn't act like she did.
+<0642> I just wasn't able to bring up the subject at all.
+<0643> I leave the store behind.
+<0644> \{早苗}Um, 
+<0645> -san!
+<0646> A voice from behind me.
+<0647> I look back to see that Sanae-san has come all the way outside the store.
+<0648> \{\m{B}}Yes?
+<0649> \{早苗}Do your best with your job, okay?
+<0650> \{\m{B}}Okay.
+<0651> \{\m{B}}You too, Sanae-san...
+<0652> \{\m{B}}Do your best, and please don't quit.
+<0653> That's all I could say.
+<0654> There's a lot I wanted to say...
+<0655> and my chest feels all jumbled right now...
+<0656> but that was the only thing I was able to say.
+<0657> \{早苗}Yes?
+<0658> \{\m{B}}Just remember those words. That's all I want.
+<0659> \{\m{B}}Remember that I agree too.
+<0660> \{\m{B}}Just like the old man and Nagisa.
+<0661> \{早苗}...
+<0662> \{早苗}I will!
+<0663> Sanae-san's smile.
+<0664> I leave behind a smile that gave hers a run for its money, and leave.
+<0665> \{渚}It'll be tomorrow...
+<0666> Nagisa murmurs in a soft voice.
+<0667> Just those words are enough for me to know what she's talking about.
+<0668> \{\m{B}}Yeah...
+<0669> \{\m{B}}In the end, we weren't able to do anything...
+<0670> \{渚}No, you really were kind, 
+<0671> -kun.
+<0672> \{\m{B}}Why?
+<0673> \{渚}You even gathered up the children and asked them questions.
+<0674> \{\m{B}}But that's all...
+<0675> \{渚}You even went to see Mom today.
+<0676> \{\m{B}}Huh?
+<0677> \{渚}I had a phone call from her.
+<0678> \{渚}She gave her thanks for today.
+<0679> \{\m{B}}In... what meaning, exactly?
+<0680> \{渚}Apparently she noticed after you went back.
+<0681> \{渚}That maybe you'd come in order to encourage her somehow.
+<0682> \{\m{B}}...
+<0683> \{渚}So you really were kind, 
+<0684> -kun.
+<0685> \{\m{B}}Still, though... in the end I wasn't able to do anything.
+<0686> \{\m{B}}I was even the one who ended up being comforted...
+<0687> \{渚}No, I'm sure your encouragement reached her.
+<0688> \{渚}That's exactly why she called me to thank you.
+<0689> \{\m{B}}But...
+<0690> \{\m{B}}the situation hasn't changed...
+<0691> \{\m{B}}Once tomorrow arrives, the Furukawa cram school will be over...
+<0692> \{\m{B}}And that's not a problem just for Sanae-san.
+<0693> \{\m{B}}Because it's a decision everyone's made for her together.
+<0694> \{\m{B}}Even those kids...
+<0695> That's why...
+<0696> nothing can be done about it anymore.
+<0697> I hadn't gone to Sanae-san to encourage her.
+<0698> I just came to console her.
+<0699> And thus...
+<0700> With no means of opposition, the end came.
+<0701> The next day was the day of the final lesson.
+<0702> I force myself to run over there, wanting to at least attend the final day.
+<0703> A young man wearing a suit is standing there.
+<0704> It's the teacher of the new cram school, who was also Sanae-san's former student.
+<0705> \{早苗}Tamura-kun.
+<0706> Sanae-san calls his name.
+<0707> \{田村}Yes.
+<0708> \{早苗}All right, well, please take care of these children from now on.
+<0709> \{田村}Yes, even if it's the last thing I do.
+<0710> \{早苗}That's a little exaggerated.
+<0711> \{田村}Haha... true.
+<0712> \{田村}I'm just a little nervous, since I'm taking over your students, Sanae-sensei.
+<0713> \{早苗}You don't have to be so nervous. You've already become a splendid teacher, Tamura-kun.
+<0714> \{田村}No, I still have a long long way to go.
+<0715> \{田村}But having you say that to me makes me want to try even harder.
+<0716> \{早苗}Yes, please do your best.
+<0717> \{ガキども}...
+<0718> Over at her feet are the kids.
+<0719> \{ガキども}I... think I'm about to cry... *Sniffle*
+<0720> \{ガキども}Hey, you're gonna get Sanae-sensei worried again if you cry right now!
+<0721> \{ガキども}We've gotta continue smiling until the end... so she can hand us over freely.
+<0722> \{ガキども}Just like always, all right... haha!
+<0723> ...Are you really adults in disguise?
+<0724> \{声}*Sniffle*
+<0725> I hear a loud sniffling sound behind me.
+<0726> \{渚}Dis is such a sad farewell.
+<0727> \{\m{B}}Don't go crying when even these brats are managing to hold it in!
+<0728> \{渚}But...!
+<0729> \{\m{B}}What reason do they have to put up with it if a grownup like you is gonna cry anyway...
+<0730> \{渚}O-Okay... I'll endure.
+<0731> \{主婦}Furukawa-san, you've always been of such help to the children.
+<0732> The parents of the children take turns giving Sanae-san their gratitude.
+<0733> \{早苗}No, I had fun doing it.
+<0734> And thus...
+<0735> ...the time to part finally arrives.
+<0736> \{早苗}Well, then. Take care, everyone.
+<0737> Sanae-san would often be brought to tears by the old man's sharp tongue, but...
+<0738> ...right now, she's smiling through it all.
+<0739> That's just who Sanae-san is.
+<0740> It's so like her... it hurts just watching it.
+<0741> I wish she could say something more selfish.
+<0742> No matter how awkward...
+<0743> "I changed my mind. I want to keep teaching the kids myself."
+<0744> I wish she could just stand tall and say something like that.
+<0745> I'm sure nobody could find fault with her if she did.
+<0746> ──"But if things could become such that someone like me wouldn't be necessary anymore..."
+<0747> ──"I think that would be best."
+<0748> \{\m{B}}(You're wrong... Sanae-san.)
+<0749> I wasn't ever able to put it into words... but even I can see that that's wrong.
+<0750> The kids... are taken away from her.
+<0751> They follow after their new teacher.
+<0752> Everyone's keeping silent, trying to feign calmness.
+<0753> Sanae-san was waving her hand the whole time.
+<0754> And thus...
+<0755> ...once she realizes the kids won't be coming back...
+<0756> \{早苗}...
+<0757> Sanae-san cries.
+<0758> She hides her eyes behind her hands... and cries like a schoolgirl.
+<0759> \{渚}Mom...
+<0760> Even before Nagisa can, the old man comes up to her.
+<0761> And he puts his hands on Sanae-san's trembling shoulders.
+<0762> \{秋生}Sanae...
+<0763> \{早苗}...
+<0764> \{秋生}I think you're wrong...
+<0765> \{秋生}Deciding what's best...
+<0766> \{秋生}...isn't something for others to do for you.
+<0767> \{秋生}Why don't you just decide for yourself?
+<0768> Ah...
+<0769> The old man managed to put what I felt into words.
+<0770> I knew it. He really was the only one who understood her.
+<0771> \{秋生}It doesn't matter how awkward...
+<0772> \{秋生}Why don't you just continue pushing on?
+<0773> \{秋生}And whenever you collapse or something...
+<0774> \{秋生}...you can just take a breather for a bit.
+<0775> \{秋生}Shouldn't that be all there is to it?
+<0776> \{秋生}Does it really matter if the Furukawa school is that kind of school?
+<0777> \{早苗}...
+<0778> \{秋生}So come on, shout.
+<0779> \{秋生}Just be selfish.
+<0780> \{秋生}Tell them you want them to come with you.
+<0781> \{秋生}Okay...?
+<0782> \{秋生}That's what you want to do, right?
+<0783> \{早苗}...
+<0784> \{早苗}...Yes.
+<0785> \{早苗}...That's what I want.
+<0786> Sanae-san responds clearly.
+<0787> \{秋生}All right. Go, then.
+<0788> The old man pushes on her back, and she staggers a bit.
+<0789> But once she has her feet firmly on the ground, she immediately goes running.
+<0790> Right after the brats.
+<0791> \{早苗}Everyone!
+<0792> And she yells.
+<0793> All of them look back.
+<0794> \{田村}Furukawa-sensei, is something the matter?
+<0795> \{早苗}Um...
+<0796> \{\m{B}}You can do it, Sanae-san!
+<0797> \{渚}You can do it, Mom!
+<0798> We shout after her, the very moment it counts.
+<0799> Just to push her back that little bit more.
+<0800> \{早苗}The thing is...
+<0801> \{早苗}I'm going to say something selfish right now.
+<0802> \{田村}Yes?
+<0803> \{早苗}I...
+<0804> \{早苗}I want to continue teaching these children!
+<0805> \{早苗}I want to continue being their teacher.
+<0806> \{早苗}It may be an unshapely school...
+<0807> \{早苗}...and I may be a teacher who occasionally shows signs of being tired, but...
+<0808> \{早苗}I want this, despite all that.
+<0809> \{早苗}I want to be their teacher, despite all that.
+<0810> \{早苗}That's what I want.
+<0811> \{早苗}That's what's most important for me.
+<0812> \{早苗}So, please...
+<0813> \{早苗}Come back with me!
+<0814> She said it all.
+<0815> \{主婦}...
+<0816> The parents are baffled.
+<0817> However, the children...
+<0818> ...despite them being such rebellious brats earlier...
+<0819> ...right now, they're good little kids.
+<0820> They come running over to Sanae-san, almost as if racing to see who can get there first.
+<0821> \{ガキども}Sanae-sensei!
+<0822> \{ガキども}Is it really all right for us to keep causing you trouble?!
+<0823> \{早苗}Oh, you don't cause me trouble or anything.
+<0824> \{早苗}This is something I'm asking you.
+<0825> \{早苗}Is it all right for you that teacher's a little selfish here?
+<0826> \{ガキども}Of course!
+<0827> \{ガキども}YAAHOOOOOO! Sanae-sensei's the best!
+<0828> \{ガキども}I think I'm about to fall for her!
+<0829> \{ガキども}Are you happy?!
+<0830> \{ガキども}Sanae! 
+<0831> !
+<0832> Everyone cries out in delight in their own way, jumping up and down around Sanae-san.
+<0833> I wonder if there exists another adult out there that's loved this much by these kids.
+<0834> I bet there isn't, even if you searched through the entire town.
+<0835> And I'm not the only one who sensed that.
+<0836> I'm sure everyone who happens to be here thinks the same.
+<0837> That's why before long, the dumbfounded facial expressions of the parents turn into smiles...
+<0838> and they gather around Sanae-san and the kids...
+<0839> And before I know it, they make a circle, watching over them.
+<0840> \{田村}Furukawa-sensei.
+<0841> The man called Tamura stands at the front and speaks to her.
+<0842> \{田村}You're truly the goal I should be aiming towards.
+<0843> \{早苗}Not at all... I'm just doing what I want to do.
+<0844> \{田村}But it's exactly because your dream is so pure that you can keep on going like this.
+<0845> \{田村}Because I easily saw through the children's forced smiles earlier.
+<0846> \{早苗}If that's the case, I'm a child, too.
+<0847> \{田村}But that's a wonderful thing.
+<0848> \{田村}I'd love it if you'd stay like that forever.
+<0849> \{早苗}I will!
+<0850> With this, the kids will probably not be taken away from the Furukawa cram school anymore.
+<0851> \{渚}I'm so glad.
+<0852> \{\m{B}}Yeah.
+<0853> \{秋生}Welp, guess I'd better get back to the store.
+<0854> The old man stretches a bit, then heads back inside the store.
+<0855> That was indeed a good decision, since there doesn't seem to be an end to the kids' revelry.
+<0856> \{\m{B}}Nagisa, I'll be heading back to work, too.
+<0857> \{渚}Okay, I'll make dinner and wait for you.
+<0858> That night, we get a call from Sanae-san.
+<0859> After talking to Nagisa, she switches over to me.
+<0860> She thanks me for today, and everything else up until now.
+<0861> She says that because of us, she was able to summon up her courage.
+<0862> That because of us, she was finally able to take hold of it and speak up.
+<0863> Her voice sounds pleasant, and I just calmly listen to her, nodding to everything she says.
+<0864> Next to me, Nagisa looks at me peacefully.
+<0865> I feel for her hand.
+<0866> We then join hands, our fingers entwined.
+<0867> On the other end of the line, Sanae-san starts talking optimistically about the future.
+<0868> All the while considering her position in the Furukawa household...
+<0869> ...to be a happy one.
