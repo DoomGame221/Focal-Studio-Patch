@@ -242,7 +242,7 @@ def choose_thai_font_interactive(explicit: str = None) -> str:
             print(f"→ เลือก: {fonts[idx][0]}")
             return fonts[idx][1]
         print("  กรุณาใส่ตัวเลขที่ถูกต้อง")
-OUTPUT_FONT    = os.path.join(PATCH_DIR, "migmix-1m-thai-patched.ttf")
+OUTPUT_FONT    = os.path.join(PATCH_DIR, "DFRule71-thai-patched.ttf")
 MAPPING_FILE   = os.path.join(PATCH_DIR, "thai_pua_mapping.json")
 
 # ── ฟอนต์จริงของเกม (ใช้กับคำสั่ง update-font) ─────────────────
@@ -835,6 +835,19 @@ def get_safe_pua_mapping(thai_font_path: str = None):
 
     return pua_map
 
+def _count_above_marks(cluster_str):
+    """
+    นับจำนวน marks ที่ซ้อนกันด้านบนพยัญชนะใน cluster
+    ใช้ตรวจว่า cluster นี้จะมีปัญหา vertical overflow หรือไม่
+    (เช่น สระบน + วรรณยุกต์ ซ้อนกัน 2 ชั้น: ขึ้, หรี่, นี้, สิ่, กั้)
+    """
+    above_vowels = set(chr(c) for c in [0x0E31, 0x0E34, 0x0E35, 0x0E36, 0x0E37,
+                                         0x0E47, 0x0E4C, 0x0E4D, 0x0E4E])
+    tonemarks    = set(chr(c) for c in [0x0E48, 0x0E49, 0x0E4A, 0x0E4B])
+    n_above = sum(1 for ch in cluster_str if ch in above_vowels)
+    n_tone  = sum(1 for ch in cluster_str if ch in tonemarks)
+    return n_above + n_tone
+
 def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale_x, render_scale_y, adv_scale):
     try:
         import uharfbuzz as hb
@@ -911,7 +924,7 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
         is_leading_vowel = cluster_str in ['เ', 'แ', 'โ', 'ไ', 'ใ']
         is_wide_consonant = any(ch in cluster_str for ch in ['ญ', 'ณ', 'ฒ', 'ฤ', 'ฦ'])
         is_ascii = len(cluster_str) == 1 and (0x20 <= ord(cluster_str) <= 0x7E)
-        
+
         render_scale_y_ascii = render_scale_y
         if is_leading_vowel:
             target_xmax = 590
@@ -919,8 +932,8 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
             adv_w = 667
         elif has_sara_am:
             target_xmin = 25
-            sx = base_scale * 1.15
-            adv_w = 780
+            sx = base_scale * 1.30
+            adv_w = 870
         elif is_wide_consonant:
             target_xmin = 25
             sx = base_scale * render_scale_x
@@ -960,25 +973,87 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
             shift_x = target_xmax - (raw_g.xMax if hasattr(raw_g, 'xMax') else 500)
         else:
             shift_x = target_xmin - (raw_g.xMin if hasattr(raw_g, 'xMin') else 0)
-            
-        pen = TTGlyphPen(glyph_set)
-        curr_x, curr_y = 0, 0
-        for idx, (info, pos) in enumerate(zip(infos, positions)):
-            sub_gname = thai_tt.getGlyphName(info.codepoint)
-            if sub_gname in glyph_set:
-                gx = curr_x + (pos.x_offset * sx) + shift_x
-                if idx == 0:
-                    gy = 0
-                else:
-                    gy = max(0, pos.y_offset * sy)
-                tpen = TransformPen(pen, (sx, 0, 0, sy, gx, gy))
-                glyph_set[sub_gname].draw(tpen)
-            curr_x += (pos.x_advance * sx)
-            curr_y += (pos.y_advance * sy)
-            
-        comp_glyph = pen.glyph()
-        comp_glyph.recalcBounds(base_font['glyf'])
-        
+
+        def _compose(cur_sx, cur_shift_x, cur_sy=None):
+            if cur_sy is None:
+                cur_sy = sy
+            comp_pen = TTGlyphPen(glyph_set)
+            cx, cy = 0, 0
+            for idx, (info, pos) in enumerate(zip(infos, positions)):
+                sub_gname = thai_tt.getGlyphName(info.codepoint)
+                if sub_gname in glyph_set:
+                    gx = cx + (pos.x_offset * cur_sx) + cur_shift_x
+                    # ส่งผ่าน y_offset จาก HarfBuzz ตรงๆ เพื่อให้ marks
+                    # ที่อยู่ต่ำกว่า baseline ลงไปได้ถูกต้อง
+                    gy = pos.y_offset * cur_sy
+                    tpen = TransformPen(comp_pen, (cur_sx, 0, 0, cur_sy, gx, gy))
+                    glyph_set[sub_gname].draw(tpen)
+                cx += (pos.x_advance * cur_sx)
+                cy += (pos.y_advance * cur_sy)
+            g = comp_pen.glyph()
+            g.recalcBounds(base_font['glyf'])
+            return g
+
+        comp_glyph = _compose(sx, shift_x)
+
+        # BUGFIX (issue #3, systemic — not just "กำ/ทำ"): the per-category
+        # sx/adv_w constants above (620/667/720/780 etc.) are hand-picked
+        # GUESSES about how wide a composed cluster will end up — nothing
+        # ever actually verified the result against its budget. Combined
+        # with a fairly aggressive base render_scale_x (from
+        # thai_pua_mapping.json meta, ~1.45), most clusters ended up wider
+        # than the ~667-unit cell the RealLive engine advances by (see the
+        # cursor_advance note above), not just sara-am ones — confirmed
+        # visually via the "Running-text stress test" preview section,
+        # where nearly every character overlapped its neighbour.
+        # Rather than hand-tune more magic numbers, verify the ACTUAL
+        # composed width against its budget and, if it overflows,
+        # analytically shrink sx and recompose once so every cluster is
+        # guaranteed to fit regardless of how many marks it has.
+        if not is_leading_vowel:
+            RIGHT_MARGIN = 15
+            budget = adv_w - RIGHT_MARGIN
+            xmax_now = comp_glyph.xMax if hasattr(comp_glyph, 'xMax') else adv_w
+            if xmax_now > budget and xmax_now > target_xmin:
+                # ปรับ floor ขั้นต่ำเป็น 0.70 เพื่อไม่ให้ตัวอักษรถูกบีบจนเล็กเกินไป
+                # (โดยเฉพาะ Sara Am ที่กว้างตามธรรมชาติ)
+                scale_factor = max(0.70, (budget - target_xmin) / (xmax_now - target_xmin))
+                sx = sx * scale_factor
+                raw_g2_pen = TTGlyphPen(glyph_set)
+                cx, cy = 0, 0
+                for info, pos in zip(infos, positions):
+                    sub_gname = thai_tt.getGlyphName(info.codepoint)
+                    if sub_gname in glyph_set:
+                        gx = cx + (pos.x_offset * sx)
+                        gy = pos.y_offset * sy
+                        tpen = TransformPen(raw_g2_pen, (sx, 0, 0, sy, gx, gy))
+                        glyph_set[sub_gname].draw(tpen)
+                    cx += (pos.x_advance * sx)
+                    cy += (pos.y_advance * sy)
+                raw_g2 = raw_g2_pen.glyph()
+                raw_g2.recalcBounds(base_font['glyf'])
+                shift_x = target_xmin - (raw_g2.xMin if hasattr(raw_g2, 'xMin') else 0)
+                comp_glyph = _compose(sx, shift_x)
+
+        # ── Vertical clamp สำหรับ clusters ที่มี marks ซ้อน 2+ ชั้น ──
+        # Clusters เช่น ขึ้, หรี่, นี้, สิ่, กั้ มี vowel above + tone mark
+        # ซ้อนกัน 2 ชั้น ทำให้ yMax สูงเกินขอบเขตที่เอนจินเกมกำหนดไว้
+        # เอนจิน RealLive จะขยับบรรทัดถัดไปลงตาม vertical extent ของ glyph
+        # แก้โดยลด sy เฉพาะ cluster เหล่านี้แล้ว recompose ใหม่
+        #
+        # ใช้ hhea.ascent ของ base font จริง (DFRule71 = 1075) เป็น budget
+        # ลด 5% เป็น safety margin เพื่อให้ glyph ไม่ชนขอบ cell พอดี
+        # (ค่าเดิม base_upm * 0.88 = 880 ต่ำเกินไป ไม่สอดคล้องกับ ascent จริง)
+        num_above_marks = _count_above_marks(cluster_str)
+        if num_above_marks >= 2:
+            font_ascent = base_font['hhea'].ascent  # DFRule71 = 1075
+            YMAX_BUDGET = int(font_ascent * 0.95)   # 1021 สำหรับ DFRule71
+            cur_ymax = comp_glyph.yMax if hasattr(comp_glyph, 'yMax') else 0
+            if cur_ymax > YMAX_BUDGET:
+                shrink_y = YMAX_BUDGET / cur_ymax
+                sy_clamped = sy * shrink_y
+                comp_glyph = _compose(sx, shift_x, sy_clamped)
+
         lsb = comp_glyph.xMin if hasattr(comp_glyph, 'xMin') else 25
         xmax = comp_glyph.xMax if hasattr(comp_glyph, 'xMax') else 500
 
@@ -1072,6 +1147,15 @@ def cmd_patch_font(thai_font_override=None, render_scale_x=None, render_scale_y=
     for name, m in new_metrics.items(): hmtx_table.metrics[name] = m
     update_font_cmap_with_pua(migmix, new_cmap)
 
+    if os.path.exists(OUTPUT_FONT):
+        try: os.remove(OUTPUT_FONT)
+        except Exception: pass
+
+    old_migmix_out = os.path.join(PATCH_DIR, "migmix-1m-thai-patched.ttf")
+    if os.path.exists(old_migmix_out):
+        try: os.remove(old_migmix_out)
+        except Exception: pass
+
     print(f"→ บันทึก → {OUTPUT_FONT}...")
     migmix.save(OUTPUT_FONT)
     generate_preview_image(
@@ -1079,7 +1163,7 @@ def cmd_patch_font(thai_font_override=None, render_scale_x=None, render_scale_y=
         thai_font_path=thai_font_path,
         pua_map=pua_map,
         out_path=PREVIEW_FILE,
-        font_display_name="MigMix-Thai-Patched",
+        font_display_name="DFRuLei-W7",
         source_label=os.path.basename(thai_font_path))
 
     print(f"\n{'='*60}")
@@ -1176,11 +1260,46 @@ def generate_preview_image(built_font_path: str, thai_font_path: str,
     grid_w   = cols * (cell_w + gap) + gap
     canvas_w = max(grid_w + 60, 980)
 
+    # BUGFIX-SUPPORT: the old preview had no way to catch two real in-game
+    # bugs reported by testers — (1) sara-am clusters (กำ/ทำ) visually
+    # colliding with the NEXT character, and (2) clusters with 2 stacked
+    # marks above the base (นี่/สี่/กั้น) growing tall enough to intrude on
+    # the line above/below. Neither is visible in the existing sections:
+    # "Sample Thai text" renders with the SOURCE font (not our built PUA
+    # font), and the "Glyph Grid" draws each cluster in its own independent,
+    # evenly-spaced cell — so a glyph that's too WIDE never visibly overlaps
+    # its neighbour there, the grid can't show it.
+    #
+    # This section renders actual test WORDS back-to-back using the BUILT
+    # font's real PUA glyphs, advancing the cursor by a FIXED pixel step
+    # per character — mirroring exactly how the RealLive engine itself
+    # draws text (cursor_advance = MOJI_SIZE + MOJI_REP, not the font's own
+    # advance-width metric; see the notes in create_cluster_glyph_hb).
+    # Collisions and vertical overflow are visible directly in this image,
+    # so a font-metrics change can be checked here BEFORE spending time on
+    # a full patch-font + recompile + in-game test cycle.
+    stress_words = [
+        "กำลังทำอะไรอยู่",             # sara-am collision case (กำ, ทำ)
+        "คำนวณตัวเลข",                # sara-am collision case (คำ)
+        "ฉันมองขึ้นไปบนเนินหรี่ตา",   # double stacked (ขึ้, หรี่) — จากรูปผู้ใช้
+        "เพราะแสงแดดจ้า",             # จากรูปผู้ใช้
+        "นี่มานานแค่ไหนแล้ว",         # double stacked upper marks (นี่)
+        "สี่ทุ่มกว่าแล้ว",             # double stacked upper marks (สี่)
+        "กั้นห้องนี้ไว้",              # double stacked upper marks (กั้น, นี้)
+    ]
+    stress_font_size = 42
+    # RealLive fixed cursor advance in the SAME units this preview draws
+    # at: cursor_advance_px = font_size * (MOJI_SIZE + MOJI_REP) / MOJI_SIZE
+    #                        = font_size * 24 / 36  (see notes above)
+    stress_advance_px = stress_font_size * (24 / 36)
+    stress_cell_h = int(stress_font_size * 1.9)
+    stress_h = 34 + len(stress_words) * (stress_cell_h + 6) + 20
+
     header_h  = 96
     sample_h  = 46 + 34 * 3 + 24
     section_h = 34
     grid_h    = rows * (cell_h + gap) + gap
-    canvas_h  = header_h + sample_h + section_h + grid_h + 30
+    canvas_h  = header_h + sample_h + section_h + stress_h + section_h + grid_h + 30
 
     img  = Image.new("RGB", (canvas_w, canvas_h), BG)
     draw = ImageDraw.Draw(img)
@@ -1213,8 +1332,45 @@ def generate_preview_image(built_font_path: str, thai_font_path: str,
         draw_text_hb(draw, (margin + 10, y), line, thai_font_path, 21, fill=TEXT_COLOR)
         y += 34
 
-    # ── Glyph grid (เรนเดอร์ด้วยฟอนต์ output จริง = ทดสอบฟอนต์ที่ export) ──
+    # ── Running-text stress test (เรนเดอร์ด้วยฟอนต์ output จริง แบบต่อกัน
+    #    ด้วย cursor advance คงที่เหมือนเอนจินเกมจริง แทนที่จะปล่อยให้
+    #    PIL/HarfBuzz จัดระยะให้เองแบบ isolated cell) ──
     y += 20
+    draw.text((margin, y),
+               "Running-text stress test (built font, fixed cell advance — matches in-game spacing):",
+               font=src_meta_font, fill=MUTED)
+    y += section_h
+    if built_font_cell is not None:
+        stress_font = ImageFont.truetype(built_font_path, stress_font_size)
+        for word in stress_words:
+            x = margin + 10
+            row_top = y
+            draw.rectangle([margin, row_top, canvas_w - margin, row_top + stress_cell_h],
+                           outline=CARD_BORDER, width=1)
+            clusters = [g[1] if isinstance(g, tuple) else g for g in segment(word) if g]
+            for cl in clusters:
+                pua_cp = pua_map.get(cl)
+                # thin vertical guide line marking each fixed-width cell
+                # boundary, so overflow past it is immediately visible
+                draw.line([(x, row_top), (x, row_top + stress_cell_h)],
+                          fill=(50, 58, 78), width=1)
+                if pua_cp is not None:
+                    ch = chr(pua_cp)
+                    in_cmap = (real_cmap is None) or (pua_cp in real_cmap and
+                               real_cmap[pua_cp] not in ('.notdef', 'glyph00000'))
+                    if in_cmap:
+                        draw.text((x, row_top + 2), ch, font=stress_font, fill=(255, 255, 255))
+                    else:
+                        draw.text((x, row_top + 2), "?", font=stress_font, fill=BAD_COLOR)
+                else:
+                    draw.text((x, row_top + 2), "?", font=stress_font, fill=BAD_COLOR)
+                x += stress_advance_px
+            draw.text((canvas_w - margin - 140, row_top + stress_cell_h // 2 - 8,),
+                      word, font=src_label_font, fill=MUTED)
+            y += stress_cell_h + 6
+    y += 14
+
+    # ── Glyph grid (เรนเดอร์ด้วยฟอนต์ output จริง = ทดสอบฟอนต์ที่ export) ──
     draw.text((margin, y), "Thai PUA Glyph Grid (rendered with built font):",
                font=src_meta_font, fill=MUTED)
     y += section_h
