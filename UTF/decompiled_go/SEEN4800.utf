@@ -4,50 +4,50 @@
 #character '＊Ｂ'
 #character '杏'
 
-<0000> Kotomi Epilogue
-<0001> I find Kotomi, silhouetted against the summer sunlight.
-<0002> Leaning on the gatepost, she expectantly looks toward the road, the air above which is shimmering in the heat.
-<0003> The midsummer breeze flutters her white dress as it blows past.
-<0004> She seems more mature.
-<0005> Maybe it's just my imagination.
-<0006> \{ことみ}Oh...
-<0007> She sees me and breaks out into a smile.
+<0000> ปัจฉิมบทของโคโตมิ
+<0001> ฉันเห็นโคโตมิยืนอยู่ท่ามกลางแสงแดดฤดูร้อนที่ส่องเป็นเงาสลัว
+<0002> เธอพิงเสาประตูรั้ว มองไปตามถนนด้วยสายตาเต็มไปด้วยความหวัง อากาศเหนือถนนวูบวาบจากไอความร้อน
+<0003> สายลมกลางฤดูร้อนพัดผ่าน ทำให้ชายกระโปรงชุดสีขาวของเธอสะบัดพลิ้ว
+<0004> เธอดูโตขึ้นกว่าเดิม
+<0005> หรือบางทีอาจเป็นแค่ฉันคิดไปเองก็ได้
+<0006> \{ことみ}อ้อ...
+<0007> เธอเห็นฉันแล้วยิ้มออกมา
 <0008> \{ことみ}
-<0009> -kun, hello.
-<0010> The usual greeting that I'm more than familiar with.
-<0011> \{\m{B}}Yeah. Hello.
-<0012> And then she turns to Kyou.
-<0013> \{ことみ}Kyou-chan, hello.
-<0014> \{杏}Thanks for waiting. I made sure we didn't drop it this time.
-<0015> Kyou is holding up a violin case.
-<0016> Three months have passed since the day the violin was broken.
-<0017> The repairs it needed were that extensive.
-<0018> Even after everything the stubborn old man at the instrument shop said, he still went through with fixing it.
-<0019> Lots of other people helped us out, too.
-<0020> And earlier today, the violin was finally returned to us.
-<0021> It will now be presented to its rightful owner.
-<0022> Kotomi's gaze focuses on the violin case.
-<0023> \{杏}Not yet.
+<0009> คุงคะ สวัสดีค่ะ
+<0010> คำทักทายแบบเดิมๆ ที่ฉันคุ้นเคยดี
+<0011> \{\m{B}}อือ สวัสดี
+<0012> จากนั้นเธอก็หันไปทางเคียว
+<0013> \{ことみ}เคียวจัง สวัสดีค่ะ
+<0014> \{杏}ขอโทษที่ให้รอนะ รอบนี้ระวังไม่ให้มันตกอีกแล้ว
+<0015> เคียวยกกล่องไวโอลินขึ้นมาโชว์
+<0016> เวลาผ่านไปสามเดือนแล้วนับตั้งแต่วันที่ไวโอลินตัวนั้นพัง
+<0017> การซ่อมมันต้องใช้เวลานานขนาดนั้นเลย
+<0018> ถึงจะโดนลุงหัวรั้นที่ร้านเครื่องดนตรีบ่นว่ายังไงก็ตาม สุดท้ายแกก็ยอมซ่อมให้จนเสร็จอยู่ดี
+<0019> มีคนอื่นๆ อีกหลายคนที่ช่วยเหลือพวกเราด้วยเช่นกัน
+<0020> และวันนี้เอง ในที่สุดไวโอลินก็ถูกส่งคืนกลับมาให้พวกเรา
+<0021> ตอนนี้มันกำลังจะถูกส่งมอบคืนให้เจ้าของที่แท้จริงของมัน
+<0022> สายตาของโคโตมิจับจ้องอยู่ที่กล่องไวโอลิน
+<0023> \{杏}ยังก่อนนะ
 <0024> \{ことみ}...
-<0025> \{ことみ}Kyou-chan, you meanie.
-<0026> She pouts like a puppy dog.
-<0027> \{杏}Just wait for it. I'm sure you'll be pleasantly surprised when you play it.
-<0028> \{ことみ}I can't wait.
-<0029> \{ことみ}I still have my Violin Redemption Ticket.
-<0030> \{杏}Just put it away. It'll be horrible if the wind blows it out of your hand.
-<0031> \{\m{B}}Everyone else is out shopping.
-<0032> \{\m{B}}They'll be back in about thirty minutes. Let's start then.
-<0033> \{ことみ}Okay. I made some sweets, too.
-<0034> \{\m{B}}You didn't make too much, did you?
-<0035> \{ことみ}Um...
-<0036> \{ことみ}I might have made a bit too much.
-<0037> \{\m{B}}Again...?
-<0038> \{杏}It doesn't matter how much you made today.
-<0039> \{\m{B}}Are you going to use the celebration as an excuse to eat all of it?
-<0040> \{杏}I drafted the people we got donations from.
-<0041> \{\m{B}}All of them?! That's going to be a lot!
-<0042> \{杏}It's a presentation ceremony. The more the merrier, right?
-<0043> \{\m{B}}Geez...
-<0044> \{ことみ}It's okay.
-<0045> \{ことみ}My garden is pretty big.
-<0046> She smiles from ear to ear.
+<0025> \{ことみ}เคียวจังใจร้ายจัง
+<0026> เธอทำหน้างอนเหมือนลูกสุนัข
+<0027> \{杏}รอก่อนน่า ฉันมั่นใจว่าเธอต้องประหลาดใจแน่ๆ ตอนได้เล่นมันอีกครั้ง
+<0028> \{ことみ}รอไม่ไหวแล้วค่ะ
+<0029> \{ことみ}ฉันยังเก็บตั๋วแลกไวโอลินไว้อยู่เลยนะคะ
+<0030> \{杏}เก็บมันไว้ก่อนเถอะ เดี๋ยวลมพัดปลิวหลุดจากมือไปจะแย่เอา
+<0031> \{\m{B}}ทุกคนออกไปช้อปปิ้งกันหมดแล้ว
+<0032> \{\m{B}}อีกประมาณสามสิบนาทีคงกลับมา เริ่มกันตอนนั้นแล้วกัน
+<0033> \{ことみ}ค่ะ หนูทำขนมมาด้วยนะคะ
+<0034> \{\m{B}}ไม่ได้ทำมาเยอะเกินไปใช่ไหม?
+<0035> \{ことみ}เอ่อ...
+<0036> \{ことみ}อาจจะทำมาเยอะไปหน่อยค่ะ
+<0037> \{\m{B}}อีกแล้วเหรอ...?
+<0038> \{杏}วันนี้จะทำมาเยอะแค่ไหนก็ไม่เป็นไรหรอกน่า
+<0039> \{\m{B}}จะถือโอกาสงานฉลองนี้เป็นข้ออ้างกินให้หมดเลยรึเปล่าเนี่ย?
+<0040> \{杏}ฉันร่างรายชื่อคนที่บริจาคให้เราไว้แล้วนะ
+<0041> \{\m{B}}ทุกคนเลยเหรอ?! นั่นมันต้องเยอะมากแน่ๆ!
+<0042> \{杏}ก็งานฉลองแบบนี้ ยิ่งคนเยอะยิ่งสนุกไม่ใช่เหรอ?
+<0043> \{\m{B}}เฮ้อ...
+<0044> \{ことみ}ไม่เป็นไรหรอกค่ะ
+<0045> \{ことみ}สวนบ้านหนูกว้างมากเลยนะคะ
+<0046> เธอยิ้มกว้างจนตาหยี

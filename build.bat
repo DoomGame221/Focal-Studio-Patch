@@ -1,0 +1,1 @@
+clannad-thai-tool-rs.exe --root . compile-all --seen "C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"
