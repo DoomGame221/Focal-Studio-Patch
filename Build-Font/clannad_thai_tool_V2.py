@@ -62,8 +62,34 @@ def load_thai_pil_font(path: str, size: int):
 # ══════════════════════════════════════════════════════════════════
 
 PATCH_DIR      = os.path.dirname(os.path.abspath(__file__))
-GAME_DIR       = os.path.expanduser("~/.local/share/Steam/steamapps/common/CLANNAD")
-DECOMPILED_DIR = os.path.join(PATCH_DIR, "UTF", "decompiled_go") if os.path.exists(os.path.join(PATCH_DIR, "UTF", "decompiled_go")) else os.path.join(PATCH_DIR, "decompiled_go")
+PARENT_DIR     = os.path.dirname(PATCH_DIR)
+
+def _get_game_dir():
+    candidates = [
+        r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD",
+        r"C:\Program Files\Steam\steamapps\common\CLANNAD",
+        os.path.expanduser("~/.local/share/Steam/steamapps/common/CLANNAD"),
+    ]
+    for c in candidates:
+        if os.path.exists(c):
+            return c
+    return candidates[0]
+
+GAME_DIR       = _get_game_dir()
+
+def _get_decompiled_dir():
+    candidates = [
+        os.path.join(PATCH_DIR, "UTF", "decompiled_go"),
+        os.path.join(PATCH_DIR, "decompiled_go"),
+        os.path.join(PARENT_DIR, "UTF", "decompiled_go"),
+        os.path.join(PARENT_DIR, "decompiled_go"),
+    ]
+    for c in candidates:
+        if os.path.exists(c):
+            return c
+    return os.path.join(PATCH_DIR, "decompiled_go")
+
+DECOMPILED_DIR = _get_decompiled_dir()
 
 MIGMIX_PATH    = os.path.join(PATCH_DIR, "migmix-1m-regular.ttf")
 NOTO_THAI_PATH = "/usr/share/fonts/noto/NotoSansThai-Regular.ttf"  # ค่า fallback เดิม (Linux)
@@ -248,7 +274,7 @@ MAPPING_FILE   = os.path.join(PATCH_DIR, "thai_pua_mapping.json")
 # ── ฟอนต์จริงของเกม (ใช้กับคำสั่ง update-font) ─────────────────
 # DFRule71.ttf คือไฟล์ฟอนต์ที่เกม CLANNAD (Steam) เรียกใช้งานจริง
 # ชื่อฟอนต์ภายใน (name table) ที่เกมอ้างอิงคือ "DFRuLei-W7"
-BASE_FONT_PATH = os.path.join(PATCH_DIR, "DFRule71.ttf")
+BASE_FONT_PATH = os.path.join(PATCH_DIR, "DFRule71.ttf") if os.path.exists(os.path.join(PATCH_DIR, "DFRule71.ttf")) else os.path.join(PATCH_DIR, "DFRule71-OG.ttf")
 BASE_FONT_NAME = "DFRuLei-W7"
 BASE_FONT_OUT  = os.path.join(PATCH_DIR, "DFRule71-thai-patched.ttf")
 PREVIEW_FILE   = os.path.join(PATCH_DIR, "preview_clusters.png")
@@ -259,11 +285,14 @@ def _resolve_rldev_path(sub_path):
         os.path.join(PATCH_DIR, "rldev-tools", fn),
         os.path.join(PATCH_DIR, "rldev-tools", "bin", fn),
         os.path.join(PATCH_DIR, "rldev-tools", "KFN", fn),
+        os.path.join(PARENT_DIR, "rldev-tools", fn),
+        os.path.join(PARENT_DIR, "rldev-tools", "bin", fn),
+        os.path.join(PARENT_DIR, "rldev-tools", "KFN", fn),
         os.path.join(r"C:\Users\Doomg\Downloads\Clannad-Patch-TH\rldev2026-go-edition-FocalorsV4.1.1\bin", fn),
         os.path.join(r"C:\Users\Doomg\Downloads\Clannad-Patch-TH\rldev2026-go-edition-FocalorsV4.1.1", fn),
         os.path.join(r"C:\Users\Doomg\Downloads\Clannad-Patch-TH\rldev2026-go-edition-FocalorsV4.1.1\KFN", fn),
         os.path.join(PATCH_DIR, sub_path),
-        os.path.join(os.path.dirname(PATCH_DIR), sub_path),
+        os.path.join(PARENT_DIR, sub_path),
         os.path.join(r"C:\Users\Doomg\Downloads\Clannad-Patch-TH\Font-Clannad-TH\gemini", sub_path)
     ]
     for c in candidates:
@@ -309,14 +338,30 @@ SPECIALS      = ([chr(c) for c in [0x0E30,0x0E32,0x0E33,0x0E45,0x0E46,0x0E4F]]
 
 THAI_RANGE = re.compile(r'[\u0e01-\u0e3a\u0e3f-\u0e5b]')
 
+def decompose_sara_am(text: str) -> str:
+    """
+    แปลง C + [Tone] + ำ (สระอำ) เป็น C + ํ (นิคหิต) + [Tone] + า (สระอา)
+    เพื่อให้จุดกลมติดบนหัวพยัญชนะพอดีเป๊ะ 100% และสระอาอยู่ช่องถัดไปด้วยขนาดกว้างธรรมชาติ
+    ตัวอย่าง:
+      'กำลัง' -> 'กํ' + 'า' + 'ลั' + 'ง'
+      'ทำ'    -> 'ทํ' + 'า'
+      'น้ำ'   -> 'นํ้' + 'า'
+      'ค่ำ'   -> 'คํ่' + 'า'
+    """
+    text = re.sub(r'([\u0e01-\u0e2e])([\u0e48-\u0e4b])\u0e33', lambda m: m.group(1) + '\u0e4d' + m.group(2) + '\u0e32', text)
+    text = re.sub(r'([\u0e01-\u0e2e])\u0e33([\u0e48-\u0e4b])', lambda m: m.group(1) + '\u0e4d' + m.group(2) + '\u0e32', text)
+    text = re.sub(r'([\u0e01-\u0e2e])\u0e33', lambda m: m.group(1) + '\u0e4d\u0e32', text)
+    return text
+
 GRAPHEME = re.compile(
     r'[\u0e01-\u0e2e](?:[\u0e31\u0e34-\u0e37\u0e47\u0e4c-\u0e4e](?:[\u0e48-\u0e4b])?)?'
-    r'(?:[\u0e38-\u0e3a])?(?:[\u0e48-\u0e4b\u0e4c])?(?:\u0e33)?'
-    r'|[\u0e40-\u0e44\u0e32\u0e30\u0e33\u0e45\u0e46\u0e4f\u0e50-\u0e5b]'
+    r'(?:[\u0e38-\u0e3a])?(?:[\u0e48-\u0e4b\u0e4c])?'
+    r'|[\u0e40-\u0e44\u0e32\u0e30\u0e45\u0e46\u0e4f\u0e50-\u0e5b]'
     r'|[\u0e31\u0e34-\u0e4e]'
 )
 
 def segment(text: str) -> list:
+    text = decompose_sara_am(text)
     result, i = [], 0
     while i < len(text):
         if THAI_RANGE.match(text[i]):
@@ -363,6 +408,7 @@ PUNCT_MAP = {
 }
 
 def normalize_text(text: str) -> str:
+    text = decompose_sara_am(text)
     return ''.join(PUNCT_MAP.get(ch, ch) for ch in text)
 
 def update_font_cmap_with_pua(font: TTFont, new_cmap: dict):
@@ -510,6 +556,7 @@ def build_clusters() -> list:
                     continue
                 if fname.endswith('.sjs') and not line.strip().startswith('<'):
                     continue
+                line = decompose_sara_am(line)
                 i = 0
                 while i < len(line):
                     if THAI_RANGE.match(line[i]):
@@ -787,11 +834,22 @@ def get_safe_pua_mapping(thai_font_path: str = None):
                             dropped.append(cl); continue
                         result[cl] = int(pua_hex, 16)
                     if dropped:
-                        print(f"  [WARN] ลบ {len(dropped)} entry ขยะ (unassigned/ไม่มี glyph จริง) "
-                              f"ออกจาก {os.path.basename(MAPPING_FILE)} เดิม — นี่คือสาเหตุของ "
-                              f"tofu box ที่เห็นใน preview: "
-                              f"{[[hex(ord(c)) for c in cl] for cl in dropped[:15]]}"
-                              + (" ..." if len(dropped) > 15 else ""))
+                        print(f"  [INFO] ลบ {len(dropped)} garbage clusters ออกจาก mapping: "
+                              f"{dropped[:10]}" + (" ..." if len(dropped) > 10 else ""))
+                    used_puas = set(result.values())
+                    next_pua = PUA_START
+                    added_new = 0
+                    for cl in build_clusters():
+                        if cl not in result and not is_garbage_cluster(cl):
+                            if thai_font_path and not font_can_render_cluster(cl, thai_font_path):
+                                continue
+                            while (next_pua in used_puas) or not is_safe_pua(next_pua):
+                                next_pua += 1
+                            result[cl] = next_pua
+                            used_puas.add(next_pua)
+                            added_new += 1
+                    if added_new:
+                        print(f"  [INFO] เพิ่ม {added_new} clusters ใหม่ลงใน mapping")
                     return result
         except Exception:
             pass
@@ -890,10 +948,11 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
             return None, 0, 0
 
         glyph_set = thai_tt.getGlyphSet()
-        pen = TTGlyphPen(glyph_set)
-        
         base_scale = base_upm / thai_upm
         sx = base_scale * render_scale_x
+        sy = base_scale * render_scale_y
+
+        pen = TTGlyphPen(glyph_set)
         # 1. Measure unscaled width for smooth SiglusEngine cell alignment
         un_pen = TTGlyphPen(glyph_set)
         curr_x, curr_y = 0, 0
@@ -917,10 +976,6 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
         # For WINDOW.000: 36 + (-12) = 24px per character
         # Glyph width in pixels = xMax * (MOJI_SIZE / UPM) = xMax * 0.036
         # If xMax > ~667, glyph extends beyond cell and overlaps next character.
-        #
-        # Sara Am clusters (กำ, ทำ) have very wide outlines due to combining
-        # consonant + sara am. We reduce scale_x for these to fit within cell.
-        has_sara_am = '\u0e33' in cluster_str or 'ำ' in cluster_str
         is_leading_vowel = cluster_str in ['เ', 'แ', 'โ', 'ไ', 'ใ']
         is_wide_consonant = any(ch in cluster_str for ch in ['ญ', 'ณ', 'ฒ', 'ฤ', 'ฦ'])
         is_ascii = len(cluster_str) == 1 and (0x20 <= ord(cluster_str) <= 0x7E)
@@ -930,10 +985,6 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
             target_xmax = 590
             sx = base_scale * render_scale_x
             adv_w = 667
-        elif has_sara_am:
-            target_xmin = 25
-            sx = base_scale * 1.30
-            adv_w = 870
         elif is_wide_consonant:
             target_xmin = 25
             sx = base_scale * render_scale_x
@@ -983,8 +1034,6 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
                 sub_gname = thai_tt.getGlyphName(info.codepoint)
                 if sub_gname in glyph_set:
                     gx = cx + (pos.x_offset * cur_sx) + cur_shift_x
-                    # ส่งผ่าน y_offset จาก HarfBuzz ตรงๆ เพื่อให้ marks
-                    # ที่อยู่ต่ำกว่า baseline ลงไปได้ถูกต้อง
                     gy = pos.y_offset * cur_sy
                     tpen = TransformPen(comp_pen, (cur_sx, 0, 0, cur_sy, gx, gy))
                     glyph_set[sub_gname].draw(tpen)
@@ -996,28 +1045,13 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
 
         comp_glyph = _compose(sx, shift_x)
 
-        # BUGFIX (issue #3, systemic — not just "กำ/ทำ"): the per-category
-        # sx/adv_w constants above (620/667/720/780 etc.) are hand-picked
-        # GUESSES about how wide a composed cluster will end up — nothing
-        # ever actually verified the result against its budget. Combined
-        # with a fairly aggressive base render_scale_x (from
-        # thai_pua_mapping.json meta, ~1.45), most clusters ended up wider
-        # than the ~667-unit cell the RealLive engine advances by (see the
-        # cursor_advance note above), not just sara-am ones — confirmed
-        # visually via the "Running-text stress test" preview section,
-        # where nearly every character overlapped its neighbour.
-        # Rather than hand-tune more magic numbers, verify the ACTUAL
-        # composed width against its budget and, if it overflows,
-        # analytically shrink sx and recompose once so every cluster is
-        # guaranteed to fit regardless of how many marks it has.
+        # Horizontal budget check: ensure glyph fits nicely within standard cell bounds
         if not is_leading_vowel:
             RIGHT_MARGIN = 15
             budget = adv_w - RIGHT_MARGIN
             xmax_now = comp_glyph.xMax if hasattr(comp_glyph, 'xMax') else adv_w
             if xmax_now > budget and xmax_now > target_xmin:
-                # ปรับ floor ขั้นต่ำเป็น 0.70 เพื่อไม่ให้ตัวอักษรถูกบีบจนเล็กเกินไป
-                # (โดยเฉพาะ Sara Am ที่กว้างตามธรรมชาติ)
-                scale_factor = max(0.70, (budget - target_xmin) / (xmax_now - target_xmin))
+                scale_factor = max(0.85, (budget - target_xmin) / (xmax_now - target_xmin))
                 sx = sx * scale_factor
                 raw_g2_pen = TTGlyphPen(glyph_set)
                 cx, cy = 0, 0
@@ -1035,19 +1069,11 @@ def create_cluster_glyph_hb(cluster_str, thai_font_path, base_font, render_scale
                 shift_x = target_xmin - (raw_g2.xMin if hasattr(raw_g2, 'xMin') else 0)
                 comp_glyph = _compose(sx, shift_x)
 
-        # ── Vertical clamp สำหรับ clusters ที่มี marks ซ้อน 2+ ชั้น ──
-        # Clusters เช่น ขึ้, หรี่, นี้, สิ่, กั้ มี vowel above + tone mark
-        # ซ้อนกัน 2 ชั้น ทำให้ yMax สูงเกินขอบเขตที่เอนจินเกมกำหนดไว้
-        # เอนจิน RealLive จะขยับบรรทัดถัดไปลงตาม vertical extent ของ glyph
-        # แก้โดยลด sy เฉพาะ cluster เหล่านี้แล้ว recompose ใหม่
-        #
-        # ใช้ hhea.ascent ของ base font จริง (DFRule71 = 1075) เป็น budget
-        # ลด 5% เป็น safety margin เพื่อให้ glyph ไม่ชนขอบ cell พอดี
-        # (ค่าเดิม base_upm * 0.88 = 880 ต่ำเกินไป ไม่สอดคล้องกับ ascent จริง)
+        # Double stacked marks: maintain full base consonant stroke weight and height
         num_above_marks = _count_above_marks(cluster_str)
         if num_above_marks >= 2:
             font_ascent = base_font['hhea'].ascent  # DFRule71 = 1075
-            YMAX_BUDGET = int(font_ascent * 0.95)   # 1021 สำหรับ DFRule71
+            YMAX_BUDGET = int(font_ascent * 1.25)
             cur_ymax = comp_glyph.yMax if hasattr(comp_glyph, 'yMax') else 0
             if cur_ymax > YMAX_BUDGET:
                 shrink_y = YMAX_BUDGET / cur_ymax
@@ -1538,10 +1564,21 @@ def cmd_update_font(font_in=None, font_out=None, font_name=None,
     update_font_cmap_with_pua(game_font, new_cmap)
 
     print(f"→ ตั้งชื่อฟอนต์ภายในเป็น '{font_name}' (ให้เกมยังจำได้)...")
-    _set_font_name(game_font, font_name)
-
     print(f"→ บันทึก → {font_out}")
     game_font.save(font_out)
+
+    # Auto-sync to game font directories if detected
+    game_font_targets = [
+        os.path.join(GAME_DIR, "vn", "Font", "DFRule71.ttf"),
+        os.path.join(GAME_DIR, "DFRule71.ttf"),
+    ]
+    for gf in game_font_targets:
+        if os.path.exists(os.path.dirname(gf)):
+            try:
+                game_font.save(gf)
+                print(f"  ✓ ซิงก์ฟอนต์ไปยังตัวเกม: {gf}")
+            except Exception as e:
+                print(f"  [WARN] ไม่สามารถซิงก์ฟอนต์ไปยัง {gf}: {e}")
 
     preview_path = os.path.join(PATCH_DIR, f"preview_{font_name}.png")
     generate_preview_image(
@@ -1676,7 +1713,7 @@ def collapse_thai_spaces(text: str) -> str:
         text = p2.sub(r'\1\2\3', text)
     return text
 
-def compile_scene(scene_name: str, c2p: dict, custom_utf_path: str = None) -> bool:
+def compile_scene(scene_name: str, c2p: dict, custom_utf_path: str = None, auto_pack: bool = True) -> bool:
     scene_name = scene_name.upper().replace('.TXT','').replace('.RL','')
     if custom_utf_path and os.path.exists(custom_utf_path):
         sjs_file = str(custom_utf_path)
@@ -1708,7 +1745,8 @@ def compile_scene(scene_name: str, c2p: dict, custom_utf_path: str = None) -> bo
     # 1. อ่านสคริปต์ SJS/UTF และแปลงเป็น Sentinel Placeholders (Go ThaiPlaceholder Engine)
     with open(sjs_file, 'r', encoding='utf-8', errors='ignore') as f:
         lines = f.readlines()
-    with open(org_file, 'r', encoding='cp932', errors='ignore') as f:
+    org_enc = 'utf-8' if is_utf else 'cp932'
+    with open(org_file, 'r', encoding=org_enc, errors='ignore') as f:
         org_content = f.read()
 
     TAG_RE = re.compile(r'(\\[a-zA-Z0-9_]+(?:\{[^{}]*\})?|\\\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\})')
@@ -1773,17 +1811,21 @@ def compile_scene(scene_name: str, c2p: dict, custom_utf_path: str = None) -> bo
     org_tmp  = re.sub(r"#file\s+'" + re.escape(f"{scene_name}.TXT.rl") + "'", f"#file '{scene_name}_temp.TXT.rl'", org_tmp)
     org_tmp  = re.sub(r"#file\s+'" + re.escape(f"{scene_name}.TXT") + "'", f"#file '{scene_name}_temp.TXT'", org_tmp)
 
-    with open(org_temp, 'w', encoding='cp932', newline='\r\n') as f:
+    org_enc = 'utf-8' if is_utf else 'cp932'
+    with open(org_temp, 'w', encoding=org_enc, newline='\r\n') as f:
         f.write(org_tmp)
 
     # 3. Compile ด้วย Go Compiler rlc.exe
-    print(f"  → Compile ด้วย {os.path.basename(compiler_exe)}...")
     _cleanup(
         os.path.join(DECOMPILED_DIR, f"{scene_name}_temp.TXT.rl"),
         os.path.join(DECOMPILED_DIR, f"{scene_name}_temp.TXT")
     )
     cmd = [compiler_exe, "-K", KFN_PATH, "-d", DECOMPILED_DIR, org_temp]
-    res = subprocess.run(cmd, capture_output=True, encoding='cp932', errors='ignore', cwd=PATCH_DIR)
+    try:
+        res = subprocess.run(cmd, capture_output=True, errors='ignore', cwd=PATCH_DIR, timeout=10)
+    except subprocess.TimeoutExpired:
+        print(f"  [ERROR] rlc compile timed out on {scene_name}")
+        _cleanup(sjs_temp, org_temp); return False
 
     temp_binary = os.path.join(DECOMPILED_DIR, f"{scene_name}_temp.TXT")
     if not os.path.exists(temp_binary):
@@ -1857,11 +1899,18 @@ def compile_scene(scene_name: str, c2p: dict, custom_utf_path: str = None) -> bo
     if os.path.abspath(temp_binary) != os.path.abspath(final_txt):
         shutil.copyfile(temp_binary, final_txt)
 
-    # 5. แพ็กลง Seen.txt — ข้ามขั้นตอนนี้เมื่อเรียกจาก Rust tool (จัดการแพ็กภายนอก)
-    kprl_cmd = [KPRL_PATH, "-a", game_seen, f"{scene_name}.TXT"]
-    res_kprl = subprocess.run(kprl_cmd, capture_output=True, encoding='cp932', errors='ignore', cwd=DECOMPILED_DIR)
-    if res_kprl.returncode == 0:
-        print(f"  ✓ Packed {scene_name}.TXT into Seen.txt ({os.path.getsize(game_seen):,} bytes)")
+    # 5. แพ็กลง Seen.txt ทุกตำแหน่งของเกมที่พบ
+    if auto_pack:
+        seen_targets = [
+            os.path.join(GAME_DIR, "Seen.txt"),
+            os.path.join(GAME_DIR, "vn", "data", "Seen.txt"),
+        ]
+        for target_seen in seen_targets:
+            if os.path.exists(target_seen):
+                kprl_cmd = [KPRL_PATH, "-a", target_seen, f"{scene_name}.TXT"]
+                res_kprl = subprocess.run(kprl_cmd, capture_output=True, encoding='cp932', errors='ignore', cwd=DECOMPILED_DIR)
+                if res_kprl.returncode == 0:
+                    print(f"  ✓ Packed {scene_name}.TXT into {target_seen} ({os.path.getsize(target_seen):,} bytes)")
 
     _cleanup(sjs_temp, org_temp)
     print(f"  ✓ Compile และสร้าง {final_rl} สำเร็จเรียบร้อยแล้ว!")
@@ -1879,20 +1928,48 @@ def _cleanup(*paths):
 def cmd_compile(scene_name: str):
     c2p, _, _ = load_mapping()
     print(f"Compile: {scene_name}")
-    compile_scene(scene_name, c2p)
+    compile_scene(scene_name, c2p, auto_pack=True)
 
 def cmd_compile_all():
     c2p, _, _ = load_mapping()
-    sjs_files = sorted(
-        f[:-4] for f in os.listdir(DECOMPILED_DIR) if f.endswith('.sjs'))
-    print(f"Compile all: {len(sjs_files)} scenes")
+    scene_files = set()
+    for f in os.listdir(DECOMPILED_DIR):
+        m = re.match(r'^(SEEN\d+)\.(utf|sjs)$', f, re.IGNORECASE)
+        if m:
+            scene_name = m.group(1).upper()
+            org_p = os.path.join(DECOMPILED_DIR, f"{scene_name}.org")
+            if os.path.exists(org_p):
+                scene_files.add(scene_name)
+    sorted_scenes = sorted(scene_files)
+    print(f"Compile all: {len(sorted_scenes)} scenes (Fast Batch Mode)")
     ok, fail = 0, 0
-    for scene in sjs_files:
-        print(f"\n[{scene}]")
-        if compile_scene(scene, c2p): ok += 1
-        else: fail += 1
+    compiled_txts = []
+    for scene in sorted_scenes:
+        print(f"[{scene}]", end=' ', flush=True)
+        if compile_scene(scene, c2p, auto_pack=False):
+            ok += 1
+            compiled_txts.append(f"{scene}.TXT")
+            print("✓")
+        else:
+            fail += 1
+            print("✗")
     print(f"\n{'='*40}")
-    print(f"เสร็จ {ok}/{ok+fail}" + (f", ล้มเหลว {fail}" if fail else " ✓"))
+    print(f"คอมไพล์เสร็จ {ok}/{ok+fail}" + (f", ล้มเหลว {fail}" if fail else " ✓"))
+    
+    if compiled_txts:
+        print(f"\n→ กำลังแพ็ก {len(compiled_txts)} ฉากลงใน Seen.txt...")
+        seen_targets = [
+            os.path.join(GAME_DIR, "Seen.txt"),
+            os.path.join(GAME_DIR, "vn", "data", "Seen.txt"),
+        ]
+        for target_seen in seen_targets:
+            if os.path.exists(target_seen):
+                kprl_cmd = [KPRL_PATH, "-a", target_seen] + compiled_txts
+                res_kprl = subprocess.run(kprl_cmd, capture_output=True, encoding='cp932', errors='ignore', cwd=DECOMPILED_DIR)
+                if res_kprl.returncode == 0:
+                    print(f"  ✓ Packed all {len(compiled_txts)} scenes into {target_seen} ({os.path.getsize(target_seen):,} bytes)")
+                else:
+                    print(f"  [ERROR] kprl batch pack failed: {res_kprl.stderr}")
 
 def cmd_encode(inp, out):
     c2p, _, meta = load_mapping()
