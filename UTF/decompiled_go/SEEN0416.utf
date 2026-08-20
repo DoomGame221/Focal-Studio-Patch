@@ -1,822 +1,811 @@
-// Resources for SEEN0416.TXT
-
-#character '＊Ｂ'
-#character '％Ａ'
-#character '古Í'
-#character '女の子'
-#character '春原'
-#character '生徒'
-#character '売り子'
-#character 'ようへい'
-
-<0000> April 16 (Wed.)
-<0001> Second period begins.
-<0002> I drift off, lost in my own thoughts as the teacher drones on in the background.
-<0003> I think of...
-<0004> That girl from yesterday...
-<0005> My own past...
-<0006> That girl from yesterday...
-<0007> That cluttered pile of cardboard boxes...
-<0008> What a cruel sight to see...
-<0009> "...Don't be late tomorrow."
-<0010> "...Yeah, I'll try not to be."
-<0011> I wonder how things went this morning.
-<0012> These vague thoughts come to my mind as I stare out the window, chin in hand.
-<0013> My own past...
-<0014> I can't recall stuff from a long time ago...
-<0015> And the more recent things that I can...
-<0016> Well, I'd rather not remember at all.
-<0017> Those memories are all stained with disappointment...
-<0018> *Sigh*
-<0019> I continue resting my chin on my hands, still looking out the window.
-<0020> I stay like this until class ends.
-<0021> She's there again.
-<0022> \{\m{B}}You know...
-<0023> \{\l{A}}Oh, good morning.
-<0024> She bobs her head down to greet me.
-<0025> \{\m{B}}Good morning─ wait, no.
-<0026> \{\l{A}}Huh?
-<0027> \{\m{B}}There's a whole list of things I want to say to you, but...
-<0028> \{\m{B}}First off, what are you doing here again?
-<0029> \{\m{B}}My reason is that I overslept, but I bet yours is different.
-<0030> \{\m{B}}You've probably been here for a while now, haven't you?
-<0031> \{\l{A}}Yes... I have been.
-<0032> \{\m{B}}What, are you just standing here and greeting every student that goes by?
-<0033> \{\m{B}}Even the late ones?
-<0034> \{\l{A}}No... that isn't what I'm doing.
-<0035> \{\l{A}}To tell you the truth... you're the first person I've said "hi" to all morning.
+<0000> 16 เมษายน (พุธ)
+<0001> คาบเรียนที่สองเริ่มต้นขึ้น
+<0002> ผมเหม่อลอย ปล่อยใจให้ล่องลอยไปกับความคิดของตัวเอง ขณะที่เสียงครูสอนดังแว่วๆ อยู่เบื้องหลัง
+<0003> ผมคิดถึง...
+<0004> เรื่องเด็กสาวเมื่อวานนี้...
+<0005> เรื่องในอดีตของตัวเอง...
+<0006> เรื่องเด็กสาวเมื่อวานนี้...
+<0007> กองกล่องกระดาษลังที่ระเกะระกะนั่น...
+<0008> เป็นภาพที่ชวนให้รู้สึกหดหู่ใจจริงๆ...
+<0009> '...พรุ่งนี้อย่ามาสายล่ะ'
+<0010> '...ค่ะ จะพยายามไม่มาสายค่ะ'
+<0011> เช้านี้จะเป็นยังไงบ้างนะ
+<0012> ความคิดเลื่อนลอยเหล่านี้ผุดขึ้นมาในหัว ขณะที่ผมเท้าคางมองออกไปนอกหน้าต่าง
+<0013> เรื่องในอดีตของตัวเอง...
+<0014> เรื่องนานมาแล้ว ผมแทบจำไม่ได้เลยแฮะ...
+<0015> ส่วนเรื่องที่เพิ่งเกิดขึ้นไม่นานที่พอจะจำได้...
+<0016> ถ้าเป็นไปได้ ผมก็ไม่อยากจะนึกถึงมันเลยสักนิด
+<0017> ความทรงจำพวกนั้น มันแปดเปื้อนไปด้วยความผิดหวังทั้งนั้น...
+<0018> *ถอนหายใจ*
+<0019> ผมยังคงเท้าคางมองเหม่อออกไปนอกหน้าต่างต่อไป
+<0020> ผมนั่งอยู่ท่านี้จนกระทั่งหมดคาบเรียน
+<0021> ยัยนั่นยังยืนอยู่ตรงนั้นอีกแล้ว
+<0022> \{\m{B}}นี่เธอ...
+<0023> \{\l{A}}อ๊ะ อรุณสวัสดิ์ค่ะ
+<0024> เธอก้มหัวทักทายผมอย่างเก้ๆ กังๆ
+<0025> \{\m{B}}อรุณสวัสดิ์─ เดี๋ยวสิ ไม่ใช่ละ
+<0026> \{\l{A}}เอ๊ะ?
+<0027> \{\m{B}}มีเรื่องที่ฉันอยากจะพูดกับเธอเป็นกระบุงเลย แต่...
+<0028> \{\m{B}}อย่างแรกเลย เธอมาทำอะไรที่นี่อีกเนี่ย?
+<0029> \{\m{B}}เหตุผลของฉันคือตื่นสาย แต่ของเธอมันคงไม่ใช่แบบนั้นแน่
+<0030> \{\m{B}}เธอคงยืนอยู่ที่นี่มาสักพักใหญ่ๆ แล้วใช่ไหมล่ะ?
+<0031> \{\l{A}}ค่ะ... ยืนอยู่ตรงนี้มาตลอดเลยค่ะ
+<0032> \{\m{B}}อะไรกัน นี่เธอยืนทักทายนักเรียนทุกคนที่เดินผ่านไปมาเลยงั้นเหรอ?
+<0033> \{\m{B}}แม้กระทั่งพวกที่มาสายเนี่ยนะ?
+<0034> \{\l{A}}เปล่าค่ะ... ฉันไม่ได้ทำแบบนั้นหรอกค่ะ
+<0035> \{\l{A}}พูดตามตรงนะคะ... คุณเป็นคนแรกที่ฉันได้พูดทักทายด้วยในเช้าวันนี้เลยค่ะ
 <0036> \{\l{A}}...
 <0037> \{\m{B}}...
-<0038> "I felt like I was 
-<0039> ."
-<0040> I recall her words from yesterday.
-<0041> There's probably more to how she feels.
-<0042> She's repeating her third year as a student at a high school where nearly everyone goes straight to university after graduating.
-<0043> Not only that, she's a girl...
-<0044> The distance she must feel between her and the other students might be even greater than I'd assumed.
-<0045> \{\m{B}}*Sigh*
-<0046> I scratch my head for no good reason.
-<0047> \{\m{B}}Well, we should get going. No point in just standing here.
-<0048> \{\l{A}}But I still...
-<0049> \{\m{B}}What'll you get for lunch today?
-<0050> \{\l{A}}I haven't decided yet.
-<0051> \{\m{B}}Get the pork cutlet sandwich. Those things are good.
-<0052> \{\l{A}}A cutlet sandwich...? I've heard rumors that those are the most popular item on the menu.
-<0053> \{\m{B}}Rumors? They're just sandwiches, you know.
-<0054> \{\l{A}}Buying them is hard, though. I'll just stick with 
-<0055> .
-<0056> \{\l{A}}They always have some of them left.
-<0057> \{\m{B}}I can go buy one for you.
-<0058> \{古Í}No, that's okay... I couldn't ask you to do that.
-<0059> \{\m{B}}Again, you're making these sandwiches out to be a way bigger deal than they are...
-<0060> \{\m{B}}And anyway, wouldn't a cutlet sandwich be a better incentive than just some 
-<0061> ?
-<0062> \{\m{B}}I could buy one if I ran to the counter.
-<0063> \{\m{B}}And anyway, wouldn't a cutlet sandwich be a better incentive than just some 
-<0064> ?
+<0038> 'รู้สึกเหมือนตัวเองเป็น
+<0039> เลยค่ะ'
+<0040> ผมนึกถึงคำพูดของเธอเมื่อวานนี้ขึ้นมา
+<0041> ความรู้สึกของเธอคงมีอะไรมากกว่านั้นแน่ๆ
+<0042> เธอต้องเรียนซ้ำชั้น ม.ปลาย ปี 3 ในโรงเรียนที่แทบทุกคนจบแล้วสอบเข้ามหาวิทยาลัยได้ทันที
+<0043> แถมเธอยังเป็นผู้หญิงอีกด้วย...
+<0044> ช่องว่างระยะห่างที่เธอรู้สึกระหว่างตัวเองกับนักเรียนคนอื่นๆ คงจะกว้างกว่าที่ผมคิดไว้เสียอีก
+<0045> \{\m{B}}*ถอนหายใจ*
+<0046> ผมเกาหัวตัวเองแก้เก้อโดยไม่มีเหตุผล
+<0047> \{\m{B}}เอาเถอะ พวกเราควรไปกันได้แล้วล่ะ ยืนอยู่ตรงนี้ก็ไม่มีประโยชน์อะไรหรอก
+<0048> \{\l{A}}แต่ว่าฉันยัง...
+<0049> \{\m{B}}มื้อเที่ยงวันนี้เธอจะกินอะไรล่ะ?
+<0050> \{\l{A}}ยังไม่ได้คิดเลยค่ะ
+<0051> \{\m{B}}ลองซื้อคัตสึแซนด์วิชสิ เจ้านั่นอร่อยดีนะ
+<0052> \{\l{A}}คัตสึแซนด์วิชเหรอคะ...? ฉันเคยได้ยินข่าวลือมาว่ามันเป็นเมนูยอดนิยมที่สุดเลยนี่คะ
+<0053> \{\m{B}}ข่าวลือเนี่ยนะ? มันก็แค่แซนด์วิชธรรมดาๆ เองนะ
+<0054> \{\l{A}}แต่มันซื้อยากนะคะ ฉันคงเลือกกิน
+<0055> เหมือนเดิมดีกว่าค่ะ
+<0056> \{\l{A}}มันมักจะเหลืออยู่ตลอดเลยด้วย
+<0057> \{\m{B}}เดี๋ยวฉันไปช่วยซื้อให้เอามั้ยล่ะ
+<0058> \{古河}ไม่เป็นไรหรอกค่ะ... ฉันคงรบกวนคุณขนาดนั้นไม่ได้หรอกค่ะ
+<0059> \{\m{B}}บอกแล้วไง ว่าเธอทำเหมือนแซนด์วิชพวกนี้มันเป็นเรื่องใหญ่โตเกินไปแล้ว...
+<0060> \{\m{B}}อีกอย่าง ถ้าเป็นคัตสึแซนด์วิช มันน่าจะเป็นแรงจูงใจที่ดีกว่าการกินแค่
+<0061> ไม่ใช่หรือไง?
+<0062> \{\m{B}}ถ้าฉันรีบวิ่งไปที่เคาน์เตอร์ ฉันน่าจะพอซื้อทันอยู่นะ
+<0063> \{\m{B}}อีกอย่าง ถ้าเป็นคัตสึแซนด์วิช มันน่าจะเป็นแรงจูงใจที่ดีกว่าการกินแค่
+<0064> ไม่ใช่หรือไง?
 <0065> \{\l{A}}...?
-<0066> She tilts her head to the side a bit, but then begins to nod vigorously, all of a sudden realizing what I meant.
-<0067> \{\l{A}}If it was for a cutlet sandwich, I'd really be able to get up this hill!
-<0068> \{\l{A}}I'd run so fast that I would nearly charge straight through school and out the back gates!
-<0069> \{\m{B}}You'd be leaving school if you did that, you know.
-<0070> \{\l{A}}O-Oh, you're right...
-<0071> \{\m{B}}All right. So let me hear you say it. "Cutlet sandwich."
-<0072> \{\l{A}}Um... Cutlet sandwich.
-<0073> \{\m{B}}Good. Now let's go.
-<0074> I don't actually know if those magic words are enough to cheer her up.
-<0075> Either way, I use them as my cue to start pushing her up the hill from behind.
-<0076> Flustered, she begins to climb up it on her own.
-<0077> One steady step at a time.
-<0078> \{\m{B}}*Sigh*
-<0079> I scratch my head at how pointless this seems.
-<0080> There's nothing else I can do for her.
-<0081> It's not as if I owe her anything either.
-<0082> It's just...
-<0083> \{女の子}Um...
-<0084> \{女の子}Will you walk up the hill with me again?
-<0085> She didn't look like a delinquent like me...
-<0086> In fact, when we first met...
-<0087> I thought she seemed kind of cute.
-<0088> That's all it was...
-<0089> That's all.
-<0090> \{\m{B}}Do it yourself.
-<0091> If there's one last thing I can do for her, it's scolding her.
-<0092> So that's what I do.
-<0093> \{\m{B}}You can't always rely on others, you know.
-<0094> \{女の子}Oh...
-<0095> \{女の子}...Okay.
-<0096> She nods, seeming to realize that there's nothing else she can do.
-<0097> \{\m{B}}See ya.
-<0098> \{女の子}Okay...
-<0099> \{女の子}Um...
-<0100> \{女の子}Thank you very much!
-<0101> I climb the hill alone, her gratitude at my back.
-<0102> Just as second period ends...
-<0103> \{春原}What's up, I'm here!
-<0104> Sunohara appears.
-<0105> \{\m{B}}What're you here for?
-<0106> \{春原}Didn't I tell you last night?
-<0107> \{春原}I'm gonna challenge Tomoyo, that second-year girl.
-<0108> \{春原}I'm about to head out to do it.
-<0109> \{\m{B}}You were serious about that?
-<0110> \{春原}Listen, these kinds of things need to be nipped in the bud.
-<0111> \{春原}I've gotta teach her she can't get away with acting like that at this school.
-<0112> \{春原}C'mon, let's go.
-<0113> Go with Sunohara
-<0114> Stay
-<0115> \{春原}You just watch.
-<0116> Sunohara leaves the classroom with a smirk on his face.
-<0117> I watch him as he walks off.
+<0066> เธอเอียงคอเล็กน้อยอย่างสงสัย ก่อนจะเริ่มพยักหน้าหงึกๆ รัวๆ เมื่อเข้าใจความหมายที่ผมจะสื่อ
+<0067> \{\l{A}}ถ้าเป็นคัตสึแซนด์วิชล่ะก็ ฉันคงมีแรงปีนขึ้นเนินเขาได้แน่ๆ เลยค่ะ!
+<0068> \{\l{A}}ฉันคงจะวิ่งเร็วซะจนเกือบจะพุ่งทะลุโรงเรียนออกประตูหลังไปเลยล่ะค่ะ!
+<0069> \{\m{B}}ถ้าทำแบบนั้นเธอก็วิ่งออกนอกโรงเรียนไปแล้วน่ะสิ
+<0070> \{\l{A}}อ... อ๊ะ จริงด้วยค่ะ...
+<0071> \{\m{B}}เอาล่ะ ไหนลองพูดให้ฉันฟังอีกทีสิ "คัตสึแซนด์วิช"
+<0072> \{\l{A}}เอ่อ... คัตสึแซนด์วิชค่ะ
+<0073> \{\m{B}}ดีมาก งั้นก็ไปกันได้แล้ว
+<0074> ผมเองก็ไม่รู้เหมือนกันว่าคำพูดวิเศษพวกนั้นจะช่วยให้เธอร่าเริงขึ้นมาได้จริงหรือเปล่า
+<0075> แต่ไม่ว่าจะยังไง ผมก็ใช้จังหวะนั้นช่วยดันหลังเธอให้เริ่มก้าวเดินขึ้นเนินไป
+<0076> เธอเริ่มก้าวเดินขึ้นเนินไปด้วยตัวเองอย่างลุกลี้ลุกลน
+<0077> ทีละก้าว อย่างมั่นคง
+<0078> \{\m{B}}*ถอนหายใจ*
+<0079> ผมเกาหัวตัวเองให้กับความไร้สาระนี้
+<0080> ไม่มีอะไรที่ผมจะช่วยเธอได้มากกว่านี้แล้วล่ะ
+<0081> แถมผมเองก็ไม่ได้ติดค้างอะไรเธอสักหน่อย
+<0082> มันก็แค่...
+<0083> \{女の子}คือว่า...
+<0084> \{女の子}จะช่วยเดินขึ้นเนินไปด้วยกันอีกครั้งได้ไหมคะ?
+<0085> เธอดูไม่เหมือนพวกเด็กเกเรแบบผมเลยสักนิด...
+<0086> อันที่จริง ตอนที่พวกเราเจอกันครั้งแรก...
+<0087> ผมแอบคิดว่าเธอน่ารักดีด้วยซ้ำ
+<0088> มันก็แค่นั้นเอง...
+<0089> แค่นั้นจริงๆ
+<0090> \{\m{B}}เดินขึ้นไปเองสิ
+<0091> ถ้ามีสิ่งสุดท้ายที่ผมพอจะทำให้เธอได้ มันก็คือการดุเธอเนี่ยแหละ
+<0092> เพราะงั้น ผมจึงทำแบบนั้นลงไป
+<0093> \{\m{B}}เธอจะคอยพึ่งพาคนอื่นตลอดเวลาไม่ได้หรอกนะ รู้ใช่ไหม
+<0094> \{女の子}อ๊ะ...
+<0095> \{女の子}...ค่ะ
+<0096> เธอพยักหน้ารับ เหมือนจะรู้ตัวว่าคงทำอะไรไม่ได้มากกว่านี้แล้ว
+<0097> \{\m{B}}ไว้เจอกันนะ
+<0098> \{女の子}ค่ะ...
+<0099> \{女の子}คือว่า...
+<0100> \{女の子}ขอบคุณมากๆ เลยนะคะ!
+<0101> ผมเดินขึ้นเนินไปคนเดียว โดยมีเสียงขอบคุณของเธอดังตามหลังมา
+<0102> ทันทีที่คาบเรียนที่สองจบลง...
+<0103> \{春原}ไงพวก ฉันมาแล้ว!
+<0104> สุโนะฮาระโผล่หน้าเข้ามา
+<0105> \{\m{B}}นายมาทำอะไรที่นี่เนี่ย?
+<0106> \{春原}เมื่อคืนฉันไม่ได้บอกนายหรือไง?
+<0107> \{春原}ฉันจะไปท้าดวลกับยัยโทโมโยะ เด็กปีสองคนนั้น
+<0108> \{春原}ตอนนี้กำลังจะออกไปลุยพอดีเลย
+<0109> \{\m{B}}นี่นายเอาจริงเหรอเนี่ย?
+<0110> \{春原}ฟังนะ เรื่องแบบนี้มันต้องตัดไฟแต่ต้นลม
+<0111> \{春原}ฉันต้องสั่งสอนให้ยัยนั่นรู้ซะบ้างว่าอย่าริอ่านมาทำตัวกร่างในโรงเรียนนี้
+<0112> \{春原}เอ้า ไปกันได้แล้ว
+<0113> ไปกับสุโนะฮาระ
+<0114> อยู่ในห้องเรียนต่อ
+<0115> \{春原}คอยดูฝีมือฉันให้ดีละกัน
+<0116> สุโนะฮาระเดินยิ้มกริ่มออกจากห้องเรียนไปอย่างมั่นใจ
+<0117> ผมมองตามแผ่นหลังของหมอนั่นที่เดินออกไป
 <0118> .........
 <0119> ......
 <0120> ...
-<0121> \{春原}What, aren't you coming?!
-<0122> He comes back.
-<0123> \{\m{B}}I don't wanna be associated with the likes of you.
-<0124> \{春原}Listen, I don't want to have to put my hands on a girl, either.
-<0125> \{春原}But we can't just stand by and watch while she keeps up this act, can we?!
-<0126> \{\m{B}}I don't see anything wrong with standing by and watching.
-<0127> \{春原}She thinks this school is full of goody two-shoes and that she can get away with anything! Are you okay with that?!
-<0128> \{春原}That's why I've decided to play the bad guy this time.
-<0129> \{春原}I'll put her right in her place. Bang, zoom, straight to the moon!
-<0130> Sunohara takes off, leaving behind some very dated parting words.
-<0131> Right when break ends, Sunohara returns.
+<0121> \{春原}อะไรกัน นายไม่ตามมาเรอะ?!
+<0122> หมอนั่นเดินย้อนกลับมา
+<0123> \{\m{B}}ฉันไม่อยากเอาตัวไปพัวพันกับคนอย่างนายว่ะ
+<0124> \{春原}ฟังนะ ฉันเองก็ไม่อยากจะลงไม้ลงมือกับผู้หญิงหรอก
+<0125> \{春原}แต่เราจะปล่อยให้ยัยนั่นทำตัวหยิ่งผยองต่อไปเฉยๆ ไม่ได้จริงไหมล่ะ?!
+<0126> \{\m{B}}ฉันก็ไม่เห็นว่าการยืนดูเฉยๆ มันจะมีปัญหาตรงไหนนี่หว่า
+<0127> \{春原}ยัยนั่นคิดว่าโรงเรียนนี้มีแต่พวกเด็กดีไร้ทางสู้ แล้วจะทำอะไรตามใจชอบก็ได้งั้นเหรอ! นายยอมรับเรื่องแบบนั้นได้เรอะ?!
+<0128> \{春原}เพราะงั้นคราวนี้ฉันเลยยอมรับบทเป็นตัวร้ายเองเลยไงล่ะ
+<0129> \{春原}ฉันจะสั่งสอนให้รู้สำนึกเลย เปรี๊ยงเดียวปลิวขึ้นสวรรค์แน่!
+<0130> สุโนะฮาระพุ่งพรวดออกไป พร้อมกับทิ้งคำพูดบอกลาสุดเชยไว้เบื้องหลัง
+<0131> พอถึงช่วงหมดเวลาพัก สุโนะฮาระก็เดินกลับมา
 <0132> \{春原}...
-<0133> He sits straight down and begins preparing for class.
-<0134> \{\m{B}}That's awfully unlike you.
-<0135> \{\m{B}}C'mon, tell me what happened.
-<0136> \{春原}Huh? What're you talking about?
-<0137> He takes his eyes off of the freshly-opened textbook and looks my way.
-<0138> \{\m{B}}What am I talking about? You went to pick a fight with that Tomoyo girl, right?
-<0139> \{春原}O-Ohh, that?
-<0140> \{春原}Yeah, it was no big deal after all.
-<0141> \{\m{B}}Did you win?
-<0142> \{春原}Did I win?
-<0143> \{春原}Hah, of course. I'm a man, how could I have possibly lost?
-<0144> \{春原}Not to mention, I'm tougher than the average guy too.
-<0145> \{春原}Hahaha!
-<0146> \{\m{B}}Really?
-<0147> \{春原}Huh? Wh-What, are you doubting me?
-<0148> \{春原}You joker. Oh, there's the teacher.
-<0149> ...He must have lost.
-<0150> \{\m{B}}*Yawn*
-<0151> With no plans to go to college after graduating, nothing feels more meaningless to me right now than sitting through class.
-<0152> \{\m{B}}(Sunohara isn't here either... I'm bored...)
-<0153> \{\m{B}}(Sunohara just left to train on his own... I'm bored...)
-<0154> \{\m{B}}(I'm bored...)
-<0155> My mind continues tuning out the teacher's words. The subject may change here and there, but it's all the same to me, really.
-<0156> Skip class
-<0157> Don't skip
-<0158> It's not like there's anything else fun to do...
-<0159> I guess I'll just waste my time here...
+<0133> เขานั่งลงบนเก้าอี้ตัวตรงแหน่ว แล้วเริ่มเตรียมตัวเรียนอย่างเงียบกริบ
+<0134> \{\m{B}}ผิดวิสัยนายสุดๆ เลยแฮะ
+<0135> \{\m{B}}เอ้า เล่ามาสิว่าเกิดอะไรขึ้น
+<0136> \{春原}หา? พูดเรื่องอะไรของนายน่ะ?
+<0137> เขาละสายตาจากหนังสือเรียนที่เพิ่งเปิดกางออก แล้วหันมามองผม
+<0138> \{\m{B}}เรื่องอะไรน่ะเหรอ? ก็นายไปหาเรื่องเด็กที่ชื่อโทโมโยะมาไม่ใช่หรือไง?
+<0139> \{春原}อ... อ๋อ เรื่องนั้นน่ะเหรอ?
+<0140> \{春原}อื้ม ก็ไม่ได้มีอะไรเป็นพิเศษนี่นา
+<0141> \{\m{B}}นายชนะมั้ยล่ะ?
+<0142> \{春原}ฉันชนะมั้ยงั้นเหรอ?
+<0143> \{春原}ฮะๆ แน่นอนสิ ฉันเป็นลูกผู้ชายนะ จะแพ้ได้ยังไงกัน?
+<0144> \{春原}แถมฉันยังอึดถึกทนกว่าผู้ชายทั่วๆ ไปตั้งเยอะด้วย
+<0145> \{春原}ฮ่าๆๆๆ!
+<0146> \{\m{B}}จริงเหรอ?
+<0147> \{春原}เอ๊ะ? อ... อะไร นี่นายสงสัยฉันเรอะ?
+<0148> \{春原}นายนี่ชอบล้อเล่นเรื่อยเลยนะ อ๊ะ ครูมาแล้วแฮะ
+<0149> ...หมอนี่แพ้มาแน่นอน
+<0150> \{\m{B}}*หาว*
+<0151> ในเมื่อไม่มีแผนที่จะเรียนต่อมหาวิทยาลัยหลังเรียนจบ สำหรับผมตอนนี้ ไม่มีอะไรจะไร้ความหมายไปกว่าการนั่งเรียนอีกแล้ว
+<0152> \{\m{B}}(สุโนะฮาระก็ไม่อยู่ด้วย... น่าเบื่อชะมัด...)
+<0153> \{\m{B}}(สุโนะฮาระเพิ่งออกไปฝึกซ้อมคนเดียว... น่าเบื่อชะมัด...)
+<0154> \{\m{B}}(น่าเบื่อชะมัด...)
+<0155> สมองของผมแทบไม่ได้ยินเสียงที่ครูสอนเลย แม้วิชาจะเปลี่ยนไปเรื่อยๆ แต่มันก็เหมือนเดิมสำหรับผมอยู่ดี
+<0156> โดดเรียน
+<0157> ไม่โดดเรียน
+<0158> มันก็ไม่ได้มีอะไรสนุกๆ ให้ทำสักหน่อยนี่นา...
+<0159> งั้นก็นั่งฆ่าเวลาอยู่ที่นี่ต่อไปละกัน...
 <0160> ......
-<0161> Fourth period ends, which means it's time for lunch break.
-<0162> Even though I've only been in class for two hours, I still feel sluggish.
-<0163> I don't know how these other kids do it. Some of 'em are completely unvexed by it all despite having been in class for the past four hours.
-<0164> Morning classes finally come to an end...
-<0165> \{\m{B}}(How do these guys manage to sit through four hours of classes every morning...?)
-<0166> I was only able to stomach it because it was the first time in a while I'd made it to school in time for first period.
-<0167> \{春原}Hey, 
-<0168> . Let's go eat lunch.
-<0169> \{\m{B}}Don't say that like you've been at school all this time. You just got here, right?
-<0170> \{春原}I showed up 'cause I was hungry.
-<0171> \{\m{B}}What a wonderful school experience you must be having.
-<0172> \{春原}Well, if it were up to me I'd still be at the dorm. Unfortunately they don't serve lunch there. So, here I am.
-<0173> \{\m{B}}You're no different from a patch of mold that lives in that dorm; you know that, right?
-<0174> I return to the classroom and look for Sunohara, but I don't see him.
-<0175> \{\m{B}}(I guess I'll go each lunch alone...)
-<0176> \{\m{B}}(I guess I'll go eat lunch...)
-<0177> \{春原}Hey, 
-<0178> . Let's go eat lunch.
-<0179> \{\m{B}}Oh, did you come back to life after getting some sleep?
-<0180> \{春原}Come back to life? What're you talking about! I told you, I wasn't even scratched back there.
-<0181> This talk about lunch reminds me of something.
-<0182> \{\m{B}}(That's right... I said I'd buy her a cutlet sandwich.)
-<0183> \{\m{B}}(And those sandwiches sell out instantly too...)
-<0184> Run to buy a sandwich
-<0185> No reason to make that much of an effort
-<0186> \{\m{B}}Whatever, Sunohara. You just eat on your own!
-<0187> I run off.
-<0188> \{春原}Huh? Hey, what's going on?!
-<0189> I run toward the cafeteria.
-<0190> A massive wall of bodies has already formed by the cafeteria's bread counter.
-<0191> \{\m{B}}(Dammit... I was too late...)
-<0192> There's no way I'd be able to work up the will to cut through this crowd. Especially not now.
-<0193> \{\m{B}}(Knowing her, I guess she'd be fine with 
-<0194> \ again...)
-<0195> ──"If it was for a cutlet sandwich, I'd really be able to get up this hill."
-<0196> ──"I'd run so fast that I would nearly charge straight through school and out the back gates."
-<0197> Well, she did use that promise of a cutlet sandwich as her encouragement this morning...
-<0198> \{\m{B}}Ugh, fine... I'll go.
-<0199> I resolutely charge straight into the crowd of students.
-<0200> \{\m{B}}Move it, punk!
-<0201> \{生徒}Gah!\shake{3}
-<0202> \{\m{B}}It's sweltering in here!
-<0203> \{生徒}Wuh?!\shake{4}
-<0204> \{\m{B}}...Hraaaagh!
-<0205> I make it out of the crowd clutching onto the one remaining cutlet sandwich.\shake{3}
-<0206> \{\m{B}}I'll take this.
-<0207> \{売り子}That'll be 160 yen.
-<0208> \{\m{B}}*Pant* *Pant*
-<0209> I escape the crowded scene, gasping for breath.
-<0210> In my hand is the cutlet sandwich, crushed from gripping it too tightly.
-<0211> \{\m{B}}(Oh, I forgot to buy something for myself...)
-<0212> The strength drains from my body and I hang my head.
-<0213> \{\m{B}}(...What am I doing...?)
-<0214> \{\m{B}}(I guess I can eat this...)
-<0215> \{\m{B}}(It's crushed, anyway...)
-<0216> I make my decision and raise my head again.
-<0217> There... I see a girl standing quietly by the entrance of the cafeteria.
-<0218> She stands completely still, waiting for the chaos to subside.
-<0219> \{\m{B}}(If you do that, then all that'll be left is 
-<0220> ...)
-<0221> I approach her.
-<0222> Despite standing right in front of her, she doesn't notice me.
-<0223> It's as though she could never imagine meeting an acquaintance in a place like this.
-<0224> \{\m{B}}Hey.
-<0225> \{古Í}Huh...? Ah!
-<0226> She takes several steps back in surprise.
-<0227> \{古Í}Oh... 
-<0228> -san!
-<0229> \{古Í}So you were here too, 
-<0230> -san!
-<0231> \{\m{B}}Yeah.
-<0232> \{古Í}For bread?
-<0233> \{\m{B}}Yeah.
-<0234> \{古Í}I see. I think bread is a wonderful choice!
-<0235> \{\m{B}}What about you?
-<0236> \{古Í}What about me?
-<0237> It somehow feels like she's forcing herself to act cheerfully.
-<0238> Like she wants to show off her good side even to someone like me.
-<0239> \{古Í}I, well... I was thinking of buying one of those cutlet sandwich things, but...
-<0240> She looks at the crowd of students.
-<0241> \{古Í}I don't think I'll be able to after all...
-<0242> \{\m{B}}Did you even try to get one?
-<0243> \{古Í}Yes, I did. I was the first one to leave the classroom.
-<0244> \{古Í}But our class finished late, and...
-<0245> \{古Í}It was already like this when I got here.
-<0246> \{\m{B}}Yeah... I wouldn't expect a girl to be able to get a cutlet sandwich unless her class let out early.
-<0247> \{古Í}It's too bad.
+<0161> คาบเรียนที่สี่จบลง ซึ่งหมายถึงเวลาพักกลางวันมาถึงแล้ว
+<0162> ทั้งๆ ที่เพิ่งนั่งเรียนไปแค่สองชั่วโมง แต่ผมกลับรู้สึกเมื่อยล้าตัวไปหมด
+<0163> ไม่รู้เหมือนกันว่าเด็กคนอื่นทนกันได้ยังไง บางคนนั่งเรียนติดกันสี่ชั่วโมงเต็มๆ โดยไม่รู้สึกรู้สาอะไรเลยด้วยซ้ำ
+<0164> ในที่สุดคาบเรียนช่วงเช้าก็จบลง...
+<0165> \{\m{B}}(พวกนี้ทนนั่งเรียนสี่ชั่วโมงติดทุกเช้าได้ยังไงกันนะ...?)
+<0166> ผมเองก็เพิ่งจะทนไหวเพราะนานๆ ทีจะได้มาทันคาบแรกแบบนี้
+<0167> \{春原}เฮ้
+<0168> ไปกินข้าวเที่ยงกันเถอะ
+<0169> \{\m{B}}อย่ามาพูดเหมือนตัวเองอยู่โรงเรียนมาตลอดหน่อยเลย นายเพิ่งมาถึงใช่ไหมล่ะ?
+<0170> \{春原}ก็ฉันหิว ฉันก็เลยโผล่มาไงล่ะ
+<0171> \{\m{B}}เป็นชีวิตในโรงเรียนที่ยอดเยี่ยมสมบูรณ์แบบจริงๆ เลยนะนายน่ะ
+<0172> \{春原}ก็นะ ถ้าเลือกได้ฉันก็นอนอยู่ที่หอพักต่อแล้วล่ะ เสียดายที่หอไม่มีมื้อเที่ยงให้กิน ฉันก็เลยต้องถ่อมานี่ไง
+<0173> \{\m{B}}สภาพนายมันก็ไม่ต่างจากเชื้อราที่เกาะติดหอพักหรอก รู้ตัวมั้ยเนี่ย?
+<0174> ผมเดินกลับมาที่ห้องเรียนเพื่อมองหาสุโนะฮาระ แต่ก็ไม่เห็นแม้แต่เงาของหมอนั่น
+<0175> \{\m{B}}(สงสัยคงต้องไปกินข้าวคนเดียวแล้วสิเรา...)
+<0176> \{\m{B}}(ไปหาข้าวเที่ยงกินดีกว่า...)
+<0177> \{春原}เฮ้
+<0178> ไปกินข้าวเที่ยงกันเถอะ
+<0179> \{\m{B}}โอ๊ะ นอนเต็มอิ่มแล้วฟื้นคืนชีพแล้วเหรอไง?
+<0180> \{春原}ฟื้นคืนชีพเรอะ? พูดเรื่องอะไรของนายน่ะ! บอกแล้วไงว่าเมื่อกี้ฉันไม่เป็นอะไรเลยสักนิด
+<0181> พอพูดถึงเรื่องมื้อเที่ยง มันก็ทำให้ผมนึกเรื่องหนึ่งขึ้นมาได้
+<0182> \{\m{B}}(จริงสิ... เราบอกว่าจะไปซื้อคัตสึแซนด์วิชให้ยัยนั่นนี่นา)
+<0183> \{\m{B}}(แถมของพวกนั้นมันขายหมดเกลี้ยงในพริบตาซะด้วยสิ...)
+<0184> รีบวิ่งไปซื้อแซนด์วิช
+<0185> ไม่จำเป็นต้องพยายามขนาดนั้น
+<0186> \{\m{B}}ช่างเถอะ สุโนะฮาระ นายไปกินคนเดียวละกัน!
+<0187> ผมรีบวิ่งออกไปทันที
+<0188> \{春原}หา? เฮ้ย เกิดอะไรขึ้นวะ?!
+<0189> ผมวิ่งตรงดิ่งไปยังโรงอาหาร
+<0190> กำแพงมนุษย์ขนาดยักษ์ได้ก่อตัวขึ้นแน่นขนัดหน้าเคาน์เตอร์ขายขนมปังเรียบร้อยแล้ว
+<0191> \{\m{B}}(บัดซบ... มาช้าไปจนได้...)
+<0192> ไม่มีทางเลยที่ผมจะรวบรวมความกล้าแหวกฝูงชนเข้าไปได้ โดยเฉพาะในเวลานี้
+<0193> \{\m{B}}(อย่างยัยนั่น กิน
+<0194> \ เหมือนเดิมก็คงไม่เป็นไรหรอกมั้ง...)
+<0195> ──'ถ้าเป็นคัตสึแซนด์วิชล่ะก็ ฉันคงมีแรงปีนขึ้นเนินเขาได้แน่ๆ เลยค่ะ'
+<0196> ──'ฉันคงจะวิ่งเร็วซะจนเกือบจะพุ่งทะลุโรงเรียนออกประตูหลังไปเลยล่ะค่ะ'
+<0197> ก็นะ ยัยนั่นอุตส่าห์ใช้สัญญาเรื่องคัตสึแซนด์วิชเป็นกำลังใจให้ตัวเองเมื่อเช้านี้...
+<0198> \{\m{B}}ฮึ่ม ช่างมัน... ลุยก็ลุยฟะ
+<0199> ผมตัดสินใจพุ่งตัวฝ่าเข้าไปในฝูงชนของนักเรียนทันที
+<0200> \{\m{B}}หลบไปเว้ย ไอ้หนู!
+<0201> \{生徒}อั้ก!\shake{3}
+<0202> \{\m{B}}ร้อนฉิบเป๋งเลยโว้ย!
+<0203> \{生徒}เหวอ?!\shake{4}
+<0204> \{\m{B}}...ย้ากกกกกกก!
+<0205> ผมแหวกฝูงชนออกมาได้พร้อมกับคว้าคัตสึแซนด์วิชชิ้นสุดท้ายเอาไว้แน่น\shake{3}
+<0206> \{\m{B}}เอาอันนี้ครับ
+<0207> \{売り子}160 เยนจ้ะ
+<0208> \{\m{B}}*แฮ่ก* *แฮ่ก*
+<0209> ผมหนีรอดออกมาจากความวุ่นวายพลางหอบหายใจตัวโยน
+<0210> ในมือของผมคือคัตสึแซนด์วิชที่ถูกบีบจนแบนแต๊ดแต๋เพราะกำแน่นเกินไป
+<0211> \{\m{B}}(อ้าว ลืมซื้อของตัวเองเฉยเลย...)
+<0212> เรี่ยวแรงของผมหดหายไปหมดจนต้องก้มหน้าคอตก
+<0213> \{\m{B}}(...นี่ฉันกำลังทำบ้าอะไรอยู่เนี่ย...?)
+<0214> \{\m{B}}(กินอันนี้เองซะเลยดีมั้ยเนี่ย...)
+<0215> \{\m{B}}(ยังไงมันก็บี้แบนไปแล้วด้วย...)
+<0216> ผมตัดสินใจเงยหน้าขึ้นมาอีกครั้ง
+<0217> ตรงนั้น... ผมเห็นเด็กสาวคนหนึ่งกำลังยืนนิ่งเงียบอยู่ตรงทางเข้าโรงอาหาร
+<0218> เธอยืนนิ่งสนิท รอให้ความวุ่นวายตรงหน้าสงบลง
+<0219> \{\m{B}}(ยืนรอแบบนั้น เดี๋ยวก็เหลือแค่
+<0220> หรอก...)
+<0221> ผมเดินเข้าไปหาเธอ
+<0222> ทั้งที่ผมมายืนอยู่ตรงหน้าแท้ๆ แต่เธอก็ยังไม่สังเกตเห็นผมเลย
+<0223> ราวกับว่าเธอไม่เคยคาดคิดเลยว่าจะได้เจอคนรู้จักในสถานที่แบบนี้
+<0224> \{\m{B}}ไง
+<0225> \{古河}เอ๊ะ...? อ๊ะ!
+<0226> เธอสะดุ้งถอยหลังไปหลายก้าวด้วยความตกใจ
+<0227> \{古河}คุณ...
+<0228> !
+<0229> \{古河}คุณ
+<0230> ก็มาอยู่ที่นี่ด้วยเหรอคะ!
+<0231> \{\m{B}}อืม
+<0232> \{古河}มาซื้อขนมปังเหรอคะ?
+<0233> \{\m{B}}ใช่
+<0234> \{古河}งั้นเหรอคะ ขนมปังเนี่ยเป็นตัวเลือกที่วิเศษมากเลยนะคะ!
+<0235> \{\m{B}}แล้วเธอล่ะ?
+<0236> \{古河}ฉันเหรอคะ?
+<0237> รู้สึกเหมือนเธอกำลังพยายามฝืนทำตัวร่าเริงอยู่ยังไงชอบกล
+<0238> เหมือนอยากจะแสดงด้านดีๆ ให้คนอย่างผมเห็น
+<0239> \{古河}ฉัน เอ่อ... กะว่าจะลองซื้อคัตสึแซนด์วิชดูน่ะค่ะ แต่ว่า...
+<0240> เธอมองไปยังฝูงชนของนักเรียน
+<0241> \{古河}ดูท่าแล้วคงซื้อไม่ได้แล้วล่ะค่ะ...
+<0242> \{\m{B}}นี่เธอได้ลองพยายามเข้าไปซื้อดูบ้างหรือยังเนี่ย?
+<0243> \{古河}ลองแล้วค่ะ ฉันเป็นคนแรกที่รีบวิ่งออกจากห้องเรียนเลยนะคะ
+<0244> \{古河}แต่คาบเรียนของเราเลิกช้าไปหน่อย ก็เลย...
+<0245> \{古河}พอมาถึงที่นี่ มันก็เป็นแบบนี้ไปซะแล้วค่ะ
+<0246> \{\m{B}}ก็นะ... สำหรับผู้หญิง ถ้าห้องเรียนไม่เลิกเร็วกว่าปกติ ก็คงแย่งซื้อคัตสึแซนด์วิชไม่ทันหรอก
+<0247> \{古河}น่าเสียดายจังเลยค่ะ
 <0248> \{\m{B}}...
-<0249> \{\m{B}}Hey...
-<0250> \{古Í}Yes?
-<0251> \{\m{B}}Is this one all right?
-<0252> I show her the squished cutlet sandwich.
-<0253> \{古Í}What...? Is this a cutlet sandwich?
-<0254> \{\m{B}}Yeah.
-<0255> \{古Í}Did you buy one for me?
-<0256> \{\m{B}}It's not much to look at now, but yeah.
-<0257> \{古Í}Thank you very much!
-<0258> She bows her head and takes it.
-<0259> \{古Í}This is amazing! So this is a cutlet sandwich, the first thing to sell out every day?
-<0260> \{\m{B}}Yeah.
-<0261> \{古Í}Thank you so much!
-<0262> She doesn't even seem to notice that it's been crushed.
-<0263> \{古Í}How much was it?
-<0264> \{\m{B}}160 yen.
-<0265> \{古Í}Okay, here you go.
-<0266> She takes out a cute wallet and places some coins in my hand.
+<0249> \{\m{B}}นี่...
+<0250> \{古河}คะ?
+<0251> \{\m{B}}อันนี้ใช้ได้มั้ยล่ะ?
+<0252> ผมยื่นคัตสึแซนด์วิชที่บี้แบนให้เธอดู
+<0253> \{古河}เอ๊ะ...? นี่คือคัตสึแซนด์วิชเหรอคะ?
+<0254> \{\m{B}}ใช่แล้ว
+<0255> \{古河}ซื้อมาให้ฉันเหรอคะ?
+<0256> \{\m{B}}สภาพมันอาจจะดูไม่ค่อยสวยเท่าไหร่ แต่ก็ใช่แหละ
+<0257> \{古河}ขอบคุณมากๆ เลยนะคะ!
+<0258> เธอก้มหัวขอบคุณแล้วรับมันไปอย่างทะนุถนอม
+<0259> \{古河}สุดยอดไปเลย! นี่คือคัตสึแซนด์วิชที่เขาว่ากันว่าขายหมดเป็นอย่างแรกทุกวันสินะคะ?
+<0260> \{\m{B}}อืม
+<0261> \{古河}ขอบคุณจริงๆ นะคะ!
+<0262> เธอดูไม่สนใจเลยสักนิดว่ามันจะถูกบดบี้จนแบนขนาดไหน
+<0263> \{古河}ราคาเท่าไหร่เหรอคะ?
+<0264> \{\m{B}}160 เยน
+<0265> \{古河}นี่ค่ะ
+<0266> เธอหยิบกระเป๋าสตางค์ใบน่ารักออกมาแล้ววางเหรียญลงบนมือผม
 <0267> \{\m{B}}...
-<0268> \{古Í}Is something the matter?
-<0269> She asks me as I continue to stand still after taking her money.
-<0270> \{\m{B}}I haven't bought anything for myself yet.
-<0271> \{古Í}Huh...?
-<0272> \{古Í}In that case, 
-<0273> -san, you should eat this. Please.
-<0274> \{\m{B}}No, it's fine. I'll just wait for the crowd to die down.
-<0275> \{古Í}But only 
-<0276> \ will be left if you do that.
-<0277> \{古Í}I'll go buy something for you.
-<0278> \{\m{B}}Wha?
-<0279> \{古Í}What would you like?
-<0280> \{\m{B}}Um... Some kind of bread with toppings on it.
-<0281> \{古Í}So a croquette sandwich or yakisoba-pan?
-<0282> \{\m{B}}Yeah.
-<0283> \{古Í}Okay, I'll be back soon.
-<0284> Furukawa goes to stand at the end of the line, leaving me behind.
+<0268> \{古河}มีอะไรหรือเปล่าคะ?
+<0269> เธอถามเมื่อเห็นผมยังคงยืนนิ่งหลังจากรับเงินมา
+<0270> \{\m{B}}ฉันยังไม่ได้ซื้ออะไรให้ตัวเองกินเลยว่ะ
+<0271> \{古河}เอ๋...?
+<0272> \{古河}ถ้าอย่างนั้น คุณ
+<0273> ทานอันนี้เถอะค่ะ นะคะ
+<0274> \{\m{B}}ไม่เป็นไรหรอกน่า เดี๋ยวฉันค่อยรอให้คนซากว่านี้ก่อนก็ได้
+<0275> \{古河}แต่ถ้าทำแบบนั้น มันก็จะเหลือแค่
+<0276> \ นะคะ
+<0277> \{古河}เดี๋ยวฉันไปซื้อให้เองค่ะ
+<0278> \{\m{B}}หา?
+<0279> \{古河}อยากทานอะไรเหรอคะ?
+<0280> \{\m{B}}เอ่อ... ขนมปังพวกที่มีไส้ของคาวน่ะ
+<0281> \{古河}งั้นเป็นขนมปังโคโรเกะหรือขนมปังยากิโซบะดีคะ?
+<0282> \{\m{B}}อืม เอาแบบนั้นแหละ
+<0283> \{古河}ค่ะ เดี๋ยวฉันรีบกลับมานะคะ
+<0284> ฟุรุคาวะเดินทิ้งผมไว้แล้วไปต่อแถวด้านหลังสุดของฝูงชน
 <0285> ......
-<0286> She doesn't seem to have any intention whatsoever of forcing her way through the crowd.
-<0287> \{古Í}I'm sorry... I ended up with 
-<0288> ...
-<0289> A wry smile finds its way onto my face.
-<0290> \{\m{B}}That's fine, I'm okay with 
-<0291> .
-<0292> \{古Í}Why don't we trade...
-<0293> \{\m{B}}Listen, it's okay. I used to eat those things like crazy, anyway.
-<0294> \{古Í}You don't eat 
-<0295> \ very often?
-<0296> \{\m{B}}Yeah, I barely ever eat it.
+<0286> เธอดูไม่มีเจตนาที่จะเบียดแทรกฝูงชนเข้าไปเลยแม้แต่น้อย
+<0287> \{古河}ขอโทษนะคะ... สุดท้ายก็ได้
+<0288> มาจนได้ค่ะ...
+<0289> รอยยิ้มเจื่อนๆ ปรากฏขึ้นบนใบหน้าของผม
+<0290> \{\m{B}}ไม่เป็นไรหรอก ฉันกิน
+<0291> ได้
+<0292> \{古河}พวกเราแลกกันมั้ยคะ...
+<0293> \{\m{B}}บอกแล้วไงว่าไม่เป็นไร เมื่อก่อนฉันก็เคยกินของพวกนี้บ่อยๆ อยู่แล้ว
+<0294> \{古河}ไม่ค่อยได้กิน
+<0295> \ บ่อยเหรอคะ?
+<0296> \{\m{B}}ใช่ แทบไม่เคยกินเลยล่ะ
 <0297> \{\m{B}}
-<0298> ... It feels like it's been forever since I had one.
-<0299> \{古Í}In that case, try having a bite.
-<0300> \{古Í}They taste very good.
-<0301> ...But then of course, I don't like sweets.
-<0302> After that, we move to the courtyard to eat our food.
-<0303> \{\m{B}}You know, I'm the same way as you.
-<0304> \{\m{B}}Always late for school.
-<0305> \{\m{B}}I'm a delinquent.
-<0306> \{古Í}...What?
-<0307> \{\m{B}}I'm notorious around here for goofing off too much at night and being chronically late for class as a result.
-<0308> \{\m{B}}I just so happened to not be late today, but...
-<0309> \{\m{B}}I'm pretty sleepy now because of it.
-<0310> \{\m{B}}I still feel like going to bed.
-<0311> I let out a yawn.
-<0312> \{古Í}Really?
-<0313> \{\m{B}}Yeah. Just last night, I didn't get home until four in the morning.
-<0314> \{古Í}Do you... smoke too?
-<0315> \{\m{B}}No, I'm one of those non-smoker hoodlums.
-<0316> \{古Í}That's good. I can't stand the smell of cigarettes.
-<0317> \{古Í}My father smokes all the time.
-<0318> \{古Í}I can't go into his room because of how much it smells like smoke.
-<0319> \{\m{B}}Oh...
-<0320> \{古Í}The smell really sticks to my clothes too, so I have to wash them constantly.
-<0321> \{古Í}It's just awful... Ehehe.
-<0322> It feels like it's the first time I've ever seen her smile.
-<0323> I wonder if she's usually smiling like this at home.
-<0324> At least her family cares for her.
-<0325> I feel relieved knowing that.
-<0326> \{\m{B}}Hey, what're you doing after this?
-<0327> \{古Í}Hm? What do you mean?
-<0328> \{\m{B}}Well, you know... after the way the whole drama club thing turned out...
-<0329> \{古Í}You mean realizing the room was a closet.
-<0330> \{\m{B}}Yeah, unfortunately the club was shut down. I remembered hearing rumors about it after the fact.
-<0331> There was no point in hiding it from her. I let her know just how it was.
-<0332> \{古Í}Shut down...? So does that mean that the school no longer has a drama club at all?
-<0333> \{\m{B}}That's right. It doesn't.
-<0334> It was the last hope she was hanging onto at this place, and now...
-<0335> \{古Í}Well, what can you do...
-<0336> \{古Í}There's no one to blame for that.
-<0337> \{\m{B}}Yeah... there isn't. You were just unlucky.
-<0338> \{古Í}You're right.
-<0339> She seems to have accepted the news much better than I'd expected.
-<0340> \{古Í}Cutlet sandwich.
+<0298> ... รู้สึกเหมือนไม่ได้กินมานานมากแล้วแฮะ
+<0299> \{古河}ถ้าอย่างนั้น ลองทานดูสักคำสิคะ
+<0300> \{古河}มันอร่อยมากเลยนะคะ
+<0301> ...แต่ก็นะ ผมไม่ค่อยชอบของหวานสักเท่าไหร่หรอก
+<0302> หลังจากนั้น พวกเราก็ย้ายไปนั่งกินขนมปังกันที่ลานกว้าง
+<0303> \{\m{B}}จะว่าไป ฉันเองก็เป็นพวกเดียวกับเธอนั่นแหละ
+<0304> \{\m{B}}มาสายประจำเลย
+<0305> \{\m{B}}เป็นพวกเด็กเกเรน่ะ
+<0306> \{古河}...เอ๊ะ?
+<0307> \{\m{B}}ฉันมีชื่อเสียงกระฉ่อนแถวนี้เรื่องชอบเที่ยวเล่นตอนกลางคืนจนมาโรงเรียนสายเป็นประจำ
+<0308> \{\m{B}}วันนี้บังเอิญมาทันเฉยๆ หรอกนะ แต่...
+<0309> \{\m{B}}ตอนนี้ก็เลยง่วงนอนสุดๆ ไปเลยเนี่ย
+<0310> \{\m{B}}ยังอยากกลับไปนอนอยู่เลย
+<0311> ผมหาวออกมาหวอดใหญ่
+<0312> \{古河}จริงเหรอคะ?
+<0313> \{\m{B}}จริงสิ เมื่อคืนนี้กว่าฉันจะกลับถึงบ้านก็ปาเข้าไปตีสี่แล้ว
+<0314> \{古河}คุณ... สูบบุหรี่ด้วยหรือเปล่าคะ?
+<0315> \{\m{B}}เปล่า ฉันเป็นพวกเด็กเกเรที่ไม่แตะบุหรี่น่ะ
+<0316> \{古河}ดีจังเลยค่ะ ฉันไม่ค่อยชอบกลิ่นบุหรี่เท่าไหร่
+<0317> \{古河}คุณพ่อของฉันสูบบุหรี่ตลอดเวลาเลยค่ะ
+<0318> \{古河}ฉันแทบเข้าไปในห้องของคุณพ่อไม่ได้เลยเพราะกลิ่นควันมันแรงมาก
+<0319> \{\m{B}}เหรอ...
+<0320> \{古河}กลิ่นมันติดเสื้อผ้าแน่นมากด้วยค่ะ ฉันเลยต้องซักผ้าอยู่เรื่อยเลย
+<0321> \{古河}แย่จังเลยนะคะ... ฮิฮิ
+<0322> รู้สึกเหมือนนี่เป็นครั้งแรกเลยที่ผมได้เห็นเธอยิ้มออกมา
+<0323> ตอนอยู่ที่บ้าน เธอจะยิ้มแย้มแบบนี้เป็นปกติหรือเปล่านะ
+<0324> อย่างน้อยครอบครัวของเธอก็ยังรักและดูแลเธอเป็นอย่างดี
+<0325> พอรู้แบบนั้นแล้ว ผมก็รู้สึกโล่งใจขึ้นมาหน่อย
+<0326> \{\m{B}}นี่ หลังจากนี้เธอจะทำยังไงต่อล่ะ?
+<0327> \{古河}เอ๊ะ? หมายถึงเรื่องอะไรเหรอคะ?
+<0328> \{\m{B}}ก็... เรื่องชมรมการละครที่ผลมันออกมาเป็นแบบนั้นไงล่ะ...
+<0329> \{古河}หมายถึงเรื่องที่ห้องชมรมกลายเป็นห้องเก็บของไปแล้วสินะคะ
+<0330> \{\m{B}}ใช่ น่าเสียดายที่ชมรมถูกยุบไปแล้ว ฉันเพิ่งนึกขึ้นได้ว่าเคยได้ยินข่าวลือเรื่องนี้มาก่อนหน้านี้
+<0331> ไม่มีประโยชน์ที่จะปิดบังเธอ ผมเลยบอกความจริงตามตรง
+<0332> \{古河}ถูกยุบเหรอคะ...? แปลว่าตอนนี้โรงเรียนของเราไม่มีชมรมการละครอยู่อีกแล้วงั้นเหรอคะ?
+<0333> \{\m{B}}ใช่ ไม่มีแล้วล่ะ
+<0334> มันเป็นความหวังสุดท้ายที่เธอยึดเหนี่ยวเอาไว้ในโรงเรียนแห่งนี้แท้ๆ แต่ตอนนี้...
+<0335> \{古河}ก็นะคะ ช่วยไม่ได้นี่นา...
+<0336> \{古河}ไม่มีใครให้โทษในเรื่องนี้หรอกค่ะ
+<0337> \{\m{B}}อืม... นั่นสินะ เธอแค่โชคร้ายไปหน่อยเท่านั้นเอง
+<0338> \{古河}จริงด้วยค่ะ
+<0339> เธอดูจะยอมรับความจริงได้ดีกว่าที่ผมคาดไว้ซะอีก
+<0340> \{古河}คัตสึแซนด์วิช
 <0341> \{\m{B}}...
-<0342> \{\m{B}}...Sorry I couldn't get one.
-<0343> \{古Í}Oh, no... I was just...
-<0344> \{古Í}I didn't mean to sound needy...
-<0345> \{古Í}I just thought that it'd be nice to be able to eat one some day.
-<0346> ...Now I remember.
-<0347> This is what she does to keep pushing herself forward.
-<0348> Which means that what I just told her must be weighing heavily on her mind.
-<0349> That's no real surprise, though. She doesn't have any friends, and the drama club she wanted to join so badly is no longer around.
-<0350> \{\m{B}}Uh, aren't you eating one right now?
-<0351> \{古Í}Oh, you're right.
-<0352> \{古Í}...
-<0353> ...This really must be weighing on her heavily. 
-<0354> That's no real surprise, though. She doesn't have any friends, and the drama club she wanted to join so badly is no longer around.
-<0355> \{古Í}Oh, someone's looking this way.
-<0356> She peers up at one of the school building's windows.
-<0357> \{\m{B}}You're right.
-<0358> \{古Í}I wonder if we're bothering them.
-<0359> \{\m{B}}Nah. We've been here this whole time, haven't we?
-<0360> \{古Í}Yes... you're right.
-<0361> \{\m{B}}Try waving at them.
-<0362> \{古Í}What?
-<0363> \{\m{B}}Wave your hand at them. And smile while you do it.
-<0364> \{\m{B}}That might give them something to talk to you about.
-<0365> \{古Í}Me? By myself?
-<0366> \{\m{B}}Yeah. I mean, what do you think would happen if I was to wave? That's a girl up there, you know.
-<0367> \{古Í}Hm? What's your point?
-<0368> \{\m{B}}Well, it'd look like I was hitting on them if I was the one to wave. C'mon, you can do it yourself.
-<0369> I raise her hand for her.
-<0370> \{古Í}Um... You said to smile, right?
-<0371> \{\m{B}}Yeah. A big smile.
-<0372> \{古Í}Umm... ehehe!
-<0373> She flaps her hand back and forth through the air with a grin on her face.
-<0374> The figure at the window disappears without warning.
-<0375> \{古Í}Ah...
-<0376> Her expression freezes.
-<0377> \{古Í}Cutlet sandwich.
-<0378> \{\m{B}}...Sorry about that.
-<0379> \{古Í}Oh, no...
-<0380> \{古Í}I didn't mean to sound needy by saying that, I just...
-<0381> She repeats the same excuse over again.
-<0382> *Munch* *Munch*
-<0383> \{古Í}This is surprisingly good!
-<0384> \{古Í}Ehehe...
+<0342> \{\m{B}}...ขอโทษด้วยนะที่ซื้อมาให้ไม่ได้
+<0343> \{古河}อ๊ะ เปล่าหรอกค่ะ... ฉันแค่...
+<0344> \{古河}ไม่ได้ตั้งใจจะทำตัวเรียกร้องอะไรนะคะ...
+<0345> \{古河}ฉันแค่คิดว่า สักวันหนึ่งถ้าได้กินก็คงจะดีน่ะค่ะ
+<0346> ...จริงสิ ผมนึกออกแล้ว
+<0347> นี่คือสิ่งที่เธอใช้ปลุกใจตัวเองเพื่อให้ก้าวต่อไปข้างหน้า
+<0348> แปลว่าเรื่องที่ผมเพิ่งบอกไปเมื่อกี้ คงจะส่งผลกระทบต่อจิตใจของเธออย่างหนักแน่ๆ
+<0349> แต่ก็นั่นแหละ เธอไม่มีเพื่อนเลยสักคน แถมชมรมการละครที่อยากเข้าสุดๆ ก็ไม่มีอยู่อีกต่อไปแล้วด้วย
+<0350> \{\m{B}}เอ่อ นี่เธอก็กำลังกินอยู่นี่ไม่ใช่เหรอ?
+<0351> \{古河}อ๊ะ จริงด้วยค่ะ
+<0352> \{古河}...
+<0353> ...เรื่องนี้คงกระทบจิตใจเธอหนักจริงๆ สินะ
+<0354> แต่ก็นั่นแหละ เธอไม่มีเพื่อนเลยสักคน แถมชมรมการละครที่อยากเข้าสุดๆ ก็ไม่มีอยู่อีกต่อไปแล้วด้วย
+<0355> \{古河}อ๊ะ มีคนกำลังมองมาทางนี้ด้วยค่ะ
+<0356> เธอเงยหน้ามองขึ้นไปที่หน้าต่างบานหนึ่งของอาคารเรียน
+<0357> \{\m{B}}จริงด้วยแฮะ
+<0358> \{古河}พวกเรากำลังรบกวนพวกเขาอยู่หรือเปล่านะคะ
+<0359> \{\m{B}}ไม่หรอก พวกเราก็นั่งอยู่ตรงนี้มาตั้งนานแล้วนี่
+<0360> \{古河}นั่นสินะคะ...
+<0361> \{\m{B}}ลองโบกมือให้เขาสิ
+<0362> \{古河}คะ?
+<0363> \{\m{B}}โบกมือให้เขาไง แล้วก็ส่งยิ้มหวานๆ ไปด้วย
+<0364> \{\m{B}}เผื่อเขาจะมีเรื่องเข้ามาคุยกับเธอไงล่ะ
+<0365> \{古河}ฉันเหรอคะ? คนเดียวเนี่ยนะ?
+<0366> \{\m{B}}ใช่สิ เธอคิดว่าถ้าฉันเป็นคนโบกมือแล้วจะเกิดอะไรขึ้นล่ะ? ข้างบนนั้นเป็นผู้หญิงนะ
+<0367> \{古河}เอ๊ะ? หมายความว่ายังไงเหรอคะ?
+<0368> \{\m{B}}ก็ถ้าฉันเป็นคนโบก มันก็เหมือนฉันกำลังหลีหญิงอยู่น่ะสิ เอ้า เธอลองทำเองเลย
+<0369> ผมจับมือเธอชูขึ้น
+<0370> \{古河}เอ่อ... บอกให้ยิ้มด้วยใช่ไหมคะ?
+<0371> \{\m{B}}ใช่ ยิ้มกว้างๆ เลย
+<0372> \{古河}เอ่อ... ฮิฮิ!
+<0373> เธอโบกมือไปมาในอากาศพร้อมกับส่งยิ้มแป้น
+<0374> ร่างที่หน้าต่างผลุบหายไปทันทีโดยไม่มีการเตือนล่วงหน้า
+<0375> \{古河}อ๊ะ...
+<0376> สีหน้าของเธอแข็งค้างไปทันที
+<0377> \{古河}คัตสึแซนด์วิช
+<0378> \{\m{B}}...โทษทีนะ
+<0379> \{古河}อ๊ะ เปล่าหรอกค่ะ...
+<0380> \{古河}ที่พูดแบบนั้นฉันไม่ได้ตั้งใจจะเรียกร้องอะไรนะคะ ฉันแค่...
+<0381> เธอพูดข้อแก้ตัวเดิมซ้ำอีกรอบ
+<0382> *เคี้ยว* *เคี้ยว*
+<0383> \{古河}อันนี้อร่อยเกินคาดเลยนะคะเนี่ย!
+<0384> \{古河}ฮิฮิ...
 <0385> \{\m{B}}...
-<0386> \{\m{B}}Like I said, you're eating one right now.
-<0387> \{古Í}Oh, you're right.
-<0388> *Munch* *Munch*
-<0389> \{古Í}You're a very interesting person, aren't you, 
-<0390> -san?
-<0391> \{\m{B}}You're the interesting one here...
-<0392> \{古Í}I'm not interesting.
-<0393> \{古Í}Not at all.
-<0394> The two of us keep our heads affixed to the sky.
-<0395> I wonder if someone will ever come down from the heavens to help her.
-<0396> \{古Í}If I could...
-<0397> Furukawa begins to speak.
-<0398> \{古Í}I'd like to recreate the drama club.
-<0399> Hearing those words makes me happy.
-<0400> I'm not sure if she was even capable of saying something that positive when we first met.
-<0401> \{\m{B}}Then you should do it. It's easy.
-<0402> \{古Í}Really?
-<0403> \{\m{B}}Yeah, as long as you're dedicated enough.
-<0404> \{古Í}I think it would be a lot of work.
-<0405> \{古Í}So, if it's possible...
-<0406> \{古Í}I'd like to ask you to be club president, 
-<0407> -san.
+<0386> \{\m{B}}ก็บอกแล้วไง ว่าเธอก็กำลังกินอยู่นี่น่ะ
+<0387> \{古河}อ๊ะ จริงด้วยค่ะ
+<0388> *เคี้ยว* *เคี้ยว*
+<0389> \{古河}คุณ
+<0390> เนี่ย เป็นคนที่น่าสนใจจังเลยนะคะ
+<0391> \{\m{B}}เธอนั่นแหละที่เป็นคนน่าสนใจ...
+<0392> \{古河}ฉันไม่ได้น่าสนใจหรอกค่ะ
+<0393> \{古河}ไม่ได้เป็นแบบนั้นเลยสักนิด
+<0394> พวกเราสองคนยังคงแหงนหน้ามองท้องฟ้าต่อไป
+<0395> จะมีใครสักคนลงมาจากสวรรค์เพื่อช่วยเหลือเธอไหมนะ
+<0396> \{古河}ถ้าเป็นไปได้...
+<0397> ฟุรุคาวะเริ่มเอ่ยปากพูด
+<0398> \{古河}ฉันอยากจะสร้างชมรมการละครขึ้นมาใหม่อีกครั้งค่ะ
+<0399> การได้ยินคำพูดเหล่านั้นทำให้ผมรู้สึกมีความสุขขึ้นมา
+<0400> ไม่แน่ใจเหมือนกันว่าตอนที่พวกเราเจอกันครั้งแรก เธอจะมีความคิดในแง่บวกขนาดนี้ได้หรือเปล่า
+<0401> \{\m{B}}ถ้างั้นก็ทำเลยสิ ง่ายนิดเดียวเอง
+<0402> \{古河}จริงเหรอคะ?
+<0403> \{\m{B}}ใช่ ขอแค่เธอมีความตั้งใจจริงก็พอแล้ว
+<0404> \{古河}ฉันคิดว่ามันคงต้องใช้ความพยายามมากเลยล่ะค่ะ
+<0405> \{古河}เพราะงั้น ถ้าเป็นไปได้...
+<0406> \{古河}ฉันอยากจะขอร้องให้คุณ
+<0407> ช่วยมาเป็นประธานชมรมให้หน่อยได้ไหมคะ
 <0408> ......
-<0409> \{\m{B}}A pork cutlet bowl.
-<0410> \{古Í}Excuse me?
-<0411> \{\m{B}}Oh, I was just thinking of how much I like the pork cutlet bowls at the cafeteria, that's all.
-<0412> \{古Í}?
-<0413> \{\m{B}}Anyway, you're the one who ought to be club president. I'm not even interested in plays.
-<0414> \{古Í}...I see. Well that's too bad.
-<0415> \{\m{B}}You better not tell me you're giving up because of that.
-<0416> \{古Í}But doing it by myself would be pretty lonely.
-<0417> \{\m{B}}Well the solution to that problem's easy ─ just get more club members.
-<0418> \{古Í}...
-<0419> She looks worried.
-<0420> Or to be more accurate, she seems to be regretting doing something that she can't take back...
-<0421> I feel a little bit sorry for her.
-<0422> Help
-<0423> Make her do it alone
-<0424> \{\m{B}}But you know...
-<0425> I decide to speak up.
-<0426> \{\m{B}}I won't join the club, but I can at least help you find people who will.
-<0427> \{古Í}...
-<0428> Her eyes open wide and she looks at me.
-<0429> \{古Í}Really?
-<0430> \{\m{B}}Yeah, I promise.
-<0431> \{\m{B}}I'll do everything I can to help you out until you become a wonderful club president.
-<0432> \{古Í}In that case...
-<0433> \{古Í}I'll try my best.
-<0434> \{\m{B}}All right.
-<0435> What am I happy about?
-<0436> I just promised to spend a bunch of my time helping out the drama club.
-<0437> At the time of year when everyone's busy cramming for entrance exams.
-<0438> No...
-<0439> \{\m{B}}I'm more like her than them, anyway...
-<0440> Ever the bystander, detached and watching from afar...
-<0441> \{古Í}Did you just say something?
-<0442> \{\m{B}}No... Wouldn't it be great if something like half of the school joined the drama club?
-<0443> \{古Í}That would be too many.
-<0444> \{\m{B}}Oh. Well, it's always a good idea to set your sights high, so let's pretend that's our goal.
-<0445> \{古Í}I really think that's too many people, but okay.
-<0446> \{\m{B}}You can do it, Furukawa-san.
-<0447> It's my first time calling her by that name.
-<0448> \{古Í}Okay!
-<0449> I'd be sure to regret it later if I mindlessly offered to help her here.
-<0450> I could just see myself wondering why I let myself get dragged into all this.
-<0451> Why would I ever need to do a favor that big for someone I've just barely met?
-<0452> That's why I decide to just stay quiet.
-<0453> \{古Í}Um...
-<0454> \{\m{B}}Hm?
-<0455> \{古Í}Theater is a lot of fun. Why don't you join me?
-<0456> She's already starting her recruitment pitch.
-<0457> \{\m{B}}I'll pass.
-<0458> \{古Í}I see...
-<0459> \{\m{B}}That's the spirit, though. Go around and try that pitch on the other students.
-<0460> \{古Í}I was only able to say that because I was talking to you, 
-<0461> -san...
-<0462> \{\m{B}}But you didn't know me until just last week, right?
-<0463> \{古Í}Yes, but...
-<0464> \{古Í}You're the person who pushed me forward, 
-<0465> -san.
-<0466> \{\m{B}}Don't put any special importance on something like that. It was practically nothing.
-<0467> She cared so much about something that small?
-<0468> \{\m{B}}Give it your best. I'm sure you can do it.
-<0469> \{古Í}Okay...
-<0470> Her reply seems muddled.
-<0471> Still, it's good enough for me. I stand up.
-<0472> There's no reason to make that much of an effort.
-<0473> Who knows, maybe she'll be able to get a cutlet sandwich on her own.
-<0474> \{春原}Hey, don't you feel like eating something nice for a change?
-<0475> \{\m{B}}Do you have any money?
-<0476> \{春原}Nope!
-<0477> \{\m{B}}Then just forget about it.
-<0478> \{春原}No... I'm no quitter.
-<0479> \{\m{B}}Are you gonna get an underclassman to treat you again? You shouldn't ask for too much, it could turn out bad.
-<0480> \{春原}Yeah, I know. That's why I have a little plan.
-<0481> \{\m{B}}Like what?
-<0482> \{春原}Don't be too surprised when you hear it. Ready?
-<0483> \{\m{B}}Trust me, I won't be surprised.
-<0484> \{春原}If I shook someone down for just ten yen, it wouldn't be a problem at all. In fact, they'd pay happily, right?
-<0485> \{\m{B}}I don't know if they'd be happy about it, but okay...
-<0486> Still, I'm sure some students would prefer to just pay up instead of having to deal with Sunohara following them around and pestering them.
-<0487> \{春原}So that's why I'm about to go shake fifty-eight guys down for ten yen each.
-<0488> \{春原}That makes 580 yen, enough to buy a pork cutlet bowl at the cafeteria! What do you think?
-<0489> \{春原}You know...
-<0490> \{春原}I'm getting the feeling that this is an amazing plan. I could be the first person in school history to come up with it...!
-<0491> \{\m{B}}Yeah, you're amazing, all right.
-<0492> \{\m{B}}If you got 10 yen from every person in Japan, that'd be a billion yen.
-<0493> \{春原}A b-billion yen?!?!?!
-<0494> \{\m{B}}Keep it down, stupid.
-<0495> \{春原}Hey, 
+<0409> \{\m{B}}ข้าวหน้าหมูทอดคัตสึด้ง
+<0410> \{古河}คะ?
+<0411> \{\m{B}}อ๋อ เปล่าหรอก แค่กำลังคิดว่าฉันชอบคัตสึด้งของโรงอาหารมากแค่ไหนน่ะ
+<0412> \{古河}?
+<0413> \{\m{B}}เอาเป็นว่า คนที่ควรเป็นประธานชมรมคือเธอต่างหากล่ะ ฉันไม่ได้สนใจเรื่องละครเวทีเลยสักนิด
+<0414> \{古河}...งั้นเหรอคะ น่าเสียดายจังเลย
+<0415> \{\m{B}}อย่าบอกนะว่าจะยอมแพ้เพราะเรื่องแค่นี้น่ะ
+<0416> \{古河}แต่ถ้าให้ทำคนเดียว มันคงจะเหงามากเลยนี่คะ
+<0417> \{\m{B}}วิธีแก้ปัญหานั้นง่ายมาก ─ ก็แค่หาสมาชิกชมรมเพิ่มสิ
+<0418> \{古河}...
+<0419> เธอดูมีสีหน้ากังวลใจ
+<0420> หรือถ้าจะพูดให้ถูก เธอเหมือนกำลังเสียใจที่พูดอะไรบางอย่างที่เอากลับคืนมาไม่ได้ลงไป...
+<0421> ผมรู้สึกสงสารเธอขึ้นมานิดหน่อย
+<0422> ช่วยเธอ
+<0423> ปล่อยให้เธอทำคนเดียว
+<0424> \{\m{B}}แต่ว่านะ...
+<0425> ผมตัดสินใจเอ่ยปากพูด
+<0426> \{\m{B}}ฉันคงไม่เข้าชมรมด้วยหรอก แต่เรื่องช่วยหาคนเข้าชมรมเนี่ย ฉันพอช่วยได้นะ
+<0427> \{古河}...
+<0428> เธอเบิกตากว้างแล้วหันมามองผม
+<0429> \{古河}จริงเหรอคะ?
+<0430> \{\m{B}}อืม สัญญาเลย
+<0431> \{\m{B}}ฉันจะทำทุกอย่างที่ทำได้เพื่อช่วยเธอ จนกว่าเธอจะกลายเป็นประธานชมรมที่ยอดเยี่ยมเลยล่ะ
+<0432> \{古河}ถ้าอย่างนั้น...
+<0433> \{古河}ฉันจะพยายามให้เต็มที่ค่ะ
+<0434> \{\m{B}}ดีมาก
+<0435> แล้วนี่ผมกำลังดีใจเรื่องอะไรกันเนี่ย?
+<0436> ผมเพิ่งจะสัญญาว่าจะสละเวลาของตัวเองมาช่วยชมรมการละครไปหยกๆ
+<0437> ในช่วงเวลาของปีที่ทุกคนกำลังวุ่นอยู่กับการอ่านหนังสือสอบเข้ามหาวิทยาลัยเนี่ยนะ
+<0438> ไม่สิ...
+<0439> \{\m{B}}ยังไงฉันก็เหมือนกับเธอมากกว่าพวกนั้นอยู่แล้วล่ะ...
+<0440> เป็นแค่คนนอกที่คอยมองดูอยู่ห่างๆ เสมอ...
+<0441> \{古河}เมื่อกี้คุณพูดอะไรหรือเปล่าคะ?
+<0442> \{\m{B}}เปล่า... ถ้ามีคนในโรงเรียนสักครึ่งหนึ่งมาเข้าชมรมการละคร มันคงจะสุดยอดไปเลยเนอะ?
+<0443> \{古河}นั่นมันเยอะเกินไปแล้วค่ะ
+<0444> \{\m{B}}อ้าวเหรอ ก็นะ การตั้งเป้าหมายไว้สูงๆ มันเป็นเรื่องดีอยู่แล้วนี่ คิดซะว่าเป็นเป้าหมายของเราละกัน
+<0445> \{古河}ฉันคิดว่าคนมันเยอะเกินไปจริงๆ นะคะ แต่ก็ได้ค่ะ
+<0446> \{\m{B}}เธอทำได้อยู่แล้ว ฟุรุคาวะซัง
+<0447> นี่เป็นครั้งแรกที่ผมเรียกเธอด้วยชื่อนั้น
+<0448> \{古河}ค่ะ!
+<0449> ผมคงต้องมานั่งเสียใจทีหลังแน่ๆ ถ้าเผลอเสนอตัวช่วยเธอไปส่งเดชแบบนี้
+<0450> ผมแทบมองเห็นภาพตัวเองนั่งสงสัยว่าทำไมถึงปล่อยให้ตัวเองโดนลากเข้าไปพัวพันกับเรื่องพวกนี้ได้เลย
+<0451> ทำไมผมต้องทำเรื่องใหญ่ขนาดนี้ให้กับคนที่เพิ่งรู้จักกันได้ไม่นานด้วยล่ะ?
+<0452> เพราะงั้น ผมถึงเลือกที่จะเงียบไว้ดีกว่า
+<0453> \{古河}คือว่า...
+<0454> \{\m{B}}หืม?
+<0455> \{古河}การแสดงละครเวทีมันสนุกมากเลยนะคะ คุณไม่อยากมาลองเล่นด้วยกันเหรอคะ?
+<0456> เธอเริ่มเปิดฉากชวนคนเข้าชมรมซะแล้ว
+<0457> \{\m{B}}ขอผ่านว่ะ
+<0458> \{古河}งั้นเหรอคะ...
+<0459> \{\m{B}}แต่นั่นแหละคือจิตวิญญาณที่ดี ลองเอาวิธีชวนแบบนี้ไปใช้กับนักเรียนคนอื่นดูนะ
+<0460> \{古河}ฉันพูดแบบนั้นได้ก็เพราะกำลังคุยกับคุณ
+<0461> อยู่ต่างหากล่ะคะ...
+<0462> \{\m{B}}แต่เธอก็เพิ่งรู้จักฉันเมื่อสัปดาห์ที่แล้วเองไม่ใช่เหรอ?
+<0463> \{古河}ก็ใช่ค่ะ แต่ว่า...
+<0464> \{古河}คุณ
+<0465> คือคนที่ช่วยผลักดันให้ฉันก้าวไปข้างหน้านี่คะ
+<0466> \{\m{B}}อย่าไปให้ความสำคัญกับเรื่องแค่นั้นเลยน่า มันแทบไม่มีอะไรเลยสักนิด
+<0467> เธอใส่ใจกับเรื่องเล็กน้อยแค่นั้นขนาดนี้เลยเหรอเนี่ย?
+<0468> \{\m{B}}พยายามเข้านะ ฉันเชื่อว่าเธอทำได้แน่นอน
+<0469> \{古河}ค่ะ...
+<0470> คำตอบของเธอดูแผ่วเบาและไม่ค่อยมั่นใจ
+<0471> ถึงอย่างนั้น สำหรับผมมันก็พอแล้วล่ะ ผมลุกขึ้นยืน
+<0472> ไม่เห็นมีความจำเป็นที่จะต้องพยายามอะไรขนาดนั้นเลยนี่นา
+<0473> ไม่แน่ว่าเธออาจจะแย่งซื้อคัตสึแซนด์วิชได้ด้วยตัวเองก็ได้ใครจะไปรู้
+<0474> \{春原}นี่ นายไม่อยากกินอะไรดีๆ หรูๆ เปลี่ยนบรรยากาศบ้างเหรอ?
+<0475> \{\m{B}}นายมีเงินเรอะ?
+<0476> \{春原}ไม่มี!
+<0477> \{\m{B}}งั้นก็ลืมๆ มันไปซะเถอะ
+<0478> \{春原}ไม่เอา... คนอย่างฉันไม่ยอมแพ้อะไรง่ายๆ หรอก
+<0479> \{\m{B}}นายจะไปหลอกให้รุ่นน้องเลี้ยงข้าวอีกแล้วเหรอไง? อย่าโลภมากนักเลย เดี๋ยวจะซวยเอา
+<0480> \{春原}เออน่า ฉันรู้อยู่แล้ว เพราะงั้นฉันถึงมีแผนการเด็ดๆ ไงล่ะ
+<0481> \{\m{B}}แผนอะไรของนาย?
+<0482> \{春原}ฟังแล้วอย่าตกใจจนช็อกไปล่ะ พร้อมฟังยัง?
+<0483> \{\m{B}}เชื่อฉันเถอะ ฉันไม่ตกใจหรอก
+<0484> \{春原}ถ้าฉันไปขอไถเงินคนอื่นแค่คนละ 10 เยน มันก็คงไม่เป็นปัญหาเลยใช่ไหมล่ะ? เผลอๆ พวกนั้นจะยอมจ่ายให้ด้วยความเต็มใจซะด้วยซ้ำ จริงมั้ย?
+<0485> \{\m{B}}ไม่รู้เหมือนกันว่าจะเต็มใจหรือเปล่า แต่ก็... ว่ามาสิ
+<0486> แต่ก็นะ ผมเชื่อว่านักเรียนบางคนคงยอมจ่ายตัดรำคาญ ดีกว่าปล่อยให้สุโนะฮาระตามตื๊อไม่เลิก
+<0487> \{春原}เพราะงั้น ฉันเลยกะว่าจะไปขอไถเงินคนละ 10 เยน จากคนสัก 58 คน
+<0488> \{春原}รวมแล้วก็จะได้ 580 เยน พอดีสำหรับซื้อข้าวหน้าหมูทอดคัตสึด้งที่โรงอาหารเป๊ะ! เป็นไงล่ะ แผนฉันเด็ดมั้ย?
+<0489> \{春原}ว่าไปแล้ว...
+<0490> \{春原}ฉันรู้สึกว่านี่มันเป็นแผนที่อัจฉริยะสุดยอดไปเลยแฮะ ฉันอาจจะเป็นคนแรกในประวัติศาสตร์โรงเรียนที่คิดแผนนี้ได้เลยนะเนี่ย...!
+<0491> \{\m{B}}เออ นายนี่มันอัจฉริยะจริงๆ ว่ะ
+<0492> \{\m{B}}ถ้านายไปขอเงิน 10 เยนจากทุกคนในญี่ปุ่น นายก็จะได้เงินพันล้านเยนเลยนะเว้ย
+<0493> \{春原}พ... พันล้านเยนเลยเรอะ?!?!?
+<0494> \{\m{B}}เบาๆ เสียงหน่อยสิวะ ไอ้โง่
+<0495> \{春原}เฮ้ย
 <0496> ...
-<0497> \{春原}We've just come up with an incredible plan. We've found a flaw in the Japanese financial system at large!
-<0498> \{春原}This is bad... Someone might make us "disappear" at this rate.
-<0499> \{\m{B}}Who, exactly?
-<0500> \{春原}Th-The Majestic Twelve...
-<0501> \{\m{B}}Wow, seems like exploiting the Japanese financial system results in crazy guys coming to kill you.
-<0502> \{春原}That's just how big of a case we've stumbled onto.
+<0497> \{春原}พวกเราเพิ่งคิดค้นแผนการที่ยิ่งใหญ่ระดับโลกได้ว่ะ! พวกเราค้นพบช่องโหว่ในระบบการเงินของประเทศญี่ปุ่นเข้าแล้ว!
+<0498> \{春原}แย่แล้วสิ... ขืนเป็นแบบนี้ต่อไป พวกเราอาจจะโดนสั่ง 'เก็บ' เอาก็ได้นะเว้ย
+<0499> \{\m{B}}ใครจะมาสั่งเก็บพวกเราวะ?
+<0500> \{春原}พ... พวกมาเจสติก ทเวลฟ์ (Majestic 12) ไงล่ะ...
+<0501> \{\m{B}}ว้าว แค่หาประโยชน์จากระบบการเงินญี่ปุ่น ก็มีพวกองค์กรลับส่งคนมาตามฆ่าเลยแฮะ
+<0502> \{春原}เรื่องที่เราไปแตะต้องมันยิ่งใหญ่ระดับนั้นเลยยังไงล่ะ
 <0503> \{春原}
-<0504> , you have to keep this a secret from everyone.
-<0505> \{\m{B}}Yeah, I'll keep my mouth shut. Good luck.
-<0506> \{春原}All right. 
-<0507> , when this plan succeeds, I promise to buy you a helicopter.
-<0508> \{\m{B}}I don't really need something like that, but okay, then.
-<0509> \{春原}Well, I'll start by going to earn myself enough for an extravagant lunch.
-<0510> Sunohara goes straight off to shake down the first student that passes by.
-<0511> Sunohara returns as the bell signaling the start of fifth period rings.
+<0504> นายต้องเก็บเรื่องนี้เป็นความลับสุดยอดจากทุกคนเลยนะเว้ย
+<0505> \{\m{B}}เออ ฉันจะรูดซิปปากให้สนิทเลย ขอให้โชคดีนะมึง
+<0506> \{春原}เยี่ยมมาก
+<0507> ถ้าแผนนี้สำเร็จล่ะก็ ฉันสัญญาว่าจะซื้อเฮลิคอปเตอร์ให้นายลำหนึ่งเลย!
+<0508> \{\m{B}}ฉันไม่ได้ต้องการอะไรพรรค์นั้นหรอก แต่ก็เอาเถอะ
+<0509> \{春原}งั้นฉันจะเริ่มจากการไปหาเงินสำหรับมื้อเที่ยงสุดหรูของฉันก่อนละกัน!
+<0510> สุโนะฮาระพุ่งตรงดิ่งไปไถเงิน 10 เยนจากนักเรียนคนแรกที่เดินผ่านมาทันที
+<0511> สุโนะฮาระเดินกลับมาตอนที่เสียงกริ่งบอกเวลาเริ่มคาบเรียนที่ห้าดังขึ้น
 <0512> \{春原}...
-<0513> \{\m{B}}So, how'd it go? Eat something nice?
-<0514> \{春原}I haven't eaten anything yet...
-<0515> \{\m{B}}What happened?
-<0516> \{春原}I got up to 150 yen, but...
-<0517> \{春原}There's a huge flaw in this plan...
-<0518> \{\m{B}}It takes too much time, right?
-<0519> \{春原}Why didn't you tell me earlier?!
-<0520> \{\m{B}}Well, I thought you might just keep at it for a few generations or something.
-<0521> \{春原}You think I'd do something that boring?!
-<0522> \{春原}Listen here, sonny, this is something started by the grandfather of your grandfather's grandfather...
-<0523> \{春原}Ooh, I ought to thank that ancestor of mine!
-<0524> \{春原}And how's someone's gratitude supposed to make me feel better once I'm dead, anyway?!
-<0525> \{\m{B}}I don't think you'd manage to save any money after subtracting food costs anyway.
-<0526> \{春原}So I'm just a disgrace to my bloodline then!
-<0527> \{\m{B}}Yeah.
-<0528> \{春原}Damn... You're a tricky one, financial system.
-<0529> What does this have to do with the financial system?
-<0530> Sunohara seems to decide on sulking himself to sleep and falls forward on his desk.
-<0531> The cafeteria is as crowded as ever today.
-<0532> \{春原}Gah, it's crazy busy in here today...
-<0533> \{\m{B}}(Hmm...?)
-<0534> I notice a girl standing quietly by the entrance of the cafeteria.
-<0535> \{\m{B}}(That's...)
-<0536> She's completely still, waiting for the chaos to subside.
-<0537> \{\m{B}}(If you just stand there... all that'll be left is 
-<0538> .)
-<0539> I approach her.
-<0540> \{\m{B}}Hey, Sunohara.
-<0541> \{春原}Huh? You're gonna get bread?
-<0542> \{\m{B}}Just take your time here and eat.
-<0543> \{春原}Huh?
-<0544> I buy a 180 yen ticket for plain udon from the machine and shove it toward Sunohara.
-<0545> \{春原}Huh? Your treat? Sweet!
-<0546> \{\m{B}}Something came up that I have to take care of. Go make friends with the rugby team or something.
-<0547> \{春原}No way am I eating with the rugby team.
-<0548> \{春原}And what exactly do you have to do, anyway?
-<0549> \{\m{B}}It's a stomachache or a headache. Can't you figure that much out on your own?
-<0550> \{春原}Oh, that's terrible. Take care of yourself.
-<0551> \{春原}See ya.
-<0552> \{\m{B}}Yeah.
-<0553> Sunohara stands in line at the counter.
-<0554> \{\m{B}}(I should bill him for that later...)
-<0555> I make sure he's lost in the crowd and out of sight before going over to the girl.
-<0556> Despite standing right in front of her, she doesn't notice me.
-<0557> It's as though she could never imagine meeting an acquaintance in a place like this.
-<0558> \{\m{B}}Hey.
-<0559> \{古Í}Huh...? Ah!
-<0560> She takes several steps back in surprise.
-<0561> \{古Í}Oh... 
-<0562> -san!
-<0563> \{古Í}So you were here too!
-<0564> \{\m{B}}Yeah.
-<0565> \{古Í}For bread?
-<0566> \{\m{B}}Yeah.
-<0567> \{古Í}I see. I think bread is a wonderful choice!
-<0568> \{\m{B}}What about you?
-<0569> \{古Í}What about me?
-<0570> It somehow feels like she's forcing herself to act cheerful.
-<0571> Like she wants to show off her good side even to someone like me.
-<0572> \{古Í}I, well... was thinking of buying something other than 
-<0573> \ today, but...
-<0574> She looks at the crowd of students.
-<0575> \{古Í}I don't think I'll be able to after all...
-<0576> \{\m{B}}Did you even try to get one?
-<0577> \{古Í}Yes, I did. I was the first one to leave the classroom.
-<0578> \{古Í}But our class finished late, and...
-<0579> \{古Í}It was already like this when I got here.
-<0580> \{\m{B}}Yeah... I wouldn't expect a girl to be able to get something popular unless her class let out early.
-<0581> \{古Í}It's too bad.
+<0513> \{\m{B}}เป็นไงบ้างวะ? ได้กินของอร่อยสมใจมั้ยล่ะ?
+<0514> \{春原}ยังไม่ได้กินอะไรสักคำเลยว่ะ...
+<0515> \{\m{B}}เกิดอะไรขึ้นล่ะ?
+<0516> \{春原}ฉันเก็บได้ถึง 150 เยนแล้วก็จริง แต่...
+<0517> \{春原}แผนนี้มันมีช่องโหว่ขนาดมหึมาอยู่จุดหนึ่งว่ะ...
+<0518> \{\m{B}}มันใช้เวลานานเกินไปใช่ไหมล่ะ?
+<0519> \{春原}แล้วทำไมนายไม่บอกฉันตั้งแต่แรกล่ะฟะ?!
+<0520> \{\m{B}}ก็นึกว่านายจะเก็บสะสมส่งต่อให้ลูกให้หลานทำต่อสักสามชั่วอายุคนอะไรแบบนั้นไง
+<0521> \{春原}นายคิดว่าฉันจะทำเรื่องน่าเบื่อขนาดนั้นเรอะ?!
+<0522> \{春原}ฟังนะลูกหลานเอ๋ย เงินก้อนนี้เป็นเงินที่ปู่ของทวดของปู่ของเจ้าเป็นคนเริ่มต้นเก็บสะสมเอาไว้...
+<0523> \{春原}โอ้โห ฉันต้องกราบขอบพระคุณบรรพบุรุษคนนั้นจริงๆ เลยนะเนี่ย!
+<0524> \{春原}แล้วพอกูตายไปแล้ว เสียงขอบคุณของใครมันจะมาทำให้กูอิ่มท้องได้วะ?!
+<0525> \{\m{B}}ฉันว่าพอนายหักค่าอาหารในแต่ละวันออกไปแล้ว นายคงเก็บเงินไม่เหลือเลยสักเยนมากกว่า
+<0526> \{春原}แปลว่าฉันมันก็แค่ตัวไร้ประโยชน์ที่สร้างความอับอายให้แก่วงศ์ตระกูลสินะ!
+<0527> \{\m{B}}ถูกต้องแล้ว
+<0528> \{春原}หนอย... ร้ายกาจนักนะ เจ้าระบบการเงินของโลก!
+<0529> แล้วมันไปเกี่ยวอะไรกับระบบการเงินวะเนี่ย?
+<0530> สุโนะฮาระตัดสินใจตัดปัญหาด้วยการฟุบหน้าลงกับโต๊ะแล้วนอนหลับไปทั้งอย่างนั้น
+<0531> โรงอาหารวันนี้ก็ยังคงคนแน่นเอี้ยดเหมือนเคย
+<0532> \{春原}โฮย วันนี้คนเยอะบ้าบอชะมัดเลยว่ะ...
+<0533> \{\m{B}}(หืม...?)
+<0534> ผมสังเกตเห็นเด็กสาวคนหนึ่งยืนนิ่งเงียบอยู่ตรงทางเข้าโรงอาหาร
+<0535> \{\m{B}}(นั่นมัน...)
+<0536> เธอยืนนิ่งสนิท รอให้ความวุ่นวายตรงหน้าสงบลง
+<0537> \{\m{B}}(ถ้ายืนอยู่เฉยๆ แบบนั้น... เดี๋ยวก็เหลือแค่
+<0538> หรอก)
+<0539> ผมเดินเข้าไปหาเธอ
+<0540> \{\m{B}}เฮ้ย สุโนะฮาระ
+<0541> \{春原}หา? นายจะไปซื้อขนมปังเหรอ?
+<0542> \{\m{B}}นายหาที่นั่งกินข้าวสบายๆ ตรงนี้ไปละกัน
+<0543> \{春原}เอ๊ะ?
+<0544> ผมกดซื้อคูปองอุด้งธรรมดาชามละ 180 เยนจากตู้ขาย แล้วยัดใส่มือสุโนะฮาระ
+<0545> \{春原}เฮ้ย? เลี้ยงข้าวฉันเหรอ? เยี่ยมไปเลย!
+<0546> \{\m{B}}พอดีฉันมีธุระต้องไปจัดการน่ะ นายไปนั่งตีสนิทกับพวกชมรมรักบี้แถวนั้นไปก่อนละกัน
+<0547> \{春原}ฝันไปเถอะ ใครจะไปนั่งกินกับพวกชมรมรักบี้กันวะ
+<0548> \{春原}แล้วธุระอะไรของนายกันแน่เนี่ย?
+<0549> \{\m{B}}ปวดท้องหรือไม่ก็ปวดหัวนี่แหละ เรื่องแค่นี้คิดเองไม่เป็นหรือไง?
+<0550> \{春原}อ้าว แย่เลยสิเนี่ย ดูแลตัวเองดีๆ นะเว้ย
+<0551> \{春原}ไว้เจอกัน
+<0552> \{\m{B}}เออ
+<0553> สุโนะฮาระเดินไปต่อแถวรับอาหารที่เคาน์เตอร์
+<0554> \{\m{B}}(เดี๋ยวค่อยไปทวงเงินคืนทีหลังละกัน...)
+<0555> ผมรอจนแน่ใจว่าหมอนั่นกลืนหายไปในฝูงชนแล้ว จึงค่อยเดินเข้าไปหาเด็กสาวคนนั้น
+<0556> ทั้งที่ผมมายืนอยู่ตรงหน้าแท้ๆ แต่เธอก็ยังไม่สังเกตเห็นผมเลย
+<0557> ราวกับว่าเธอไม่เคยคิดเลยว่าจะได้พบคนรู้จักในที่แบบนี้
+<0558> \{\m{B}}ไง
+<0559> \{古河}เอ๊ะ...? อ๊ะ!
+<0560> เธอสะดุ้งถอยหลังไปหลายก้าวด้วยความตกใจ
+<0561> \{古河}คุณ...
+<0562> !
+<0563> \{古河}คุณก็อยู่ที่นี่ด้วยเหรอคะ!
+<0564> \{\m{B}}อืม
+<0565> \{古河}มาซื้อขนมปังเหรอคะ?
+<0566> \{\m{B}}ใช่
+<0567> \{古河}งั้นเหรอคะ ขนมปังเนี่ยเป็นตัวเลือกที่วิเศษมากเลยนะคะ!
+<0568> \{\m{B}}แล้วเธอล่ะ?
+<0569> \{古河}ฉันเหรอคะ?
+<0570> รู้สึกเหมือนเธอกำลังพยายามฝืนทำตัวร่าเริงอยู่ยังไงชอบกล
+<0571> เหมือนอยากจะแสดงด้านดีๆ ให้คนอย่างผมเห็น
+<0572> \{古河}ฉัน เอ่อ... กะว่าจะลองซื้ออย่างอื่นที่ไม่ใช่
+<0573> \ ดูบ้างน่ะค่ะ แต่วันนี้...
+<0574> เธอมองไปยังฝูงชนของนักเรียน
+<0575> \{古河}ดูท่าแล้วคงซื้อไม่ได้แล้วล่ะค่ะ...
+<0576> \{\m{B}}นี่เธอได้ลองพยายามเข้าไปซื้อดูบ้างหรือยังเนี่ย?
+<0577> \{古河}ลองแล้วค่ะ ฉันเป็นคนแรกที่รีบวิ่งออกจากห้องเรียนเลยนะคะ
+<0578> \{古河}แต่คาบเรียนของเราเลิกช้าไปหน่อย ก็เลย...
+<0579> \{古河}พอมาถึงที่นี่ มันก็เป็นแบบนี้ไปซะแล้วค่ะ
+<0580> \{\m{B}}ก็นะ... สำหรับผู้หญิง ถ้าห้องเรียนไม่เลิกเร็วกว่าปกติ ก็คงแย่งซื้อของยอดนิยมไม่ทันหรอก
+<0581> \{古河}น่าเสียดายจังเลยค่ะ
 <0582> \{\m{B}}...
-<0583> She did try, so I guess I don't have a choice...
-<0584> \{\m{B}}I'll go in there and get something for you.
-<0585> Which is why I tell her that.
-<0586> \{古Í}What? But... no, you shouldn't.
-<0587> \{\m{B}}I'm good at this kind of thing. Just leave it to me. What kind of bread do you want?
-<0588> \{古Í}No, I couldn't ask you to.
-<0589> \{\m{B}}Does a cutlet sandwich sound good?
-<0590> \{古Í}A cutlet sandwich...? I've heard legends that those are the most popular item on the menu.
-<0591> \{\m{B}}Legends? They're just sandwiches, you know.
-<0592> \{\m{B}}So, cutlet sandwich?
-<0593> \{古Í}...Something that nice would be wasted on me. Are you sure you don't mind?
-<0594> \{\m{B}}Does it matter what I think? You just worry about getting one. You want one, right?
-<0595> \{古Í}Yes, I would love to try one!
-<0596> \{\m{B}}Okay, I'll be back in a bit.
-<0597> \{古Í}All right. Good luck!
-<0598> I charge toward the crowded bread counter.
-<0599> I force my way through the other students to the front of the display case.
-<0600> But I'm far too late.
-<0601> Of course there wouldn't be any cutlet sandwiches left at this point...
-<0602> \{\m{B}}*Pant* *Pant*
-<0603> I escape the crowded scene, gasping for breath.
-<0604> \{古Í}Are you all right?
-<0605> \{\m{B}}Sorry... I could only get takoyaki bread.
-<0606> \{古Í}No, that's completely fine.
-<0607> \{古Í}It looks delicious.
-<0608> \{\m{B}}Really?
-<0609> \{\m{B}}Well, if you say so...
-<0610> \{古Í}Yes. It's my first time having one. I'm really looking forward to it.
-<0611> \{\m{B}}Well, here you go: 150 yen.
-<0612> \{古Í}Okay, hang on one second please...
-<0613> \{古Í}150 yen exactly.
-<0614> She takes out a cute wallet and places some coins in my hand.
-<0615> \{古Í}Thank you very much.
-<0616> \{\m{B}}(Ah...)
-<0617> That's when I notice.
-<0618> \{\m{B}}(I forgot to buy something for myself...)
-<0619> The strength drains from my body and I hang my head.
-<0620> \{\m{B}}(...What am I doing...?)
+<0583> เธอก็พยายามแล้วนี่นะ สงสัยผมคงต้องช่วยซะแล้วสิ...
+<0584> \{\m{B}}เดี๋ยวฉันไปช่วยซื้อมาให้ละกัน
+<0585> นั่นคือเหตุผลที่ผมพูดออกไปแบบนั้น
+<0586> \{古河}เอ๊ะ? แต่ว่า... อย่านะคะ เกรงใจจังเลยค่ะ
+<0587> \{\m{B}}ฉันถนัดเรื่องแบบนี้อยู่แล้วน่า ปล่อยให้เป็นหน้าที่ฉันเถอะ อยากกินขนมปังแบบไหนล่ะ?
+<0588> \{古河}ไม่เป็นไรหรอกค่ะ ฉันรบกวนคุณไม่ได้หรอกค่ะ
+<0589> \{\m{B}}คัตสึแซนด์วิชเป็นไง?
+<0590> \{古河}คัตสึแซนด์วิชเหรอคะ...? ฉันเคยได้ยินตำนานเล่าขานมาว่ามันเป็นเมนูยอดนิยมที่สุดเลยนี่คะ
+<0591> \{\m{B}}ตำนานเนี่ยนะ? มันก็แค่แซนด์วิชธรรมดาๆ เองนะ
+<0592> \{\m{B}}สรุปว่าเอาคัตสึแซนด์วิชใช่มั้ย?
+<0593> \{古河}...ของดีขนาดนั้นมันจะคู่ควรกับคนอย่างฉันเหรอคะ คุณไม่ว่าอะไรแน่นะคะ?
+<0594> \{\m{B}}จะมามัวสนใจความคิดฉันทำไมล่ะ? แค่สนใจว่าจะได้กินก็พอแล้ว อยากกินใช่ไหมล่ะ?
+<0595> \{古河}ค่ะ! อยากลองทานมากๆ เลยค่ะ!
+<0596> \{\m{B}}โอเค เดี๋ยวฉันมานะ
+<0597> \{古河}ค่ะ ขอให้โชคดีนะคะ!
+<0598> ผมพุ่งตัวเข้าไปยังเคาน์เตอร์ขายขนมปังที่แออัดยัดเยียดทันที
+<0599> ผมเบียดแทรกนักเรียนคนอื่นจนไปถึงหน้าตู้กระจกได้สำเร็จ
+<0600> แต่ว่ามันสายเกินไปแล้ว
+<0601> แน่นอนอยู่แล้วว่า ณ เวลานี้ คัตสึแซนด์วิชคงไม่เหลือรอดมาถึงผมหรอก...
+<0602> \{\m{B}}*แฮ่ก* *แฮ่ก*
+<0603> ผมหนีรอดออกมาจากฝูงชนพลางหอบหายใจตัวโยน
+<0604> \{古河}คุณไม่เป็นอะไรนะคะ?
+<0605> \{\m{B}}โทษทีนะ... ฉันซื้อมาได้แค่ขนมปังทาโกะยากิเองว่ะ
+<0606> \{古河}ไม่เป็นไรเลยค่ะ แค่นี้ก็ดีมากๆ แล้วค่ะ
+<0607> \{古河}ดูน่าอร่อยจังเลยค่ะ
+<0608> \{\m{B}}จริงเหรอ?
+<0609> \{\m{B}}เอาเถอะ ถ้าเธอว่าอย่างนั้น...
+<0610> \{古河}ค่ะ นี่เป็นครั้งแรกที่ฉันจะได้ลองทานเลยนะคะ ตื่นเต้นจังเลยค่ะ
+<0611> \{\m{B}}อ่ะ นี่จ้ะ 150 เยน
+<0612> \{古河}ค่ะ รอสักครู่นะคะ...
+<0613> \{古河}150 เยนพอดีเลยค่ะ
+<0614> เธอหยิบกระเป๋าสตางค์ใบน่ารักออกมาแล้ววางเหรียญลงบนมือผม
+<0615> \{古河}ขอบคุณมากๆ เลยนะคะ
+<0616> \{\m{B}}(อ๊ะ...)
+<0617> ในจังหวะนั้นเองที่ผมเพิ่งนึกขึ้นได้
+<0618> \{\m{B}}(เราลืมซื้อของตัวเองกินเฉยเลย...)
+<0619> เรี่ยวแรงของผมหดหายไปจนหมด และผมก็ก้มหน้าคอตก
+<0620> \{\m{B}}(...นี่เรากำลังทำบ้าอะไรอยู่วะเนี่ย...?)
 <0621> \{\m{B}}...
-<0622> \{古Í}Is something the matter?
-<0623> She asks me as I continue to stand still after taking her money.
-<0624> \{\m{B}}I haven't bought anything for myself yet.
-<0625> \{古Í}Huh...?
-<0626> \{古Í}In that case, 
-<0627> -san, you should eat this. Please.
-<0628> \{\m{B}}No, it's fine. I'll just wait for the crowd to die down.
-<0629> \{古Í}But only 
-<0630> \ will be left if you do that.
-<0631> \{古Í}I'll go buy something for you.
-<0632> \{\m{B}}Wha?
-<0633> \{古Í}What would you like?
-<0634> \{\m{B}}Um... Some kind of bread with toppings on it.
-<0635> \{古Í}So a croquette sandwich or yakisoba-pan?
-<0636> \{\m{B}}Yeah.
-<0637> \{古Í}Okay, I'll be back soon.
-<0638> Furukawa goes to stand at the end of the line, leaving me behind.
+<0622> \{古河}มีอะไรหรือเปล่าคะ?
+<0623> เธอถามเมื่อเห็นผมยังคงยืนนิ่งหลังจากรับเงินมา
+<0624> \{\m{B}}ฉันยังไม่ได้ซื้ออะไรให้ตัวเองกินเลยว่ะ
+<0625> \{古河}เอ๊ะ...?
+<0626> \{古河}ถ้าอย่างนั้น คุณ
+<0627> ทานอันนี้เถอะค่ะ นะคะ
+<0628> \{\m{B}}ไม่เป็นไรหรอก เดี๋ยวฉันค่อยรอให้คนซากว่านี้ก่อนก็ได้
+<0629> \{古河}แต่ถ้าทำแบบนั้น มันก็จะเหลือแค่
+<0630> \ นะคะ
+<0631> \{古河}เดี๋ยวฉันไปซื้อให้เองค่ะ
+<0632> \{\m{B}}หา?
+<0633> \{古河}อยากทานอะไรเหรอคะ?
+<0634> \{\m{B}}เอ่อ... ขนมปังพวกที่มีไส้ของคาวน่ะ
+<0635> \{古河}งั้นเป็นขนมปังโคโรเกะหรือขนมปังยากิโซบะดีคะ?
+<0636> \{\m{B}}อืม เอาแบบนั้นแหละ
+<0637> \{古河}ค่ะ เดี๋ยวฉันรีบกลับมานะคะ
+<0638> ฟุรุคาวะเดินทิ้งผมไว้แล้วไปต่อแถวด้านหลังสุดของฝูงชน
 <0639> ......
-<0640> She doesn't seem to have any intention whatsoever of forcing her way through the scores of people.
-<0641> \{古Í}I'm sorry... I ended up with 
-<0642> ...
-<0643> A wry smile finds its way onto my face.
-<0644> \{\m{B}}That's fine, I'm okay with 
-<0645> .
-<0646> \{古Í}Why don't we trade...
-<0647> \{\m{B}}It's fine. I used to eat those things like crazy.
-<0648> \{古Í}You don't eat 
-<0649> \ very often?
-<0650> \{\m{B}}Barely ever.
-<0651> \{\m{B}}I can't remember the last time I had one.
-<0652> \{古Í}In that case, try having a bite.
-<0653> \{古Í}They taste very good.
-<0654> ...But then of course, I don't like sweets.
-<0655> I finish eating lunch by myself and leave the cafeteria.
-<0656> \{\m{B}}Oh, I spy the rugby team!
+<0640> เธอดูไม่มีเจตนาที่จะเบียดแทรกฝูงชนเข้าไปเลยแม้แต่น้อย
+<0641> \{古河}ขอโทษนะคะ... สุดท้ายก็ได้
+<0642> มาจนได้ค่ะ...
+<0643> รอยยิ้มเจื่อนๆ ปรากฏขึ้นบนใบหน้าของผม
+<0644> \{\m{B}}ไม่เป็นไรหรอก ฉันกิน
+<0645> ได้
+<0646> \{古河}พวกเราแลกกันมั้ยคะ...
+<0647> \{\m{B}}บอกแล้วไงว่าไม่เป็นไร เมื่อก่อนฉันก็เคยกินของพวกนี้บ่อยๆ อยู่แล้ว
+<0648> \{古河}ไม่ค่อยได้กิน
+<0649> \ บ่อยเหรอคะ?
+<0650> \{\m{B}}แทบไม่เคยเลยล่ะ
+<0651> \{\m{B}}จำไม่ได้แล้วว่ากินครั้งสุดท้ายเมื่อไหร่
+<0652> \{古河}ถ้าอย่างนั้น ลองทานดูสักคำสิคะ
+<0653> \{古河}มันอร่อยมากเลยนะคะ
+<0654> ...แต่ก็นะ ผมไม่ค่อยชอบของหวานสักเท่าไหร่หรอก
+<0655> ผมกินข้าวเที่ยงคนเดียวจนเสร็จแล้วเดินออกจากโรงอาหาร
+<0656> \{\m{B}}โอ๊ะ ฉันเห็นพวกชมรมรักบี้อยู่ตรงนั้นด้วยแฮะ!
 <0657> \{春原}...
-<0658> \{春原}Let's buy some bread and leave.
-<0659> \{\m{B}}So, were you so traumatized that you'll never be able to eat in the cafeteria again?
-<0660> \{春原}Huh...? No way.
-<0661> \{\m{B}}Want to eat here, then?
-<0662> \{春原}Bread sure is delicious, isn't it?
-<0663> \{\m{B}}We can eat bread here.
+<0658> \{春原}พวกเรารีบซื้อขนมปังแล้วชิ่งกันเถอะว่ะ
+<0659> \{\m{B}}นี่นายฝังใจกลัวจนไม่กล้ามากินข้าวในโรงอาหารอีกต่อไปแล้วเหรอเนี่ย?
+<0660> \{春原}หา...? ไม่มีทางซะหรอก
+<0661> \{\m{B}}งั้นอยากนั่งกินที่นี่มั้ยล่ะ?
+<0662> \{春原}ขนมปังเนี่ยมันอร่อยสุดยอดไปเลยเนอะ ว่ามั้ย?
+<0663> \{\m{B}}พวกเรานั่งกินขนมปังตรงนี้ก็ได้นะ
 <0664> \{春原}...
-<0665> The moment we sit down, Sunohara rips open the bread he bought and shoves it in his mouth.
-<0666> He washes it down in one go with some tea, and...
-<0667> \{春原}Phew, what a meal!
-<0668> \{春原}See ya later! I'm off to have fun!
-<0669> \{\m{B}}How fast can you be?!
-<0670> Before I even have a chance to be dumbfounded, he makes his retreat.
-<0671> Probably because the table right behind us is the one that the rugby team normally sits at...
-<0672> \{\m{B}}(So, this is how you'll be spending your last year here...)
-<0673> What a pitiful thought.
-<0674> Sunohara returns right as break ends.
+<0665> ทันทีที่พวกเรานั่งลง สุโนะฮาระก็ฉีกซองขนมปังที่ซื้อมายัดเข้าปากทันที
+<0666> เขาซดน้ำชาตามเข้าไปรวดเดียวเพื่อกลืนมันลงคอ แล้วก็...
+<0667> \{春原}ฟู่ว อิ่มแปล้เลย!
+<0668> \{春原}ไว้เจอกันนะพวก! ฉันไปหาอะไรสนุกๆ เล่นก่อนล่ะ!
+<0669> \{\m{B}}จะรีบไปไหนของมึงวะ?!
+<0670> ก่อนที่ผมจะได้ทันอ้าปากค้าง หมอนั่นก็เผ่นแน่บไปเรียบร้อยแล้ว
+<0671> คงเป็นเพราะโต๊ะข้างหลังพวกเราคือโต๊ะประจำของพวกชมรมรักบี้นั่นแหละ...
+<0672> \{\m{B}}(นี่นายจะใช้ชีวิตปีสุดท้ายในโรงเรียนแบบนี้จริงๆ เรอะ...)
+<0673> ช่างเป็นภาพที่น่าเวทนาแท้ๆ
+<0674> สุโนะฮาระเดินกลับมาทันทีที่หมดเวลาพัก
 <0675> \{春原}...
-<0676> \{\m{B}}Where'd you go off to and hide?
-<0677> \{春原}My locker.
-<0678> \{春原}Next to the human model in the biology lab.
-<0679> \{春原}The diving board by the pool.
-<0680> \{\m{B}}Is that so.
-<0681> During classes after lunch...
-<0682> I look out from the window and see a certain student bunny-hopping, still in his school uniform.
-<0683> \{\m{B}}(If you'd put that much work into sports or studying, you would've turned out great...)
-<0684> \{\m{B}}(Okay, what's next...)
-<0685> \{\m{B}}(Maybe I should go...)
+<0676> \{\m{B}}นายแอบไปมุดหัวอยู่ที่ไหนมาวะ?
+<0677> \{春原}ล็อกเกอร์ของฉัน
+<0678> \{春原}ข้างๆ หุ่นจำลองร่างกายมนุษย์ในห้องชีววิทยา
+<0679> \{春原}กระดานกระโดดน้ำข้างสระว่ายน้ำ
+<0680> \{\m{B}}งั้นเหรอ
+<0681> ระหว่างคาบเรียนช่วงบ่าย...
+<0682> ผมมองออกไปนอกหน้าต่าง แล้วเห็นนักเรียนชายคนหนึ่งกำลังกระโดดกบทั้งๆ ที่ใส่ชุดนักเรียนอยู่
+<0683> \{\m{B}}(ถ้าเอาความพยายามขนาดนั้นไปทุ่มเทให้กับการเล่นกีฬาหรือการเรียน นายคงไปได้ไกลแล้วแท้ๆ...)
+<0684> \{\m{B}}(เอาล่ะ ต่อไปจะทำอะไรดีนะ...)
+<0685> \{\m{B}}(ลองไปดูหน่อยดีกว่ามั้ยนะ...)
 <0686> ......
-<0687> Once afternoon classes and homeroom end, everyone but the students on cleaning duty leave for the day.
-<0688> \{春原}Hey, 
-<0689> .
-<0690> Sunohara is sitting on his desk facing me.
-<0691> \{春原}Have you been off doing something fun?
-<0692> \{\m{B}}Huh?
-<0693> \{春原}Today at lunch and yesterday after school, you ran off somewhere, didn't you?
-<0694> \{春原}You were acting weird during lunch today, and you ran off after school yesterday, right?
-<0695> \{春原}You gotta let me in on whatever you're up to.
-<0696> \{\m{B}}I wish I knew about something that fun.
-<0697> \{春原}So it's nothing?
-<0698> \{\m{B}}It's nothing.
-<0699> \{\m{B}}My stomach has just been acting up lately.
-<0700> \{\m{B}}Can't you figure that much out on your own?
-<0701> \{春原}Oh, that's all...?
-<0702> \{\m{B}}Yeah.
-<0703> \{\m{B}}Remember what I told you? "A stomachache or a headache"?
-<0704> \{春原}Which one is it?
-<0705> \{\m{B}}Both.
-<0706> \{春原}Seriously...?
-<0707> \{\m{B}}Yeah. I've been feeling awful.
-<0708> \{春原}Oh, that's all...?
-<0709> \{\m{B}}Hey, thanks for invalidating how bad I feel.
-<0710> \{春原}Talk about boring.
-<0711> \{春原}Well, want to go somewhere today, then?
-<0712> \{\m{B}}Were you not listening to a word I just said?
-<0713> \{春原}Huh?
-<0714> \{\m{B}}I'm saying that I feel like shit.
-<0715> \{\m{B}}Psh, I'm out of here. See ya.
-<0716> I grab my empty bag and make for the door.
-<0717> \{\m{B}}Were you not listening to a word I just said?
-<0718> \{春原}Huh?
-<0719> \{\m{B}}I'm saying that I feel like shit.
-<0720> \{春原}That'll go right away if you have some fun.
-<0721> \{春原}C'mon, let's go.
-<0722> He makes me grab my bag and shoves me out of the classroom.
-<0723> \{\m{B}}I don't have any money.
-<0724> \{春原}I'm sure we'll find someone we know if we go to the arcade.
-<0725> \{\m{B}}That plan again...?
-<0726> I do have time to kill, so I end up going with him.
-<0727> All I do is watch though.
-<0728> Once afternoon classes and homeroom end, everyone but the students on cleaning duty leave for the day.
-<0729> \{春原}School's done, eh?
-<0730> \{春原}So, what should we do?
-<0731> \{\m{B}}You know, you kind of remind me of this guy, Yasu.
-<0732> \{春原}Huh?
-<0733> \{\m{B}}We can both be detectives, and you'll be my assistant.
-<0734> \{ようへい}We are in the classroom after school.\r
-<0735> Boss?
-<0736> >Go to class 3-E
-<0737> \{ようへい}It's terrible! Kyou Fujibayashi is... dead!!
-<0738> \{\m{B}}Want to do something like that?
-<0739> \{春原}I can already tell that's not gonna end well for me.
-<0740> \{\m{B}}Well, that's the fun part.
-<0741> \{春原}Please, stop.
-<0742> \{春原}Quit being stupid and let's go have some fun.
-<0743> I visit Sunohara's room again that night.
-<0744> \{\m{B}}Hey, Sunohara? You alive?
+<0687> พอคาบเรียนช่วงบ่ายและโฮมรูมจบลง ทุกคนต่างก็ทยอยกลับบ้าน ยกเว้นพวกที่ต้องอยู่เวรทำความสะอาด
+<0688> \{春原}เฮ้
+<0689> 
+<0690> สุโนะฮาระนั่งอยู่บนโต๊ะหันหน้ามาทางผม
+<0691> \{春原}นายแอบไปทำอะไรสนุกๆ มาใช่ไหมล่ะ?
+<0692> \{\m{B}}หา?
+<0693> \{春原}เมื่อตอนเที่ยง แล้วก็ตอนหลังเลิกเรียนเมื่อวานนี้น่ะ นายแอบชิ่งไปไหนมาใช่ไหมล่ะ?
+<0694> \{春原}ตอนเที่ยงวันนี้นายก็ทำตัวแปลกๆ แถมเมื่อวานหลังเลิกเรียนก็แอบวิ่งหนีไปอีก จริงมั้ย?
+<0695> \{春原}นายต้องบอกฉันมาซะดีๆ ว่านายแอบไปทำอะไรมา
+<0696> \{\m{B}}ถ้าฉันมีเรื่องสนุกขนาดนั้นก็ดีสิวะ
+<0697> \{春原}แปลว่าไม่มีอะไรจริงๆ เหรอ?
+<0698> \{\m{B}}ก็ไม่มีอะไรน่ะสิ
+<0699> \{\m{B}}ช่วงนี้ฉันแค่ท้องไส้ไม่ค่อยดีเฉยๆ
+<0700> \{\m{B}}เรื่องแค่นี้คิดเองไม่เป็นหรือไง?
+<0701> \{春原}อ้าว แค่นั้นเองเหรอ...?
+<0702> \{\m{B}}เออ
+<0703> \{\m{B}}จำที่ฉันบอกนายเมื่อตอนเที่ยงได้มั้ยล่ะ? 'ปวดท้องหรือไม่ก็ปวดหัว' น่ะ?
+<0704> \{春原}แล้วสรุปนายปวดอะไรกันแน่ล่ะวะ?
+<0705> \{\m{B}}ทั้งสองอย่างเลย
+<0706> \{春原}จริงดิ...?
+<0707> \{\m{B}}เออ สภาพฉันดูแย่มากเลยเนี่ย
+<0708> \{春原}อ้าว แค่นั้นเองเหรอ...?
+<0709> \{\m{B}}เออ ขอบใจมากนะที่ช่วยทำให้อาการป่วยของฉันมันดูไร้ค่าขนาดนี้น่ะ
+<0710> \{春原}น่าเบื่อชะมัด
+<0711> \{春原}งั้น วันนี้พวกเราไปเที่ยวไหนกันดีมั้ย?
+<0712> \{\m{B}}นี่นายไม่ได้ฟังที่ฉันเพิ่งพูดไปเลยแม้แต่คำเดียวใช่ไหมเนี่ย?
+<0713> \{春原}หา?
+<0714> \{\m{B}}ฉันกำลังบอกว่าฉันรู้สึกแย่สุดๆ อยู่นี่ไงเล่า
+<0715> \{\m{B}}ชิ ฉันกลับละ ไว้เจอกัน
+<0716> ผมหยิบกระเป๋านักเรียนที่ว่างเปล่าแล้วเดินตรงไปที่ประตู
+<0717> \{\m{B}}นี่นายไม่ได้ฟังที่ฉันเพิ่งพูดไปเลยแม้แต่คำเดียวใช่ไหมเนี่ย?
+<0718> \{春原}หา?
+<0719> \{\m{B}}ฉันกำลังบอกว่าฉันรู้สึกแย่สุดๆ อยู่นี่ไงเล่า
+<0720> \{春原}ไปหาอะไรสนุกๆ เล่นเดี๋ยวก็หายเป็นปลิดทิ้งแล้วน่า
+<0721> \{春原}เอาน่า ไปกันเถอะ
+<0722> เขาบังคับให้ผมหยิบกระเป๋าแล้วผลักผมออกจากห้องเรียน
+<0723> \{\m{B}}ฉันไม่มีเงินหรอกนะ
+<0724> \{春原}ถ้าไปร้านเกมเซ็นเตอร์ เดี๋ยวก็เจอคนรู้จักเองแหละน่า
+<0725> \{\m{B}}แผนมุกเดิมอีกแล้วเรอะ...?
+<0726> แต่ในเมื่อผมเองก็มีเวลาว่างให้ฆ่าทิ้งอยู่แล้ว สุดท้ายผมเลยยอมตามหมอนั่นไป
+<0727> ถึงอย่างนั้น ผมก็แค่ยืนดูเฉยๆ เท่านั้นแหละ
+<0728> พอคาบเรียนช่วงบ่ายและโฮมรูมจบลง ทุกคนต่างก็ทยอยกลับบ้าน ยกเว้นพวกที่ต้องอยู่เวรทำความสะอาด
+<0729> \{春原}เลิกเรียนแล้วเนอะ?
+<0730> \{春原}แล้ว พวกเราจะทำอะไรกันต่อดีล่ะ?
+<0731> \{\m{B}}ว่าไปแล้ว นายเนี่ยแอบคล้ายกับเจ้าหมอนั่นเลยนะ ที่ชื่อยาสึน่ะ
+<0732> \{春原}หา?
+<0733> \{\m{B}}พวกเรามาเป็นนักสืบกัน โดยให้นายรับบทเป็นผู้ช่วยของฉันไงล่ะ
+<0734> \{ようへい}ขณะนี้พวกเราอยู่ในห้องเรียนหลังเลิกเรียนครับ\r
+<0735> จะทำอะไรต่อไปดีครับ สารวัตร?
+<0736> >ไปที่ห้องเรียน 3-E
+<0737> \{ようへい}แย่แล้วครับ! ฟุจิบายาชิ เคียว... เสียชีวิตแล้วครับ!!
+<0738> \{\m{B}}อยากลองเล่นอะไรแบบนั้นดูมั้ยล่ะ?
+<0739> \{春原}ฉันรู้สึกได้เลยว่ะว่าจุดจบของฉันคงดูไม่จืดแน่ๆ
+<0740> \{\m{B}}ก็นั่นแหละคือส่วนที่สนุกที่สุดล่ะ
+<0741> \{春原}ขอร้องล่ะ หยุดเถอะ
+<0742> \{春原}เลิกทำตัวไร้สาระแล้วไปหาอะไรสนุกๆ ทำกันเถอะน่า
+<0743> คืนนั้น ผมแวะไปที่ห้องของสุโนะฮาระอีกครั้ง
+<0744> \{\m{B}}เฮ้ สุโนะฮาระ? ยังมีชีวิตอยู่มั้ยเนี่ย?
 <0745> \{春原}...
-<0746> Sunohara is sleeping with his head rested on his 
-<0747> .
-<0748> \{\m{B}}Looks like you're alive.
-<0749> \{春原}Aren't dust chutes supposed to be made so people can't fall in?
-<0750> He raises his head right as I sit down.
-<0751> \{\m{B}}Were your joints dislocated or something?
-<0752> \{春原}As if that'd be enough to make me fall in!
-<0753> \{春原}Anyway... 
-<0754> .
-<0755> He brings his face close to mine.
-<0756> \{\m{B}}What...?
-<0757> \{春原}That girl is seriously strong.
-<0758> \{\m{B}}Yeah, I actually noticed that a while ago.
+<0746> สุโนะฮาระนอนฟุบหน้าอยู่กับ
+<0747> ของเขา
+<0748> \{\m{B}}ดูท่าจะยังไม่ตายแฮะ
+<0749> \{春原}ปกติแล้วพวกช่องทิ้งขยะมันไม่ได้สร้างมาเพื่อป้องกันไม่ให้คนตกลงไปข้างในหรอกเหรอวะ?
+<0750> เขายกหัวขึ้นมาทันทีที่ผมนั่งลง
+<0751> \{\m{B}}ข้อต่อกระดูกนายหลุดหรือไงกัน?
+<0752> \{春原}แค่เรื่องแค่นั้นมันไม่ทำให้ฉันตกลงไปหรอกเว้ย!
+<0753> \{春原}ช่างมันเถอะน่า...
+<0754> 
+<0755> เขายื่นหน้าเข้ามาใกล้หน้าผม
+<0756> \{\m{B}}อะไรวะ...?
+<0757> \{春原}ยัยเด็กคนนั้น แข็งแกร่งบ้าเลือดสุดๆ เลยว่ะ
+<0758> \{\m{B}}เออ ฉันรู้ตั้งนานแล้วล่ะ
 <0759> \{春原}...
-<0760> \{\m{B}}Oh well, I guess this means that the legendary girl really does exist.
-<0761> \{春原}She does not!
-<0762> \{\m{B}}You still don't believe it?
-<0763> \{春原}It's just impossible for a woman to be stronger than a man.
-<0764> \{\m{B}}You've just made yourself an enemy of every woman in this country.
-<0765> \{春原}I mean, you saw how she looked, right?
-<0766> \{\m{B}}Well, I do agree as far as that Tomoyo girl is concerned.
-<0767> \{春原}Right? It's just absurd how strong she is.
-<0768> \{春原}Could it be...
-<0769> \{\m{B}}What?
-<0770> \{春原}Could it be she's actually a guy?
-<0771> \{\m{B}}I'm really starting to worry about your life now.
-<0772> \{春原}Why?
-<0773> \{\m{B}}How about you try saying the same thing to her face?
+<0760> \{\m{B}}ก็นะ แสดงว่าเด็กสาวในตำนานคนนั้นมีตัวตนอยู่จริงสินะ
+<0761> \{春原}ไม่มีทางมีหรอกเฟ้ย!
+<0762> \{\m{B}}นี่ยังไม่เชื่ออีกเรอะ?
+<0763> \{春原}มันเป็นไปไม่ได้หรอกที่ผู้หญิงจะแข็งแกร่งกว่าผู้ชายน่ะ
+<0764> \{\m{B}}ตอนนี้นายเพิ่งจะสร้างศัตรูกับผู้หญิงทั้งประเทศไปแล้วนะเว้ย
+<0765> \{春原}ก็ดูรูปร่างหน้าตายัยนั่นสิ นายก็เห็นนี่หว่า?
+<0766> \{\m{B}}ถ้าเป็นเรื่องของเด็กที่ชื่อโทโมโยะคนนั้น ฉันก็เห็นด้วยอยู่นะ
+<0767> \{春原}ใช่ไหมล่ะ? ความแข็งแกร่งของยัยนั่นมันผิดมนุษย์มนาเกินไปแล้ว
+<0768> \{春原}หรือว่า...
+<0769> \{\m{B}}อะไร?
+<0770> \{春原}หรือว่าจริงๆ แล้วยัยนั่นเป็นผู้ชายวะ?
+<0771> \{\m{B}}ฉันเริ่มเป็นห่วงความปลอดภัยในชีวิตของนายขึ้นมาจริงๆ แล้วสิเนี่ย
+<0772> \{春原}ทำไมวะ?
+<0773> \{\m{B}}นายลองไปพูดแบบนี้ต่อหน้ายัยนั่นดูสิ
 <0774> \{春原}...
-<0775> He must be visualizing the scene in his head.
+<0775> หมอนั่นคงกำลังจินตนาการภาพเหตุการณ์ในหัวอยู่แน่ๆ
 <0776> \{春原}...
-<0777> He's probably being thrown through the air right about now.
+<0777> ตอนนี้คงกำลังโดนเหวี่ยงลอยละลิ่วเคว้งคว้างกลางอากาศอยู่แหงๆ
 <0778> \{春原}...
-<0779> He's probably being cremated right about now.
-<0780> \{春原}...I think I'll pass.
-<0781> \{\m{B}}You don't want to end up in an urn?
-<0782> \{春原}As if I'd imagine things that far ahead?!
-<0783> \{春原}I only got up till the part where I jump out of the casket in a panic!
-<0784> \{\m{B}}That means you came back to life. That's not in character, you know.
-<0785> \{春原}What? Really?
-<0786> \{\m{B}}Just be a good boy and burn.
-<0787> \{春原}Why does any of that matter?!
-<0788> \{春原}At any rate, I'm gonna go check.
-<0789> \{\m{B}}Going to check whether resurrection is possible after being turned to ashes?
-<0790> \{春原}Why would I test something that scary with my own body!
-<0791> \{春原}I mean whether she's a man or not.
-<0792> \{\m{B}}She, meaning Tomoyo?
-<0793> \{春原}Yeah.
-<0794> \{\m{B}}How?
-<0795> \{春原}There's plenty of ways. And I'm gonna check until I know for sure.
-<0796> At this point in time, Sunohara had yet to realize...
-<0797> \{\m{B}}...that he had started down the path of the pervert.
-<0798> \{春原}I could totally hear that, you know.
-<0799> \{\m{B}}Just pretend you didn't, then. It'll be far more fun that way.
-<0800> \{春原}As if I'd do something that'd seem perverted!
-<0801> \{春原}I'll play it smooth.
-<0802> \{\m{B}}Well, be sure to stay safe. I want to hear your findings.
-<0803> \{春原}Don't look down on me.
-<0804> I don't think that's something you can say after being completely demolished in a fight today.
-<0805> Anyway, I'll give up on trying to discourage him for now.
-<0806> I face Sunohara and give him a thumbs up.
-<0807> \{\m{B}}Good lech! (I'll be praying for your pervertedness!)
-<0808> I say this in the most upbeat way possible.
-<0809> \{春原}Yeah!
-<0810> Sunohara takes it as a wish for good luck, and gives me an equally refreshing response.
+<0779> แล้วตอนนี้ก็คงกำลังโดนส่งเข้าเตาเผาศพอยู่แหงมๆ
+<0780> \{春原}...ฉันว่าฉันขอผ่านดีกว่าว่ะ
+<0781> \{\m{B}}ไม่อยากกลายเป็นเถ้ากระดูกในโกศเหรอไง?
+<0782> \{春原}ใครมันจะไปจินตนาการล้ำหน้าไปไกลขนาดนั้นวะ?!
+<0783> \{春原}ฉันจินตนาการไปถึงแค่ตอนที่ตกใจจนกระโดดเด้งดึ๋งออกจากโลงศพเท่านั้นเองเว้ย!
+<0784> \{\m{B}}แปลว่านายฟื้นคืนชีพกลับมาได้สินะ ผิดคาแรคเตอร์นายไปหน่อยนะเนี่ย
+<0785> \{春原}อ้าว จริงเหรอวะ?
+<0786> \{\m{B}}นอนเป็นเด็กดีแล้วโดนเผาไปซะเถอะน่า
+<0787> \{春原}แล้วเรื่องพวกนั้นมันเกี่ยวอะไรด้วยฟะ?!
+<0788> \{春原}ยังไงก็เถอะ ฉันจะไปพิสูจน์ให้เห็นกับตา
+<0789> \{\m{B}}จะไปพิสูจน์ดูว่าพอกลายเป็นเถ้าถ่านแล้ว จะสามารถฟื้นคืนชีพได้จริงหรือเปล่างั้นเหรอ?
+<0790> \{春原}ใครมันจะเอาชีวิตตัวเองไปเสี่ยงทดลองเรื่องน่ากลัวพรรค์นั้นกันเล่า!
+<0791> \{春原}ฉันหมายถึงไปพิสูจน์ว่ายัยนั่นเป็นผู้ชายหรือเปล่าต่างหากล่ะ
+<0792> \{\m{B}}ยัยนั่นที่ว่า หมายถึงโทโมโยะน่ะเหรอ?
+<0793> \{春原}เออ
+<0794> \{\m{B}}ยังไงล่ะ?
+<0795> \{春原}มีตั้งหลายวิธีถมเถไป และฉันจะตรวจสอบจนกว่าจะรู้ความจริงให้ได้เลย
+<0796> ณ ช่วงเวลานี้ สุโนะฮาระยังคงไม่รู้ตัวเลยว่า...
+<0797> \{\m{B}}...ว่าตัวเองกำลังก้าวเข้าสู่เส้นทางสายโรคจิตเข้าให้แล้ว
+<0798> \{春原}ฉันได้ยินที่นายพูดหมดเลยนะเว้ย
+<0799> \{\m{B}}งั้นก็แกล้งทำเป็นไม่ได้ยินไปซะสิ แบบนั้นมันจะสนุกกว่าตั้งเยอะ
+<0800> \{春原}ใครมันจะไปทำเรื่องที่ดูโรคจิตแบบนั้นกันเล่า!
+<0801> \{春原}ฉันจะทำแบบแนบเนียนต่างหากล่ะ
+<0802> \{\m{B}}ก็นะ เอาชีวิตรอดกลับมาให้ได้ละกัน ฉันรอดูผลลัพธ์ของนายอยู่นะ
+<0803> \{春原}อย่ามาดูถูกฉันน่า
+<0804> ผมคิดว่านั่นไม่ใช่คำพูดของคนที่เพิ่งโดนอัดจนเละเป็นโจ๊กมาเมื่อกลางวันเลยสักนิด
+<0805> เอาเถอะ ตอนนี้ผมคงต้องยอมแพ้เรื่องที่จะห้ามปรามหมอนี่ไปก่อน
+<0806> ผมหันไปหาสุโนะฮาระแล้วชูนิ้วโป้งให้
+<0807> \{\m{B}}ขอให้หื่นสมใจนะเพื่อน! (ฉันจะคอยภาวนาให้ความหื่นของนายประสบความสำเร็จละกัน!)
+<0808> ผมพูดประโยคนี้ด้วยน้ำเสียงร่าเริงสดใสที่สุดเท่าที่จะทำได้
+<0809> \{春原}โอ้!
+<0810> สุโนะฮาระเข้าใจว่านั่นคือคำอวยพรให้เขาโชคดี และตอบกลับมาด้วยน้ำเสียงสดใสและกระตือรือร้นไม่แพ้กัน

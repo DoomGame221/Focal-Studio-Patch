@@ -224,13 +224,16 @@ fn run() -> Result<()> {
             let options =
                 compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
             let mut scenes = Vec::new();
+            let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9999"];
             for entry in fs::read_dir(&options.decompiled)? {
                 let path = entry?.path();
                 let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
+                let stem_upper = stem.to_ascii_uppercase();
                 if matches!(
                     path.extension().and_then(OsStr::to_str),
                     Some("sjs") | Some("utf")
                 ) && !stem.contains('_')
+                    && !system_subroutines.contains(&stem_upper.as_str())
                     && contains_thai(&read_utf8_lossy(&path)?)
                 {
                     scenes.push(stem.to_string());
@@ -685,6 +688,30 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
         .to_ascii_uppercase()
         .replace(".TXT", "")
         .replace(".RL", "");
+
+    if scene == "SEEN0001" {
+        println!("SEEN0001: Preserved genuine Giant Swing animation bytecode (skipping text recompiler to prevent animation freeze).");
+        let final_txt = opt.decompiled.join("SEEN0001.TXT");
+        if final_txt.exists() {
+            run_process(
+                Command::new(&opt.kprl)
+                    .arg("-a")
+                    .arg(&opt.seen)
+                    .arg("SEEN0001.TXT")
+                    .current_dir(&opt.decompiled),
+            )?;
+            println!("OK: packed SEEN0001.TXT into {}", opt.seen.display());
+            if let Some(parent) = opt.seen.parent() {
+                let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
+                if vn_data_seen.is_file() && vn_data_seen != opt.seen {
+                    let _ = fs::copy(&opt.seen, &vn_data_seen);
+                    println!("  ✓ Synced into {}", vn_data_seen.display());
+                }
+            }
+        }
+        return Ok(());
+    }
+
     let sjs = opt.decompiled.join(format!("{scene}.sjs"));
     let (resource, is_utf) = if sjs.exists() {
         (sjs, false)
@@ -1119,6 +1146,9 @@ fn normalize_punctuation(s: &str) -> String {
             ';' => '；',
             '(' => '（',
             ')' => '）',
+            '—' | '–' | '―' => '―',
+            '“' | '”' => '"',
+            '‘' | '’' => '\'',
             _ => c,
         })
         .collect()
@@ -1158,9 +1188,7 @@ fn pua_to_gaiji(s: &str) -> Result<Vec<u8>> {
             out.extend_from_slice(&[lead as u8, trail as u8]);
         } else {
             // Non-Thai punctuation in a dialogue (for example U+2014 em dash)
-            // is not always representable in CP932.  The Python tool uses
-            // `errors='replace'` for this path, so preserve that behaviour
-            // rather than abandoning the entire scene.
+            // is normalized to valid Shift-JIS or fallback without leaking HTML entities.
             out.extend_from_slice(&encode_sjis_lossy(&ch.to_string()));
         }
     }
@@ -1214,11 +1242,30 @@ fn make_placeholder(counter: usize, byte_len: usize) -> Result<Vec<u8>> {
     }
     Ok(out)
 }
-/// Match Python's `errors='replace'` behaviour for legacy .sjs files.  This
-/// keeps an unmappable punctuation character from aborting every later scene.
+/// Match Python's `errors='replace'` behaviour for legacy .sjs files while
+/// strictly preventing HTML entity leakage (e.g. `&#8212;` or `&#3621;`)
+/// into the RealLive bytecode stream.
 fn encode_sjis_lossy(s: &str) -> Vec<u8> {
-    let (bytes, _, _) = SHIFT_JIS.encode(s);
-    bytes.into_owned()
+    let normalized = normalize_punctuation(s);
+    let (bytes, _, _) = SHIFT_JIS.encode(&normalized);
+    let raw = bytes.into_owned();
+    if raw.windows(2).any(|w| w == b"&#") {
+        let mut clean = Vec::new();
+        let mut i = 0;
+        while i < raw.len() {
+            if raw[i] == b'&' && i + 1 < raw.len() && raw[i + 1] == b'#' {
+                if let Some(semi) = raw[i..].iter().position(|&b| b == b';') {
+                    clean.push(b'?');
+                    i += semi + 1;
+                    continue;
+                }
+            }
+            clean.push(raw[i]);
+            i += 1;
+        }
+        return clean;
+    }
+    raw
 }
 
 #[derive(Clone, Copy)]
