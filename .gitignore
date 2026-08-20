@@ -1,4 +1,12 @@
-clannad-thai-tool-rs.exe
-target
 UTF/decompiled_go/*.TXT.rl
 UTF/decompiled_go/*_temp.TXT
+UTF/decompiled_go/*.TXT
+UTF/decompiled_go/*_direct.sjs
+UTF/decompiled_go/*_direct.org
+UTF/decompiled_go/*_test.utf
+UTF/decompiled_go/*_test.org
+UTF/decompiled_go/*_temp.sjs
+UTF/decompiled_go/*_temp.utf
+UTF/decompiled_go/*_temp.org
+Rust-Tool/target
+Rust-Tool/clannad-thai-tool-rs.exe
