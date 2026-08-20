@@ -1,153 +1,153 @@
-// Resources for SEEN1417.TXT
-
-#character '女生徒'
-#character '＊Ｂ'
-
-<0000> I take a peek inside.
-<0001> Seems like no one's around....
-<0002> I open the door.
-<0003> I assumed the room would be empty\p
-<0004> , but a young female student sits near the windows.
-<0005> The sunlight pouring in prevents me from getting a clear look at her face, leaving only her silhouette visible.
-<0006> She's carving a block of wood with a knife.
-<0007> *Skritch* ... *Skritch*
-<0008> Her concentration seems to have erased my existence completely from her senses.
-<0009> There's something irresistibly cute about the way she's working so hard on it.
-<0010> For a while, I just stand there, watching.
-<0011> \{女生徒}Ah!
-<0012> Her hands stop as she finally notices my presence.
-<0013> \{女生徒}...
-<0014> Her eyes meet mine; she freezes.
-<0015> \{女生徒}...
-<0016> \{\m{B}}What's wrong?
-<0017> \{女生徒}Wah...
-<0018> Suddenly, she jumps up and runs toward a corner of the room.
-<0019> She reminds me of a cat caught trying to steal food.
-<0020> Except a cat probably wouldn't be clutching a knife the whole time.
-<0021> \{\m{B}}(Note to self: Don't surprise the girl with the knife. You may end up getting stabbed.)
-<0022> \{女生徒}...
-<0023> Holding her ground, she cautiously watches my every move, still as can be.
-<0024> I find it funny wondering if she's trying to hide by standing perfectly still. Better yet, she's in the corner of the room, effectively the most visible spot in the whole place.
-<0025> \{\m{B}}(Well, then, what should I do now...)
-<0026> Just leave
-<0027> Try talking to her
-<0028> I remember now.
-<0029> The empty classrooms in this building are used by cultural clubs.
-<0030> \{\m{B}}Say, is this the art club's room?
-<0031> \{女生徒}...
-<0032> \{\m{B}}Uh... Hey, I'm talking to you.
-<0033> She reluctantly points a finger at herself and tilts her head to the side.
-<0034> \{\m{B}}Yeah, you. As if there's anyone else here.
-<0035> She raises her index finger. Maybe she wants me to repeat the question?
-<0036> \{\m{B}}Is this the art club's room?
-<0037> Still standing tightly in the corner, she shakes her head nervously.
-<0038> \{\m{B}}Oh, right, other club members would be here if it was.
-<0039> \{\m{B}}So, d'you just skip too many art classes and end up with piles of homework? Something like that?
-<0040> She shakes her head again.
-<0041> \{\m{B}}Then, it's just a hobby?
-<0042> She shakes her head again.
-<0043> \{\m{B}}Then just what on earth are you doing here?
-<0044> \{女生徒}Do you mean this?
-<0045> She shows me the wooden block she was working on, holding it in front of her chest.
-<0046> \{\m{B}}Yeah, that.
-<0047> \{女生徒}This is... a favorite... thing...
-<0048> \{女生徒}...
-<0049> Suddenly, she has a euphoric look on her face.
-<0050> It's as if she's lost in a reverie, dreaming up something really fabulous.
-<0051> \{女生徒}...
-<0052> \{\m{B}}(She's so full of openings...)
-<0053> With a few steps, I quickly close the distance between the two of us...
-<0054> ...and proceed to take the knife from her hand.
-<0055> \{女生徒}Ah!
-<0056> \{\m{B}}Relax, I'll give it back.
-<0057> \{\m{B}}Isn't it kinda dangerous using a knife like this?
-<0058> Now that I'm closer, I can see a bandage covering one of her hands.
-<0059> \{女生徒}...
-<0060> From the intense look she's giving me, I can tell she wants her knife back.
-<0061> \{\m{B}}You know, you should stop using this thing.
-<0062> \{女生徒}...What?
-<0063> \{\m{B}}Your hand. I can tell it's a mess. Is carving wood really worth cutting yourself up like that?
-<0064> \{女生徒}It's a personal thing... It's none of your concern!
-<0065> \{女生徒}Give it back.
-<0066> \{\m{B}}Doesn't your hand hurt, though?
-<0067> \{女生徒}No.
-<0068> \{\m{B}}Liar.
-<0069> \{女生徒}This is... just as a precautionary thing.
-<0070> \{\m{B}}Well then, shake my hand!
-<0071> \{女生徒}Okay.
-<0072> I put a bit of strength into my grip.
-<0073> \{女生徒}Ugh...
-<0074> In a flash, she pushes me away and our distance reverts back to what it was before I took the knife.
-<0075> She's squatting down in the opposite corner now.
-<0076> \{\m{B}}(It looks like that really hurt...)
-<0077> A few moments pass...
-<0078> \{女生徒}That didn't hurt.
-<0079> On the verge of tears, she stands back in front of me.
-<0080> \{女生徒}Give it back.
-<0081> \{\m{B}}Can we shake hands again?
-<0082> \{女生徒}No.
-<0083> \{\m{B}}Why?
-<0084> \{女生徒}We've already shaken once, so that's enough. A handshake is not something you do more than once per time.
-<0085> \{\m{B}}Okay, that makes sense.
-<0086> \{\m{B}}In that case, how about a high five?
-<0087> \{女生徒}High five?
-<0088> \{\m{B}}You know, like in sports ─ when a player scores a point or something, their teammate raises a hand and they clap them together in the air.
-<0089> \{女生徒}We haven't scored any points.
-<0090> \{\m{B}}Okay, then let's pretend we did.
-<0091> \{\m{B}}Okay, here goes.
-<0092> I awkwardly take a free-throw pose and toss the air ball toward an imaginary basket.
-<0093> \{\m{B}}And... it's good!
-<0094> \{\m{B}}Come on, raise your hand.
-<0095> \{女生徒}Okay.
-<0096> *Clap*
-<0097> It's less of a high five and more of just a straight-up slap, really.
-<0098> \{女生徒}Ugh...
-<0099> Once again, she pushes me away and runs toward the opposite corner.
-<0100> \{\m{B}}(It should've hurt more than the handshake... We were literally hitting each other's hand...)
-<0101> A few moments pass...
-<0102> \{女生徒}That didn't hurt.
-<0103> She stood before me with trails of tears on her face.
-<0104> \{女生徒}Give it back.
-<0105> \{\m{B}}Unlike a handshake, we can do a high five as many times as we like.
-<0106> \{\m{B}}And... it's in there!
-<0107> \{\m{B}}Now raise your hand.
-<0108> \{女生徒}Okay.
-<0109> *Clap*
-<0110> \{女生徒}Ugh...
-<0111> There she goes again.
-<0112> \{\m{B}}That's why I've been telling you, stop carving until your hand's completely healed.
-<0113> I put the knife into my pocket.
-<0114> \{女生徒}Give it back.
-<0115> She just won't give up.
-<0116> \{\m{B}}What if someone were trying to enjoy their club activities in peace nearby? If something happens to you in here, do you know how much trouble that'd cause them?
-<0117> \{女生徒}There shouldn't be anyone around here.
-<0118> \{\m{B}}Club season's coming up. People are going to start using the rooms around here.
-<0119> \{\m{B}}That's why you should be patient until your injury heals.
-<0120> \{\m{B}}Besides, you can't make a decent carving with your hand in that condition, right?
-<0121> \{\m{B}}Be patient until your hand is healed.
-<0122> \{\m{B}}You can't make anything good with that injury, right?
-<0123> \{\m{B}}I don't know why you're pushing yourself so hard, but it'd be better if the final product is in perfect condition, right?
-<0124> \{女生徒}But...
-<0125> \{女生徒}There's not enough time to wait until it's healed.
-<0126> \{\m{B}}The teacher who gave you this assignment must be a real tyrant.
-<0127> \{女生徒}No, this is a personal project.
-<0128> \{\m{B}}Then there's no problem. Just give your hand a rest for a bit.
-<0129> With that said, I leave the classroom.
-<0130> From the corridor, I look back into the classroom. She's still standing there looking down helplessly on her half-finished work of art.
-<0131> Her tears are about to burst out.
-<0132> \{\m{B}}(Maybe that was a bit too mean...?)
-<0133> \{\m{B}}(But only an idiot would try to carve with a hand like that...)
-<0134> \{\m{B}}(You should take better care of your body...)
-<0135> Overworking an injury could lead to permanent damage that you'll regret the rest of your life.
-<0136> I understand that better than anyone.
-<0137> \{\m{B}}Tsk...
-<0138> Rotating my shoulder, I look out the window.
-<0139> Naturally, my eyes wander gradually lower... \p
-<0140> And there she is.
-<0141> She seems to be frightened, so maybe I should just leave her alone.
-<0142> \{\m{B}}Sorry I startled you. I'll be leaving now.
-<0143> Leaving behind those words, I step out of the classroom.
-<0144> Well then, what should I do now...
-<0145> I look out the window.
-<0146> Naturally, my eyes wander gradually lower... \p
-<0147> And there she is.
+// Resources for SEEN1417.TXT
+
+#character '女生徒'
+#character '＊Ｂ'
+
+<0000> ผมชะโงกหน้ามองเข้าไปข้างในห้อง
+<0001> ดูเหมือนจะไม่มีใครอยู่แฮะ...
+<0002> ผมเปิดประตูห้องออก
+<0003> ผมคิดว่าในห้องคงจะว่างเปล่า\p
+<0004> แต่กลับมีนักเรียนหญิงคนหนึ่งกำลังนั่งอยู่ริมหน้าต่าง
+<0005> แสงแดดยามบ่ายที่สาดส่องเข้ามาทำให้มองเห็นใบหน้าของเธอไม่ชัดเจน เห็นเพียงแค่เงามืดของเธอเท่านั้น
+<0006> เธอกำลังใช้มีดแกะสลักท่อนไม้อย่างตั้งอกตั้งใจ
+<0007> *แกร๊ก* ... *แกร๊ก*
+<0008> สมาธิอันแน่วแน่ของเธอดูเหมือนจะตัดขาดการรับรู้ถึงการมีอยู่ของผมไปจนหมดสิ้น
+<0009> ท่าทางที่เธอตั้งใจแกะสลักอย่างเอาเป็นเอาตายนั้น มันมีเสน่ห์น่ารักอย่างบอกไม่ถูก
+<0010> ผมยืนนิ่งมองดูเธออยู่แบบนั้นครู่หนึ่ง
+<0011> \{女生徒}อ๊ะ!
+<0012> มือของเธอชะงักหยุดลงทันทีเมื่อในที่สุดเธอก็สังเกตเห็นว่ามีผมยืนอยู่
+<0013> \{女生徒}...
+<0014> สายตาของเธอประสานเข้ากับผม เธอตัวแข็งทื่อไปในทันใด
+<0015> \{女生徒}...
+<0016> \{\m{B}}เป็นอะไรไปเหรอ?
+<0017> \{女生徒}หวา...
+<0018> จู่ๆ เธอก็กระโดดผลุงลุกขึ้นแล้ววิ่งเตลิดไปหลบอยู่ตรงมุมห้อง
+<0019> ท่าทางของเธอทำให้ผมนึกถึงแมวที่โดนจับได้ตอนกำลังแอบขโมยของกินไม่มีผิด
+<0020> เว้นแต่ว่า แมวปกติคงไม่ได้ถือมีดแกะสลักแน่นอยู่ในมือแบบนี้หรอกนะ
+<0021> \{\m{B}}(จำไว้ให้ขึ้นใจ: อย่าทำให้เด็กผู้หญิงที่ถือมีดตกใจเด็ดขาด ไม่งั้นอาจโดนแทงไส้แตกได้)
+<0022> \{女生徒}...
+<0023> เธอยืนปักหลักนิ่งสนิทพลางจับจ้องทุกการเคลื่อนไหวของผมด้วยความระแวดระวังอย่างที่สุด
+<0024> ผมแอบขำอยู่ในใจว่า เธอกำลังพยายามซ่อนตัวด้วยการยืนนิ่งๆ หรือเปล่านะ? ที่สำคัญ เธอไปยืนแอบอยู่ตรงมุมห้อง ซึ่งเป็นจุดที่มองเห็นได้ชัดเจนที่สุดในห้องเลยด้วยซ้ำ
+<0025> \{\m{B}}(เอาล่ะ แล้วฉันควรทำไงต่อดีเนี่ย...)
+<0026> เดินจากไปเฉยๆ
+<0027> ลองเข้าไปชวนคุยดู
+<0028> ผมนึกขึ้นมาได้
+<0029> ห้องเรียนว่างในอาคารเรียนหลังนี้มักจะถูกพวกชมรมสายวัฒนธรรมยืมไปใช้ทำกิจกรรม
+<0030> \{\m{B}}นี่ ห้องนี้เป็นห้องของชมรมศิลปะเหรอ?
+<0031> \{女生徒}...
+<0032> \{\m{B}}เอ่อ... นี่ ฉันกำลังคุยกับเธออยู่นะ
+<0033> เธอชี้มือเข้าหาตัวเองอย่างกล้าๆ กลัวๆ พลางเอียงคอสงสัย
+<0034> \{\m{B}}ก็เธอนั่นแหละ ในห้องนี้จะมีใครอื่นอีกเล่า
+<0035> เธอยกนิ้วชี้ขึ้นมา คงอยากให้ผมทวนคำถามใหม่อีกรอบสินะ?
+<0036> \{\m{B}}ห้องนี้เป็นห้องของชมรมศิลปะหรือเปล่า?
+<0037> ทั้งที่ยังยืนเบียดติดมุมห้องอยู่อย่างนั้น เธอส่ายหน้าไปมาอย่างหวาดระแวง
+<0038> \{\m{B}}อืม นั่นสินะ ถ้าเป็นชมรมศิลปะจริง สมาชิกคนอื่นก็คงอยู่ที่นี่ด้วยแล้ว
+<0039> \{\m{B}}งั้น เธอโดดเรียนวิชาศิลปะจนการบ้านสะสมพะเนินเทินทึกงั้นเหรอ? ทำนองนั้นป่ะ?
+<0040> เธอส่ายหน้าปฏิเสธอีกครั้ง
+<0041> \{\m{B}}งั้น เป็นงานอดิเรกเหรอ?
+<0042> เธอส่ายหน้าปฏิเสธอีกรอบ
+<0043> \{\m{B}}แล้วสรุปว่าเธอมาทำอะไรที่นี่กันแน่วะเนี่ย?
+<0044> \{女生徒}หมายถึง... สิ่งนี้เหรอคะ?
+<0045> เธอยกท่อนไม้ที่กำลังแกะสลักค้างอยู่ขึ้นมาถือไว้ตรงหน้าอกให้ผมดู
+<0046> \{\m{B}}อืม อันนั้นแหละ
+<0047> \{女生徒}สิ่งนี้คือ... ของที่ชอบ... มากๆ เลยค่ะ...
+<0048> \{女生徒}...
+<0049> จู่ๆ สีหน้าของเธอก็เปลี่ยนเป็นเคลิบเคลิ้มเปี่ยมสุขขึ้นมาทันตาเห็น
+<0050> ราวกับว่าเธอกำลังตกอยู่ในห้วงภวังค์ความฝันอันแสนวิเศษสุดยอดอะไรสักอย่าง
+<0051> \{女生徒}...
+<0052> \{\m{B}}(การป้องกันตัวช่องโหว่เพียบเลยแฮะ...)
+<0053> ผมก้าวเท้าเพียงไม่กี่ก้าวก็เข้าประชิดตัวเธอได้อย่างง่ายดาย...
+<0054> ...แล้วคว้ามีดแกะสลักออกมาจากมือของเธออย่างนิ่มนวล
+<0055> \{女生徒}อ๊ะ!
+<0056> \{\m{B}}ใจเย็นน่า เดี๋ยวฉันคืนให้
+<0057> \{\m{B}}ใช้มีดแบบนี้มันไม่อันตรายไปหน่อยเหรอไง?
+<0058> พอยืนดูใกล้ๆ ผมถึงได้เห็นว่ามือข้างหนึ่งของเธอถูกพันด้วยผ้าพันแผลเต็มไปหมด
+<0059> \{女生徒}...
+<0060> ดูจากสายตาที่จ้องเขม็งมาทางผม ผมรู้ได้ทันทีว่าเธออยากได้มีดคืนใจจะขาด
+<0061> \{\m{B}}ฉันว่าเธอควรจะเลิกใช้มีดนี่ได้แล้วนะ
+<0062> \{女生徒}...คะ?
+<0063> \{\m{B}}มือของเธอน่ะ สภาพดูยับเยินไม่มีชิ้นดีเลย การแกะสลักไม้มันคุ้มค่ากับการต้องมาเฉือนมือตัวเองจนเละขนาดนี้เลยเหรอ?
+<0064> \{女生徒}มันเป็นเรื่องส่วนตัวนะคะ... ไม่เกี่ยวกับคุณสักหน่อย!
+<0065> \{女生徒}คืนมาเดี๋ยวนี้นะคะ
+<0066> \{\m{B}}แต่มือเธอไม่เจ็บเหรอไง?
+<0067> \{女生徒}ไม่เจ็บค่ะ
+<0068> \{\m{B}}โกหก
+<0069> \{女生徒}นี่มันเป็นแค่... การพันแผลป้องกันไว้ล่วงหน้าเฉยๆ ค่ะ
+<0070> \{\m{B}}งั้น มาจับมือเช็กแฮนด์กันหน่อยซิ!
+<0071> \{女生徒}ได้ค่ะ
+<0072> ผมออกแรงบีบมือเธอแน่นขึ้นเล็กน้อย
+<0073> \{女生徒}อึก...
+<0074> ในชั่วพริบตา เธอผลักผมออกอย่างแรงแล้ววิ่งถอยหลังร่นระยะห่างกลับไปอยู่เท่าเดิมเหมือนตอนก่อนที่ผมจะแย่งมีดมา
+<0075> คราวนี้เธอไปนั่งยองๆ แอบอยู่ตรงมุมห้องฝั่งตรงข้าม
+<0076> \{\m{B}}(ดูท่าทางจะเจ็บจี๊ดเลยสินะ...)
+<0077> เวลาผ่านไปครู่หนึ่ง...
+<0078> \{女生徒}มะ ไม่เจ็บสักนิดค่ะ
+<0079> เธอกลับมายืนประจันหน้าผมทั้งที่น้ำตาคลอเบ้าจวนเจียนจะไหล
+<0080> \{女生徒}คืนมานะคะ
+<0081> \{\m{B}}ขอจับมือเช็กแฮนด์อีกรอบได้มั้ย?
+<0082> \{女生徒}ไม่ได้ค่ะ
+<0083> \{\m{B}}ทำไมล่ะ?
+<0084> \{女生徒}พวกเราจับมือกันไปครั้งหนึ่งแล้ว ถือว่าเพียงพอแล้วค่ะ การเช็กแฮนด์ไม่ใช่สิ่งที่จะทำซ้ำหลายๆ ครั้งในคราวเดียวกันนะคะ
+<0085> \{\m{B}}โอเค ฟังดูมีเหตุผลดี
+<0086> \{\m{B}}ถ้าอย่างนั้น ไฮไฟฟ์ (แปะมือ) กันหน่อยเป็นไง?
+<0087> \{女生徒}ไฮไฟฟ์?
+<0088> \{\m{B}}ก็แบบในการเล่นกีฬาไง พอนักกีฬาทำแต้มได้ เพื่อนร่วมทีมก็จะชูมือขึ้นมาแล้วกระโดดแปะมือกันกลางอากาศน่ะ
+<0089> \{女生徒}พวกเราไม่ได้ทำแต้มสักคะแนนเลยนะคะ
+<0090> \{\m{B}}งั้นเราก็แกล้งทำเป็นว่าทำแต้มได้แล้วสิ
+<0091> \{\m{B}}เอาล่ะ จะเริ่มละนะ
+<0092> ผมตั้งท่ายิงลูกโทษบาสเกตบอลเก้ๆ กังๆ แล้วชูตลูกบอลในอากาศไปยังห่วงในจินตนาการ
+<0093> \{\m{B}}และแล้ว... ลงห่วงไปอย่างสวยงาม!
+<0094> \{\m{B}}เอ้า ชูมือขึ้นมาสิ
+<0095> \{女生徒}ค่ะ
+<0096> *เพียะ!*
+<0097> ดูยังไงมันก็ไม่ใช่การไฮไฟฟ์ แต่เป็นการฟาดมือใส่กันตรงๆ ชัดๆ
+<0098> \{女生徒}อึก...
+<0099> เธอผลักผมออกอีกครั้งแล้ววิ่งหนีเตลิดไปตรงมุมห้องฝั่งตรงข้าม
+<0100> \{\m{B}}(มันน่าจะเจ็บกว่าตอนจับมือซะอีกนะเนี่ย... ก็เล่นฟาดฝ่ามือใส่กันเต็มแรงขนาดนั้น...)
+<0101> เวลาผ่านไปครู่หนึ่ง...
+<0102> \{女生徒}มะ ไม่เจ็บเลยสักนิดค่ะ
+<0103> เธอกลับมายืนตรงหน้าผมโดยมีคราบน้ำตาไหลอาบสองแก้ม
+<0104> \{女生徒}คืนมีดมานะคะ
+<0105> \{\m{B}}การไฮไฟฟ์ไม่เหมือนการจับมือนี่นา เราจะแปะมือกันกี่ครั้งก็ได้ตามใจชอบเลย
+<0106> \{\m{B}}และแล้ว... ชูตลงไปอีกแต้มแล้ว!
+<0107> \{\m{B}}เอ้า ชูมือขึ้นมาสิ
+<0108> \{女生徒}ค่ะ
+<0109> *เพียะ!*
+<0110> \{女生徒}อึก...
+<0111> วิ่งเตลิดไปอีกรอบจนได้
+<0112> \{\m{B}}ฉันถึงได้บอกไงล่ะ ว่าให้หยุดแกะสลักไม้ไปก่อนจนกว่าแผลที่มือจะหายสนิทน่ะ
+<0113> ผมเก็บมีดแกะสลักใส่กระเป๋ากางเกง
+<0114> \{女生徒}คืนมาเดี๋ยวนี้นะคะ
+<0115> ยัยนี่ไม่ยอมถอดใจง่ายๆ เลยแฮะ
+<0116> \{\m{B}}ถ้าเกิดมีใครแถวนี้อยากใช้ห้องทำกิจกรรมชมรมอย่างสงบสุขล่ะ? แล้วถ้าเธอเป็นอะไรขึ้นมาในนี้ เธอรู้มั้ยว่าจะสร้างความเดือดร้อนให้คนอื่นขนาดไหน?
+<0117> \{女生徒}แถวนี้ไม่น่าจะมีใครอยู่สักหน่อยนะคะ
+<0118> \{\m{B}}ช่วงเปิดรับสมัครชมรมใกล้เข้ามาแล้ว เดี๋ยวก็จะมีคนเริ่มมาใช้ห้องแถวนี้กันแล้วล่ะ
+<0119> \{\m{B}}เพราะงั้น เธอควรจะอดทนรอจนกว่าแผลจะหายดีซะก่อน
+<0120> \{\m{B}}อีกอย่าง สภาพมือเป็นแบบนั้น เธอไม่มีทางแกะสลักผลงานดีๆ ออกมาได้หรอก จริงมั้ย?
+<0121> \{\m{B}}อดทนรอจนกว่ามือจะหายดีเถอะนะ
+<0122> \{\m{B}}บาดเจ็บแบบนั้น ไม่มีทางทำของดีๆ ออกมาได้หรอก จริงมั้ยล่ะ?
+<0123> \{\m{B}}ฉันไม่รู้หรอกนะว่าทำไมเธอถึงต้องฝืนตัวเองขนาดนี้ แต่ถ้าผลงานชิ้นสุดท้ายออกมาในสภาพที่สมบูรณ์แบบ มันย่อมดีกว่าไม่ใช่เหรอ?
+<0124> \{女生徒}แต่ว่า...
+<0125> \{女生徒}มันไม่มีเวลามากพอที่จะรอจนกว่าแผลจะหายดีแล้วนี่คะ
+<0126> \{\m{B}}อาจารย์ที่สั่งการบ้านชิ้นนี้คงเป็นเผด็จการใจร้ายน่าดูเลยสินะ
+<0127> \{女生徒}เปล่าค่ะ นี่เป็นเรื่องส่วนตัวของหนูเองค่ะ
+<0128> \{\m{B}}ถ้าอย่างนั้นก็ไม่มีปัญหาอะไรเลย แค่พักมือสักนิดหน่อยจะเป็นไรไป
+<0129> พูดจบ ผมก็เดินก้าวออกจากห้องเรียน
+<0130> จากระเบียงทางเดิน ผมเหลียวหลังมองกลับเข้าไปในห้อง เธอยังคงยืนก้มหน้ามองดูผลงานศิลปะที่ยังแกะสลักค้างอยู่ด้วยสีหน้าสิ้นหวัง
+<0131> น้ำตาของเธอจวนเจียนจะทะลักออกมาอยู่รอมร่อ
+<0132> \{\m{B}}(เมื่อกี้ฉันใจร้ายเกินไปหรือเปล่านะ...?)
+<0133> \{\m{B}}(แต่มีแต่คนบ้าเท่านั้นแหละที่ดันทุรังแกะสลักไม้ด้วยสภาพมือแบบนั้นน่ะ...)
+<0134> \{\m{B}}(เธอควรจะดูแลรักษาร่างกายของตัวเองให้ดีกว่านี้นะ...)
+<0135> การฝืนใช้งานอวัยวะที่บาดเจ็บ อาจนำไปสู่ความเสียหายถาวรที่ต้องมานั่งเสียใจไปตลอดทั้งชีวิต
+<0136> เรื่องนั้นน่ะ... ผมเข้าใจมันลึกซึ้งดีกว่าใครๆ ในโลกนี้เลยล่ะ
+<0137> \{\m{B}}ชิ...
+<0138> ผมหมุนหัวไหล่เบาๆ พลางทอดสายตามองออกไปนอกหน้าต่าง
+<0139> สายตาของผมค่อยๆ เลื่อนต่ำลงมาเรื่อยๆ โดยอัตโนมัติ... \p
+<0140> แล้วเธอก็ยืนอยู่ตรงนั้นจริงๆ
+<0141> ดูเหมือนเธอจะกำลังหวาดกลัวอยู่ บางทีผมควรจะปล่อยเธอไว้คนเดียวจะดีกว่า
+<0142> \{\m{B}}ขอโทษด้วยนะที่ทำให้ตกใจ ฉันจะไปแล้วล่ะ
+<0143> ทิ้งท้ายไว้แค่นั้น ผมก็ก้าวเท้าเดินออกจากห้องเรียน
+<0144> เอาล่ะ แล้วฉันควรทำอะไรต่อดีเนี่ย...
+<0145> ผมมองออกไปนอกหน้าต่าง
+<0146> สายตาของผมค่อยๆ เลื่อนต่ำลงมาเรื่อยๆ โดยอัตโนมัติ... \p
+<0147> แล้วเธอก็ยืนอยู่ตรงนั้นจริงๆ

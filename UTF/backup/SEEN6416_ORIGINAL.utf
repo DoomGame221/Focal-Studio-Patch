@@ -1,0 +1,661 @@
+// Resources for SEEN6416.TXT
+
+#character '＊Ｂ'
+#character '古Í'
+#character '声'
+#character 'Furukawa & Mother'
+#character '古Í・父'
+#character '早苗'
+#character '秋生'
+#character '親父'
+
+<0000> I'm standing in front of the drama club room.
+<0001> \{\m{B}}(Agh, I'm back here again...)
+<0002> Do I really feel that much of a sense of responsibility?
+<0003> I'm even ignoring my school work... So why am I going to these lengths?
+<0004> I hear the pitter-patter of footsteps and turn around.
+<0005> Furukawa is heading in my direction in a half-run.
+<0006> \{古Í}
+<0007> -san!
+<0008> I hear joy in her voice as she says my name. She trots up and stands beside me.
+<0009> \{古Í}I'm surprised...
+<0010> \{古Í}I figured I'd see someone up here, but I didn't expect it to be you.
+<0011> \{\m{B}}Geez, sorry to disappoint.
+<0012> \{古Í}Oh, no. It's not like I was hoping it'd be someone else.
+<0013> \{古Í}I'm glad it was you, 
+<0014> -san.
+<0015> \{古Í}I just didn't expect anyone I knew to be waiting for me...
+<0016> \{古Í}It made me so happy... which is why I ran over.
+<0017> I see...
+<0018> While I may be cold and insensitive to her, I'm the one person she can talk to.
+<0019> \{古Í}Um, so, what should we do now?
+<0020> \{\m{B}}Well...
+<0021> I open the door.
+<0022> The floor is carpeted with strewn cardboard boxes and equipment.
+<0023> \{\m{B}}I guess we can start by cleaning...
+<0024> \{古Í}Yeah, that sounds good.
+<0025> \{古Í}We need to start by getting this stuff out of the way...
+<0026> \{\m{B}}Yep.
+<0027> We carry the stuff into a different empty classroom, then get cleaning supplies from yet another empty classroom before finally getting to work.
+<0028> We dust the place, sweep it with a broom, then wipe it down with cloths.
+<0029> As the setting sun starts to beam into the room, it's finally in good enough shape to use for club activities.
+<0030> \{\m{B}}I guess this is good enough?
+<0031> \{古Í}Yes!
+<0032> Furukawa's eyes gleam as they survey the area.
+<0033> \{古Í}Our room... it's done!
+<0034> \{\m{B}}OUR room?
+<0035> \{\m{B}}I'm not a club member, y'know.
+<0036> \{古Í}What...?
+<0037> Her expression suddenly changes, tears forming along the bottom of her now-glassy eyes.
+<0038> But this is one thing I have to make crystal clear.
+<0039> \{\m{B}}The most I'm gonna do is help you find club members.
+<0040> \{古Í}But plays are fun.
+<0041> \{\m{B}}I don't have any interest in them.
+<0042> \{古Í}Do you really... not... have any...?
+<0043> \{\m{B}}Yeah, sorry... I don't.
+<0044> \{古Í}...
+<0045> ...A look of depression washes over her face.
+<0046> \{\m{B}}(I've never even done anything that would've suggested a shred of interest to begin with...)
+<0047> \{\m{B}}Listen, Furukawa?
+<0048> \{古Í}Yes?
+<0049> \{\m{B}}I'll find people in no time. Just leave it to me.
+<0050> \{古Í}No, that's not the problem...
+<0051> \{古Í}I just... wished that you could have stayed here, 
+<0052> -san.
+<0053> \{古Í}No matter how many people the club had in it.
+<0054> \{\m{B}}Um... well, I'm happy that you feel that way, but...
+<0055> \{\m{B}}...Well, I'll think about it. How's that?
+<0056> I leave the issue vague.
+<0057> \{古Í}Okay. Please do.
+<0058> Yeah... my role here ends with gathering new club members.
+<0059> Once I do that, she'll have lots of people at school to talk to, and then...
+<0060> She definitely won't need to cling to me any longer.
+<0061> That's as far as I'll meddle in her life.
+<0062> The two of us walk down the hill, barely any other students in sight.
+<0063> A small part of me doesn't want to go home.
+<0064> No... \p
+<0065> a big part, actually.
+<0066> \{\m{B}}I'm pretty hungry.
+<0067> \{古Í}Yes, I am too.
+<0068> \{\m{B}}I'd sure like to get something to eat.
+<0069> \{古Í}Same here.
+<0070> \{\m{B}}Do you want to go eat somewhere?
+<0071> I try inviting her.
+<0072> \{古Í}You want to eat out somewhere?
+<0073> \{\m{B}}Yeah. Sounds wild and dangerous, right?
+<0074> \{古Í}But I need to go home and help make dinner.
+<0075> \{\m{B}}Forget about that.
+<0076> \{古Í}I can't ask my mother to do it all on her own.
+<0077> She says the words and smiles. She must not mind doing it at all.
+<0078> Her actions are enough to show me that her home is probably a warm, loving one.
+<0079> \{古Í}Do you not eat dinner at home, 
+<0080> -san?
+<0081> \{\m{B}}There's nothing to eat even if I did go home.
+<0082> \{古Í}...
+<0083> The silence lingers for a moment, heavy with implications.
+<0084> \{古Í}Eerm, well...
+<0085> She tries to say something to salvage the conversation, but I tell her before she does.
+<0086> \{\m{B}}My old man's doing fine. My mom isn't around, though.
+<0087> \{古Í}So... do you not eat dinner with your father?
+<0088> \{\m{B}}Yeah. Kinda hard to really, seeing as we're fighting all the time.
+<0089> I describe the situation in that way to make it easier to understand.
+<0090> I doubt anyone would truly get how terrible the situation is at this point.
+<0091> I'm the only one who does.
+<0092> \{古Í}Did something happen?
+<0093> \{\m{B}}Yeah. A lot.
+<0094> So much that it can't be undone.
+<0095> \{古Í}...
+<0096> She falls silent, seemingly worried that she's taken the conversation in an awkward direction.
+<0097> \{\m{B}}It's no big deal though, that's just how single-father households are.
+<0098> \{\m{B}}In fact, it'd be kinda weird if two guys lived that close and WERE friendly with each other.
+<0099> I tack some comments on in an attempt to smooth things over.
+<0100> \{古Í}Is that so?
+<0101> \{古Í}But, if there's somewhere...
+<0102> She puts her hands together in front of her chest.
+<0103> \{古Í}Even if you do fight, I think it would be good if there's at least somewhere you can communicate.
+<0104> She comes to her conclusion.
+<0105> \{\m{B}}Yeah.
+<0106> I take a breath, filling my lungs and collecting my thoughts.
+<0107> It's strange. Why did I just tell her so much about my family stuff?
+<0108> \{古Í}Um, if it's not too much trouble...
+<0109> \{古Í}I'd be happy to invite you over for dinner.
+<0110> Maybe it was because I was waiting to hear those words.
+<0111> I just wanted to get as far away from my house as possible.
+<0112> \{\m{B}}Are you sure that's all right?
+<0113> \{古Í}I don't mind. My parents would be happy to have you if they knew you were my friend. I'm certain of it.
+<0114> \{\m{B}}I see.
+<0115> They really must be a happy family.
+<0116> While I hesitate for a moment at the thought of barging into someone else's place, I'm even more reluctant to go back to my own home.
+<0117> So rather than being modest, I decide to take part in their meal.
+<0118> \{古Í}If you go straight from here, you'll find a park. There's a bakery that faces it.
+<0119> \{\m{B}}Okay.
+<0120> \{古Í}That bakery is my house.
+<0121> \{\m{B}}Got it.
+<0122> \{古Í}So please head there and wait for me. I'll be leaving soon as well.
+<0123> \{\m{B}}Okay. See you there.
+<0124> \{古Í}Yes?
+<0125> She says, after I grab the back of her collar.
+<0126> \{\m{B}}Hold on, why are we splitting up here first?
+<0127> \{古Í}What? Is something the matter?
+<0128> \{\m{B}}Well yeah, kinda. I mean, if you're not around to introduce me to your parents, I can't just traipse into your place; they'll think I'm just some sketchy dude calling himself your friend.
+<0129> \{古Í}It's fine. You're wearing our school uniform.
+<0130> \{\m{B}}You're missing the point.
+<0131> \{\m{B}}Hell, it'd be even weirder if your parents let a stranger right into their house and we all started watching TV together like one big happy family!
+<0132> \{古Í}Like I said, I'm confident it'll all be okay, trust me.
+<0133> \{古Í}My parents don't worry about things like that. It won't be weird. They'll treat you kindly, I promise.
+<0134> \{\m{B}}That's pretty nuts...
+<0135> What kind of family are they? I can't even imagine...
+<0136> I look up to the sky.
+<0137> \{\m{B}}Oh no.
+<0138> When I look back down, she's already far away, facing me and waving.
+<0139> \{古Í}You'll have no trouble finding it if you just go to the park!
+<0140> She calls out the words from a distance, then leaves.
+<0141> I'm left all alone.
+<0142> \{\m{B}}(She really is ignorant about how society works, isn't she...)
+<0143> I'm now keenly aware of this fact.
+<0144> \{\m{B}}I guess I'll buy a box lunch again and head to Sunohara's room...
+<0145> I turn around and head back as I mutter under my breath.
+<0146> \{\m{B}}...
+<0147> But then my legs stop.
+<0148> ...What would she do if I disappeared right now?
+<0149> \{\m{B}}(She'd probably go look for me...)
+<0150> I've gotten myself into a rather sticky situation here, haven't I...
+<0151> \{\m{B}}*Sigh*
+<0152> I feel irritated all of a sudden.
+<0153> Irritated at myself for getting into this mess in the first place.
+<0154> Nothing would've happened if I hadn't done anything...
+<0155> \{\m{B}}(Agh, dammit.)
+<0156> I shake my head to snap out of it.
+<0157> Yeah... \p
+<0158> I just have to do what she told me.
+<0159> I need to be as natural as possible.
+<0160> If I am, then everything will go off without a hitch.
+<0161> And if that's the case, I won't have to regret today.
+<0162> All that'll happen is I'll eat dinner at her house, then head home. Nothing more, nothing less.
+<0163> \{\m{B}}(That's what I'll do...)
+<0164> I pivot on my heel and start walking once more, further thinking about how to turn this unnatural predicament into a natural one.
+<0165> \{\m{B}}So this is the place, huh?
+<0166> I see a bakery immediately across the street from the park.
+<0167> The billboard says "Furukawa Bread."
+<0168> \{\m{B}}(What a plain-looking store...)
+<0169> Its glass door is half-closed, but a brilliant light pours out from it like a knocked over soda without a cap.
+<0170> They seem to still be open.
+<0171> Even so, it feels hard to walk in. Do any customers other than regulars come here?
+<0172> If I was a someone looking to buy bread, I'd probably look elsewhere, even if it meant going farther down the road.
+<0173> But today, I'm here because Furukawa invited me. My only option is to go in.
+<0174> I step through the door and enter inside.
+<0175> \{\m{B}}...
+<0176> No one's here.
+<0177> \{\m{B}}Heyo!
+<0178> I try saying something.
+<0179> \{\m{B}}...
+<0180> But don't get anything in reply.
+<0181> \{\m{B}}So they've just left it unattended...?
+<0182> \{\m{B}}(In that case, someone could help themselves to as much food as they wanted...)
+<0183> I look at the different kinds of bread lined up on the shelves.
+<0184> \{\m{B}}(There's a lot left. What're they gonna do with all this...?)
+<0185> Though it's already quite late, the trays are covered in bread.
+<0186> They look like they'd taste good.
+<0187> \{\m{B}}You know, I think I'll help myself to a sample.
+<0188> I take one off a tray.
+<0189> But as I bring it to my mouth, I notice something off. My hand stops.
+<0190> \{\m{B}}(There's something in this...)
+<0191> \{声}Good evening.
+<0192> Suddenly, I hear a voice come from behind.
+<0193> I turn around in shock, only to find a woman standing right in front of me.
+<0194> Judging by the apron she's wearing, she probably works here.
+<0195> Could she be Furukawa's mom? She seems pretty young to be, if that's the case.
+<0196> \{Furukawa & Mother}That's this week's new product. Try it out, please!
+<0197> \{\m{B}}How much is it?
+<0198> \{Furukawa & Mother}You don't need to pay anything. It'll just go to waste otherwise.
+<0199> \{\m{B}}Lucky for me!
+<0200> \{Furukawa & Mother}The concept behind that piece is "calm."
+<0201> \{\m{B}}Huh? So I'll feel calm if I eat this?
+<0202> \{Furukawa & Mother}Yes. I think you'll feel quite calm.
+<0203> \{\m{B}}...
+<0204> I don't really understand, but I try eating it anyway.
+<0205> *Krak*
+<0206> *Crumble*
+<0207> \{Furukawa & Mother}It's full of rice crackers. Isn't it amazing? I think it's a winning idea.
+<0208> It's defeated me, at the very least.
+<0209> \{Furukawa & Mother}It's called... 
+<0210> rice cracker bread!
+<0211> Exactly as advertised, I see.
+<0212> \{Furukawa & Mother}I think that everyone from children to the elderly will love eating these.
+<0213> I'd expect a broad outpouring of disgust for them, to be frank.
+<0214> \{Furukawa & Mother}...
+<0215> I think my lull is making her anxious.
+<0216> \{Furukawa & Mother}Um... do you not like it?
+<0217> She asks me with fear in her voice.
+<0218> \{\m{B}}Yeah... I'm gonna give this to you straight: no one would ever buy this.
+<0219> \{Furukawa & Mother}Wh...what could be the problem...? Is it the name?
+<0220> \{Furukawa & Mother}I'm not very confident about the name, you know.
+<0221> \{Furukawa & Mother}Oh, what should I change it to...
+<0222> \{Furukawa & Mother}It's all crumbly, so... maybe, just, "crumbly bread"...?
+<0223> \{Furukawa & Mother}Or would "crackly bread" be better?
+<0224> \{\m{B}}Uh, may I?
+<0225> \{Furukawa & Mother}Please, go ahead.
+<0226> \{\m{B}}I think the problem is more fundamental than that.
+<0227> \{Furukawa & Mother}Oh?
+<0228> \{\m{B}}Where you went wrong was having the idea of putting rice crackers in bread in the first place.
+<0229> \{Furukawa & Mother}But... isn't it tasty?
+<0230> \{\m{B}}I'm saying this because it isn't.
+<0231> \{Furukawa & Mother}...
+<0232> Tears begin to well up in her eyes, then...
+<0233> *Dash*
+<0234> She turns around and runs away.
+<0235> \{\m{B}}Hey, what's wrong with you? Are you a child or something?!
+<0236> ......
+<0237> The store is empty once again.
+<0238> I just stand there, dumbfounded and alone.
+<0239> \{\m{B}}(Guess the apple doesn't fall too far from the tree...)
+<0240> I can't help but think of the saying.
+<0241> What kind of family environment is this exactly, anyway?
+<0242> ...I gradually start to feel more and more uneasy.
+<0243> I hope that her dad is normal at least.
+<0244> \{声}Hey, you! What're you gonna do about this?!
+<0245> I hear a menacing voice call out from behind me.
+<0246> I turn to face it. This time, I see a man with a threatening expression staring at me.
+<0247> Don't tell me... is this her dad?
+<0248> He's young, just like her mom. He seems like a teenage delinquent that aged, but never managed to grow up.
+<0249> \{古Í・父}What you need to do is just eat it and tell her it's delicious.
+<0250> \{古Í・父}It's called being decent. It's called having manners!
+<0251> That's not something I do for someone I'm meeting for the first time.
+<0252> \{古Í・父}The truth is always harsh, you see.
+<0253> \{古Í・父}How cold-hearted could you be to just come right out and give her the truth?!
+<0254> \{古Í・父}Just imagine if your parents suddenly told you one day that they actually picked you up as a baby from under a bridge!
+<0255> \{古Í・父}You'd feel a little blue, wouldn't ya?
+<0256> \{古Í・父}That's why you should tell her that bread tastes good.
+<0257> \{古Í・父}Well?! What do ya have to say?!
+<0258> \{\m{B}}...
+<0259> \{古Í・父}I'm not gonna let you act like this isn't your problem just because you're a customer.
+<0260> \{古Í・父}Everyone around here eats her bread and tells her it's delightful, like if clouds and rainbows had flavors, they'd taste like her bread.
+<0261> \{古Í・父}It's an unspoken rule. A code. A law!
+<0262> This is absurd.
+<0263> \{古Í・父}Don't break it.
+<0264> \{古Í・父}'Cause if you do, I'mma stomp a mudhole in ya, then walk it dry!
+<0265> What kind of ridiculous home have I walked into?
+<0266> \{古Í・父}Agh, that's a lot of leftover bread again.
+<0267> The man grumbles as he walks around the store.
+<0268> He starts grabbing bread off trays and stuffing them into plastic bags in front of me.
+<0269> \{古Í・父}What the...
+<0270> \{古Í・父}We've only sold one of Sanae's cracker breads!
+<0271> And it's in my hands.
+<0272> \{古Í・父}...These guys are going to Isogai-san's house, then.
+<0273> So he goes around sharing the leftovers with neighbors? Yuck, no one likes THAT guy.
+<0274> \{古Í・父}Aagh, this one hasn't sold at all either!
+<0275> \{\m{B}}(Now would be a good time to run...)
+<0276> I quietly do an about-face and attempt to exit the store.
+<0277> \{古Í・父}Hey, you! I recognize that uniform. Don't you go to the same school as my kid?
+<0278> ...He noticed.
+<0279> \{古Í・父}Hey, I said hold on.
+<0280> \{\m{B}}That's right, I do. So what?
+<0281> \{古Í・父}Are you Nagisa's friend?
+<0282> \{\m{B}}Yeah, you got a problem with that?
+<0283> \{古Í・父}Ugh... you should've said that earlier.
+<0284> \{古Í・父}Hey, Sanae! We're going all-out tonight!
+<0285> He approaches me and grabs both of my shoulders.
+<0286> \{\m{B}}I'm going home!
+<0287> He then starts dragging me.
+<0288> ...With an uncanny amount of force, wow.
+<0289> There's no way I can resist.
+<0290> The table is absolutely covered with rows of leftover bread.
+<0291> \{早苗}I'm sorry. I didn't know you were Nagisa's friend.
+<0292> \{早苗}Heh heh... I feel embarrassed now. If I'd known, I wouldn't have acted like that in front of you...
+<0293> I guess that's a frequent sight to her customers.
+<0294> \{古Í・父}Hah! Don't worry about it, Sanae. He's a little bit of a weirdo.
+<0295> \{早苗}You shouldn't say things like that to a customer.
+<0296> You can say that again.
+<0297> \{古Í・父}In any case, this is something to celebrate. I can't believe Nagisa was able to bring a friend to the house this fast!
+<0298> \{早苗}Not only that, but a boy, Akio-san!
+<0299> \{秋生}What?! A man?!?!
+<0300> What, did he just now notice?
+<0301> \{早苗}Maybe he's even her boyfriend.
+<0302> \{秋生}Pfft! Like I'd hand Nagisa over to a wuss like him! Get lost, scram!
+<0303> \{\m{B}}Okay, I'll leave.
+<0304> \{秋生}Hey, and you call yourself a man?! A real man would take her from me, even if it's by way of a vicious duel where we both brandish broken bottles and switchblades!
+<0305> \{秋生}But even if you tried... Even. If. You tried... I still wouldn't hand her over!
+<0306> \{\m{B}}Uh, which is it, because you basically just contradicted yourself there.
+<0307> \{早苗}Now, now... Just eat up, okay?
+<0308> Furukawa's mom grins as she recommends different kinds of bread to me.
+<0309> \{早苗}This one is popular. I think it's really delicious.
+<0310> Furukawa's dad practically burns holes right through me with his menacing stare, his eyes filled with rage and malice all the while.
+<0311> ..."An unspoken rule. \p
+<0312> A code. \p
+<0313> A law."
+<0314> What an awful home...
+<0315> \{声}I'm home!
+<0316> \{秋生}Ah!
+<0317> \{秋生}The princess has returned.
+<0318> It seems like Furukawa is finally back.
+<0319> I'm saved... \p
+<0320> I think?
+<0321> \{古Í}See? You're already getting along.
+<0322> \{秋生}That's right, my daughter. Just leave it to me.
+<0323> \{早苗}We wouldn't let your friend sit around and get bored.
+<0324> All three thrust their fists out toward one another.
+<0325> I just stare at the scene like an idiot.
+<0326> \{秋生}Why're you looking all stupid like that?
+<0327> \{\m{B}}Oh, I just thought it'd be best if I didn't get involved in anything having to do with this family. That's all. No big deal.
+<0328> \{秋生}Hah! Look at that, we're already such good friends that he's cracking snide jokes!
+<0329> \{古Í}That's wonderful.
+<0330> Furukawa seems to be happy from the bottom of her heart.
+<0331> I wonder... \p
+<0332> What's with this family?
+<0333> \{古Í}Are we having bread for dinner tonight?
+<0334> \{秋生}No, tonight's a celebration. We'll just have him take the bread home.
+<0335> \{古Í}Well, I bought ingredients for dinner, so I'll help cook.
+<0336> \{早苗}You two wait and be nice to each other.
+<0337> Furukawa's mom follows after her.
+<0338> \{秋生}...
+<0339> Now I'm all alone with her dad...
+<0340> \{秋生}You'll be eating something decent for dinner. Don't worry.
+<0341> \{\m{B}}...
+<0342> ...Looks like I missed my chance to get away.
+<0343> \{古Í}They were selling good meat at the store, so we made pork cutlet.
+<0344> \{古Í}It might not look very well made, but it tastes good.
+<0345> \{古Í}Put a bunch of shredded cabbage on your plate like this, then put this sauce on everything.
+<0346> So this is what Furukawa normally looks like.
+<0347> She's speaking a lot too.
+<0348> It's funny how different she is when she's around her family. Even this family.
+<0349> I must not be drawing out even half of the cheerfulness she normally has inside of her.
+<0350> I feel irritated.
+<0351> ...Irritated at myself for losing to this family.
+<0352> \{\m{B}}(Then again, we've only just met...)
+<0353> \{\m{B}}(I guess our relationship is just getting started...)
+<0354> \{\m{B}}(...Wait, why am I starting to feel this competitive?)
+<0355> \{秋生}This is tasty!
+<0356> \{古Í}Really? I'm so glad to hear that.
+<0357> \{秋生}Isn't that right, kiddo?
+<0358> \{早苗}You know, I never learned your name.
+<0359> \{古Í}He's 
+<0360> -san. 
+<0361> \ 
+<0362> -san.
+<0363> \{秋生}Pff, what a lame name.
+<0364> \{秋生}You should change it to 
+<0365> \ Galaxy. Now that's a name with scale, eh?
+<0366> \{早苗}What a wonderful name. May I call you Galaxy-san?
+<0367> \{\m{B}}Of course not! My name's 
+<0368> .
+<0369> \{秋生}Oh, I know then... Make your family name Universe. Universe Galaxy. Now that's epic!
+<0370> \{早苗}Oh that's good. May I call you Universe-san?
+<0371> \{\m{B}}My name's 
+<0372> ...
+<0373> \{秋生}You sure do like to nitpick. Sanae, do you have any ideas?
+<0374> \{早苗}Hmm... what about Cosmic 
+<0375> ?
+<0376> \{秋生}Gaahaha! That's great!
+<0377> \{早苗}May I call you Cosmic-san, then?
+<0378> \{\m{B}}I just told you, it's 
+<0379> ...
+<0380> \{秋生}Hey, Cosmic. What's life like at Nagisa's school?
+<0381> \{\m{B}}It's 
+<0382> ...
+<0383> \{古Í}Ehehe.
+<0384> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0385> She seems so honestly happy...
+<0386> \{秋生}Hey, Cosmo.
+<0387> \{\m{B}}How many name changes are we up to at this point?
+<0388> \{秋生}Wha...?
+<0389> \{秋生}That's a pretty large-scale name you got there...
+<0390> \{秋生}But something's still missing with your name.
+<0391> \{秋生}I'll think up a good name for you.
+<0392> \{秋生}How about Hand-sized 
+<0393> \ 
+<0394> ?
+<0395> Am I a pet or something?
+<0396> \{秋生}Because no matter how big you might be, you're always in the palm of someone's hand.
+<0397> \{早苗}That's a rude thing to say, Akio-san.
+<0398> \{秋生}Then you think up a good name for him.
+<0399> \{早苗}Well, how about a name that, in addition to size, symbolizes a being that has transcended the flow of time...
+<0400> \{早苗}
+<0401> \ 
+<0402> \ Eternal.
+<0403> \{秋生}Sanae, you've got a real knack for this.
+<0404> \{早苗}May I call you 
+<0405> \ 
+<0406> \ Eternal, then?
+<0407> \{\m{B}}Mm, no, no not so much. 
+<0408> \ 
+<0409> \ will do just fine...
+<0410> \{秋生}Oh, and why don't we add a name that means that you can only be controlled by someone incredible?
+<0411> \{秋生}
+<0412> \ 
+<0413> \ Eternal Aznable's Custom.
+<0414> \{早苗}May I call you 
+<0415> \ 
+<0416> \ Eternal Aznable's Custom, then?
+<0417> \{秋生}Man, that's long.
+<0418> \{早苗}You're right. Then how about Aznable-san for short?
+<0419> \{\m{B}}Wow, talk about not letting a joke die. You guys sure are keeping this one going, aren't ya?
+<0420> \{秋生}Hey, Aznable. What's life like at Nagisa's school?
+<0421> \{\m{B}}
+<0422> .
+<0423> \{古Í}Ehehe.
+<0424> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0425> She seems so honestly happy...
+<0426> \{秋生}Hey, Red Comet.
+<0427> \{\m{B}}How many name changes are we up to at this point?
+<0428> \{秋生}Oh, and we should give you a subtitle that makes you sound like the high point in your series.
+<0429> \{秋生}
+<0430> \ 
+<0431> \ Eternal: ~The Secret Treasure of the Dragon Valley~
+<0432> Sounds like a terrible video game.
+<0433> \{早苗}That's quite long...
+<0434> \{早苗}May I call you Dragon Valley-san for short?
+<0435> \{\m{B}}Sure, if that was my name. But, you know, it's not. So...
+<0436> \{秋生}Hey, Valley. What's life like at Nagisa's school?
+<0437> \{\m{B}}
+<0438> .
+<0439> \{古Í}Ehehe.
+<0440> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0441> She seems so honestly happy...
+<0442> \{秋生}Hey, Valerie.
+<0443> \{\m{B}}How many name changes are we up to at this point?
+<0444> I watch closely as the family interacts with each other.
+<0445> \{古Í}It's gotten pretty late... is that all right?
+<0446> \{\m{B}}...
+<0447> \{古Í}
+<0448> -san?
+<0449> \{\m{B}}...Sorry, it just seemed strange to me.
+<0450> \{古Í}Hm? What did?
+<0451> \{\m{B}}That there were families like this. You're all so close.
+<0452> \{古Í}Really?
+<0453> This seems to feel absolutely normal to her.
+<0454> After being with them for a while, I feel uncomfortable. At the same time, I also feel a sense of frustrated embarrassment. 
+<0455> Why is that?
+<0456> I was suddenly tossed into a situation where I stood out... then I was treated like a child...
+<0457> What exactly was I feeling?
+<0458> The time I just spent with Furukawa's family...
+<0459> The mood in there was so... foreign to me. It seemed like something that'd take place on a different planet.
+<0460> My spirits noticeably dampen.
+<0461> I just want to go home and sleep on this for the night.
+<0462> \{\m{B}}(But unfortunately...)
+<0463> The living room.
+<0464> My father is sitting in a corner, his back hunched over.
+<0465> As I see him, I'm overcome with anger.
+<0466> \{\m{B}}Hey, old man. If you're gonna sleep, you should at least lie down.
+<0467> With nowhere to channel my emotions, I simply suppress them and calmly say the words.
+<0468> \{親父}...
+<0469> No answer.
+<0470> Either he's sleeping, or he just doesn't feel like listening...
+<0471> I can't really tell the difference these days.
+<0472> \{\m{B}}Hey, Dad.
+<0473> I try calling him something else.
+<0474> \{親父}...
+<0475> He slowly raises his head and squints his eyes open.
+<0476> He peers up at me.
+<0477> I wonder how I look in his eyes...
+<0478> Does he really see my face as the face of his own son...?
+<0479> \{親父}Oh, now look at that...
+<0480> \{親父}I hope I didn't cause you any trouble again, 
+<0481> -kun...
+<0482> The scene before me turns red for a moment.
+<0483> \{\m{B}}...
+<0484> But after that, I leave as I always do.
+<0485> Behind me, I hear an imploring voice repeating my name.
+<0486> ...With a "-kun" attached to it.
+<0487> What did I come all the way here for...?
+<0488> What'd I plan to do once I got here...?
+<0489> A feeling of nostalgia hits me like a truck.
+<0490> Nostalgia for a kindness I knew long, long ago.
+<0491> I... don't think I'd ever known something like that.
+<0492> And yet, despite how distant that memory is, it still feels so familiar. Like it happened only yesterday.
+<0493> But just a little earlier, I'd been watching on as something like that took place again right in front of me.
+<0494> When they treated me like a child... I returned to being a child...
+<0495> But all I did was feel annoyed by that.
+<0496> ......
+<0497> If you'd like...
+<0498> I hear a voice right behind me.
+<0499> I turn back to look in its direction...
+<0500> And see... a girl.
+<0501> She looks like an illusion ─ purity itself.
+<0502> \{古Í}I can...
+<0503> The words flow from her mouth.
+<0504> \{古Í}I can take you.
+<0505> She slowly closes her eyes...
+<0506> \{古Í}To the place where wishes are granted.
+<0507> This is her declaration to me.
+<0508> This small... messenger from another world.
+<0509> We stand there in the freezing atmosphere.
+<0510> In the place closest to the entrance to that world.
+<0511> \{\m{B}}Ah...
+<0512> I force myself to make a sound. My body feels as though it's been paralyzed.
+<0513> \{\m{B}}Yeah...
+<0514> My voice trembles... as it answers.
+<0515> The girl opens her eyes.
+<0516> And then...
+<0517> \{古Í}What are you doing here?
+<0518> Her face returns to normal.
+<0519> To the one of simple purity that I know.
+<0520> \{\m{B}}...
+<0521> \{\m{B}}Uh... nothing really...
+<0522> \{古Í}That's strange. You just went home.
+<0523> \{\m{B}}Well...
+<0524> \{古Í}Is there something you need to do at my house?
+<0525> \{\m{B}}No, not really...
+<0526> I've calmed back down.
+<0527> \{\m{B}}It was just a little too early to go home...
+<0528> \{古Í}But it's already so late...
+<0529> \{古Í}Oh, that's right. You're a delinquent, 
+<0530> -san.
+<0531> \{\m{B}}Yep, that's me.
+<0532> \{古Í}It's probably hard being that way, huh...
+<0533> \{\m{B}}Nah. You don't need to worry about me, though. I do this 'cause I want to, remember?
+<0534> \{古Í}It seems like it'd get boring.
+<0535> \{\m{B}}What about you, Furukawa? Are you out shopping again?
+<0536> \{古Í}No.
+<0537> She immediately replies in the negative.
+<0538> \{古Í}I'm practicing for a play.
+<0539> I see. That makes sense.
+<0540> \{古Í}I always practice at night in the park.
+<0541> \{\m{B}}This late at night...? Isn't that, you know, dangerous?
+<0542> \{古Í}I was practicing a little later than normal today. I usually practice earlier, but I'm all right.
+<0543> \{古Í}I was actually on my way back here when I saw you. I was reciting some of my lines for you; that's what I was saying before.
+<0544> \{\m{B}}I see...
+<0545> \{古Í}I would be happy if you could give me some feedback.
+<0546> \{\m{B}}Well...
+<0547> If that was all a performance... then it's definitely worthy of praise.
+<0548> But I can't find the words to praise her with.
+<0549> \{\m{B}}Hurry up and go home.
+<0550> \{古Í}...
+<0551> \{古Í}...I think I'm going to take tomorrow off from school.
+<0552> \{\m{B}}It's a joke, stupid. Don't act so devastated.
+<0553> \{古Í}
+<0554> -san, your jokes are cruel.
+<0555> \{古Í}I was actually starting to cry.
+<0556> She starts wiping the edges of her eyes with her finger.
+<0557> She's like a small child.
+<0558> \{古Í}
+<0559> -san, are you still not going to go home after this?
+<0560> \{\m{B}}Nope, gonna stay out a while longer.
+<0561> \{古Í}You'll be late again for school tomorrow.
+<0562> \{\m{B}}Yeah, maybe...
+<0563> \{\m{B}}But that's fine. I'm a delinquent, after all.
+<0564> \{古Í}I wonder if that's really true.
+<0565> \{古Í}I still have a hard time believing you.
+<0566> \{古Í}You don't seem like a delinquent at all, 
+<0567> -san.
+<0568> \{\m{B}}That's just how some of us delinquents are.
+<0569> \{古Í}You said that you got in fights with your father.
+<0570> \{\m{B}}Yeah, I did.
+<0571> \{古Í}Does it have something to do with that?
+<0572> \{古Í}You'll get in a fight with your father if you see each other, so you walk around outside until he falls asleep...
+<0573> \{古Í}That makes you late to school all the time, which causes everyone to whisper that you're a delinquent...
+<0574> \{古Í}Am I wrong?
+<0575> What a sharp girl.
+<0576> Either that, or I said so much about my personal life that it was easy to guess all of that.
+<0577> \{\m{B}}You're wrong.
+<0578> I don't confirm it for her. I want to look cool. Calm. Collected.
+<0579> \{古Í}Are you sure I'm wrong?
+<0580> \{\m{B}}We barely know each other... I'm shocked you're able to come up with all of that.
+<0581> \{古Í}I can... because of you, 
+<0582> -san.
+<0583> \{古Í}I thought there must be some sort of reason for why you do the things you do. That's...
+<0584> \{古Í}That's just the feeling I had, I guess.
+<0585> \{\m{B}}...
+<0586> \{\m{B}}Even if that was the case...
+<0587> \{\m{B}}What were you gonna do about it?
+<0588> I try asking her.
+<0589> \{古Í}You're the one who gave me courage, 
+<0590> -san...
+<0591> \{古Í}So I want to help you in return.
+<0592> \{古Í}I want to give you courage.
+<0593> \{\m{B}}The courage to face off against my old man...?
+<0594> \{古Í}No, you shouldn't confront him. You need to understand each other.
+<0595> \{\m{B}}How?
+<0596> \{古Í}That...
+<0597> \{古Í}That's something that takes a lot of time.
+<0598> \{\m{B}}Yeah. I bet it does.
+<0599> \{\m{B}}We're just kids.
+<0600> I look far off into the distance. Above the roofs of the houses in town, the night clouds shine dimly from the light of the moon.
+<0601> \{古Í}If you'd like... you can come to my house.
+<0602> Furukawa's voice breaks my trance.
+<0603> It must be the proposal she came up with after struggling to think of something in the last few moments.
+<0604> \{古Í}I think it would be good if you put some distance between you and your father, and gave each other time to think.
+<0605> \{古Í}You two are family... so I'm sure you'll start to miss each other once you're apart.
+<0606> \{古Í}Doing that will make you remember that you really do love each other...
+<0607> \{古Í}And then, maybe you'll be able to sit down and talk the next time you meet.
+<0608> \{古Í}Also, this way you'll at least be able to go to sleep at a decent hour, so you won't be late for school.
+<0609> \{古Í}Two birds with one stone.
+<0610> She must have had to make an effort to say all that.
+<0611> \{古Í}What do you think, 
+<0612> -san?
+<0613> \{古Í}Would you like to do that?
+<0614> I would
+<0615> I couldn't possibly
+<0616> \{\m{B}}Yeah, I guess so...
+<0617> \{\m{B}}It'd be nice if I could.
+<0618> \{古Í}Okay. Then let's.
+<0619> \{\m{B}}You idiot...
+<0620> \{\m{B}}You trust people too easily.
+<0621> I turn my back to her.
+<0622> \{古Í}You're the one who decided to speak to me of all people, 
+<0623> -san...
+<0624> Her voice is tense.
+<0625> \{古Í}You're the one who said you'd help me find drama club members...
+<0626> \{古Í}That alone is enough to make you a good person in my eyes.
+<0627> I start to walk off.
+<0628> I don't hear any other words from her.
+<0629> \{\m{B}}There's no way I could do that...
+<0630> \{古Í}Why is that?
+<0631> \{\m{B}}You've only just met me, plus I'm a student with bad behavior, and I'm a guy.
+<0632> \{\m{B}}You're practically asking me to have my way with you by saying we should live together.
+<0633> \{古Í}I... wouldn't mind if you had your way with me.
+<0634> \{\m{B}}...
+<0635> \{\m{B}}...What do you mean when you say that?
+<0636> \{古Í}...What?
+<0637> She has no idea what I'm talking about.
+<0638> \{\m{B}}Don't ever say that again.
+<0639> \{古Í}Um... say what?
+<0640> \{\m{B}}All of it. That you want me to stay at your house, that you don't mind me having my way with you...
+<0641> \{古Í}Oh, okay... I understand.
+<0642> \{古Í}...
+<0643> \{古Í}I... seem to have said something I shouldn't have... I'm sorry.
+<0644> She bows her head.
+<0645> ...I don't want to see this any longer.
+<0646> \{\m{B}}It doesn't really matter.
+<0647> \{\m{B}}Well, I'm going home.
+<0648> \{古Í}Okay. Good night.
+<0649> \{\m{B}}Yeah...
