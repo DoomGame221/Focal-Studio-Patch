@@ -30,7 +30,7 @@
 * ⚡ **Rust-Powered Compilation:** คอมไพล์ไฟล์สคริปต์ `.utf` / `.org` และแพ็กเข้า `Seen.txt` ได้โดยตรงอย่างรวดเร็ว
 * 🛡️ **Anti-Corruption Byte-Patching:** ระบบคำนวณ Placeholder ป้องกันการแพตช์ซ้ำซ้อนหรือทับ Opcode คำสั่งของเอนจินเกม (แก้ไขปัญหาเกมค้าง / Text เละ 100%)
 * 🚫 **Anti-HTML Entity Leakage Guard:** ระบบกรองรหัส `&#...;` และแปลงเครื่องหมายวรรคตอนอัตโนมัติ (ป้องกันบั๊กตัวอักษร `&` ทำเกมค้าง)
-* 🔤 **Automated TTF Font Patcher:** ระบบสร้างและประกอบฟอนต์ภาษาไทย PUA (Private Use Area) ครบ **1,072 คลัสเตอร์** ลงใน `DFRule71-Patch.ttf` อัตโนมัติ
+* 🔤 **Automated TTF Font Patcher:** ระบบสร้างและประกอบฟอนต์ภาษาไทย PUA (Private Use Area) ครบ **1,085 คลัสเตอร์** ลงใน `DFRule71-Patch.ttf` อัตโนมัติ
 * 🔒 **System Subroutine Hard Guard:** ระบบคุ้มครองและล็อกไบนารีแอนิเมชันระดับต่ำ เช่น `SEEN0001` (Giant Swing) ไม่ให้ถูกคอมไพเลอร์เขียนทับ
 * 🔄 **Auto Steam Sync:** ตรวจจับตำแหน่งติดตั้งเกมบน Steam อัตโนมัติ พร้อมซิงก์ไฟล์ `Seen.txt` และฟอนต์เข้าโฟลเดอร์เกมและ `vn/` พร้อมกัน
 * 📦 **Dual Workspace Sync:** ซิงก์โค้ดและไบนารีให้ตรงกัน 100% ระหว่างโฟลเดอร์ Root และ `Rust-Tool/`
@@ -43,9 +43,9 @@
 
 | หมวดหมู่ | จำนวนที่ทำเสร็จ | จำนวนทั้งหมดในเกม | สัดส่วนความคืบหน้า |
 | :--- | :---: | :---: | :---: |
-| 📁 **จำนวนไฟล์ฉาก (Scenes)** | **24** ฉากเสร็จสมบูรณ์ *(+1 บางส่วน)* | 199 ฉาก | **12.56%** |
-| 📝 **บทสนทนาภาษาไทย (Dialogue Lines)** | **3,190** บรรทัด | ~106,200 บรรทัด | **3.00%** |
-| 🔤 **คลัสเตอร์ตัวอักษร PUA ในฟอนต์** | **1,072** คลัสเตอร์ | ครอบคลุมทั้งเกม | **100%** |
+| 📁 **จำนวนไฟล์ฉาก (Scenes)** | **28** ฉากเสร็จสมบูรณ์ *(+1 บางส่วน)* | 199 ฉาก | **14.57%** |
+| 📝 **บทสนทนาภาษาไทย (Dialogue Lines)** | **5,015** บรรทัด | ~106,200 บรรทัด | **4.72%** |
+| 🔤 **คลัสเตอร์ตัวอักษร PUA ในฟอนต์** | **1,085** คลัสเตอร์ | ครอบคลุมทั้งเกม | **100%** |
 
 ### 📜 รายชื่อฉากที่แปลเสร็จสมบูรณ์แล้ว (24 Scenes):
 <details>
@@ -87,7 +87,7 @@
 ```mermaid
 graph TD
     A[UTF/decompiled_go/SEENxxxx.utf] -->|1. Segment & Decompose Sara Am| B[clannad-thai-tool-rs]
-    M[thai_pua_mapping.json 1,072 Clusters] -->|PUA UTF-16 Mapping| B
+    M[thai_pua_mapping.json 1,085 Clusters] -->|PUA UTF-16 Mapping| B
     B -->|2. Generate Temp Shift-JIS & Anti-Collision Placeholders| C[rlc2026.exe]
     C -->|3. Compile Bytecode| D[Temporary TXT.rl]
     D -->|4. Safe Byte-Patch Gaiji 0xF0..0xF7 & Clean HTML Entities| E[Byte-Patched Clean TXT]
@@ -122,7 +122,7 @@ Clannad-Experimental-Lab/
 │   └── backup/                   # ไฟล์สำรอง (_ORIGINAL.utf และ _THAI.utf)
 ├── rldev-tools/                  # เครื่องมือ RealLive คอมไพเลอร์ (kprl, rlc, kfn)
 ├── fonts/                        # ฟอนต์ต้นฉบับและฟอนต์ที่แพตช์แล้ว
-├── thai_pua_mapping.json         # ตารางจับคู่สระ/วรรณยุกต์ไทย -> PUA Unicode (1,072 คลัสเตอร์)
+├── thai_pua_mapping.json         # ตารางจับคู่สระ/วรรณยุกต์ไทย -> PUA Unicode (1,085 คลัสเตอร์)
 └── Cargo.toml                    # การตั้งค่าโปรเจกต์ Rust
 ```
 
@@ -153,7 +153,7 @@ cargo build --release
 *(ระบบจะข้ามฉากระบบ `SEEN0001` โดยอัตโนมัติเพื่อป้องกันแอนิเมชันเสียหาย)*
 
 #### 🔤 สร้างและอัปเดตฟอนต์ภาษาไทย (Font Patcher)
-สแกนข้อความภาษาไทย ประกอบ Glyph ใหม่ทั้ง 1,072 คลัสเตอร์ และบันทึกลงฟอนต์เกม:
+สแกนข้อความภาษาไทย ประกอบ Glyph ใหม่ทั้ง 1,085 คลัสเตอร์ และบันทึกลงฟอนต์เกม:
 ```powershell
 .\target\release\clannad-thai-tool-rs.exe patch-font
 ```
@@ -206,5 +206,5 @@ cargo build --release
 ---
 
 <div align="center">
-<i>"คุณชอบโรงเรียนนี้ไหมค่ะ ..."</i> 🌸
+<i>"คูณชอบโรงเรียนนี้ไหมค่ะ ..."</i> 🌸
 </div>

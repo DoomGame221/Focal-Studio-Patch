@@ -224,7 +224,7 @@ fn run() -> Result<()> {
             let options =
                 compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
             let mut scenes = Vec::new();
-            let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9999"];
+            let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
             for entry in fs::read_dir(&options.decompiled)? {
                 let path = entry?.path();
                 let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
@@ -689,18 +689,19 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
         .replace(".TXT", "")
         .replace(".RL", "");
 
-    if scene == "SEEN0001" {
-        println!("SEEN0001: Preserved genuine Giant Swing animation bytecode (skipping text recompiler to prevent animation freeze).");
-        let final_txt = opt.decompiled.join("SEEN0001.TXT");
+    let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+    if system_subroutines.contains(&scene.as_str()) {
+        println!("{scene}: Preserved genuine system subroutine bytecode (skipping text recompiler to prevent crash/freeze).");
+        let final_txt = opt.decompiled.join(format!("{scene}.TXT"));
         if final_txt.exists() {
             run_process(
                 Command::new(&opt.kprl)
                     .arg("-a")
                     .arg(&opt.seen)
-                    .arg("SEEN0001.TXT")
+                    .arg(format!("{scene}.TXT"))
                     .current_dir(&opt.decompiled),
             )?;
-            println!("OK: packed SEEN0001.TXT into {}", opt.seen.display());
+            println!("OK: packed {scene}.TXT into {}", opt.seen.display());
             if let Some(parent) = opt.seen.parent() {
                 let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
                 if vn_data_seen.is_file() && vn_data_seen != opt.seen {
