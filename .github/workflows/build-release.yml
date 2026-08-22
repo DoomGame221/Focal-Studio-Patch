@@ -1,0 +1,175 @@
+name: 🌸 Build CLANNAD Thai Patch & Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Tag name for release (e.g. v1.0.0, v2.8-patch)'
+        required: true
+        default: 'v1.0.0'
+        type: string
+      release_title:
+        description: 'Release Title (optional, defaults to Tag name)'
+        required: false
+        type: string
+      create_git_tag:
+        description: 'Create and push Git tag if it does not exist?'
+        required: false
+        default: true
+        type: boolean
+      is_prerelease:
+        description: 'Mark as pre-release?'
+        required: false
+        default: false
+        type: boolean
+      is_draft:
+        description: 'Save as draft release?'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    name: 🔨 Build Seen.txt, Patch Font & Release
+    runs-on: windows-latest
+
+    steps:
+      - name: 📥 Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 🏷️ Determine Tag and Release Name
+        id: vars
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TAG="${{ github.event.inputs.tag_name }}"
+            TITLE="${{ github.event.inputs.release_title }}"
+            if [ -z "$TITLE" ]; then
+              TITLE="$TAG"
+            fi
+            echo "tag=$TAG" >> $GITHUB_OUTPUT
+            echo "title=$TITLE" >> $GITHUB_OUTPUT
+            echo "create_tag=${{ github.event.inputs.create_git_tag }}" >> $GITHUB_OUTPUT
+          else
+            TAG="${GITHUB_REF#refs/tags/}"
+            echo "tag=$TAG" >> $GITHUB_OUTPUT
+            echo "title=$TAG" >> $GITHUB_OUTPUT
+            echo "create_tag=false" >> $GITHUB_OUTPUT
+          fi
+
+      - name: 🦀 Setup Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: ⚡ Cache Cargo Dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "Rust-Tool -> Rust-Tool/target"
+
+      - name: 🔨 Build clannad-thai-tool-rs Binary
+        shell: bash
+        run: |
+          cd Rust-Tool
+          cargo build --release
+          cp target/release/clannad-thai-tool-rs.exe ./
+          cp target/release/clannad-thai-tool-rs.exe ../
+          echo "Built clannad-thai-tool-rs successfully."
+
+      - name: 🔤 Patch & Build Thai TTF Font (DFRule71.ttf)
+        shell: bash
+        run: |
+          ./clannad-thai-tool-rs.exe update-font \
+            --font-in "Rust-Tool/migmix-1m-regular.ttf" \
+            --font-out "DFRule71.ttf" \
+            --font-name "DFRuLei-W7"
+          echo "Generated DFRule71.ttf successfully."
+
+      - name: 📦 Prepare Base Seen.txt
+        shell: bash
+        run: |
+          if [ ! -f "Seen.txt" ]; then
+            if [ -f "UTF/backup/Seen.txt" ]; then
+              cp UTF/backup/Seen.txt Seen.txt
+            else
+              echo "Creating blank Seen.txt archive..."
+              ./rldev-tools/bin/kprl16.exe -c Seen.txt
+            fi
+          fi
+          echo "Seen.txt ready."
+
+      - name: 📝 Audit & Compile All Thai Scenes into Seen.txt
+        shell: bash
+        run: |
+          ./clannad-thai-tool-rs.exe compile-all \
+            --seen Seen.txt \
+            --decompiled-dir UTF/decompiled_go \
+            --compiler rldev-tools/bin/rlc2026.exe \
+            --kprl rldev-tools/bin/kprl16.exe \
+            --kfn rldev-tools/KFN/reallive.kfn \
+            --mapping thai_pua_mapping.json
+          echo "All scenes compiled and packed into Seen.txt successfully."
+
+      - name: 📦 Create Release Zip Package
+        shell: bash
+        run: |
+          TAG="${{ steps.vars.outputs.tag }}"
+          PKG_NAME="Clannad-Thai-Patch-${TAG}"
+          mkdir -p "${PKG_NAME}"
+          cp Seen.txt "${PKG_NAME}/"
+          cp DFRule71.ttf "${PKG_NAME}/"
+          cp README.md "${PKG_NAME}/" || true
+          cp LICENSE "${PKG_NAME}/" || true
+          
+          cat << 'EOF' > "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt"
+========================================================================
+🌸 วิธีติดตั้ง CLANNAD Thai Patch (Steam HD Edition)
+========================================================================
+
+1. เปิดโฟลเดอร์ที่ติดตั้งเกม CLANNAD ในเครื่องของคุณ
+   (โดยปกติจะอยู่ที่: C:\Program Files (x86)\Steam\steamapps\common\CLANNAD)
+
+2. ก๊อปปี้ไฟล์ Seen.txt ไปวางทับใน:
+   - โฟลเดอร์หลักของเกม (CLANNAD/)
+   - และในโฟลเดอร์ vn/data/ (CLANNAD/vn/data/)
+
+3. ก๊อปปี้ไฟล์ DFRule71.ttf ไปวางทับใน:
+   - โฟลเดอร์ฟอนต์ของเกม (CLANNAD/vn/Font/)
+
+4. เข้าเกมผ่าน Steam และสนุกกับภาษาไทยได้เลย! 🌸
+========================================================================
+EOF
+
+          7z a -tzip "${PKG_NAME}.zip" "${PKG_NAME}"
+
+      - name: 🏷️ Push Git Tag (if manual trigger)
+        if: steps.vars.outputs.create_tag == 'true'
+        shell: bash
+        run: |
+          TAG="${{ steps.vars.outputs.tag }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git tag -a "$TAG" -m "Release $TAG created via GitHub Actions"
+          git push origin "$TAG" || echo "Tag may already exist, continuing..."
+
+      - name: 🚀 Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.vars.outputs.tag }}
+          name: ${{ steps.vars.outputs.title }}
+          draft: ${{ github.event.inputs.is_draft || false }}
+          prerelease: ${{ github.event.inputs.is_prerelease || false }}
+          generate_release_notes: true
+          files: |
+            Clannad-Thai-Patch-${{ steps.vars.outputs.tag }}.zip
+            Seen.txt
+            DFRule71.ttf
+            clannad-thai-tool-rs.exe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
