@@ -1,3 +1,7 @@
+
+pub fn contains_thai(s: &str) -> bool {
+    s.chars().any(|c| ('\u{0E01}'..='\u{0E5B}').contains(&c))
+}
 use std::collections::HashMap;
 use std::fs;
 use std::io::{BufRead, BufReader};
@@ -362,4 +366,99 @@ pub fn import_scene_text(template_utf_path: &Path, trans_txt_path: &Path, out_ut
     fs::write(out_utf_path, out_utf_lines.join("\r\n") + "\r\n")?;
 
     Ok(replaced_count)
+}
+
+/// Exports all eligible scenes from decompiled_dir into out_dir
+pub fn export_all_scenes(decompiled_dir: &Path, out_dir: &Path, force: bool) -> Result<(usize, usize)> {
+    fs::create_dir_all(out_dir)?;
+    let mut total_lines = 0;
+    let mut scenes_count = 0;
+
+    let mut scenes: Vec<String> = Vec::new();
+    for entry in fs::read_dir(decompiled_dir)? {
+        let entry = entry?;
+        let path = entry.path();
+        if path.is_file() {
+            if let Some(ext) = path.extension().and_then(|e| e.to_str()) {
+                let ext_lower = ext.to_ascii_lowercase();
+                if ext_lower == "utf" || ext_lower == "sjs" {
+                    if let Some(stem) = path.file_stem().and_then(|s| s.to_str()) {
+                        let stem_upper = stem.to_ascii_uppercase();
+                        if stem_upper.starts_with("SEEN") && !stem_upper.contains("TEMP") && !stem_upper.contains("DEBUG") && !stem_upper.contains("THAI") {
+                            if !scenes.contains(&stem_upper) {
+                                scenes.push(stem_upper);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    scenes.sort();
+
+    for scene in &scenes {
+        let utf = decompiled_dir.join(format!("{scene}.utf"));
+        let sjs = decompiled_dir.join(format!("{scene}.sjs"));
+        let src_path = if utf.exists() { utf } else { sjs };
+        if !src_path.exists() {
+            continue;
+        }
+
+        // Check if already translated to Thai (unless force is true)
+        if !force {
+            if let Ok(content) = fs::read_to_string(&src_path) {
+                if contains_thai(&content) {
+                    continue;
+                }
+            }
+        }
+
+        let out_file = out_dir.join(format!("{scene}_trans.txt"));
+        if let Ok(count) = export_scene_text(&src_path, &out_file) {
+            if count > 0 {
+                scenes_count += 1;
+                total_lines += count;
+                println!("  ✓ [{scenes_count}] {scene}: exported {count} dialogue lines");
+            } else {
+                let _ = fs::remove_file(&out_file);
+            }
+        }
+    }
+
+    Ok((scenes_count, total_lines))
+}
+
+/// Imports all translated .txt files from trans_dir into decompiled_dir
+pub fn import_all_scenes(trans_dir: &Path, decompiled_dir: &Path, template_dir: Option<&Path>) -> Result<(usize, usize)> {
+    let mut total_lines = 0;
+    let mut scenes_count = 0;
+
+    if !trans_dir.exists() {
+        return Ok((0, 0));
+    }
+
+    for entry in fs::read_dir(trans_dir)? {
+        let entry = entry?;
+        let path = entry.path();
+        if path.is_file() {
+            let name = path.file_name().unwrap().to_str().unwrap();
+            if name.ends_with("_trans.txt") {
+                let scene = name.replace("_trans.txt", "");
+                let target_utf = decompiled_dir.join(format!("{scene}.utf"));
+                let tmpl_path = template_dir
+                    .map(|d| d.join(format!("{scene}.utf")))
+                    .unwrap_or_else(|| target_utf.clone());
+
+                if tmpl_path.exists() {
+                    if let Ok(count) = import_scene_text(&tmpl_path, &path, &target_utf) {
+                        scenes_count += 1;
+                        total_lines += count;
+                        println!("  ✓ [{scenes_count}] {scene}: imported {count} translated lines");
+                    }
+                }
+            }
+        }
+    }
+
+    Ok((scenes_count, total_lines))
 }

@@ -1,6 +1,6 @@
 pub mod font_patcher;
-pub mod rlbabel_codegen;
 pub mod text_extractor;
+pub mod rlbabel_codegen;
 pub mod ttf_builder;
 pub mod ttf_glyph_composer;
 
@@ -86,10 +86,6 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
-        #[arg(long, default_value_t = false)]
-        sync_game: bool,
-        #[arg(long, default_value_t = false)]
-        no_sync: bool,
     },
     /// Compile every .sjs/.utf file which contains Thai dialogue.
     CompileAll {
@@ -105,10 +101,6 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
-        #[arg(long, default_value_t = false)]
-        sync_game: bool,
-        #[arg(long, default_value_t = false)]
-        no_sync: bool,
     },
     /// Compile a Thai scene using rlbabel VWF bytecode macros/subroutines.
     RlbabelCompile {
@@ -209,10 +201,6 @@ enum Commands {
         render_scale_y: f64,
         #[arg(long, default_value_t = 0.60)]
         adv_scale: f64,
-        #[arg(long, default_value_t = false)]
-        sync_game: bool,
-        #[arg(long, default_value_t = false)]
-        no_sync: bool,
     },
 }
 
@@ -240,7 +228,6 @@ struct CompileOptions {
     kfn: PathBuf,
     seen: PathBuf,
     mapping: Mapping,
-    sync_game: bool,
 }
 
 fn main() {
@@ -279,36 +266,8 @@ fn run() -> Result<()> {
         } => {
             let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
             let out_folder = out_dir.unwrap_or_else(|| root.join("translations"));
-            let mut count_scenes = 0;
-            let mut total_lines = 0;
-            let mut skipped_scenes = 0;
-            for entry in fs::read_dir(&decompiled)? {
-                let path = entry?.path();
-                if let Some(ext) = path.extension().and_then(OsStr::to_str) {
-                    if ext.eq_ignore_ascii_case("utf") || ext.eq_ignore_ascii_case("sjs") {
-                        let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
-                        let stem_upper = stem.to_ascii_uppercase();
-                        let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
-                        if !stem.contains('_') && (!stem_upper.starts_with("SEEN9") && !system_subroutines.contains(&stem_upper.as_str()) || force) {
-                            let content = read_utf8_lossy(&path)?;
-                            if !force && contains_thai(&content) {
-                                skipped_scenes += 1;
-                                continue;
-                            }
-                            let out_file = out_folder.join(format!("{stem}_trans.txt"));
-                            if let Ok(lines) = text_extractor::export_scene_text(&path, &out_file) {
-                                count_scenes += 1;
-                                total_lines += lines;
-                            }
-                        }
-                    }
-                }
-            }
-            if skipped_scenes > 0 {
-                println!("✓ Exported {total_lines} dialogue lines across {count_scenes} untranslated scenes into {} (skipped {skipped_scenes} already-translated Thai scenes)", out_folder.display());
-            } else {
-                println!("✓ Exported {total_lines} dialogue lines across {count_scenes} scenes into {}", out_folder.display());
-            }
+            let (scenes_count, total_lines) = text_extractor::export_all_scenes(&decompiled, &out_folder, force)?;
+            println!("✓ Export-all completed: exported {total_lines} dialogue lines across {scenes_count} scene(s) to {}", out_folder.display());
         }
         Commands::ImportText {
             scene,
@@ -317,16 +276,14 @@ fn run() -> Result<()> {
             template_dir,
         } => {
             let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let template_folder = template_dir.unwrap_or_else(|| decompiled.clone());
             let scene_clean = scene.trim().to_ascii_uppercase().replace(".TXT", "").replace(".RL", "").replace(".UTF", "").replace(".SJS", "");
             let trans_path = trans_file.unwrap_or_else(|| root.join("translations").join(format!("{scene_clean}_trans.txt")));
-            if !trans_path.exists() {
-                return Err(format!("Translation text file not found: {}", trans_path.display()).into());
-            }
-            let template_utf = template_folder.join(format!("{scene_clean}.utf"));
             let target_utf = decompiled.join(format!("{scene_clean}.utf"));
-            let count = text_extractor::import_scene_text(&template_utf, &trans_path, &target_utf)?;
-            println!("✓ Imported {count} dialogue lines into {}", target_utf.display());
+            let tmpl_path = template_dir
+                .map(|d| d.join(format!("{scene_clean}.utf")))
+                .unwrap_or_else(|| target_utf.clone());
+            let count = text_extractor::import_scene_text(&tmpl_path, &trans_path, &target_utf)?;
+            println!("✓ Imported {count} translated lines into {}", target_utf.display());
         }
         Commands::ImportAll {
             trans_dir,
@@ -334,28 +291,9 @@ fn run() -> Result<()> {
             template_dir,
         } => {
             let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let template_folder = template_dir.unwrap_or_else(|| decompiled.clone());
             let trans_folder = trans_dir.unwrap_or_else(|| root.join("translations"));
-            if !trans_folder.is_dir() {
-                return Err(format!("Translations directory not found: {}", trans_folder.display()).into());
-            }
-            let mut count_scenes = 0;
-            let mut total_lines = 0;
-            for entry in fs::read_dir(&trans_folder)? {
-                let path = entry?.path();
-                if let Some(stem) = path.file_stem().and_then(OsStr::to_str) {
-                    let scene_clean = stem.replace("_trans", "").to_ascii_uppercase();
-                    let template_utf = template_folder.join(format!("{scene_clean}.utf"));
-                    if template_utf.exists() {
-                        let target_utf = decompiled.join(format!("{scene_clean}.utf"));
-                        if let Ok(lines) = text_extractor::import_scene_text(&template_utf, &path, &target_utf) {
-                            count_scenes += 1;
-                            total_lines += lines;
-                        }
-                    }
-                }
-            }
-            println!("✓ Imported {total_lines} dialogue lines across {count_scenes} scenes from {}", trans_folder.display());
+            let (scenes_count, total_lines) = text_extractor::import_all_scenes(&trans_folder, &decompiled, template_dir.as_deref())?;
+            println!("✓ Import-all completed: imported {total_lines} translated lines across {scenes_count} scene(s) into {}", decompiled.display());
         }
         Commands::Compile {
             scene,
@@ -365,11 +303,9 @@ fn run() -> Result<()> {
             kprl,
             kfn,
             mapping,
-            sync_game,
-            no_sync,
         } => {
             compile_scene(
-                &compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping, sync_game, no_sync)?,
+                &compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?,
                 &scene,
             )?;
         }
@@ -380,11 +316,9 @@ fn run() -> Result<()> {
             kprl,
             kfn,
             mapping,
-            sync_game,
-            no_sync,
         } => {
             let options =
-                compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping, sync_game, no_sync)?;
+                compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
             let mut scenes = Vec::new();
             let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
             for entry in fs::read_dir(&options.decompiled)? {
@@ -597,10 +531,7 @@ fn run() -> Result<()> {
             render_scale_x,
             render_scale_y,
             adv_scale,
-            sync_game,
-            no_sync,
         } => {
-            let sync = if no_sync { Some(false) } else if sync_game { Some(true) } else { None };
             font_patcher::update_font(
                 &root,
                 font_in,
@@ -610,7 +541,7 @@ fn run() -> Result<()> {
                 render_scale_x,
                 render_scale_y,
                 adv_scale,
-                sync,
+                None,
             )?;
         }
     }
@@ -636,8 +567,9 @@ fn rlbabel_compile_options(
     } else {
         let candidates = [
             absolute_from(&root, &seen)?,
+            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
+            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
             PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
             root.join("Seen.txt"),
         ];
         candidates
@@ -804,16 +736,6 @@ fn count_scenes_in_dir(dir: &Path) -> usize {
     }
 }
 
-fn resolve_sync_game(sync_flag: bool, no_sync_flag: bool) -> Result<bool> {
-    if no_sync_flag {
-        return Ok(false);
-    }
-    if sync_flag {
-        return Ok(true);
-    }
-    font_patcher::ask_sync_patch_installed()
-}
-
 fn compile_options(
     root: PathBuf,
     seen: PathBuf,
@@ -822,34 +744,30 @@ fn compile_options(
     kprl: Option<PathBuf>,
     kfn: Option<PathBuf>,
     mapping: Option<PathBuf>,
-    sync_game: bool,
-    no_sync: bool,
 ) -> Result<CompileOptions> {
     let decompiled = resolve_decompiled_dir(&root, decompiled)?;
     let compiler = tool_path(compiler, &root, &["rlc2026.exe", "rlc.exe"])?;
     let kprl = tool_path(kprl, &root, &["kprl16.exe", "kprl.exe"])?;
     let kfn = tool_path(kfn, &root, &["reallive.kfn"])?;
     
-    let sync = resolve_sync_game(sync_game, no_sync)?;
     let seen_path = if seen.is_file() {
-        absolute_from(&root, &seen)?
-    } else if !sync {
-        let local_seen = root.join("Seen.txt");
-        if !local_seen.exists() {
-            let _ = Command::new(&kprl).arg("-c").arg(&local_seen).output();
-        }
-        local_seen
+        seen
     } else {
         let candidates = [
+            absolute_from(&root, &seen)?,
+            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
+            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
             PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
             root.join("Seen.txt"),
         ];
         candidates
             .into_iter()
             .find(|p| p.is_file())
-            .unwrap_or_else(|| root.join("Seen.txt"))
+            .ok_or_else(|| format!(
+                "Seen.txt not found (checked root and standard Steam paths). Pass --seen with the full path to the game's Seen.txt."
+            ))?
     };
+
     Ok(CompileOptions {
         seen: seen_path,
         mapping: load_mapping(&mapping_path(&root, mapping))?,
@@ -858,7 +776,6 @@ fn compile_options(
         compiler,
         kprl,
         kfn,
-        sync_game: sync,
     })
 }
 
@@ -881,65 +798,48 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
                     .arg(format!("{scene}.TXT"))
                     .current_dir(&opt.decompiled),
             )?;
-            if let Ok(f) = fs::OpenOptions::new().write(true).open(&opt.seen) {
-                let _ = f.set_modified(std::time::SystemTime::now());
-            }
             println!("OK: packed {scene}.TXT into {}", opt.seen.display());
-            if opt.sync_game {
-                let steam_vn_seen_targets = [
-                    PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-                    PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-                ];
-                let mut synced = 0;
-                for target in &steam_vn_seen_targets {
-                    if let Some(parent) = target.parent() {
-                        if parent.is_dir() && *target != opt.seen {
-                            if let Ok(bytes) = fs::read(&opt.seen) {
-                                if fs::write(target, bytes).is_ok() {
-                                    if let Ok(f) = fs::OpenOptions::new().write(true).open(target) {
-                                        let _ = f.set_modified(std::time::SystemTime::now());
-                                    }
-                                    println!("  ✓ Synced into {}", target.display());
-                                    synced += 1;
-                                }
-                            }
-                        }
-                    }
+            if let Some(parent) = opt.seen.parent() {
+                let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
+                if vn_data_seen.is_file() && vn_data_seen != opt.seen {
+                    let _ = fs::copy(&opt.seen, &vn_data_seen);
+                    println!("  ✓ Synced into {}", vn_data_seen.display());
                 }
-                if synced > 0 {
-                    println!("✓ Synced Seen.txt into {synced} vn/data/ location(s).");
-                }
-            } else {
-                println!("→ Skipping Steam sync: Seen.txt saved locally at {}", opt.seen.display());
             }
         }
         return Ok(());
     }
 
     let sjs = opt.decompiled.join(format!("{scene}.sjs"));
-    let resource = if sjs.exists() {
-        sjs
+    let (resource, is_utf) = if sjs.exists() {
+        (sjs, false)
     } else {
-        opt.decompiled.join(format!("{scene}.utf"))
+        (opt.decompiled.join(format!("{scene}.utf")), true)
     };
     let org = opt.decompiled.join(format!("{scene}.org"));
     if !resource.exists() || !org.exists() {
         return Err(format!("missing source resource or .org for {scene}").into());
     }
-    // IMPORTANT: Always compile temporary resources as .sjs (Shift-JIS).
-    // When rlc compiles .utf resources, it generates a 4-byte length UTF string table
-    // which corrupts string table offsets for RealLiveSteam.dll (causing the game to
-    // read single characters like 'i' and freeze/crash).
-    let ext = "sjs";
+    let ext = if is_utf { "utf" } else { "sjs" };
     let temp_resource_name = format!("{scene}_temp.{ext}");
     let temp_resource = opt.decompiled.join(&temp_resource_name);
     let temp_org = opt.decompiled.join(format!("{scene}_temp.org"));
     let source = read_utf8_lossy(&resource)?;
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
-    fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
-    let (org_text, _org_encoding) = decode_text_auto(&fs::read(&org)?);
-    let updated_org = rewrite_org(&org_text, &scene, &temp_resource_name);
-    fs::write(&temp_org, encode_sjis_lossy(&updated_org))?;
+    if is_utf {
+        fs::write(&temp_resource, updated.as_bytes())?;
+    } else {
+        fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
+    }
+    let (org_text, org_encoding) = decode_text_auto(&fs::read(&org)?);
+    let updated_org = rewrite_org(&org_text, &scene, ext, &temp_resource_name);
+    fs::write(
+        &temp_org,
+        match org_encoding {
+            TextEncoding::Utf8 => updated_org.into_bytes(),
+            TextEncoding::ShiftJis => encode_sjis_lossy(&updated_org),
+        },
+    )?;
     println!(
         "{scene}: {thai_lines} Thai dialogue lines ({} placeholders)",
         placeholders.len()
@@ -1036,32 +936,12 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let _ = fs::remove_file(&temp_resource);
     let _ = fs::remove_file(&temp_org);
     println!("OK: packed {scene}.TXT into {}", opt.seen.display());
-    if opt.sync_game {
-        let steam_vn_seen_targets = [
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-        ];
-        let mut synced = 0;
-        for target in &steam_vn_seen_targets {
-            if let Some(parent) = target.parent() {
-                if parent.is_dir() && *target != opt.seen {
-                    if let Ok(bytes) = fs::read(&opt.seen) {
-                        if fs::write(target, bytes).is_ok() {
-                            if let Ok(f) = fs::OpenOptions::new().write(true).open(target) {
-                                let _ = f.set_modified(std::time::SystemTime::now());
-                            }
-                            println!("  ✓ Synced into {}", target.display());
-                            synced += 1;
-                        }
-                    }
-                }
-            }
+    if let Some(parent) = opt.seen.parent() {
+        let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
+        if vn_data_seen.is_file() && vn_data_seen != opt.seen {
+            let _ = fs::copy(&opt.seen, &vn_data_seen);
+            println!("  ✓ Synced into {}", vn_data_seen.display());
         }
-        if synced > 0 {
-            println!("✓ Synced Seen.txt into {synced} vn/data/ location(s).");
-        }
-    } else {
-        println!("→ Skipping Steam sync: Seen.txt saved locally at {}", opt.seen.display());
     }
     Ok(())
 }
@@ -1180,12 +1060,12 @@ fn split_tags(text: &str) -> Vec<String> {
     }
     out
 }
-fn rewrite_org(org: &str, scene: &str, temp: &str) -> String {
-    let mut s = org.replace("{-# cp utf8 #-", "{-# cp shift_jis #-");
-    s = s.replace(&format!("#resource '{scene}.utf'"), &format!("#resource '{temp}'"))
-         .replace(&format!("#resource '{scene}.sjs'"), &format!("#resource '{temp}'"))
-         .replace(&format!("#resource \"{scene}.utf\""), &format!("#resource '{temp}'"))
-         .replace(&format!("#resource \"{scene}.sjs\""), &format!("#resource '{temp}'"));
+fn rewrite_org(org: &str, scene: &str, ext: &str, temp: &str) -> String {
+    let base = format!("{scene}.{ext}");
+    let mut s = org.replace(
+        &format!("#resource '{base}'"),
+        &format!("#resource '{temp}'"),
+    );
     s = s.replace(
         &format!("#file '{scene}.TXT.rl'"),
         &format!("#file '{scene}_temp.TXT.rl'"),
@@ -1464,7 +1344,8 @@ fn make_placeholder(counter: usize, byte_len: usize) -> Result<Vec<u8>> {
 /// strictly preventing HTML entity leakage (e.g. `&#8212;` or `&#3621;`)
 /// into the RealLive bytecode stream.
 fn encode_sjis_lossy(s: &str) -> Vec<u8> {
-    let (bytes, _, _) = SHIFT_JIS.encode(s);
+    let normalized = normalize_punctuation(s);
+    let (bytes, _, _) = SHIFT_JIS.encode(&normalized);
     let raw = bytes.into_owned();
     if raw.windows(2).any(|w| w == b"&#") {
         let mut clean = Vec::new();
