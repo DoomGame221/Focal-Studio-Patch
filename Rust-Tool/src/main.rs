@@ -917,28 +917,28 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     }
 
     let sjs = opt.decompiled.join(format!("{scene}.sjs"));
-    let (resource, is_utf) = if sjs.exists() {
-        (sjs, false)
+    let resource = if sjs.exists() {
+        sjs
     } else {
-        (opt.decompiled.join(format!("{scene}.utf")), true)
+        opt.decompiled.join(format!("{scene}.utf"))
     };
     let org = opt.decompiled.join(format!("{scene}.org"));
     if !resource.exists() || !org.exists() {
         return Err(format!("missing source resource or .org for {scene}").into());
     }
-    let ext = if is_utf { "utf" } else { "sjs" };
+    // IMPORTANT: Always compile temporary resources as .sjs (Shift-JIS).
+    // When rlc compiles .utf resources, it generates a 4-byte length UTF string table
+    // which corrupts string table offsets for RealLiveSteam.dll (causing the game to
+    // read single characters like 'i' and freeze/crash).
+    let ext = "sjs";
     let temp_resource_name = format!("{scene}_temp.{ext}");
     let temp_resource = opt.decompiled.join(&temp_resource_name);
     let temp_org = opt.decompiled.join(format!("{scene}_temp.org"));
     let source = read_utf8_lossy(&resource)?;
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
-    if is_utf {
-        fs::write(&temp_resource, updated.as_bytes())?;
-    } else {
-        fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
-    }
+    fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
     let (org_text, org_encoding) = decode_text_auto(&fs::read(&org)?);
-    let updated_org = rewrite_org(&org_text, &scene, ext, &temp_resource_name);
+    let updated_org = rewrite_org(&org_text, &scene, &temp_resource_name);
     fs::write(
         &temp_org,
         match org_encoding {
@@ -1042,12 +1042,32 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let _ = fs::remove_file(&temp_resource);
     let _ = fs::remove_file(&temp_org);
     println!("OK: packed {scene}.TXT into {}", opt.seen.display());
-    if let Some(parent) = opt.seen.parent() {
-        let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
-        if vn_data_seen.is_file() && vn_data_seen != opt.seen {
-            let _ = fs::copy(&opt.seen, &vn_data_seen);
-            println!("  ✓ Synced into {}", vn_data_seen.display());
+    if opt.sync_game {
+        let steam_vn_seen_targets = [
+            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
+            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
+        ];
+        let mut synced = 0;
+        for target in &steam_vn_seen_targets {
+            if let Some(parent) = target.parent() {
+                if parent.is_dir() && *target != opt.seen {
+                    if let Ok(bytes) = fs::read(&opt.seen) {
+                        if fs::write(target, bytes).is_ok() {
+                            if let Ok(f) = fs::OpenOptions::new().write(true).open(target) {
+                                let _ = f.set_modified(std::time::SystemTime::now());
+                            }
+                            println!("  ✓ Synced into {}", target.display());
+                            synced += 1;
+                        }
+                    }
+                }
+            }
         }
+        if synced > 0 {
+            println!("✓ Synced Seen.txt into {synced} vn/data/ location(s).");
+        }
+    } else {
+        println!("→ Skipping Steam sync: Seen.txt saved locally at {}", opt.seen.display());
     }
     Ok(())
 }
@@ -1166,12 +1186,12 @@ fn split_tags(text: &str) -> Vec<String> {
     }
     out
 }
-fn rewrite_org(org: &str, scene: &str, ext: &str, temp: &str) -> String {
-    let base = format!("{scene}.{ext}");
-    let mut s = org.replace(
-        &format!("#resource '{base}'"),
-        &format!("#resource '{temp}'"),
-    );
+fn rewrite_org(org: &str, scene: &str, temp: &str) -> String {
+    let mut s = org.replace("{-# cp utf8 #-", "{-# cp shift_jis #-");
+    s = s.replace(&format!("#resource '{scene}.utf'"), &format!("#resource '{temp}'"))
+         .replace(&format!("#resource '{scene}.sjs'"), &format!("#resource '{temp}'"))
+         .replace(&format!("#resource \"{scene}.utf\""), &format!("#resource '{temp}'"))
+         .replace(&format!("#resource \"{scene}.sjs\""), &format!("#resource '{temp}'"));
     s = s.replace(
         &format!("#file '{scene}.TXT.rl'"),
         &format!("#file '{scene}_temp.TXT.rl'"),
