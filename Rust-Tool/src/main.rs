@@ -287,7 +287,9 @@ fn run() -> Result<()> {
                 if let Some(ext) = path.extension().and_then(OsStr::to_str) {
                     if ext.eq_ignore_ascii_case("utf") || ext.eq_ignore_ascii_case("sjs") {
                         let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
-                        if !stem.contains('_') {
+                        let stem_upper = stem.to_ascii_uppercase();
+                        let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+                        if !stem.contains('_') && (!stem_upper.starts_with("SEEN9") && !system_subroutines.contains(&stem_upper.as_str()) || force) {
                             let content = read_utf8_lossy(&path)?;
                             if !force && contains_thai(&content) {
                                 skipped_scenes += 1;
