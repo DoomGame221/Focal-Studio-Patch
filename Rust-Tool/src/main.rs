@@ -832,7 +832,7 @@ fn compile_options(
     
     let sync = resolve_sync_game(sync_game, no_sync)?;
     let seen_path = if seen.is_file() {
-        seen
+        absolute_from(&root, &seen)?
     } else if !sync {
         let local_seen = root.join("Seen.txt");
         if !local_seen.exists() {
