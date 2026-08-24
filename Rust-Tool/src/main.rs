@@ -811,35 +811,33 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     }
 
     let sjs = opt.decompiled.join(format!("{scene}.sjs"));
-    let (resource, is_utf) = if sjs.exists() {
-        (sjs, false)
+    let resource = if sjs.exists() {
+        sjs
     } else {
-        (opt.decompiled.join(format!("{scene}.utf")), true)
+        opt.decompiled.join(format!("{scene}.utf"))
     };
     let org = opt.decompiled.join(format!("{scene}.org"));
     if !resource.exists() || !org.exists() {
         return Err(format!("missing source resource or .org for {scene}").into());
     }
-    let ext = if is_utf { "utf" } else { "sjs" };
-    let temp_resource_name = format!("{scene}_temp.{ext}");
+    // FORCE SJS compilation for ALL scenes (including UTF ones).
+    // UTF-mode compilation ({-# cp utf8 #-}) produces 4-byte string table
+    // headers that are INCOMPATIBLE with RealLiveSteam.dll, causing in-game
+    // freeze (only "i" displayed).  SJS mode produces 2-byte headers that
+    // the Steam engine handles correctly.
+    let ext = "sjs";
+    let temp_resource_name = format!("{scene}_temp.sjs");
     let temp_resource = opt.decompiled.join(&temp_resource_name);
     let temp_org = opt.decompiled.join(format!("{scene}_temp.org"));
     let source = read_utf8_lossy(&resource)?;
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
-    if is_utf {
-        fs::write(&temp_resource, updated.as_bytes())?;
-    } else {
-        fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
-    }
-    let (org_text, org_encoding) = decode_text_auto(&fs::read(&org)?);
+    // Always write temp resource as Shift-JIS
+    fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
+    let (org_text, _org_encoding) = decode_text_auto(&fs::read(&org)?);
     let updated_org = rewrite_org(&org_text, &scene, ext, &temp_resource_name);
-    fs::write(
-        &temp_org,
-        match org_encoding {
-            TextEncoding::Utf8 => updated_org.into_bytes(),
-            TextEncoding::ShiftJis => encode_sjis_lossy(&updated_org),
-        },
-    )?;
+    // Write temp .org as Shift-JIS WITHOUT normalize_punctuation
+    // (normalization converts ( → （ and , → ， which breaks opcode syntax)
+    fs::write(&temp_org, encode_sjis_raw(&updated_org))?;
     println!(
         "{scene}: {thai_lines} Thai dialogue lines ({} placeholders)",
         placeholders.len()
@@ -1060,12 +1058,18 @@ fn split_tags(text: &str) -> Vec<String> {
     }
     out
 }
-fn rewrite_org(org: &str, scene: &str, ext: &str, temp: &str) -> String {
-    let base = format!("{scene}.{ext}");
-    let mut s = org.replace(
-        &format!("#resource '{base}'"),
-        &format!("#resource '{temp}'"),
-    );
+fn rewrite_org(org: &str, scene: &str, _ext: &str, temp: &str) -> String {
+    // Force SJS codepage: replace UTF-8 header with shift_jis so rlc2026
+    // compiles in CP932 mode (2-byte string table headers)
+    let mut s = org.replacen("{-# cp utf8 #-", "{-# cp shift_jis #-", 1);
+    // Replace resource reference (try both .utf and .sjs original extensions)
+    for orig_ext in &["utf", "sjs"] {
+        let base = format!("{scene}.{orig_ext}");
+        s = s.replace(
+            &format!("#resource '{base}'"),
+            &format!("#resource '{temp}'"),
+        );
+    }
     s = s.replace(
         &format!("#file '{scene}.TXT.rl'"),
         &format!("#file '{scene}_temp.TXT.rl'"),
@@ -1364,6 +1368,14 @@ fn encode_sjis_lossy(s: &str) -> Vec<u8> {
         return clean;
     }
     raw
+}
+
+/// Encode to Shift-JIS WITHOUT normalize_punctuation.
+/// Used exclusively for .org files where punctuation normalization would
+/// corrupt opcode syntax: `(9050, 0)` would become `（9050， 0）`.
+fn encode_sjis_raw(s: &str) -> Vec<u8> {
+    let (bytes, _, _) = SHIFT_JIS.encode(s);
+    bytes.into_owned()
 }
 
 #[derive(Clone, Copy)]
