@@ -86,8 +86,8 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
-        #[arg(long)]
-        sync_game: Option<bool>,
+        #[arg(long, default_value_t = false)]
+        sync_game: bool,
         #[arg(long, default_value_t = false)]
         no_sync: bool,
     },
@@ -105,8 +105,8 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
-        #[arg(long)]
-        sync_game: Option<bool>,
+        #[arg(long, default_value_t = false)]
+        sync_game: bool,
         #[arg(long, default_value_t = false)]
         no_sync: bool,
     },
@@ -209,8 +209,8 @@ enum Commands {
         render_scale_y: f64,
         #[arg(long, default_value_t = 0.60)]
         adv_scale: f64,
-        #[arg(long)]
-        sync_game: Option<bool>,
+        #[arg(long, default_value_t = false)]
+        sync_game: bool,
         #[arg(long, default_value_t = false)]
         no_sync: bool,
     },
@@ -600,7 +600,7 @@ fn run() -> Result<()> {
             sync_game,
             no_sync,
         } => {
-            let sync = if no_sync { Some(false) } else { sync_game };
+            let sync = if no_sync { Some(false) } else if sync_game { Some(true) } else { None };
             font_patcher::update_font(
                 &root,
                 font_in,
@@ -804,12 +804,12 @@ fn count_scenes_in_dir(dir: &Path) -> usize {
     }
 }
 
-fn resolve_sync_game(passed_sync: Option<bool>, no_sync: bool) -> Result<bool> {
-    if no_sync {
+fn resolve_sync_game(sync_flag: bool, no_sync_flag: bool) -> Result<bool> {
+    if no_sync_flag {
         return Ok(false);
     }
-    if let Some(b) = passed_sync {
-        return Ok(b);
+    if sync_flag {
+        return Ok(true);
     }
     font_patcher::ask_sync_patch_installed()
 }
@@ -822,7 +822,7 @@ fn compile_options(
     kprl: Option<PathBuf>,
     kfn: Option<PathBuf>,
     mapping: Option<PathBuf>,
-    sync_game: Option<bool>,
+    sync_game: bool,
     no_sync: bool,
 ) -> Result<CompileOptions> {
     let decompiled = resolve_decompiled_dir(&root, decompiled)?;
