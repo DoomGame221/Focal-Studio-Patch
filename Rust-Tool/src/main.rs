@@ -937,15 +937,9 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let source = read_utf8_lossy(&resource)?;
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
     fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
-    let (org_text, org_encoding) = decode_text_auto(&fs::read(&org)?);
+    let (org_text, _org_encoding) = decode_text_auto(&fs::read(&org)?);
     let updated_org = rewrite_org(&org_text, &scene, &temp_resource_name);
-    fs::write(
-        &temp_org,
-        match org_encoding {
-            TextEncoding::Utf8 => updated_org.into_bytes(),
-            TextEncoding::ShiftJis => encode_sjis_lossy(&updated_org),
-        },
-    )?;
+    fs::write(&temp_org, encode_sjis_lossy(&updated_org))?;
     println!(
         "{scene}: {thai_lines} Thai dialogue lines ({} placeholders)",
         placeholders.len()
@@ -1470,8 +1464,7 @@ fn make_placeholder(counter: usize, byte_len: usize) -> Result<Vec<u8>> {
 /// strictly preventing HTML entity leakage (e.g. `&#8212;` or `&#3621;`)
 /// into the RealLive bytecode stream.
 fn encode_sjis_lossy(s: &str) -> Vec<u8> {
-    let normalized = normalize_punctuation(s);
-    let (bytes, _, _) = SHIFT_JIS.encode(&normalized);
+    let (bytes, _, _) = SHIFT_JIS.encode(s);
     let raw = bytes.into_owned();
     if raw.windows(2).any(|w| w == b"&#") {
         let mut clean = Vec::new();
