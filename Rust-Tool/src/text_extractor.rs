@@ -93,7 +93,7 @@ pub fn export_scene_text(utf_path: &Path, out_path: &Path) -> Result<usize> {
     let scene_name = utf_path.file_stem().and_then(|s| s.to_str()).unwrap_or("SCENE");
 
     out_lines.push(format!("# ========================================================================"));
-    out_lines.push(format!("# 🌸 CLANNAD Translation File: {scene_name}"));
+    out_lines.push(format!("# CLANNAD Dialogue Translation File: {scene_name}"));
     out_lines.push(format!("# Format: <tag> [Speaker] Text to translate"));
     out_lines.push(format!("# Lines starting with # are comments and will be ignored during import."));
     out_lines.push(format!("# ========================================================================\n"));

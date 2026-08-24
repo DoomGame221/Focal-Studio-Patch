@@ -370,7 +370,7 @@ pub fn select_thai_font_interactive(root: &Path, explicit: Option<PathBuf>) -> R
 }
 
 pub fn ask_sync_patch_installed() -> Result<bool, Box<dyn std::error::Error>> {
-    print!("\n❓ คุณได้ติดตั้งแพตช์ภาษาไทยในตัวเกม Steam แล้วหรือยัง? (y/N) [Enter = N]: ");
+    print!("\n❓ Have you installed the Thai patch in your Steam CLANNAD game? Sync to vn/? (y/N) [Enter = N]: ");
     let _ = io::stdout().flush();
     let mut input = String::new();
     if io::stdin().read_line(&mut input).is_ok() {

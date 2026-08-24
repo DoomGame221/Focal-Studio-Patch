@@ -39,13 +39,16 @@ enum Commands {
         #[arg(long)]
         out_dir: Option<PathBuf>,
     },
-    /// Extract dialogue text from all scenes into translations/ folder.
+    /// Extract dialogue text from untranslated scenes into translations/ folder (skips already-translated Thai scenes).
     #[command(alias = "extract-all")]
     ExportAll {
         #[arg(long)]
         decompiled_dir: Option<PathBuf>,
         #[arg(long)]
         out_dir: Option<PathBuf>,
+        /// Force export of all scenes, including already-translated Thai scenes.
+        #[arg(long, default_value_t = false)]
+        force: bool,
     },
     /// Import translated text from a .txt file back into the target .utf scene.
     #[command(alias = "inject-text")]
@@ -272,17 +275,24 @@ fn run() -> Result<()> {
         Commands::ExportAll {
             decompiled_dir,
             out_dir,
+            force,
         } => {
             let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
             let out_folder = out_dir.unwrap_or_else(|| root.join("translations"));
             let mut count_scenes = 0;
             let mut total_lines = 0;
+            let mut skipped_scenes = 0;
             for entry in fs::read_dir(&decompiled)? {
                 let path = entry?.path();
                 if let Some(ext) = path.extension().and_then(OsStr::to_str) {
                     if ext.eq_ignore_ascii_case("utf") || ext.eq_ignore_ascii_case("sjs") {
                         let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
                         if !stem.contains('_') {
+                            let content = read_utf8_lossy(&path)?;
+                            if !force && contains_thai(&content) {
+                                skipped_scenes += 1;
+                                continue;
+                            }
                             let out_file = out_folder.join(format!("{stem}_trans.txt"));
                             if let Ok(lines) = text_extractor::export_scene_text(&path, &out_file) {
                                 count_scenes += 1;
@@ -292,7 +302,11 @@ fn run() -> Result<()> {
                     }
                 }
             }
-            println!("✓ Exported {total_lines} dialogue lines across {count_scenes} scenes into {}", out_folder.display());
+            if skipped_scenes > 0 {
+                println!("✓ Exported {total_lines} dialogue lines across {count_scenes} untranslated scenes into {} (skipped {skipped_scenes} already-translated Thai scenes)", out_folder.display());
+            } else {
+                println!("✓ Exported {total_lines} dialogue lines across {count_scenes} scenes into {}", out_folder.display());
+            }
         }
         Commands::ImportText {
             scene,
