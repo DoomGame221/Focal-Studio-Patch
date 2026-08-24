@@ -636,9 +636,8 @@ fn rlbabel_compile_options(
     } else {
         let candidates = [
             absolute_from(&root, &seen)?,
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
             PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
+            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
             root.join("Seen.txt"),
         ];
         candidates
@@ -843,9 +842,7 @@ fn compile_options(
     } else {
         let candidates = [
             PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
             PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
             root.join("Seen.txt"),
         ];
         candidates
@@ -884,6 +881,9 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
                     .arg(format!("{scene}.TXT"))
                     .current_dir(&opt.decompiled),
             )?;
+            if let Ok(f) = fs::OpenOptions::new().write(true).open(&opt.seen) {
+                let _ = f.set_modified(std::time::SystemTime::now());
+            }
             println!("OK: packed {scene}.TXT into {}", opt.seen.display());
             if opt.sync_game {
                 let steam_vn_seen_targets = [
@@ -894,9 +894,14 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
                 for target in &steam_vn_seen_targets {
                     if let Some(parent) = target.parent() {
                         if parent.is_dir() && *target != opt.seen {
-                            if let Ok(_) = fs::copy(&opt.seen, target) {
-                                println!("  ✓ Synced into {}", target.display());
-                                synced += 1;
+                            if let Ok(bytes) = fs::read(&opt.seen) {
+                                if fs::write(target, bytes).is_ok() {
+                                    if let Ok(f) = fs::OpenOptions::new().write(true).open(target) {
+                                        let _ = f.set_modified(std::time::SystemTime::now());
+                                    }
+                                    println!("  ✓ Synced into {}", target.display());
+                                    synced += 1;
+                                }
                             }
                         }
                     }
