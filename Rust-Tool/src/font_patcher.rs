@@ -567,6 +567,8 @@ pub fn update_font(
         let steam_vn_font_targets = [
             PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\Font\DFRule71.ttf"),
             PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\Font\DFRule71.ttf"),
+            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\DFRule71.ttf"),
+            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\DFRule71.ttf"),
         ];
 
         let mut synced = 0;
