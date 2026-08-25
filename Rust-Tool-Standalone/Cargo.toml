@@ -1,0 +1,17 @@
+[package]
+name = "clannad-tool-standalone"
+version = "1.0.0"
+edition = "2021"
+description = "Pure Standalone RealLive Bytecode Compiler, Seen.txt Archiver & Font Toolchain for CLANNAD"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+rustybuzz = "0.20.1"
+ttf-parser = "0.25.1"
+encoding_rs = "0.8"
+byteorder = "1.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+tempfile = "3.10"
