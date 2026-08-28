@@ -5,7 +5,7 @@
 #character '％Ａ'
 #character '早苗'
 #character '伊吹'
-#character '古Í'
+#character '古河'
 #character '渚'
 #character '声'
 #character '秋生'
@@ -20,7 +20,7 @@
 <0007> \{風子}Yes?
 <0008> Her face slowly turns to face me.
 <0009> \{風子}Ah... the weird person.
-<0010> \{\m{B}}The name is
+<0010> \{\m{B}}The name is 
 <0011> .
 <0012> Standing next to me, Nagisa seems to want to say something, but I signal for her to let me talk instead.
 <0013> \{\m{B}}Do you have any idea how much of a commotion you've caused?
@@ -50,7 +50,7 @@
 <0037> \{風子}...Fuko doesn't even know why she's here.
 <0038> \{\m{B}}...
 <0039> ......
-<0040> Everything's suddenly covered in silence.
+<0040> Everything's suddenly covered in silence. 
 <0041> Even the loud noises coming from the corridor seem to disappear.
 <0042> \{\m{B}}Listen, Fuko.
 <0043> \{風子}Yes?
@@ -72,7 +72,7 @@
 <0059> Yeah, right...
 <0060> \{\l{A}}Fuko Ibuki-san, you are Ibuki-sensei's sister, right?
 <0061> \{風子}Yes!
-<0062> \{風子}You hear that,
+<0062> \{風子}You hear that, 
 <0063> -san? There's someone who's heard of Onee-chan!
 <0064> \{\m{B}}Yeah, I heard... So someone actually knows...
 <0065> I totally forgot that \l{A} had to repeat a year....
@@ -114,7 +114,7 @@
 <0101> \{\l{A}}I'm back.
 <0102> \{早苗}Welcome back.
 <0103> Sanae-san is looking after the store.
-<0104> \{早苗}Good afternoon,
+<0104> \{早苗}Good afternoon, 
 <0105> -san.
 <0106> \{\m{B}}'Sup.
 <0107> \{\l{A}}Mom!
@@ -203,7 +203,7 @@
 <0190> Recognizing the woman, \l{A} raises her voice a little.
 <0191> Ah, I see. That's why.
 <0192> Just one look at her and I already understand why she can be so close to \l{A}. She seems to have this very soft touch to just about everything.
-<0193> Not to mention her staggering appearance.
+<0193> Not to mention her staggering appearance. 
 <0194> \{\l{A}}Ibuki-sensei!
 <0195> \l{A} quickens her step toward Ibuki.
 <0196> \{伊吹}Yes...?
@@ -246,63 +246,63 @@
 <0233> \{\l{A}}Yes.
 <0234> \{伊吹}Is he your boyfriend?
 <0235> A straight-on attack covered with a smile.
-<0236> \{古Í}No, he's not!
+<0236> \{古河}No, he's not!
 <0237> A straight-on denial.
-<0238> \{古Í}
+<0238> \{古河}
 <0239> -san already has someone much more wonderful...
 <0240> \{\m{B}}Nope, no one at the moment.
-<0241> \{古Í}Eh, ah, but I thought....
-<0242> \{古Í}In that case, I'm sure someone will appear before too long...
+<0241> \{古河}Eh, ah, but I thought....
+<0242> \{古河}In that case, I'm sure someone will appear before too long...
 <0243> \{伊吹}Or perhaps he has already found that person~
 <0244> ...Her words keep slamming on my embarrassment button.
-<0245> \{古Í}Huh?
-<0246> \{古Í}Who are you talking about...?
+<0245> \{古河}Huh?
+<0246> \{古河}Who are you talking about...?
 <0247> Only Furukawa doesn't seem to know the answer.
 <0248> \{伊吹}Please come here for a moment.
 <0249> Ibuki's whispering something to Furukawa, who is now standing next to her.
-<0250> \{古Í}...
+<0250> \{古河}...
 <0251> ...Furukawa looks down, reddening slightly.
-<0252> Ibuki's whispering something again as she laughs.
-<0253> \{古Í}I... I... but...
-<0254> \{古Í}I can't say that out... it's... a secret...!
+<0252> Ibuki's whispering something again as she laughs. 
+<0253> \{古河}I... I... but...
+<0254> \{古河}I can't say that out... it's... a secret...!
 <0255> She's hugging the bag of bread in her arms so tightly that it's in danger of being flattened.
 <0256> \{\m{B}}Furukawa, I think you should hand her the bags first.
-<0257> \{古Í}Ahh, I totally forgot about them. I'll give them to her now.
-<0258> \{古Í}Ibuki-sensei, this is some bread from our store. We hope you like it.
+<0257> \{古河}Ahh, I totally forgot about them. I'll give them to her now.
+<0258> \{古河}Ibuki-sensei, this is some bread from our store. We hope you like it.
 <0259> \{伊吹}Thank you very much.
 <0260> \{伊吹}But this much? This is quite a lot. Are you sure?
-<0261> \{古Í}There'll be leftovers regardless, and then Dad would have to go around handing it out. So please, don't worry about it.
+<0261> \{古河}There'll be leftovers regardless, and then Dad would have to go around handing it out. So please, don't worry about it.
 <0262> \{伊吹}If that's the case, then thank you very much.
 <0263> She lines up the four bags we handed her inside the entrance door.
 <0264> Then she turns back to me.
-<0265> \{伊吹}Speaking of which,
+<0265> \{伊吹}Speaking of which, 
 <0266> -san, we haven't been formally introduced.
-<0267> \{\m{B}}I'm
-<0268> \
+<0267> \{\m{B}}I'm 
+<0268> \ 
 <0269> . Nice to meet you.
 <0270> \{伊吹}Nice to meet you, too. I'm Kouko Ibuki.
 <0271> It might be because I know she used to be a teacher, but even a simple introduction somehow makes me nervous.
-<0272> \{伊吹}So,
+<0272> \{伊吹}So, 
 <0273> -san, what do you think about Nagisa-chan?
 <0274> That doesn't sound like something a teacher would ask at all!
-<0275> \{古Í}I-Ibuki-sensei!
+<0275> \{古河}I-Ibuki-sensei!
 <0276> Furukawa hastily gets in between us.
-<0277> \{古Í}You can't ask something like that!
-<0278> \{古Í}
+<0277> \{古河}You can't ask something like that!
+<0278> \{古河}
 <0279> -san, please forget what you just heard! Ehehe.
 <0280> She looks at me, feigning a smile.
 <0281> It's... cute.
 <0282> \{伊吹}Isn't Nagisa-chan cute~?
 <0283> She still hasn't given up.
-<0284> \{古Í}I'm not cute at all!
+<0284> \{古河}I'm not cute at all!
 <0285> \{伊吹}Nagisa-chan, you shouldn't let this chance go.
 <0286> ...What chance?
-<0287> \{古Í}Ah, I totally forgot. You haven't told us yet!
-<0288> \{古Í}Congratulations on your engagement!
+<0287> \{古河}Ah, I totally forgot. You haven't told us yet!
+<0288> \{古河}Congratulations on your engagement!
 <0289> \{渚}Er...
 <0290> \{渚}Yes... that's right...
 <0291> After a short pause, an embarrassed Nagisa manages to answer.
-<0292> \{渚}Here's
+<0292> \{渚}Here's 
 <0293> \ Tomoyo-kun.
 <0294> \{\m{B}}'Sup.
 <0295> I keep the greeting simple.
@@ -435,7 +435,7 @@
 <0422> Just how much is she willing to do for the sake of others...
 <0423> Looking through the glass panel on the door, we find Fuko sitting on a chair still working on her carving.
 <0424> With a hand still holding the sliding door, \l{A} keeps gazing at Fuko.
-<0425> \{\l{A}}Why does she keep on doing that... Do you know why,
+<0425> \{\l{A}}Why does she keep on doing that... Do you know why, 
 <0426> ?
 <0427> \{\m{B}}Yeah...
 <0428> \{\m{B}}She keeps going around, giving out handmade presents to people in exchange for a favor.
@@ -444,69 +444,69 @@
 <0431> \{\m{B}}Don't cry...
 <0432> \{\l{A}}I'll try not to.
 <0433> \{\l{A}}But instead of crying...
-<0434> \{古Í}I think... I want to help her.
+<0434> \{古河}I think... I want to help her.
 <0435> \{\m{B}}Help with "that"?
-<0436> \{古Í}No... until Ibuki-sensei's wedding... I want to help her with anything she intends on doing.
-<0437> \{古Í}To that end, if you could...
-<0438> \{古Í}If
+<0436> \{古河}No... until Ibuki-sensei's wedding... I want to help her with anything she intends on doing.
+<0437> \{古河}To that end, if you could...
+<0438> \{古河}If 
 <0439> -san could give me a hand, I would be really happy.
 <0440> \{\m{B}}But why?
-<0441> \{古Í}That is... because...
+<0441> \{古河}That is... because...
 <0442> Furukawa sinks deep into thought, though it doesn't take her long this time.
 <0443> She puts her face close to mine quickly...
-<0444> \{古Í}Because I'm sure it'll be really exciting!
+<0444> \{古河}Because I'm sure it'll be really exciting!
 <0445> She's pressing her words strongly.
 <0446> As she does, I pick up on a pleasant scent.
 <0447> I will...
 <0448> Help her
 <0449> Not help her
 <0450> \{\m{B}}Yeah...
-<0451> \{古Í}You are going to help us?
+<0451> \{古河}You are going to help us?
 <0452> \{\m{B}}I've got way too much time on my hands, anyway... Maybe this will help stave off some boredom.
-<0453> \{古Í}Of course it will! It will be so much fun for the three of us to work together!
-<0454> \{古Í}But...
-<0455> \{古Í}Because she's giving her very best...
-<0456> \{古Í}We have to help her by giving our full support.
-<0457> \{古Í}The fun is doubled while we try our best.
-<0458> \{古Í}With the three of us, there is nothing we can't do.
+<0453> \{古河}Of course it will! It will be so much fun for the three of us to work together!
+<0454> \{古河}But...
+<0455> \{古河}Because she's giving her very best...
+<0456> \{古河}We have to help her by giving our full support.
+<0457> \{古河}The fun is doubled while we try our best.
+<0458> \{古河}With the three of us, there is nothing we can't do.
 <0459> \{\m{B}}I sure hope so.
-<0460> \{古Í}Yes!
-<0461> \{古Í}Fuko-san!
+<0460> \{古河}Yes!
+<0461> \{古河}Fuko-san!
 <0462> Furukawa calls out to Fuko.
 <0463> \{風子}Yes?
-<0464> \{風子}Ah...
+<0464> \{風子}Ah... 
 <0465> -san and...
-<0466> \{古Í}May I introduce myself?
+<0466> \{古河}May I introduce myself?
 <0467> \{風子}Sure.
-<0468> \{古Í}My name is Nagisa Furukawa. Please just call me Nagisa.
+<0468> \{古河}My name is Nagisa Furukawa. Please just call me Nagisa.
 <0469> \{風子}Nagisa...-san.
-<0470> \{古Í}I would prefer if you left off the "san."
+<0470> \{古河}I would prefer if you left off the "san."
 <0471> \{風子}But... you are an upperclassman.
 <0472> \{\m{B}}Yep. Even above your typical upperclassman. She repeated a year, you know.
 <0473> \{\m{B}}But figuring in your two years of sleep, shouldn't you two be the same age?
 <0474> \{風子}No... if Nagisa-san's repeated a year, she's still one year older.
 <0475> \{\m{B}}Right. Then Nagisa is indeed the older one.
-<0476> \{古Í}Excuse me!
+<0476> \{古河}Excuse me!
 <0477> \{\m{B}}Huh?
 <0478> Just imagining me helping them makes me want to laugh.
 <0479> \{\m{B}}(As if a guy like me, who has been irresponsible all his life, would go around helping people.)
 <0480> Even though I want to stay with Furukawa for a bit longer, it's not worth getting wrapped up in all this.
 <0481> \{\m{B}}I'm not that dependable a person.
 <0482> For that exact reason, I tell her so.
-<0483> \{古Í}
+<0483> \{古河}
 <0484> -san, you rarely say anything nice, but you are a good person who cares about others.
-<0485> \{古Í}I know that very well.
+<0485> \{古河}I know that very well.
 <0486> \{\m{B}}You don't have very good eyes, do you?
 <0487> \{\m{B}}Or are you trying to flirt with me?
 <0488> \{\m{B}}If that's the case, things would be way more convenient.
-<0489> \{古Í}I'm not flirting...!
-<0490> \{古Í}I would... not do such a thing...
+<0489> \{古河}I'm not flirting...!
+<0490> \{古河}I would... not do such a thing...
 <0491> \{\m{B}}Well, then, must be the former. You should go learn more about how to evaluate people.
 <0492> Having said those words, I turn my back on her.
 <0493> \{\m{B}}I won't be staying...
 <0494> \{\m{B}}But give it your best shot.
-<0495> \{古Í}...
-<0496> \{古Í}Ah... Okay!
+<0495> \{古河}...
+<0496> \{古河}Ah... Okay!
 <0497> Having heard her reply, I decide to depart.
 <0498> \{渚}Could you please give her a hand?
 <0499> \{\m{B}}Help with "that"?
@@ -533,7 +533,7 @@
 <0520> \{渚}Fuko-san!
 <0521> Nagisa calls out to Fuko.
 <0522> \{風子}Yes?
-<0523> \{風子}Ah...
+<0523> \{風子}Ah... 
 <0524> -san and...
 <0525> \{渚}May I introduce myself?
 <0526> \{風子}Sure.
@@ -605,7 +605,7 @@
 <0592> \{渚}Fuko-san, is your finger all right?
 <0593> Nagisa calls out to Fuko.
 <0594> \{風子}Huh?
-<0595> \{風子}Ah...
+<0595> \{風子}Ah... 
 <0596> -san and...
 <0597> \{渚}I'm Nagisa. Is the cut deep?
 <0598> \{風子}Ah, yes. But I licked it, so it's already healed.
@@ -642,7 +642,7 @@
 <0629> \{風子}Yes?
 <0630> \{\l{A}}Can we come here and help you tomorrow?
 <0631> \{風子}...Yes?
-<0632> \{\l{A}}I have heard from
+<0632> \{\l{A}}I have heard from 
 <0633> \ about you.
 <0634> \{\l{A}}And how hard you're trying for Ibuki-sensei's sake.
 <0635> \{\l{A}}Please let me help. I want to do something for Ibuki-sensei, too.
@@ -697,7 +697,7 @@
 <0684> Fuko cautiously approaches her.
 <0685> When Fuko's come close enough, \l{A} stretches forward and embraces the much tinier girl.
 <0686> \{風子}...
-<0687> \{\m{B}}(How are you going into a trance just by being hugged...)
+<0687> \{\m{B}}(How are you going into a trance just by being hugged...) 
 <0688> \{風子}...
 <0689> \{\m{B}}Once she goes into this mode, it will take some time for her to recover.
 <0690> \{\l{A}}Recover from what?
@@ -762,12 +762,12 @@
 <0749> \{\m{B}}Fuko Isogai... Well, whatever works.
 <0750> \{\l{A}}I'm back.
 <0751> We enter the store.
-<0752> Sanae-san and the old man are closing the store.
+<0752> Sanae-san and the old man are closing the store. 
 <0753> \{秋生}Ooh, good to see you back, daughter.
 <0754> \{早苗}Welcome back.
 <0755> They both turn to our direction.
 <0756> And stop their eyes on Fuko and me.
-<0757> \{早苗}Good evening,
+<0757> \{早苗}Good evening, 
 <0758> -san.
 <0759> \{\m{B}}'Sup.
 <0760> \{早苗}And this young lady here... have we met before?
@@ -827,7 +827,7 @@
 <0814> ...I should stop her.
 <0815> But with Sanae-san right nearby, I can only watch as Fuko accepts the bread.
 <0816> \{秋生}Don't leave your nose open while eating that. Bye.
-<0817> The moment he's gone, the atmosphere falls into silence.
+<0817> The moment he's gone, the atmosphere falls into silence. 
 <0818> \{風子}...
 <0819> Still with the bread in her hand, Fuko steps inside the store.
 <0820> \{\m{B}}Go over there.
@@ -862,7 +862,7 @@
 <0849> , don't you feel at all bad for hitting her for no reason like that?
 <0850> I put my hand on \l{A}'s shoulder and pull her closer.
 <0851> \{\m{B}}(That idiot simply took the name from the neighbor's nameplate.)
-<0852> \{\l{A}}(Please calm down,
+<0852> \{\l{A}}(Please calm down, 
 <0853> .)
 <0854> \{\l{A}}(I'll do something about it.)
 <0855> \{\m{B}}(Just what are you going to do?)
@@ -905,8 +905,8 @@
 <0892> Not knowing how to reply, Fuko falls into silence.
 <0893> However, eventually, she gives us a little nod.
 <0894> \{早苗}There's nothing to worry about. If Nagisa's help isn't enough, I'll lend a hand, too.
-<0895> As Sanae-san says these words, she gently touches Fuko's cheek with her hand.
-<0896> Fuko seems greatly pleased with that as she tilts her head to press her cheek into Sanae-san's hand.
+<0895> As Sanae-san says these words, she gently touches Fuko's cheek with her hand. 
+<0896> Fuko seems greatly pleased with that as she tilts her head to press her cheek into Sanae-san's hand. 
 <0897> \{\l{A}}I want to do that, too!
 <0898> Nagisa extends an arm and places her hand on Fuko's other cheek.
 <0899> Sandwiched between the two gentle hands, Fuko shows us an embarrassed smile.
@@ -915,7 +915,7 @@
 <0902> Knowing that, I can put myself at ease now.
 <0903> I haven't any idea how harsh a situation Fuko's experiencing, but as long as she stays in this house, loneliness is the one thing she won't feel.
 <0904> \{\m{B}}Guess I'll take my leave now.
-<0905> \{早苗}What's the hurry,
+<0905> \{早苗}What's the hurry, 
 <0906> -san? I thought you were going to stay for the night.
 <0907> \{\m{B}}I don't remember saying anything like that.
 <0908> \{早苗}Is that so... I was hoping you would.

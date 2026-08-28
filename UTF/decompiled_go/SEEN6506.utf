@@ -8,7 +8,7 @@
 #character '幸村'
 #character '声'
 #character '杉坂'
-#character '仁È'
+#character '仁科'
 
 <0000> May 6 (Tue.)
 <0001> \{渚}We'll be going now.
@@ -31,7 +31,7 @@
 <0018> During lunch break, the drama club has a meeting in its club room.
 <0019> \{\m{B}}So... What should we do now?
 <0020> \{\m{B}}We need to split up the work or else we'll never be ready in time.
-<0021> \{渚}Yes, that's right.
+<0021> \{渚}Yes, that's right. 
 <0022> \{渚}But... What needs to be done from here?
 <0023> \{\m{B}}Listen, you...
 <0024> \{\m{B}}What about music, and sound effects, and lighting? What about those kinds of things!
@@ -54,7 +54,7 @@
 <0041> \{\m{B}}The teachers' room. This is why we have an advisor, right?
 <0042> \{渚}Oh, that's right.
 <0043> \{渚}We have Koumura-sensei.
-<0044> \{幸村}Hrm...
+<0044> \{幸村}Hrm... 
 <0045> \{幸村}Indeed... There's quite a bit you need to do.
 <0046> \{春原}He's still just as slow a speaker as ever.
 <0047> \{渚}Be patient and listen, Sunohara-san.
@@ -107,7 +107,7 @@
 <0094> \{春原}Heh, this is starting to look fun.
 <0095> \{\m{B}}You're lighting, you know.
 <0096> \{春原}Yeah, whatever. Lemme just play around with it for a bit.
-<0097> \{春原}H-Hey,
+<0097> \{春原}H-Hey, 
 <0098> !
 <0099> \{\m{B}}What's up?
 <0100> \{春原}Right behind you...
@@ -120,7 +120,7 @@
 <0107> \{春原}And then... What else...
 <0108> \{春原}Huh? Nagisa-chan? What's that?
 <0109> \{春原}Whaa?!
-<0110> \{春原}You like me more than you like
+<0110> \{春原}You like me more than you like 
 <0111> ?!?!\wait{2000}
 <0112> \{\m{B}}And that's just impossible...
 <0113> \{春原}O-Oh... Fine, I get it...
@@ -129,7 +129,7 @@
 <0116> \{春原}*Pant* *Pant*
 <0117> \{春原}But something comes chasing us from behind...
 <0118> \{春原}When we look back to see what it is...
-<0119> \{春原}We find a pissed-off looking
+<0119> \{春原}We find a pissed-off looking 
 <0120> !!
 <0121> *THWAK*\shake{4}
 <0122> \{\m{B}}Stop making me out to be some kind of monster!
@@ -179,17 +179,17 @@
 <0166> \{杉坂}In that case, we may be able to help.
 <0167> \{杉坂}Rie-chan knows just about everything there is to know about classical music.
 <0168> \{杉坂}Right, Rie-chan?
-<0169> \{仁È}Yes. Just leave it to me.
-<0170> \{仁È}What kind of melody are you looking for?
+<0169> \{仁科}Yes. Just leave it to me.
+<0170> \{仁科}What kind of melody are you looking for?
 <0171> \{\m{B}}Wouldn't it be faster if you just told them what the story is about?
 <0172> \{渚}Yes, you're right. Would you let me tell you about the story?
-<0173> \{仁È}Yes, of course.
+<0173> \{仁科}Yes, of course.
 <0174> \{渚}...And so the girl wasn't lonely any longer.
 <0175> \{渚}The end.
-<0176> \{仁È}...
-<0177> \{仁È}Um...
+<0176> \{仁科}...
+<0177> \{仁科}Um...
 <0178> Nagisa really just told them the story from start to finish.
-<0179> \{仁È}Uh... So what kind of world is this?
+<0179> \{仁科}Uh... So what kind of world is this?
 <0180> ...Which is why Nishina-san asks her with a troubled look.
 <0181> \{渚}The world? Like what kind of trees grow there and what kinds of fruit you can find?
 <0182> \{\m{B}}Listen, this isn't a geography class. Isn't there something else you could talk about that'd be easier to understand?
@@ -197,7 +197,7 @@
 <0184> \{\m{B}}No, that's not what I mean. You know, like whether it's a Western world, or a Japanese-style world...
 <0185> \{\m{B}}The feel of the world, basically.
 <0186> \{渚}There's a single cabin placed there, and outside of it is a wasteland that stretches forever in all directions.
-<0187> \{仁È}Hmm...
+<0187> \{仁科}Hmm...
 <0188> Nishina starts thinking hard. It's such a feature-less world though, that it seems difficult for her to come up with something.
 <0189> \{\m{B}}What's the cabin like? What's inside of it?
 <0190> \{渚}There's a desk inside.
@@ -215,26 +215,26 @@
 <0202> \{渚}It's very sad.
 <0203> \{\m{B}}What about it is sad, then?
 <0204> \{渚}Well...
-<0205> \{仁È}Because it's the story of the only girl left in the world.
+<0205> \{仁科}Because it's the story of the only girl left in the world.
 <0206> Nishina answers.
 <0207> \{渚}Yes, that's right.
-<0208> \{仁È}I think I'm starting to understand.
-<0209> \{仁È}I just have to imagine how that girl feels.
-<0210> \{仁È}She's not alone at home, or alone at school.
-<0211> \{仁È}She's alone in the entire world.
-<0212> \{仁È}That's an extremely sad thing, isn't it?
+<0208> \{仁科}I think I'm starting to understand.
+<0209> \{仁科}I just have to imagine how that girl feels.
+<0210> \{仁科}She's not alone at home, or alone at school.
+<0211> \{仁科}She's alone in the entire world.
+<0212> \{仁科}That's an extremely sad thing, isn't it?
 <0213> \{渚}Yes, very much so.
 <0214> \{杉坂}What kind of music would go with that?
-<0215> \{仁È}The music should be sad too.
-<0216> \{仁È}I think we only need to use one piece.
-<0217> \{仁È}A single sad piano piece.
-<0218> \{仁È}It can be the play's theme. You'll hear it at important times, but the rest of the play will be silent.
+<0215> \{仁科}The music should be sad too.
+<0216> \{仁科}I think we only need to use one piece.
+<0217> \{仁科}A single sad piano piece.
+<0218> \{仁科}It can be the play's theme. You'll hear it at important times, but the rest of the play will be silent.
 <0219> \{\m{B}}She seems to be way more the music director than me.
 <0220> \{杉坂}What piece will that be?
-<0221> \{仁È}Hmm... How about something by Ravel?
+<0221> \{仁科}Hmm... How about something by Ravel?
 <0222> I don't have a clue as to what she's talking about.
 <0223> \{\m{B}}Eh, I'll trust that whatever you pick will be good.
-<0224> \{仁È}Okay. Then please give me a little time. I'll find something that will match the play's tone.
+<0224> \{仁科}Okay. Then please give me a little time. I'll find something that will match the play's tone.
 <0225> \{\m{B}}That sound okay, Nagisa?
 <0226> \{渚}Yes. I really appreciate it.
 <0227> She bows deeply.
@@ -273,7 +273,7 @@
 <0260> \{渚}We're back.
 <0261> \{\m{B}}We're back...
 <0262> \{秋生}I managed to borrow something nice. Here, take it.
-<0263> The old man hands us a
+<0263> The old man hands us a 
 <0264> .
 <0265> \{渚}What is it?
 <0266> \{秋生}It's a recording of a play. It should be a good reference, right?
@@ -284,22 +284,22 @@
 <0271> \{渚}Thank you. I'll watch it right away.
 <0272> \{秋生}Great.
 <0273> \{秋生}Hey, kid. I don't have anything for you. So stop standing around looking all greedy.
-<0274> \{渚}Let's watch this together,
+<0274> \{渚}Let's watch this together, 
 <0275> -kun.
 <0276> \{\m{B}}Sure you don't need to watch it alone?
 <0277> \{渚}I'm sure it will be more fun if we watch it together.
-<0278> \{渚}And I want you to do some studying too,
+<0278> \{渚}And I want you to do some studying too, 
 <0279> -kun. You can tell me where my acting needs improvement.
 <0280> \{秋生}Don't let anything but praise pass through those stupid lips of yours.
 <0281> \{\m{B}}She can hear you saying that.
 <0282> \{渚}That's right! I don't want to hear any lip service. Please be harsh on me.
 <0283> \{\m{B}}You don't have to worry about any lip service coming from me.
-<0284> \{渚}That's right.
+<0284> \{渚}That's right. 
 <0285> -kun gets straight to the point. I learn a lot from him.
 <0286> \{秋生}Who the hell do you think you are, going around giving your opinions about people?
 <0287> \{秋生}You're just a little kid with nothing but half-developed you-know-whats down there.
 <0288> How many does he have growing between his legs?
-<0289> \{渚}Let's go,
+<0289> \{渚}Let's go, 
 <0290> -kun.
 <0291> \{秋生}Yeah, go do some studying!
 <0292> We watch the images as they're displayed on the family's TV set.

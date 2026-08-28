@@ -13,7 +13,7 @@
 #character '杏'
 #character '椋'
 #character '女子'
-#character '古Í'
+#character '古河'
 #character '芳野'
 #character 'バスケ部員'
 #character '主将'
@@ -37,7 +37,7 @@
 <0008> \{\m{B}}No, it's fine. You were trying to make sure that Mei-chan had a good time.
 <0009> \{\m{B}}Did she?
 <0010> \{渚}Oh, yes. In fact, I had so much fun that I almost feel bad about it.
-<0011> \{渚}She said to say hello to you too,
+<0011> \{渚}She said to say hello to you too, 
 <0012> -kun.
 <0013> \{\m{B}}Oh, yeah. She already left, didn't she?
 <0014> \{渚}Yes, she went home yesterday evening.
@@ -271,9 +271,9 @@
 <0242> \{春原}Huh? What is it?
 <0243> \{女子}Hang in there.
 <0244> \{女子}I'm sure you'll get another chance someday.
-<0245> \{女子}Don't get discouraged,
+<0245> \{女子}Don't get discouraged, 
 <0246> -kun.
-<0247> \{春原}Heh, hear that,
+<0247> \{春原}Heh, hear that, 
 <0248> ? Looks like people are expecting a lot from us.
 <0249> \{春原}Now we've gotta win.
 <0250> \{\m{B}}Er... I don't think they're cheering us on, exactly...
@@ -311,7 +311,7 @@
 <0282> But real life isn't that rosy.
 <0283> \{声}Where's the Furukawa team?
 <0284> I hear a voice come from behind us as our group stands around doing nothing.
-<0285> \{古Í}Huh? Oh, yes, I'm Furukawa.
+<0285> \{古河}Huh? Oh, yes, I'm Furukawa.
 <0286> Nagisa turns around.
 <0287> There stands a tall man.
 <0288> \{\m{B}}Yo...Yoshino Yusuke!
@@ -507,7 +507,7 @@
 <0478> \{智代}You ought to tell me those kinds of things earlier. I was out there actually trying and looking stupid for it...
 <0479> \{春原}Er, it's nothing...
 <0480> \{春原}Hey, it'll be more exciting if we win from behind at the very end, anyway.
-<0481> \{春原}It's all part of the plan. Right,
+<0481> \{春原}It's all part of the plan. Right, 
 <0482> ?
 <0483> \{\m{B}}Uhh, yeah... That's right, Tomoyo.
 <0484> \{\m{B}}There's no time left. We'll get the ball to you and end it with one last shot.
@@ -605,7 +605,7 @@
 <0576> \{風子}Can Fuko kick it next time?
 <0577> \{春原}No, Fuko can't kick it next time. You'd get a foul!
 <0578> I can hear muffled laughter coming from all around us.
-<0579> \{春原}Hey,
+<0579> \{春原}Hey, 
 <0580> ...
 <0581> \{春原}I think the two of us are going to have to do this on our own...
 <0582> Sunohara starts whispering in my ear.
@@ -758,7 +758,7 @@
 <0729> \{芳野}There's... still time, guys...
 <0730> \{春原}Er, it's nothing...
 <0731> \{春原}Hey, it'll be more exciting if we win from behind at the very end, anyway.
-<0732> \{春原}It's all part of the plan. Right,
+<0732> \{春原}It's all part of the plan. Right, 
 <0733> ?
 <0734> \{\m{B}}Yeah... you're right.
 <0735> \{\m{B}}There's no time left. We'll get the ball to you and end it with one last shot.
@@ -901,11 +901,11 @@
 <0872> It's quite a sight to see...
 <0873> But at the same time, I want to tell her she needs to be more careful about choosing friends.
 <0874> Everyone spreads across the half-court. We're on offense first.
-<0875> \{春原}C'mon,
+<0875> \{春原}C'mon, 
 <0876> !
 <0877> I pass the ball to Sunohara.
 <0878> \{春原}All right, Misae-san. Here we go!
-<0879> \{春原}Time for our secret technique...
+<0879> \{春原}Time for our secret technique... 
 <0880> the Jiggly-boob Shot!!!
 <0881> \{美佐枝}Like you're getting me to do that!!
 <0882> Misae-san unleashes a fierce dropkick.
@@ -936,7 +936,7 @@
 <0907> I send the ball right back to her.
 <0908> A defender holds his hand out to try to block her way, but she runs past him beautifully.
 <0909> *Psst*
-<0910> \{美佐枝}Thanks,
+<0910> \{美佐枝}Thanks, 
 <0911> !
 <0912> She scores with a layup.
 <0913> \{春原}Whoa...
@@ -1024,7 +1024,7 @@
 <0995> \{美佐枝}You know, I've worked up all this sweat already. Can I just go home now...?
 <0996> \{春原}Er, it's nothing...
 <0997> \{春原}Hey, it'll be more exciting if we win from behind at the very end, anyway.
-<0998> \{春原}It's all part of the plan. Right,
+<0998> \{春原}It's all part of the plan. Right, 
 <0999> ?
 <1000> \{\m{B}}Yeah... you're right.
 <1001> \{\m{B}}There's no time left. We'll get the ball to you and end it with one last shot.
@@ -1151,7 +1151,7 @@
 <1122> \{渚}What?
 <1123> \{\m{B}}There's not much time left, so the game's already lost.
 <1124> \{\m{B}}We'll get our revenge on them by having you shoot the ball, though.
-<1125> \{渚}But
+<1125> \{渚}But 
 <1126> -kun, I'm sure you're the better shot.
 <1127> ...Well, of course I am.
 <1128> \{\m{B}}But you see, Nagisa, there's nothing special about it if I score a basket on them.
@@ -1197,7 +1197,7 @@
 <1168> They're so excited it sounds like we just won.
 <1169> \{春原}Yeaaaaaaahh!!
 <1170> \{\m{B}}Great job, Nagisa!
-<1171> \{渚}I did it,
+<1171> \{渚}I did it, 
 <1172> -kun!
 <1173> \{\m{B}}You just used up a lifetime's worth of luck right there!
 <1174> \{渚}That's not entirely true! I really aimed for it!
@@ -1275,7 +1275,7 @@
 <1246> She lets go of my hand.
 <1247> \{渚}...
 <1248> After grimacing for a moment, she immediately takes my hand again.
-<1249> \{渚}I'm sorry. You were actually right,
+<1249> \{渚}I'm sorry. You were actually right, 
 <1250> -kun...
 <1251> \{渚}But I'll still do my best.
 <1252> \{\m{B}}Not on that foot...
@@ -1501,7 +1501,7 @@
 <1472> \{\m{B}}We've already lost the match. There's no changing that fact.
 <1473> \{\m{B}}But I'm not letting things end like this.
 <1474> \{\m{B}}We'll get our revenge on them by having you shoot the ball.
-<1475> \{渚}But
+<1475> \{渚}But 
 <1476> -kun, I'm sure you're the better shot.
 <1477> ...Well, of course I am.
 <1478> \{\m{B}}There's nothing special about it if I score a basket on them.
@@ -1548,7 +1548,7 @@
 <1519> They're so excited it sounds like we just won.
 <1520> \{春原}Yeaaaaaaahh!!
 <1521> \{\m{B}}Great job, Nagisa!
-<1522> \{渚}I did it,
+<1522> \{渚}I did it, 
 <1523> -kun!
 <1524> \{\m{B}}You just used up a lifetime's worth of luck right there!
 <1525> \{渚}That's not entirely true! I really aimed for it!
@@ -1696,7 +1696,7 @@
 <1667> \{杏}You know, you two... Instead of the ball, I think I'm going to start bouncing your empty heads against the ground next.
 <1668> \{春原}Er, it's no big deal... We got this.
 <1669> \{春原}Hey, it'll be more exciting if we win from behind at the very end, anyway.
-<1670> \{春原}It's all part of the plan. Right,
+<1670> \{春原}It's all part of the plan. Right, 
 <1671> ?
 <1672> \{\m{B}}Yeah... That's right, Kyou.
 <1673> \{\m{B}}There's no time left. We'll get the ball to you and end it with one last shot.
@@ -1909,15 +1909,15 @@
 <1880> I hear a rustling noise as the net swings back and forth.
 <1881> After a quick moment of silence...
 <1882> Screams of joy tear through the building.
-<1883> \{春原}You did it,
+<1883> \{春原}You did it, 
 <1884> !
-<1885> \{智代}You looked pretty cool there,
+<1885> \{智代}You looked pretty cool there, 
 <1886> .
 <1887> \{秋生}I'm giving you a 100 yen in allowance!
 <1888> \{芳野}Very well done.
-<1889> \{美佐枝}You're gonna make me fall in love with you like that,
+<1889> \{美佐枝}You're gonna make me fall in love with you like that, 
 <1890> !
-<1891> \{杏}Great job,
+<1891> \{杏}Great job, 
 <1892> !
 <1893> \{渚}
 <1894> -kun!
@@ -1992,7 +1992,7 @@
 <1963> \{渚}Okay...
 <1964> There's no point in trying to exit from the back door anymore.
 <1965> I support Nagisa by the shoulder and brazenly walk toward the exit.
-<1966> \{声}Hey,
+<1966> \{声}Hey, 
 <1967> !
 <1968> I can hear an angry voice coming from behind me.
 <1969> I guess there's no way they'd give me a pass, considering how well-known I am among the teachers for my bad behavior.
@@ -2015,7 +2015,7 @@
 <1986> Nagisa reaches behind my back.
 <1987> And then she pushes her entire body right against mine.
 <1988> Nagisa's scent wafts over to my nose.
-<1989> \{渚}Um... I'm fine going with
+<1989> \{渚}Um... I'm fine going with 
 <1990> -kun.
 <1991> \{バスケ部員}Huh? Why...?
 <1992> Oh, that's right...
@@ -2230,15 +2230,15 @@
 <2201> \{渚}There wasn't anywhere left in school where I could smile...
 <2202> \{渚}...That's how I felt.
 <2203> \{渚}But I'm smiling now.
-<2204> \{渚}Next to you,
+<2204> \{渚}Next to you, 
 <2205> -kun.
 <2206> \{渚}Though I sometimes cry too... Ehehe...
 <2207> \{渚}But right now, I'm having just so much fun.
-<2208> \{渚}It was just like you said,
+<2208> \{渚}It was just like you said, 
 <2209> -kun: I've discovered so many fun things.
 <2210> \{\m{B}}Oh...
 <2211> \{\m{B}}I'm glad to hear that.
-<2212> \{渚}Yes. It's all thanks to you,
+<2212> \{渚}Yes. It's all thanks to you, 
 <2213> -kun.
 <2214> \{\m{B}}Well...
 <2215> \{\m{B}}You know, I feel the same way.
@@ -2246,7 +2246,7 @@
 <2217> That day when I met Nagisa, worried and frightened...
 <2218> ...and the two of us began climbing the hill together.
 <2219> \{渚}I'm still not confident about a lot of things.
-<2220> \{渚}But as long as I'm with you,
+<2220> \{渚}But as long as I'm with you, 
 <2221> -kun...
 <2222> \{渚}...I feel like I can keep trying.
 <2223> Though we still have a ways to go...

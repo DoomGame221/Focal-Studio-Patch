@@ -3,7 +3,7 @@
 #character '女の子'
 #character '＊Ｂ'
 #character '春原'
-#character 'è衣'
+#character '芽衣'
 #character '秋生'
 #character '智代'
 #character '杏'
@@ -13,7 +13,7 @@
 #character '芳野'
 #character '美佐枝'
 #character '風子'
-#character '古Í'
+#character '古河'
 #character '審判'
 #character '相手'
 #character '相手チーム'
@@ -34,8 +34,8 @@
 <0011> \{\m{B}}Are you her stand-in?
 <0012> \{春原}No, she's the real thing!!
 <0013> \{春原}C'mon, you tell him yourself. You're my little sister.
-<0014> \{è衣}I guess that's true.
-<0015> \{è衣}Thank you for always taking care of my brother.
+<0014> \{芽衣}I guess that's true.
+<0015> \{芽衣}Thank you for always taking care of my brother.
 <0016> She bows deeply.
 <0017> \{\m{B}}Uh, yeah...
 <0018> Could it be that Sunohara was raised on his own in a different environment...? Or maybe the opposite...? Or could it be that they're from different mothers...?
@@ -44,28 +44,28 @@
 <0021> Yeah. All the mysteries surrounding Sunohara I had wondered about just now melted away.
 <0022> \{\m{B}}You must have had it tough too...
 <0023> \{春原}I don't quite understand why you're looking at me with pity in your eyes...
-<0024> \{è衣}I guess I see how you're my brother's friend.
-<0025> \{è衣}You're kind of weird.
+<0024> \{芽衣}I guess I see how you're my brother's friend.
+<0025> \{芽衣}You're kind of weird.
 <0026> ......
 <0027> ...Sunohara's little sister called me "weird"...
 <0028> ...She called me "weird"...
 <0029> ..."Weird"...
-<0030> \{è衣}Oops, did I misspeak? I'm sorry.
-<0031> \{è衣}But unlike my brother, you're cool. Are you popular with girls at school?
-<0032> \{春原}Hmm, I dunno...
+<0030> \{芽衣}Oops, did I misspeak? I'm sorry.
+<0031> \{芽衣}But unlike my brother, you're cool. Are you popular with girls at school?
+<0032> \{春原}Hmm, I dunno... 
 <0033> \ doesn't do bad for himself, but if you had to choose one of us, I'd say I'm more popular with the ladies.
-<0034> \{è衣}Huh? Really?
-<0035> \{è衣}Is that true,
+<0034> \{芽衣}Huh? Really?
+<0035> \{芽衣}Is that true, 
 <0036> -san?
 <0037> \{\m{B}}...Huh?
 <0038> I was in too much of a state of shock to be listening.
-<0039> \{è衣}Is my big brother popular with girls at school?
+<0039> \{芽衣}Is my big brother popular with girls at school?
 <0040> \{\m{B}}No, not one bit. In fact, I'd say he's hated by them. Why do you ask?
 <0041> \{春原}Don't be so straightforward when you say mean things like that!
-<0042> \{è衣}That's what I thought...
-<0043> \{è衣}But he is playing grass-lot baseball like this. It's good that he's more positive now.
+<0042> \{芽衣}That's what I thought...
+<0043> \{芽衣}But he is playing grass-lot baseball like this. It's good that he's more positive now.
 <0044> \{春原}Yeah. I'm gonna show you just how ultra-cool your older brother is today!
-<0045> \{è衣}Yeah... to think that I'm going to be able to meet Yoshino Yusuke... it's like a dream.
+<0045> \{芽衣}Yeah... to think that I'm going to be able to meet Yoshino Yusuke... it's like a dream.
 <0046> She's already stopped listening to what her brother is saying.
 <0047> For some reason, the match is being played on our school's athletic grounds.
 <0048> \{\m{B}}Did they get permission for this...?
@@ -127,13 +127,13 @@
 <0104> \{椋}See you, onee-chan...
 <0105> Fujibayashi walks off with tense, formal steps.
 <0106> Next to appear is Yoshino Yusuke.
-<0107> \{è衣}It's really him!!
+<0107> \{芽衣}It's really him!!
 <0108> Mei-chan shrieks, as if she was waiting for this exact moment.
 <0109> But she seems to be too nervous to approach him, practically hiding behind me as she looks on.
 <0110> \{春原}You're a fan of his, right? Go touch him and hug him and smell him or whatever.
-<0111> \{è衣}I'm not doing something like that.
+<0111> \{芽衣}I'm not doing something like that.
 <0112> That part doesn't matter to me, but Sunohara, why is your little sister hiding behind me ─ someone she's only just met for the first time ─ and not you?
-<0113> \{è衣}Oh, I'm in heaven just being able play baseball on the same team as him...
+<0113> \{芽衣}Oh, I'm in heaven just being able play baseball on the same team as him...
 <0114> \{春原}What a waste.
 <0115> \{芳野}...
 <0116> Yoshino Yusuke stops in front of the old man.
@@ -208,7 +208,7 @@
 <0185> \{椋}Fue...! M-M-Me...?
 <0186> \{早苗}Well, if you don't have enough players, I guess I'll have to...
 <0187> \{早苗}Nagisa, I'll be leaving you to cheer us on by yourself. Is that all right?
-<0188> \{古Í}Yes, I don't mind. I'll be completely fine. I'm rooting for you.
+<0188> \{古河}Yes, I don't mind. I'll be completely fine. I'm rooting for you.
 <0189> \{早苗}Why don't we go then, Fujibayashi-san?
 <0190> \{椋}Er-uh-um... R-Really...?
 <0191> \{早苗}Yes!
@@ -223,17 +223,17 @@
 <0200> \{椋}Ah...
 <0201> \{早苗}Well, if you don't have enough players, I guess I'll have to...
 <0202> \{早苗}Will you be okay, Nagisa?
-<0203> \{古Í}I may not be able to catch the ball if it comes flying to me.
-<0204> \{古Í}Is that all right?
+<0203> \{古河}I may not be able to catch the ball if it comes flying to me.
+<0204> \{古河}Is that all right?
 <0205> \{早苗}I'm sure that Akio-san will be able to keep the ball from flying your way.
-<0206> \{古Í}In that case... I'd like to try.
+<0206> \{古河}In that case... I'd like to try.
 <0207> All three leave the benches and stand on the field.
 <0208> \{秋生}That makes nine.
 <0209> He looks over at the benches.
 <0210> \{秋生}Sanae, can you join us?
 <0211> \{早苗}Well, if you don't have enough players, I guess I'll have to...
 <0212> \{早苗}I'll be going now.
-<0213> \{古Í}Okay. Please leave the cheering to me, and do your best.
+<0213> \{古河}Okay. Please leave the cheering to me, and do your best.
 <0214> Sanae-san joins our team.
 <0215> \{秋生}That makes nine.
 <0216> \{秋生}Okay, time for some light practice until the other team shows up!
@@ -264,11 +264,11 @@
 <0241> \{秋生}Left field... Well, I'll just try to keep any balls from flying that way. I'm counting on you, little sister.
 <0242> \{椋}Ah, uh, okay...
 <0243> \{秋生}No balls are going to go over to right field. Nagisa, you can go there. Don't worry.
-<0244> \{古Í}Okay.
+<0244> \{古河}Okay.
 <0245> \{秋生}No balls are going to go over to right field. Fuko, you can go there. Don't worry.
 <0246> \{風子}Okay. If one does, Fuko will show no mercy.
 <0247> \{秋生}Second can be... you.
-<0248> \{è衣}Me?
+<0248> \{芽衣}Me?
 <0249> \{春原}Whaaaa?!
 <0250> Big brother has just had his position stolen by little sister...
 <0251> \{秋生}You play center field.
@@ -412,7 +412,7 @@
 <0389> *SMAK*
 <0390> \{審判}Yer out!
 <0391> It reaches my mitt perfectly. A second later, the runner blows by first.
-<0392> \{è衣}Wow! If you waited for the ball to come to you, he would've been safe!
+<0392> \{芽衣}Wow! If you waited for the ball to come to you, he would've been safe!
 <0393> Mei-chan praises her from second base.
 <0394> You guys really are incredible...
 <0395> \{椋}You're incredible, onee-chan...
@@ -435,17 +435,17 @@
 <0412> As I expect, he holds his bat horizontally just as the pitcher throws the ball.
 <0413> *CLANK*
 <0414> He pops it up. It lands in the catcher's mitt. Sadly, it's an out.
-<0415> \{è衣}He's probably thinking of starting off with a bunt since he's the first batter.
+<0415> \{芽衣}He's probably thinking of starting off with a bunt since he's the first batter.
 <0416> Mei-chan answers.
 <0417> \{\m{B}}So why's he batting lefty?
-<0418> \{è衣}Because that side is closer to first base.
-<0419> \{è衣}See, it's a bunt!
+<0418> \{芽衣}Because that side is closer to first base.
+<0419> \{芽衣}See, it's a bunt!
 <0420> *CLANK*
 <0421> He pops it straight up.
 <0422> The ball lands in the catcher's mitt. Sadly, it's an out.
-<0423> \{è衣}That was really lame.
+<0423> \{芽衣}That was really lame.
 <0424> \{\m{B}}Well, it just wouldn't be Sunohara if it worked.
-<0425> \{è衣}You really understand my big brother, don't you?
+<0425> \{芽衣}You really understand my big brother, don't you?
 <0426> \{春原}...
 <0427> Sunohara returns, his head hung low.
 <0428> He's thoroughly heckled by our team's female contingent.
@@ -637,10 +637,10 @@
 <0614> \{秋生}We're finishing this match. And we're gonna win...
 <0615> \{\m{B}}Hold on, how?
 <0616> \{秋生}Pitcher substitution.
-<0617> \{秋生}Pitcher...
+<0617> \{秋生}Pitcher... 
 <0618> Nagisa Furukawa.
 <0619> I look to where the old man is pointing... and there she stands.
-<0620> \{古Í}...Excuse me?
+<0620> \{古河}...Excuse me?
 <0621> \{全員}Whaaaa?!
 <0622> All of us shout in unison.
 <0623> \{秋生}You're the pitcher. You throw in my place.
@@ -661,24 +661,24 @@
 <0638> If our defense is rock-solid... this plan might work better.
 <0639> \{\m{B}}Please, will you do it?
 <0640> I ask her too.
-<0641> \{古Í}...
+<0641> \{古河}...
 <0642> She glances my way, then looks down.
-<0643> \{春原}You know, I think I remember
+<0643> \{春原}You know, I think I remember 
 <0644> \ doing the same thing. It just might work.
 <0645> Sunohara backs me up.
 <0646> \{杏}Just trust in us. We've got your back.
 <0647> \{早苗}You can do it, Nagisa!
 <0648> We all encourage Furukawa.
-<0649> \{古Í}Um...
-<0650> \{古Í}They might hit the ball if I throw it...
-<0651> \{古Í}But if that's what all of you say...
-<0652> \{古Í}I'll give it a try.
+<0649> \{古河}Um...
+<0650> \{古河}They might hit the ball if I throw it...
+<0651> \{古河}But if that's what all of you say...
+<0652> \{古河}I'll give it a try.
 <0653> Pitching practice begins.
 <0654> I can't believe how high her pitches arc. They're like high underhand volleyball serves.
 <0655> Still, they manage to brush against the strike zone. She may be more athletically-inclined than I expected.
 <0656> She just doesn't have any power, that's all.
 <0657> The game is restarted.
-<0658> \{古Í}...
+<0658> \{古河}...
 <0659> She holds her arm tight to her body as she gets in the set position.
 <0660> \{\m{B}}(I can't believe how weird that looks when she does it...)
 <0661> After pausing for a moment, she throws the ball.
@@ -765,7 +765,7 @@
 <0742> \{杏}Are you some kind of idiot? That girl managed to get a hit and you're just going to waste it...?
 <0743> \{杏}Are you some kind of idiot? Nagisa's mother managed to get a hit and you're just going to waste it...?
 <0744> \{美佐枝}I can't believe you, Sunohara.
-<0745> \{è衣}You're so lame!
+<0745> \{芽衣}You're so lame!
 <0746> \{春原}...
 <0747> So much for his esteem.
 <0748> \{秋生}Okay, defense! Defense!
@@ -786,7 +786,7 @@
 <0763> \{\m{B}}All right! Good job!
 <0764> I walk over to her and with my glove, pat her on the back.
 <0765> \{\m{B}}Hey, you're pretty good.
-<0766> \{古Í}Well, I decided I'm not going to let my father say I have "no athletic talents" any longer!
+<0766> \{古河}Well, I decided I'm not going to let my father say I have "no athletic talents" any longer!
 <0767> \{\m{B}}Heh heh, you got that right.
 <0768> \{秋生}Okay then, looks like it's all going according to my plan.
 <0769> The old man is acting so carefree he's even started to smoke.
@@ -820,23 +820,23 @@
 <0797> \{春原}...
 <0798> Everyone looks around with an expression of "not me."
 <0799> Eventually, our eyes all land on the same girl.
-<0800> \{古Í}Wha? Me?!
+<0800> \{古河}Wha? Me?!
 <0801> \{秋生}Oh... I guess so... It was you...
 <0802> \{秋生}We can just go with a squeeze play...
-<0803> \{古Í}A s...quiz play?
-<0804> \{古Í}Is it easy?
+<0803> \{古河}A s...quiz play?
+<0804> \{古河}Is it easy?
 <0805> \{\m{B}}It's hard.
-<0806> \{古Í}I'm not sure if I'll be able to answer it...
+<0806> \{古河}I'm not sure if I'll be able to answer it...
 <0807> \{\m{B}}I'm certain you don't know what we're talking about...
 <0808> \{秋生}Oh, fine. Just go for it! Swing away!
-<0809> \{古Í}Ah... okay!
+<0809> \{古河}Ah... okay!
 <0810> The bat looks heavy as she places it on her shoulder and walks to the batter's box.
 <0811> The first pitch is a called strike.
 <0812> The second, a called strike.
 <0813> The third is a swing and a miss. \p
 <0814> Strikeout.
 <0815> \{秋生}No athletic talents.
-<0816> \{古Í}I'm sowwy...
+<0816> \{古河}I'm sowwy...
 <0817> \{秋生}Oh, it's fine. We've got our big guns up next, Tomoyo-pyon!
 <0818> \{智代}Don't call me by that weird name.
 <0819> \{秋生}Give us another big one, please.
@@ -877,7 +877,7 @@
 <0854> \{秋生}Hey, stop chatting and get out there!
 <0855> Yoshino Yusuke stands up.
 <0856> \{芳野}That must be me...
-<0857> \{è衣}Aaaahhh!
+<0857> \{芽衣}Aaaahhh!
 <0858> Mei-chan cheers him on with a scream, unable to form words.
 <0859> \{美佐枝}Ugh, so that kind of thing still happens? I can't believe all the times I had to put up with...
 <0860> On first base, Misae-san mutters something to herself, but I can't make it out.
@@ -886,7 +886,7 @@
 <0863> Yoshino Yusuke must have had his eye out for a pitch like this from the beginning. He waits for it to come to him, then swings.
 <0864> *CLAANK*
 <0865> The sharp line drive causes the pitcher to flinch out of the way as it flies toward center field.
-<0866> \{è衣}Aaaahhh!
+<0866> \{芽衣}Aaaahhh!
 <0867> Mei-chan shrieks in joy.
 <0868> But... it flies too far. The center fielder runs forward to make a sliding catch.
 <0869> \{芳野}Gah...
@@ -894,7 +894,7 @@
 <0871> Yoshino Yusuke drops his bat and hangs his head.
 <0872> \{芳野}Are these hands of mine so useless that they can't even help create good memories for these children...?
 <0873> \{春原}Don't get too depressed, Yoshino-san. I don't have any hits, either.
-<0874> \{春原}And
+<0874> \{春原}And 
 <0875> 's hitless too.
 <0876> We three totally pathetic men stand side-by-side.
 <0877> What a pathetic sight...
@@ -910,7 +910,7 @@
 <0887> ...But she doesn't make it there. The ball rolls into shallow left field.
 <0888> \{美佐枝}*Sigh* What do I think I am, some kind of high school prodigy...?
 <0889> She tries to beat her dirt-covered clothes clean.
-<0890> \{古Í}I'm sorry...
+<0890> \{古河}I'm sorry...
 <0891> \{美佐枝}Oh, no, don't worry. I'll get it next time.
 <0892> Furukawa pitches from the set.
 <0893> Just as she does, the runner in front of me sets off.
@@ -968,7 +968,7 @@
 <0945> \{春原}How many innings is this game?
 <0946> \{\m{B}}Seven. Grass-lot rules.
 <0947> \{春原}So there are still plenty of chances for me to show what I got.
-<0948> \{春原}Okay! Fujibayashi,
+<0948> \{春原}Okay! Fujibayashi, 
 <0949> , get out there on base and let me bat you in.
 <0950> *CLANK*
 <0951> Fujibayashi makes contact for a shaky ground ball that heads just between third base and shortstop.
@@ -979,7 +979,7 @@
 <0956> \{杏}Yaay! Good job, Ryou!
 <0957> \{\m{B}}Even Fujibayashi got a hit...
 <0958> \{春原}So the only players on the starting roster that don't have a hit are us and that cute girl...
-<0959> \{春原}Well, now's the time to show our stuff. Go knock one out of the park,
+<0959> \{春原}Well, now's the time to show our stuff. Go knock one out of the park, 
 <0960> !
 <0961> \{\m{B}}Yeah...
 <0962> I pick up a bat and head to the batter's box.
@@ -998,7 +998,7 @@
 <0975> \{秋生}Listen, punk... baseball is about teamwork. You'd better not forget that...
 <0976> \{春原}Heh... heh heh... Yep, you're right about that... I'll try my best.
 <0977> He nods while emitting a faltering laugh.
-<0978> \{春原}Okay! Mei,
+<0978> \{春原}Okay! Mei, 
 <0979> , get out there on base and let me bat you in.
 <0980> *CLANK*
 <0981> Mei-chan's hit goes directly between third and shortstop.
@@ -1070,8 +1070,8 @@
 <1047> While Kyou has gotten two hits at two at-bats, both she and Misae-san hit infield grounders and are retired.
 <1048> There's no way that Furukawa, batting cleanup, would be able to hit these pitches.
 <1049> \{審判}Strike three, you're out!
-<1050> \{古Í}Agh...
-<1051> \{古Í}I'm sowwy...
+<1050> \{古河}Agh...
+<1051> \{古河}I'm sowwy...
 <1052> \{早苗}You can do it!
 <1053> Top of the sixth inning.
 <1054> *CLUNK*
@@ -1082,30 +1082,30 @@
 <1059> I hear a firm, dry crack come from my glove.
 <1060> \{審判}Yer out!!
 <1061> \{秋生}Yeah! Nice going, Misae-chaaan!
-<1062> \{美佐枝}Don't call me "-chan"! I'm
+<1062> \{美佐枝}Don't call me "-chan"! I'm 
 <1063> *BEEEP*\size{}
 <1064> \ years old!!
 <1065> \{美佐枝}...Oops.
 <1066> ...So Misae-san is... years old...?
-<1067> \{秋生}So you were
+<1067> \{秋生}So you were 
 <1068> *KAW KAW KAW*\size{}
 <1069> \ years old...
-<1070> \{春原}So you were
+<1070> \{春原}So you were 
 <1071> *GRRRRRT*\size{}
 <1072> \ years old...
-<1073> \{杏}So you were
+<1073> \{杏}So you were 
 <1074> The old standby...\size{}
 <1075> \ years old...
-<1076> \{智代}So you were
+<1076> \{智代}So you were 
 <1077> *AAH-CHOOO*\size{}
 <1078> \ years old...
 <1079> \{風子}(Starfish...)
 <1080> \{美佐枝}Just forget I ever said that!!
 <1081> She doesn't dash for the ball as fast during the next bunt attempt, possibly as a result of her age being revealed, and in turn isn't able to cover for Furukawa.
 <1082> \{美佐枝}Ahh... sorry.
-<1083> \{古Í}No, I'm the one who should be saying sorry. You're always helping me out...
+<1083> \{古河}No, I'm the one who should be saying sorry. You're always helping me out...
 <1084> \{美佐枝}I'll get the ball next time, so just keep 'em coming!
-<1085> \{古Í}Yes!
+<1085> \{古河}Yes!
 <1086> The normal pattern follows after that, with the runner stealing second, then third.
 <1087> I assume that the batter will be shooting for another outfield fly.
 <1088> \{秋生}...It's gonna be a squeeze play.
@@ -1121,7 +1121,7 @@
 <1098> The batter makes it to home before he even gets a chance to try to tag him out.
 <1099> \{\m{B}}Sunohara, you idiot... You should've gotten her to throw it to me for the guaranteed out...
 <1100> \{\m{B}}(And who says "c'mon" like that in this kind of situation...?)
-<1101> \{古Í}Um... was that no good...?
+<1101> \{古河}Um... was that no good...?
 <1102> \{\m{B}}Don't worry about it. It's not your fault, it's Sunohara's for giving you those directions.
 <1103> \{杏}That's right.
 <1104> \{春原}Whaaaa?!
@@ -1155,7 +1155,7 @@
 <1132> \{春原}Eeeeeeek!
 <1133> 4 to 4, a tie game.
 <1134> We retire the remaining batters, then switch sides.
-<1135> \{春原}Wow, so Misae-san, you were
+<1135> \{春原}Wow, so Misae-san, you were 
 <1136> *GRRRRRT*\size{}
 <1137> \ years old...
 <1138> \{\m{B}}You know, when you try to change the subject, you should try not to change it to something just as bad.
@@ -1193,7 +1193,7 @@
 <1170> \{早苗}Okay, I'm going to go do it!
 <1171> She picks up a bat and enters the batter's box.
 <1172> The first pitch is a curveball that falls sideways and inside. It surprises Sanae-san, and she pulls back.
-<1173> The next ball is a fastball, outside and low. She quickly finds herself down behind in the count 0-2.
+<1173> The next ball is a fastball, outside and low. She quickly finds herself down behind in the count 0-2. 
 <1174> \{\m{B}}(This guy's ruthless...)
 <1175> \{早苗}I can do it!
 <1176> She cheers herself on. It's... cute.
@@ -1264,7 +1264,7 @@
 <1241> The ball soars higher and higher into the sky.
 <1242> The left fielder backs up.
 <1243> The ball passes over his head.
-<1244> \{è衣}Aaaaaaahhh!
+<1244> \{芽衣}Aaaaaaahhh!
 <1245> Mei-chan is jumping in the air.
 <1246> Tomoyo makes it to home as she screams and begins high-fiving the rest of the team.
 <1247> \{芳野}You kids!
@@ -1290,26 +1290,26 @@
 <1267> *CLANK*
 <1268> I see Mei-chan skillfully send the ball into shallow right field.
 <1269> \{春原}All right, that's how you do it, Mei!
-<1270> \{春原}Okay,
+<1270> \{春原}Okay, 
 <1271> . Follow that up.
 <1272> I grab a bat and head to the batter's box.
 <1273> \{\m{B}}(Considering the state that Yoshino Yusuke is in too...)
 <1274> *Clank*
 <1275> A sacrifice bunt.
-<1276> \{春原}Do you think you're
+<1276> \{春原}Do you think you're 
 <1277> \ or something?!
 <1278> Sunohara heaps abuse onto me after I'm called out and return to the benches.
-<1279> \{\m{B}}What's wrong with being
+<1279> \{\m{B}}What's wrong with being 
 <1280> ?
-<1281> \{春原}Er, well... I guess
+<1281> \{春原}Er, well... I guess 
 <1282> \ isn't bad, but...
-<1283> \{春原}But I want you to be my
+<1283> \{春原}But I want you to be my 
 <1284> !
 <1285> Who's that? I hear voices ask around me.
 <1286> \{春原}Wha? Huh? You don't know him? The Giants' first pick in the draft!
-<1287> \{春原}He even set the home run record in the
+<1287> \{春原}He even set the home run record in the 
 <1288> ! He's an incredible home run batter!
-<1289> \{春原}C'mon, be my
+<1289> \{春原}C'mon, be my 
 <1290> !
 <1291> \{\m{B}}No.
 <1292> \{春原}Please!
@@ -1347,7 +1347,7 @@
 <1324> In stark contrast to our team of poor listeners now taking the field, the opposing team is together in a huddle, firing each other up.
 <1325> First up to bat is fifth in their lineup.
 <1326> \{秋生}Don't let anything distract you. Just pitch.
-<1327> \{古Í}...
+<1327> \{古河}...
 <1328> Furukawa nods a few times at the old man's words, then throws the ball.
 <1329> *CLANK*
 <1330> A strong hit. It's a ground ball that speeds between first and second.
@@ -1418,12 +1418,12 @@
 <1395> But no matter how strong her arm is, there's no way she'd be able to throw a runner from third out from the outfield.
 <1396> *SMACK*
 <1397> Mei-chan decides the same and desperately uses both hands to cut the ball off.
-<1398> \{è衣}First!
+<1398> \{芽衣}First!
 <1399> I catch her underhanded throw.
 <1400> I glance at the batter, still on his way after lazily assuming that he'd have plenty of time to make it to first, and step on the plate.
 <1401> \{審判}Yer out!
 <1402> \{\m{B}}You're smart, Mei-chan. You're nothing like your big brother at all.
-<1403> \{è衣}Heh heh... my hand really hurts, though.
+<1403> \{芽衣}Heh heh... my hand really hurts, though.
 <1404> Tomoyo is standing still, apparently unsure of what just happened.
 <1405> Furukawa's strained pitching, which has now allowed the other team to come from behind, continues.
 <1406> *CLANK*
@@ -1440,12 +1440,12 @@
 <1417> But no matter how strong her arm is, there's no way she'd be able to throw a runner from third out from the outfield.
 <1418> *SMACK*
 <1419> Mei-chan decides the same and desperately uses both hands to cut the ball off.
-<1420> \{è衣}First!
+<1420> \{芽衣}First!
 <1421> I catch her underhanded throw.
 <1422> I glance at the batter, still on his way after lazily assuming that he'd have plenty of time to make it to first, and step on the plate.
 <1423> \{審判}Yer out!
 <1424> \{\m{B}}You're smart, Mei-chan. You're nothing like your big brother at all.
-<1425> \{è衣}Heh heh... my hand really hurts, though.
+<1425> \{芽衣}Heh heh... my hand really hurts, though.
 <1426> Tomoyo is standing still, apparently unsure of what just happened.
 <1427> \{秋生}All right, we did a good job of holding our ground there.
 <1428> It's our turn on offense in the final inning with the game tied.
@@ -1455,12 +1455,12 @@
 <1432> \{秋生}We're two points behind...
 <1433> \{秋生}Don't worry... you guys can do it.
 <1434> \{秋生}I believe in you... Our town's prestigious Furukawa Bakers can win this one!
-<1435> \{美佐枝}Prestigious? We have prestige?
+<1435> \{美佐枝}Prestigious? We have prestige? 
 <1436> \{\m{B}}No, we were just formed, and we're gonna break up as soon as this game is over.
 <1437> \{秋生}I'm counting on you to start us off on the right foot.
 <1438> \{杏}Well, I don't like losing.
 <1439> Kyou stands in the batter's box.
-<1440> \{春原}Hey,
+<1440> \{春原}Hey, 
 <1441> ...
 <1442> \{\m{B}}What is it?
 <1443> \{春原}I'm begging you, let me have just one more at-bat!
@@ -1478,10 +1478,10 @@
 <1455> And up to bat... \p
 <1456> is Furukawa.
 <1457> \{秋生}Nagisa, bunt!
-<1458> \{古Í}B-Bunt...
-<1459> \{古Í}Is that hard?
+<1458> \{古河}B-Bunt...
+<1459> \{古河}Is that hard?
 <1460> \{秋生}All you have to do is put the bat sideways and tap the ball with it.
-<1461> \{古Í}I'll give it a try.
+<1461> \{古河}I'll give it a try.
 <1462> There's no way that she'd be able to succeed on her first ever try.
 <1463> Still, the only option we have is to place our hopes in this helpless girl.
 <1464> The first pitch...
@@ -1490,7 +1490,7 @@
 <1467> She also whiffs the second ball with her bunt attempt.
 <1468> \{秋生}Agh... this is hopeless...
 <1469> \{秋生}It's fine, Nagisa. Just swing. Swing and hit the ball!
-<1470> \{古Í}Oh, okay!
+<1470> \{古河}Oh, okay!
 <1471> Change of plans. It's become clear that even three bunt attempts wouldn't be enough for her to succeed.
 <1472> Third pitch.
 <1473> *SMACK*
@@ -1502,7 +1502,7 @@
 <1479> She swings the bat and makes contact.
 <1480> It's a miracle...
 <1481> The ball falls perfectly in between center field, who's playing in, and second.
-<1482> \{古Í}I did it! Ehehe.
+<1482> \{古河}I did it! Ehehe.
 <1483> Furukawa hops in the air atop first base.
 <1484> \{春原}Heh... I guess this leaves us as the only players without hits...
 <1485> Kyou sees the ball being thrown back and stops at third.
@@ -1548,7 +1548,7 @@
 <1525> \{審判}Yer out!
 <1526> He then swings his body to the side and throws the ball to first.
 <1527> *SMACK*
-<1528> \{古Í}Huh?
+<1528> \{古河}Huh?
 <1529> Furukawa stands dumbfounded between first and second base.
 <1530> \{審判}Yer out!
 <1531> A triple play.
@@ -1590,7 +1590,7 @@
 <1567> Mei-chan dashes to the ball, picks it up, and tosses it to home plate in a single, fluid motion.
 <1568> Sunohara catches it, and he and the runner come into contact at home.
 <1569> \{審判}Yer out!!
-<1570> \{è衣}*Sigh*
+<1570> \{芽衣}*Sigh*
 <1571> \{春原}That play was pretty good there, right?
 <1572> \{\m{B}}Yeah, if you're talking about Mei-chan.
 <1573> Furukawa gets the remaining batter to hit a fly ball, closing out the half.
@@ -1626,7 +1626,7 @@
 <1603> \{芳野}I truly believe that.
 <1604> \{芳野}...
 <1605> He returns to the base contented.
-<1606> \{è衣}We're starting again!
+<1606> \{芽衣}We're starting again!
 <1607> Mei-chan briskly hops into the batter's box while everyone else's mouths hang open.
 <1608> After she watches two balls go by, she gets her first pitch in the strike zone.
 <1609> *CLANK*

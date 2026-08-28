@@ -6,12 +6,12 @@
 #character 'ことみ'
 #character 'おばちゃん'
 #character '合唱部員'
-#character '仁È'
+#character '仁科'
 #character '杏'
 #character '＊Ｂ＆杏'
 #character 'ことみ＆椋＆渚'
 #character '椋'
-#character '古Í'
+#character '古河'
 
 <0000> May 2 (Fri.)
 <0001> Fourth period.
@@ -32,7 +32,7 @@
 <0016> I turn a corner in the hallway and run full speed ahead.
 <0017> Kotomi must be waiting for me at the library.
 <0018> I have to take her out to buy bread or we won't have time to eat.
-<0019> \{ことみ}Hello,
+<0019> \{ことみ}Hello, 
 <0020> -kun.
 <0021> \{\m{B}}Hey, Kotomi. I'm in a hurry, so let's talk later, okay?
 <0022> \{ことみ}Where are you rushing off to?
@@ -103,9 +103,9 @@
 <0087> Slightly taken aback, I begrudgingly accept.
 <0088> \{ことみ}Halfsies.
 <0089> She says it one more time and smiles.
-<0090> She grabs the
+<0090> She grabs the 
 <0091> \ and splits it in half down the middle.
-<0092> I also rip my curry bun in half and swap it with her
+<0092> I also rip my curry bun in half and swap it with her 
 <0093> .
 <0094> Next to the desk by the window is the violin case.
 <0095> The lid is open, exposing the bronze-colored violin to the noonday sun.
@@ -169,7 +169,7 @@
 <0153> I explain to the slightly confused girl.
 <0154> \{合唱部員}Sure.
 <0155> \{合唱部員}My name is Rie Nishina.
-<0156> \{仁È}I'm pleased to make your acquaintance.
+<0156> \{仁科}I'm pleased to make your acquaintance.
 <0157> She gives a soft smile.
 <0158> \{\m{B}}Aren't you glad you have more friends now?
 <0159> \{ことみ}Yes...
@@ -194,10 +194,10 @@
 <0178> \{杏}Now, if you mess up a line or say something stupid...
 <0179> \{杏}What do you think will happen?
 <0180> \{ことみ}...?
-<0181> \{杏}Whatcha talking 'bout?
-<0182> What are you, stupid?!
-<0183> Cut it out!
-<0184> I've had enough of you!
+<0181> \{杏}Whatcha talking 'bout? 
+<0182> What are you, stupid?! 
+<0183> Cut it out! 
+<0184> I've had enough of you! 
 <0185> What the hell?!
 <0186> \{杏}You'll get a backhand chop from all directions.
 <0187> \{杏}The weak ones die first, one by one.
@@ -228,11 +228,11 @@
 <0212> The funny man troupe doesn't understand what's going on.
 <0213> \{杏}Anyway!
 <0214> She points at Kotomi's face.
-<0215> \{杏}Even if you're reborn a million times, you'll never be able to put on a
+<0215> \{杏}Even if you're reborn a million times, you'll never be able to put on a 
 <0216> !
 <0217> \{ことみ}...
 <0218> \{椋}O-Onee-chan, I think you're being too harsh.
-<0219> \{古Í}That's right. If we all help each other, we can...
+<0219> \{古河}That's right. If we all help each other, we can...
 <0220> \{杏}Even if you three join forces, it's impossible! You can multiply by zero as many times as you want, but it's still zero!
 <0221> \{\m{B}}From where I'm standing, it sounds like you're saying really horrible things.
 <0222> \{杏}Don't just stand over there egging me on!
@@ -244,7 +244,7 @@
 <0228> \{杏}A great joke by your standards isn't saying much.
 <0229> \{ことみ}It's a joke I heard on TV the other day.
 <0230> \{ことみ}It's very, very new.
-<0231> \{ことみ}The
+<0231> \{ことみ}The 
 <0232> \ killed on the crowd of high school girls.
 <0233> \{\m{B}}What kind of TV are you watching?
 <0234> \{杏}Cut the bull. Out with it.
@@ -265,12 +265,12 @@
 <0249> Looks like she's laughing so hard at her own joke that she can't breathe.
 <0250> \{ことみ}That was painful.
 <0251> Kyou and I are in an entirely different kind of pain.
-<0252> \{古Í}Um...
+<0252> \{古河}Um...
 <0253> \{椋}Uh...
 <0254> \{椋}This bends?
 <0255> *Turn*
 <0256> 　*Turn*
-<0257> \{古Í}That's a relief. Ours bend too.
+<0257> \{古河}That's a relief. Ours bend too.
 <0258> \{\m{B}}Don't check as if you're serious about it.
 <0259> \{ことみ}This bends~
 <0260> \{\m{B}}...
@@ -286,12 +286,12 @@
 <0270> I don't know if they were just holding back, but this makes me feel even more embarrassed.
 <0271> \{椋}We have a three-day weekend starting tomorrow.
 <0272> \{\m{B}}Oh yeah.
-<0273> \{古Í}Are you going anywhere,
+<0273> \{古河}Are you going anywhere, 
 <0274> -san?
 <0275> \{\m{B}}I'll probably be relaxing at home.
 <0276> I completely forgot about the long weekend. Of course I don't have any plans.
 <0277> \{\m{B}}What about you, Furukawa? Are you going on a trip or anything?
-<0278> \{古Í}No, I'll probably be at home.
+<0278> \{古河}No, I'll probably be at home.
 <0279> \{\m{B}}Oh... What about you, Fujibayashi?
 <0280> \{椋}Um... I don't have plans either.
 <0281> \{椋}Are you going somewhere, Kotomi-chan?
@@ -314,9 +314,9 @@
 <0298> \{杏}That's it?
 <0299> Everyone else is caught off guard by that, too.
 <0300> \{椋}Oh, really...
-<0301> \{古Í}I feel like we've been together for much longer.
+<0301> \{古河}I feel like we've been together for much longer.
 <0302> \{\m{B}}Thinking back, a lot has happened.
-<0303> \{古Í}We ate lunch together...
+<0303> \{古河}We ate lunch together...
 <0304> \{椋}We held a violin recital...
 <0305> \{杏}We critiqued Kotomi's crappy jokes.
 <0306> \{ことみ}...
@@ -325,14 +325,14 @@
 <0309> Kyou continues to ignore Kotomi bending and extending her elbow.
 <0310> \{\m{B}}You're right about that. I was never bored.
 <0311> \{椋}I think lots of other stuff will happen in the future.
-<0312> \{古Í}Yes. I'm looking forward to it.
-<0313> \{古Í}I wish this after-school time would last forever.
+<0312> \{古河}Yes. I'm looking forward to it.
+<0313> \{古河}I wish this after-school time would last forever.
 <0314> Looking at the faraway sunset, Furukawa smiles softly.
 <0315> \{\m{B}}By the way, Furukawa, I was always meaning to ask...
-<0316> \{古Í}What is it?
+<0316> \{古河}What is it?
 <0317> \{\m{B}}Do you remember that your club is the drama club?
-<0318> \{古Í}...
-<0319> \{古Í}I'm sorry. I completely forgot.
+<0318> \{古河}...
+<0319> \{古河}I'm sorry. I completely forgot.
 <0320> \{椋}The next time we'll meet is Tuesday.
 <0321> \{杏}The long weekend will be over really fast if you're lazy and don't do anything.
 <0322> \{\m{B}}Don't say ominous things like that. Try to make the most of your time off.
@@ -348,7 +348,7 @@
 <0332> \{ことみ}Ryou-chan, see you next week.
 <0333> \{椋}Yes, see you next week. I'll be looking forward to it.
 <0334> \{ことみ}Nagisa-chan, see you next week.
-<0335> \{古Í}Kotomi-chan, see you next week.
+<0335> \{古河}Kotomi-chan, see you next week.
 <0336> \{ことみ}Kyou-chan, see you next week.
 <0337> \{杏}Yeah, yeah. Have a nice long weekend, okay?
 <0338> The usual exchange. The usual farewells.
@@ -376,8 +376,8 @@
 <0360> \{\m{B}}I'm pretty sure I told everyone that I had nothing to do.
 <0361> \{ことみ}?
 <0362> \{\m{B}}Whatever, just keep going.
-<0363> \{ことみ}Okay.
-<0364> Um...
+<0363> \{ことみ}Okay. 
+<0364> Um... 
 <0365> if it's all right with you...
 <0366> \{ことみ}...
 <0367> \{ことみ}I want the two of us to go somewhere during the break.

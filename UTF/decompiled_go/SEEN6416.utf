@@ -1,672 +1,661 @@
 // Resources for SEEN6416.TXT
 
-
-
 #character '＊Ｂ'
-
-#character '古Í'
-
+#character '古河'
 #character '声'
-
 #character 'Furukawa & Mother'
-
-#character '古Í・父'
-
+#character '古河・父'
 #character '早苗'
-
 #character '秋生'
-
 #character '親父'
 
-
-
-<0000> ผมกำลังยืนอยู่หน้าห้องชมรมการละคร
-<0001> \{\m{B}}(เฮ้อ สุดท้ายก็กลับมาที่นี่อีกจนได้...)
-<0002> นี่ผมมีความรู้สึกรับผิดชอบมากมายขนาดนั้นเชียวเหรอ?
-<0003> ถึงขนาดโดดการเรียนการสอน... แล้วทำไมผมถึงต้องพยายามทำถึงขนาดนี้ด้วยนะ?
-<0004> ผมได้ยินเสียงฝีเท้าก้าวสับถี่ๆ ดังแว่วมา จึงหันหลังกลับไปมอง
-<0005> ฟุรุคาวะกำลังกึ่งเดินกึ่งวิ่งตรงมาทางผม
-<0006> \{古河}คุณ
-<0007> !
-<0008> ผมได้ยินน้ำเสียงที่เปี่ยมไปด้วยความดีใจยามที่เธอเอ่ยชื่อผม เธอวิ่งเหยาะๆ เข้ามาหยุดยืนอยู่ข้างกาย
-<0009> \{古河}ตกใจหมดเลยค่ะ...
-<0010> \{古河}หนูคิดว่าคงจะมีใครสักคนมาที่นี่ แต่ไม่นึกเลยว่าคนคนนั้นจะเป็นคุณ
-<0011> \{\m{B}}แหม ต้องขอโทษด้วยนะที่ทำให้ผิดหวังน่ะ
-<0012> \{古河}อ๊ะ เปล่านะคะ หนูไม่ได้หวังอยากให้เป็นคนอื่นสักหน่อย
-<0013> \{古河}หนูดีใจมากเลยค่ะที่เป็นคุณ
-<0014>
-<0015> \{古河}หนูแค่ไม่นึกไม่ฝันว่าจะมีคนที่หนูรู้จักมายืนรออยู่แบบนี้...
-<0016> \{古河}มันทำให้หนูดีใจมากจนเผลอวิ่งตรงมาเลยล่ะค่ะ
-<0017> งั้นเหรอ...
-<0018> แม้ว่าผมอาจจะดูเย็นชาและไร้ความรู้สึกต่อเธอ แต่สำหรับเธอแล้ว ผมคือคนเพียงคนเดียวที่เธอสามารถพูดคุยด้วยได้
-<0019> \{古河}เอ่อ แล้วพวกเราควรจะทำอะไรกันต่อดีคะ?
-<0020> \{\m{B}}อืม...
-<0021> ผมเปิดประตูห้องออก
-<0022> บนพื้นห้องเต็มไปด้วยกล่องกระดาษและอุปกรณ์ต่างๆ วางระเกะระกะเกลื่อนกลาดไปหมด
-<0023> \{\m{B}}ฉันว่าพวกเราเริ่มจากการทำความสะอาดก่อนดีกว่า...
-<0024> \{古河}ค่ะ ฟังดูเข้าท่าดีนะคะ
-<0025> \{古河}คงต้องเริ่มจากการย้ายของพวกนี้ออกไปให้พ้นทางก่อน...
-<0026> \{\m{B}}อืม
-<0027> พวกเราช่วยกันขนย้ายสิ่งของเหล่านั้นไปไว้ในห้องเรียนว่างอีกห้องหนึ่ง จากนั้นก็ไปหยิบอุปกรณ์ทำความสะอาดมาจากอีกห้อง ก่อนที่จะเริ่มลงมือทำงานกันอย่างจริงจัง
-<0028> พวกเราช่วยกันปัดฝุ่น กวาดพื้นด้วยไม้กวาด แล้วใช้ผ้าขี้ริ้วเช็ดถูจนสะอาดเอี่ยม
-<0029> ยามที่แสงแดดอัสดงเริ่มสาดส่องเข้ามาในห้อง ในที่สุดสภาพห้องก็พร้อมสำหรับใช้ทำกิจกรรมชมรมเสียที
-<0030> \{\m{B}}เท่านี้น่าจะพอใช้ได้แล้วมั้ง?
-<0031> \{古河}ค่ะ!
-<0032> ดวงตาของฟุรุคาวะเป็นประกายระยิบระยับขณะกวาดสายตามองไปทั่วทั้งห้อง
-<0033> \{古河}ห้องชมรมของพวกเรา... เสร็จสมบูรณ์แล้วนะคะ!
-<0034> \{\m{B}}ห้องชมรมของ "พวกเรา" งั้นเหรอ?
-<0035> \{\m{B}}ฉันไม่ได้เป็นสมาชิกชมรมสักหน่อยนะ อย่าลืมสิ
-<0036> \{古河}เอ๊ะ...?
-<0037> สีหน้าของเธอเปลี่ยนไปในทันที หยาดน้ำตาเริ่มเอ่อล้นคลอเบ้าดวงตาคู่นั้น
-<0038> แต่เรื่องนี้เป็นสิ่งที่ผมจำเป็นต้องพูดให้ชัดเจนตรงไปตรงมา
-<0039> \{\m{B}}อย่างมากที่สุดที่ฉันจะช่วยได้ ก็แค่ช่วยเธอตามหาสมาชิกชมรมเท่านั้นแหละ
-<0040> \{古河}แต่ว่า การเล่นละครเวทีมันสนุกมากเลยนะคะ
-<0041> \{\m{B}}ฉันไม่ได้สนใจเรื่องพวกนั้นสักนิด
-<0042> \{古河}คุณ... ไม่สนใจมันเลยจริงๆ... เหรอคะ...?
-<0043> \{\m{B}}อืม ขอโทษทีนะ... ฉันไม่สนใจเลยจริงๆ ว่ะ
+<0000> I'm standing in front of the drama club room.
+<0001> \{\m{B}}(Agh, I'm back here again...)
+<0002> Do I really feel that much of a sense of responsibility?
+<0003> I'm even ignoring my school work... So why am I going to these lengths?
+<0004> I hear the pitter-patter of footsteps and turn around.
+<0005> Furukawa is heading in my direction in a half-run.
+<0006> \{古河}
+<0007> -san!
+<0008> I hear joy in her voice as she says my name. She trots up and stands beside me.
+<0009> \{古河}I'm surprised...
+<0010> \{古河}I figured I'd see someone up here, but I didn't expect it to be you.
+<0011> \{\m{B}}Geez, sorry to disappoint.
+<0012> \{古河}Oh, no. It's not like I was hoping it'd be someone else.
+<0013> \{古河}I'm glad it was you, 
+<0014> -san.
+<0015> \{古河}I just didn't expect anyone I knew to be waiting for me...
+<0016> \{古河}It made me so happy... which is why I ran over.
+<0017> I see...
+<0018> While I may be cold and insensitive to her, I'm the one person she can talk to.
+<0019> \{古河}Um, so, what should we do now?
+<0020> \{\m{B}}Well...
+<0021> I open the door.
+<0022> The floor is carpeted with strewn cardboard boxes and equipment.
+<0023> \{\m{B}}I guess we can start by cleaning...
+<0024> \{古河}Yeah, that sounds good.
+<0025> \{古河}We need to start by getting this stuff out of the way...
+<0026> \{\m{B}}Yep.
+<0027> We carry the stuff into a different empty classroom, then get cleaning supplies from yet another empty classroom before finally getting to work.
+<0028> We dust the place, sweep it with a broom, then wipe it down with cloths.
+<0029> As the setting sun starts to beam into the room, it's finally in good enough shape to use for club activities.
+<0030> \{\m{B}}I guess this is good enough?
+<0031> \{古河}Yes!
+<0032> Furukawa's eyes gleam as they survey the area.
+<0033> \{古河}Our room... it's done!
+<0034> \{\m{B}}OUR room?
+<0035> \{\m{B}}I'm not a club member, y'know.
+<0036> \{古河}What...?
+<0037> Her expression suddenly changes, tears forming along the bottom of her now-glassy eyes.
+<0038> But this is one thing I have to make crystal clear.
+<0039> \{\m{B}}The most I'm gonna do is help you find club members.
+<0040> \{古河}But plays are fun.
+<0041> \{\m{B}}I don't have any interest in them.
+<0042> \{古河}Do you really... not... have any...?
+<0043> \{\m{B}}Yeah, sorry... I don't.
 <0044> \{古河}...
-<0045> ...สีหน้าหม่นหมองปรากฏขึ้นบนใบหน้าของเธออย่างเห็นได้ชัด
-<0046> \{\m{B}}(ตั้งแต่แรกฉันก็ไม่เคยทำตัวให้ดูเหมือนสนใจเรื่องละครเวทีเลยสักนิดนี่นา...)
-<0047> \{\m{B}}นี่ ฟุรุคาวะ?
-<0048> \{古河}คะ?
-<0049> \{\m{B}}เดี๋ยวฉันจะช่วยหาสมาชิกชมรมให้ได้ในพริบตาเอง ปล่อยให้เป็นหน้าที่ฉันเถอะน่า
-<0050> \{古河}ไม่หรอกค่ะ มันไม่ใช่เรื่องนั้น...
-<0051> \{古河}หนูแค่... อยากให้คุณ
-<0052>  อยู่ที่นี่ด้วยกัน
-<0053> \{古河}ไม่ว่าชมรมนี้จะมีสมาชิกมากมายแค่ไหนก็ตาม
-<0054> \{\m{B}}เอ่อ... คือว่านะ ฉันก็ดีใจหรอกนะที่เธอคิดแบบนั้น แต่ว่า...
-<0055> \{\m{B}}...เอาเป็นว่า เดี๋ยวฉันจะลองเก็บไปคิดดูก่อนละกัน ตกลงมั้ย?
-<0056> ผมตอบบ่ายเบี่ยงปล่อยให้มันคลุมเครือไว้ก่อน
-<0057> \{古河}ค่ะ รบกวนช่วยเก็บไปคิดด้วยนะคะ
-<0058> ใช่แล้วล่ะ... หน้าที่ของผมจะสิ้นสุดลงทันทีเมื่อรวบรวมสมาชิกชมรมได้ครบ
-<0059> เมื่อถึงเวลานั้น เธอก็จะมีเพื่อนคุยมากมายที่โรงเรียน และแล้ว...
-<0060> เธอก็จะไม่จำเป็นต้องมาคอยพึ่งพาหรือเกาะติดผมอีกต่อไป
-<0061> ผมจะยื่นมือเข้าไปก้าวก่ายชีวิตของเธอเพียงแค่เท่านี้แหละ
-<0062> พวกเราสองคนเดินลงเนินเขาด้วยกัน แทบจะไม่มีนักเรียนคนอื่นหลงเหลือให้เห็นแล้ว
-<0063> ลึกๆ ในใจผมมีเสี้ยวหนึ่งที่ไม่อยากกลับบ้าน
-<0064> ไม่สิ... \p
-<0065> เอาจริงๆ คือแทบไม่อยากกลับเลยต่างหาก
-<0066> \{\m{B}}ฉันเริ่มหิวข้าวแล้วแฮะ
-<0067> \{古河}ค่ะ หนูเองก็เหมือนกัน
-<0068> \{\m{B}}อยากหาอะไรกินสักหน่อยจัง
-<0069> \{古河}หนูก็เหมือนกันค่ะ
-<0070> \{\m{B}}แวะไปหาอะไรกินที่ไหนสักแห่งด้วยกันมั้ย?
-<0071> ผมลองเอ่ยปากชวนเธอ
-<0072> \{古河}อยากไปทานข้าวนอกบ้านข้างนอกเหรอคะ?
-<0073> \{\m{B}}อืม ฟังดูแหกคอกแล้วก็ท้าทายดีใช่มั้ยล่ะ?
-<0074> \{古河}แต่ว่า หนูต้องรีบกลับบ้านไปช่วยคุณแม่ทำมื้อเย็นน่ะค่ะ
-<0075> \{\m{B}}ช่างเรื่องนั้นไปก่อนเถอะน่า
-<0076> \{古河}หนูปล่อยให้คุณแม่ทำคนเดียวทั้งหมดไม่ได้หรอกค่ะ
-<0077> เธอพูดพร้อมกับส่งยิ้มบางๆ ดูเหมือนเธอจะเต็มใจช่วยโดยไม่คิดว่าเป็นภาระเลยสักนิด
-<0078> การกระทำของเธอมันบ่งบอกได้อย่างชัดเจนว่า ครอบครัวของเธอคงเป็นครอบครัวที่อบอุ่นและเปี่ยมไปด้วยความรักอย่างแน่นอน
-<0079> \{古河}คุณ
-<0080>  ไม่ได้ทานมื้อเย็นที่บ้านเหรอคะ?
-<0081> \{\m{B}}ต่อให้กลับบ้านไป ก็ไม่มีอะไรให้กินอยู่ดีแหละ
+<0045> ...A look of depression washes over her face.
+<0046> \{\m{B}}(I've never even done anything that would've suggested a shred of interest to begin with...)
+<0047> \{\m{B}}Listen, Furukawa?
+<0048> \{古河}Yes?
+<0049> \{\m{B}}I'll find people in no time. Just leave it to me.
+<0050> \{古河}No, that's not the problem...
+<0051> \{古河}I just... wished that you could have stayed here, 
+<0052> -san.
+<0053> \{古河}No matter how many people the club had in it.
+<0054> \{\m{B}}Um... well, I'm happy that you feel that way, but...
+<0055> \{\m{B}}...Well, I'll think about it. How's that?
+<0056> I leave the issue vague.
+<0057> \{古河}Okay. Please do.
+<0058> Yeah... my role here ends with gathering new club members.
+<0059> Once I do that, she'll have lots of people at school to talk to, and then...
+<0060> She definitely won't need to cling to me any longer.
+<0061> That's as far as I'll meddle in her life.
+<0062> The two of us walk down the hill, barely any other students in sight.
+<0063> A small part of me doesn't want to go home.
+<0064> No... \p
+<0065> a big part, actually.
+<0066> \{\m{B}}I'm pretty hungry.
+<0067> \{古河}Yes, I am too.
+<0068> \{\m{B}}I'd sure like to get something to eat.
+<0069> \{古河}Same here.
+<0070> \{\m{B}}Do you want to go eat somewhere?
+<0071> I try inviting her.
+<0072> \{古河}You want to eat out somewhere?
+<0073> \{\m{B}}Yeah. Sounds wild and dangerous, right?
+<0074> \{古河}But I need to go home and help make dinner.
+<0075> \{\m{B}}Forget about that.
+<0076> \{古河}I can't ask my mother to do it all on her own.
+<0077> She says the words and smiles. She must not mind doing it at all.
+<0078> Her actions are enough to show me that her home is probably a warm, loving one.
+<0079> \{古河}Do you not eat dinner at home, 
+<0080> -san?
+<0081> \{\m{B}}There's nothing to eat even if I did go home.
 <0082> \{古河}...
-<0083> ความเงียบงันเข้าปกคลุมชั่วขณะ บรรยากาศแฝงไปด้วยความรู้สึกหนักอึ้ง
-<0084> \{古河}เอ่อ คือว่า...
-<0085> เธอพยายามจะพูดอะไรบางอย่างเพื่อกู้บรรยากาศบทสนทนา แต่ผมชิงพูดขึ้นมาก่อน
-<0086> \{\m{B}}พ่อของฉันสบายดีอยู่หรอก ส่วนแม่ไม่ได้อยู่ด้วยกันแล้วน่ะ
-<0087> \{古河}ถ้าอย่างนั้น... คุณไม่ได้ทานมื้อเย็นร่วมกับคุณพ่อเหรอคะ?
-<0088> \{\m{B}}อืม คงยากล่ะนะ เพราะพวกเราทะเลาะกันแทบจะตลอดเวลาเลยนี่นา
-<0089> ผมอธิบายสถานการณ์ออกไปแบบนั้นเพื่อให้เธอเข้าใจได้ง่ายขึ้น
-<0090> ผมคิดว่าคงไม่มีใครเข้าใจหรอกว่าสถานการณ์มันเลวร้ายสาหัสขนาดไหนแล้วในตอนนี้
-<0091> มีเพียงผมคนเดียวเท่านั้นที่รู้ซึ้งแก่ใจดี
-<0092> \{古河}เกิดเรื่องอะไรขึ้นเหรอคะ?
-<0093> \{\m{B}}อืม มีเรื่องเกิดขึ้นเยอะแยะเลยล่ะ
-<0094> เยอะจนไม่สามารถย้อนกลับไปแก้ไขอะไรได้อีกแล้ว
+<0083> The silence lingers for a moment, heavy with implications.
+<0084> \{古河}Eerm, well...
+<0085> She tries to say something to salvage the conversation, but I tell her before she does.
+<0086> \{\m{B}}My old man's doing fine. My mom isn't around, though.
+<0087> \{古河}So... do you not eat dinner with your father?
+<0088> \{\m{B}}Yeah. Kinda hard to really, seeing as we're fighting all the time.
+<0089> I describe the situation in that way to make it easier to understand.
+<0090> I doubt anyone would truly get how terrible the situation is at this point.
+<0091> I'm the only one who does.
+<0092> \{古河}Did something happen?
+<0093> \{\m{B}}Yeah. A lot.
+<0094> So much that it can't be undone.
 <0095> \{古河}...
-<0096> เธอเงียบเสียงลง ดูเหมือนจะกังวลว่าตัวเองเผลอดึงบทสนทนาไปสู่ทิศทางที่น่าอึดอัดเข้าให้แล้ว
-<0097> \{\m{B}}แต่มันก็ไม่ใช่เรื่องใหญ่อะไรหรอกนะ ครอบครัวที่มีแต่พ่อเลี้ยงเดี่ยวก็มักจะเป็นแบบนี้กันทั้งนั้นแหละ
-<0098> \{\m{B}}อันที่จริง ถ้าผู้ชายสองคนอยู่ด้วยกันแล้วทำตัวสนิทสนมกลมเกลียวกันเกินไปสิถึงจะดูแปลกพิลึก
-<0099> ผมพูดเสริมต่อท้ายเพื่อพยายามคลี่คลายบรรยากาศให้ผ่อนคลายลง
-<0100> \{古河}อย่างนั้นเหรอคะ?
-<0101> \{古河}แต่ว่า ถ้ามีสักที่หนึ่ง...
-<0102> เธอยกสองมือขึ้นมากุมประสานไว้ตรงหน้าอก
-<0103> \{古河}ถึงแม้จะทะเลาะกัน แต่หนูคิดว่าถ้ามีที่สักแห่งที่ทำให้สามารถเปิดใจคุยกันได้ก็คงจะดีนะคะ
-<0104> เธอสรุปความคิดของตัวเองออกมา
-<0105> \{\m{B}}อืม
-<0106> ผมสูดหายใจเข้าลึกจนเต็มปอดพลางรวบรวมสมาธิและความคิด
-<0107> แปลกจัง ทำไมจู่ๆ ผมถึงยอมเล่าเรื่องครอบครัวให้เธอฟังเยอะแยะขนาดนี้นะ?
-<0108> \{古河}เอ่อ ถ้าหากไม่เป็นการรบกวนจนเกินไปล่ะก็...
-<0109> \{古河}หนูยินดีชวนคุณไปทานมื้อเย็นที่บ้านของหนูนะคะ
-<0110> บางทีอาจเป็นเพราะผมกำลังรอคอยที่จะได้ยินคำพูดประโยคนี้อยู่ก็ได้
-<0111> ผมแค่อยากจะอยู่ให้ห่างจากบ้านของตัวเองให้มากที่สุดเท่าที่จะทำได้
-<0112> \{\m{B}}จะดีเหรอแบบนั้น?
-<0113> \{古河}ไม่เป็นไรเลยค่ะ ถ้าคุณพ่อคุณแม่รู้ว่าคุณเป็นเพื่อนของหนู พวกท่านจะต้องยินดีต้อนรับอย่างแน่นอนค่ะ หนูมั่นใจ
-<0114> \{\m{B}}งั้นเหรอ
-<0115> พวกเขานี่คงเป็นครอบครัวที่มีความสุขกันมากจริงๆ สินะ
-<0116> แม้ผมจะลังเลอยู่ชั่วขณะกับการต้องบุกไปบ้านคนอื่น แต่การต้องกลับไปบ้านของตัวเองมันทำให้ผมรู้สึกลำบากใจยิ่งกว่า
-<0117> ดังนั้น แทนที่จะมัวแต่เกรงใจ ผมจึงตัดสินใจยอมรับคำชวนไปร่วมทานมื้อค่ำกับบ้านเธอ
-<0118> \{古河}ถ้าเดินตรงไปจากตรงนี้ จะเจอสวนสาธารณะค่ะ แล้วจะมีร้านขนมปังตั้งอยู่ตรงข้ามสวนพอดี
-<0119> \{\m{B}}อืม
-<0120> \{古河}ร้านขนมปังร้านนั้นคือบ้านของหนูเองค่ะ
-<0121> \{\m{B}}เข้าใจแล้ว
-<0122> \{古河}เพราะงั้นช่วยเดินล่วงหน้าไปรอหนูที่นั่นก่อนนะคะ เดี๋ยวหนูก็จะตามไปเหมือนกันค่ะ
-<0123> \{\m{B}}โอเค แล้วเจอกันที่นั่นนะ
-<0124> \{古河}ค่ะ?
-<0125> \{古河}เอ่อ คือว่า...
-<0126> เธอชี้มือกลับไปทางโรงเรียน
-<0127> \{古河}หนูลืมกระเป๋านักเรียนไว้ที่ห้องเรียนน่ะค่ะ...
-<0128> \{\m{B}}...
-<0129> ยัยนี่...
-<0130> \{\m{B}}ให้ฉันเดินกลับไปเป็นเพื่อนมั้ย?
-<0131> \{古河}มะ ไม่เป็นไรค่ะ! หนูไปคนเดียวได้ค่ะ!
-<0132> เธอละล่ำละลักปฏิเสธอย่างเกรงใจ
-<0133> \{古河}คุณรีบไปรอที่บ้านของหนูก่อนเถอะนะคะ เดี๋ยวหนูจะรีบวิ่งกลับไปเอาแล้วรีบตามไปค่ะ!
-<0134> \{\m{B}}งั้นเหรอ...
-<0135> \{\m{B}}งั้นก็ระวังตัวด้วยล่ะ
-<0136> \{古河}ค่ะ!
-<0137> เธอก้มศีรษะให้ผมอย่างสุภาพ ก่อนจะหมุนตัววิ่งเหยาะๆ ย้อนกลับขึ้นเนินไปทางโรงเรียน
-<0138> ผมยืนมองส่งแผ่นหลังของเธอจนลับสายตา
-<0139> แล้วผมก็เริ่มออกเดินมุ่งหน้าไปยังสวนสาธารณะ
-<0140> เมื่อเดินมาถึงสวนสาธารณะ ผมก็มองเห็นร้านขนมปังตั้งอยู่ฝั่งตรงข้ามตามที่เธอบอกไว้จริงๆ
-<0141> ป้ายหน้าร้านเขียนไว้ว่า "เบเกอรี่ฟุรุคาวะ"
-<0142> ภายนอกดูเป็นร้านเบเกอรี่ขนาดกะทัดรัด บรรยากาศเงียบสงบและดูอบอุ่นเป็นกันเอง
-<0143> หน้าร้านเปิดไฟสว่างไสว บ่งบอกว่ายังคงเปิดให้บริการอยู่
-<0144> \{\m{B}}ร้านขนมปังของฟุรุคาวะสินะ...
-<0145> ผมเดินข้ามถนนตรงไปยังหน้าร้าน
-<0146> บนกระจกหน้าร้านมีป้ายโปสเตอร์รูปขนมปังน่าทานติดอยู่หลายแผ่น
-<0147> ผมผลักประตูกระจกเปิดเข้าไปในร้าน
-<0148> *กรุ๊งกริ๊ง*
-<0149> เสียงกระดิ่งหน้าร้านดังกังวานใส
-<0150> กลิ่นหอมกรุ่นของขนมปังอบใหม่ลอยมาแตะจมูกทันทีที่ก้าวเข้าไปข้างใน
-<0151> \{早苗}ยินดีต้อนรับค่า
-<0152> ผู้หญิงคนหนึ่งที่กำลังจัดชั้นวางขนมปังอยู่หลังเคาน์เตอร์หันมายิ้มทักทายผมอย่างอ่อนโยน
-<0153> เธอดูยังสาวและสวยสะพรั่งจนแทบไม่อยากเชื่อว่าจะเป็นแม่ของเด็กมัธยมปลาย
-<0154> ใบหน้าและรอยยิ้มอันอ่อนโยนของเธอมีความคล้ายคลึงกับฟุรุคาวะอย่างน่าประหลาด
-<0155> \{早苗}เชิญเลือกดูขนมปังตามสบายเลยนะคะ เพิ่งอบเสร็จใหม่ๆ ร้อนๆ เลยค่ะ
-<0156> \{\m{B}}เอ่อ... ขอบคุณครับ
-<0157> ผมก้มมองดูถาดขนมปังที่วางเรียงรายอยู่บนชั้น
-<0158> ขนมปังหน้าตาธรรมดาอย่างขนมปังถั่วแดง ขนมปังเมลอน หรือครัวซองต์ก็ดูน่ากินดีอยู่หรอก...
-<0159> แต่ทว่า ในบรรดาขนมปังพวกนั้น กลับมีขนมปังหน้าตาประหลาดๆ ปะปนอยู่ด้วย
-<0160> ตัวอย่างเช่น ขนมปังที่มีหัวไชเท้าฝอยสอดไส้อยู่ข้างใน...
-<0161> หรือขนมปังที่มีสาหร่ายฮิจิกิกับพริกหวานโปะหน้า...
-<0162> \{\m{B}}(นะ นี่มันขนมปังประเภทไหนกันวะเนี่ย...?)
-<0163> \{早苗}แหม สนใจขนมปังสูตรพิเศษที่ฉันเพิ่งคิดค้นขึ้นมาเหรอคะ?
-<0164> เธอเดินเข้ามาใกล้พร้อมกับรอยยิ้มอันเปี่ยมไปด้วยความภาคภูมิใจ
-<0165> \{早苗}ชิ้นนั้นคือ "ขนมปังไส้ต้มจับฉ่ายสมุนไพร" ค่ะ! เป็นผลงานชิ้นเอกที่ผสมผสานระหว่างอาหารเพื่อสุขภาพกับขนมปังตะวันตกได้อย่างลงตัวเลยนะคะ!
-<0166> \{\m{B}}เอ่อ... ต้มจับฉ่ายในขนมปังเหรอครับ...?
-<0167> \{早苗}ค่ะ! ลองชิมดูสักหน่อยมั้ยคะ? ฉันตัดแบ่งเป็นชิ้นเล็กๆ ไว้ให้ชิมด้วยนะคะ
-<0168> เธอยื่นจานชิมที่มีขนมปังหน้าตาพิศดารชิ้นเล็กๆ เสียบไม้จิ้มฟันมาตรงหน้าผม
-<0169> ดวงตาของเธอเป็นประกายระยิบระยับด้วยความคาดหวัง
-<0170> \{\m{B}}(อึก... ปฏิเสธไม่ได้ซะด้วยสิ...)
-<0171> ผมกลั้นใจหยิบขนมปังชิ้นนั้นเข้าปากแล้วลองเคี้ยวดู
-<0172> ...
-<0173> รสชาติอันพิลึกพิลั่นระเบิดกระจายไปทั่วทั้งปาก ความเค็ม ความเหม็นเขียว และรสสัมผัสแฉะๆ ผสมปนเปกันจนแทบอยากจะคายทิ้งทันที
-<0174> \{\m{B}}(คะ โคตรไม่อร่อยเลยโว้ยยยย!!)
-<0175> \{早苗}เป็นยังไงบ้างคะ? อร่อยมั้ยคะ?
-<0176> เธอเอียงคอถามด้วยรอยยิ้มอันบริสุทธิ์ไร้เดียงสา
-<0177> ถ้าผมตอบความจริงออกไปตรงๆ เธอคงต้องช็อกแน่ๆ...
-<0178> แต่ถ้าโกหก มันก็จะเป็นการทำร้ายผู้บริโภคคนอื่นในอนาคต...
-<0179> \{\m{B}}เอ่อ... รสชาติมันค่อนข้าง... ไม่เหมือนใครดีครับ...
-<0180> \{早苗}เอ๊ะ? ไม่เหมือนใคร... แปลว่ามันแปลกเหรอคะ?
-<0181> \{\m{B}}มะ ไม่ใช่แบบนั้นครับ! คือว่า...
-<0182> \{早苗}แปลว่า... ขนมปังของฉัน... ไม่อร่อยเหรอคะ...?
-<0183> หยาดน้ำตาเริ่มรื้นขึ้นมาคลอเบ้าตาของเธออย่างรวดเร็ว
-<0184> \{早苗}ฮึก... ขนมปังของฉัน... มันไม่อร่อยสินะคะ... ฮืออออ!
-<0185> \{早苗}ฮือออออออออ!
-<0186> เธอปล่อยโฮออกมาแล้วหมุนตัววิ่งพรวดพราดเตลิดออกจากร้านไปทันที!
-<0187> \{\m{B}}เฮ้ยยยยยยยยยยยยยยย?!
-<0188> ผมยืนอ้าปากค้างทำอะไรไม่ถูก
-<0189> และในวินาทีนั้นเอง ประตูด้านหลังร้านก็เปิดผางออกอย่างรุนแรง!
-<0190> *ปัง!*
-<0191> ชายวัยกลางคนร่างสูงใหญ่ ผิวคล้ำ ในปากคาบบุหรี่ พลางถือขนมปังชิ้นโตวิ่งพรวดพราดออกมาจากหลังร้าน!
-<0192> \{秋生}ซานาเอะะะะะะะะะะะะะะะะะะะะะะ!!
-<0193> เขาแผดเสียงตะโกนก้องลั่นร้านราวกับราชสีห์คำราม!
-<0194> \{秋生}ขนมปังของเธอน่ะ... ขนมปังของเธอน่ะ!!
-<0195> เขายัดขนมปังทั้งก้อนเข้าปากแล้วเคี้ยวอย่างบ้าคลั่ง!
-<0196> \{秋生}ฉันรักมันที่สุดในโลกเลยโว้ยยยยยยยยยยยยยยยยยยยยยยยยยยยยยยย!!
-<0197> แล้วเขาก็กระโจนพรวดพุ่งตัวทะลุประตูร้านวิ่งไล่ตามเธอไปตามถนนอย่างสุดชีวิต!
-<0198> \{\m{B}}...
-<0199> ...
-<0200> นี่มันเกิดเรื่องบ้าอะไรขึ้นวะเนี่ย...
-<0201> ผมยืนเคว้งคว้างอยู่กลางร้านขนมปังอันเงียบสงบเพียงลำพัง
-<0202> สายลมยามเย็นพัดผ่านประตูกระจกที่เปิดอ้าซ่าเข้ามาเบาๆ
-<0203> เวลาผ่านไปครู่หนึ่ง...
-<0204> *กรุ๊งกริ๊ง*
-<0205> เสียงกระดิ่งหน้าร้านดังขึ้นอีกครั้ง
-<0206> ฟุรุคาวะเดินหอบกระเป๋านักเรียนก้าวเข้ามาในร้านด้วยสีหน้าเหนื่อยหอบ
-<0207> \{古河}แฮ่ก... แฮ่ก... ขอโทษที่ให้รอนะคะ คุณ
-<0208> ...
-<0209> เธอกวาดสายตามองไปรอบๆ ร้านอันว่างเปล่า
-<0210> \{古河}เอ๊ะ? คุณพ่อกับคุณแม่ไม่อยู่เหรอคะ?
-<0211> \{\m{B}}เอ่อ... วิ่งเตลิดออกไปข้างนอกเมื่อกี้แล้วน่ะ
-<0212> \{古河}อ๊ะ... อย่าบอกนะคะว่า...
-<0213> \{\m{B}}อืม... มุกชิมขนมปังน่ะ
-<0214> \{古河}ฮะๆ... อีกแล้วเหรอคะเนี่ย...
-<0215> ฟุรุคาวะยิ้มแห้งๆ อย่างเคยชิน
-<0216> \{古河}เดี๋ยวสักพักพวกท่านก็คงวิ่งกลับมากันเองแหละค่ะ เชิญเข้ามาข้างในก่อนสิคะ
-<0217> เธอเปิดประตูด้านหลังเคาน์เตอร์พาผมเดินเข้าไปยังส่วนที่เป็นบ้านพักอาศัย
-<0218> ด้านในเป็นห้องนั่งเล่นสไตล์ญี่ปุ่นที่ปูด้วยเสื่อทาทามิ บรรยากาศดูอบอุ่นและเป็นกันเอง
-<0219> ตรงกลางห้องมีโต๊ะอาหารเตี้ยตั้งอยู่
-<0220> \{古河}เชิญนั่งตามสบายเลยนะคะ เดี๋ยวหนูไปเตรียมชงน้ำชามาให้นะคะ
-<0221> \{\m{B}}อืม ขอบคุณนะ
-<0222> ผมนั่งลงบนเบาะรองนั่งตรงโต๊ะอาหาร
-<0223> ไม่นานนัก ประตูหน้าร้านก็เปิดออกพร้อมกับเสียงหัวเราะอย่างร่าเริง
-<0224> \{秋生}ฮ่าๆๆๆ! เห็นมั้ยล่ะซานาเอะ! ฉันบอกแล้วว่าขนมปังของเธอมันยอดเยี่ยมที่สุดในปฐพี!
-<0225> \{早苗}แหม อากิโอะล่ะก็... พูดจาเกินไปแล้วนะคะ แต่ก็ขอบคุณนะคะที่ช่วยพูดให้ฉันสบายใจน่ะ
-<0226> ทั้งสองคนเดินควงแขนกันกลับเข้ามาในบ้านอย่างชื่นมื่น ราวกับเหตุการณ์ดราม่าเมื่อครู่นี้ไม่เคยเกิดขึ้นมาก่อน
-<0227> \{秋生}โอ๊ะ?
-<0228> ชายวัยกลางคนชะงักฝีเท้าเมื่อหันมาสบตากับผมที่กำลังนั่งอยู่ตรงโต๊ะอาหาร
-<0229> เขาหรี่ตามองผมอย่างพิจารณาตั้งแต่หัวจรดเท้า
-<0230> \{秋生}แกเป็นใครวะ? เจ้าหนู
-<0231> \{\m{B}}เอ่อ... ผมชื่อ
-<0232> ...
-<0233> \{古河}คุณพ่อคะ! เขาเป็นเพื่อนร่วมชั้นที่โรงเรียนของหนูเองค่ะ วันนี้หนูเป็นคนชวนเขามาทานมื้อเย็นที่บ้านเราเองค่ะ
-<0234> ฟุรุคาวะที่เพิ่งยกถาดน้ำชาออกมาจากในครัวรีบช่วยอธิบาย
-<0235> \{秋生}เพื่อนงั้นเรอะ...?
-<0236> เขาเดินเข้ามาใกล้แล้วทิ้งตัวนั่งลงฝั่งตรงข้ามผมอย่างวางมาด
-<0237> \{秋生}เหอะ... นึกว่าใคร ที่แท้ก็เจ้าเด็กเกเรที่ชอบทำตัวไร้สาระไปวันๆ นี่เอง
-<0238> \{\m{B}}...
-<0239> รู้ได้ยังไงวะเนี่ย?
-<0240> \{秋生}หน้าตาแกมันฟ้องโว้ย! สายตาแบบคนเบื่อโลก แถมยังแผ่ออร่าความขี้เกียจออกมาเต็มพิกัดขนาดนี้ มีแต่พวกเด็กมีปัญหาเท่านั้นแหละ
-<0241> \{\m{B}}ลุงเองก็ดูไม่เหมือนคนปกติธรรมดาสักเท่าไหร่หรอกนะ
-<0242> \{秋生}ว่าไงนะไอ้หนุ่ม?! กล้าดียังไงมาเรียกข้าว่าลุงฟะ! ข้าเพิ่งจะอายุสามสิบกว่าๆ เองนะโว้ย!
-<0243> \{早苗}อากิโอะคะ อย่าไปหาเรื่องแขกสิคะ เสียมารยาทนะคะ
-<0244> หญิงสาวที่ตามเข้ามาดุเขาเบาๆ ก่อนจะหันมายิ้มหวานให้ผม
-<0245> \{早苗}ยินดีต้อนรับสู่บ้านฟุรุคาวะนะคะ ฉันชื่อ ซานาเอะ เป็นแม่ของนางิสะค่ะ
-<0246> \{\m{B}}เอ่อ สวัสดีครับ... ผมโอคาซากิครับ
-<0247> \{早苗}เมื่อกี้ต้องขอโทษด้วยนะคะที่ทำให้ตกใจน่ะค่ะ
-<0248> \{\m{B}}มะ ไม่เป็นไรครับ...
-<0249> \{秋生}ชิ! เอาเถอะ ในเมื่อยัยหนูของข้าเป็นคนชวนแกมา วันนี้ข้าจะยอมให้แกนั่งร่วมโต๊ะด้วยสักมื้อละกัน!
-<0250> \{秋生}แต่จำไว้นะเว้ย ถ้าแกคิดจะทำเรื่องมิดีมิร้ายกับลูกสาวข้าล่ะก็ ข้าจะเอาไม้เบสบอลฟาดกบาลแกให้แยกเป็นเสี่ยงๆ แน่!
-<0251> \{古河}คุณพ่อคะ! พูดจาแบบนั้นมันน่าเกลียดนะคะ!
-<0252> \{秋生}ฮึ่ม! คนเป็นพ่อก็ต้องคอยปกป้องลูกสาวสิวะ!
-<0253> \{\m{B}}(พ่อลูกคู่นี้เสียงดังพอกันเลยแฮะ...)
-<0254> \{早苗}เอาล่ะค่ะทุกคน เลิกทะเลาะกันได้แล้วนะคะ เดี๋ยวฉันกับนางิสะจะไปช่วยกันทำกับข้าวเย็นแล้วล่ะค่ะ
-<0255> \{古河}ค่ะคุณแม่ เดี๋ยวหนูช่วยนะคะ
-<0256> สองแม่ลูกเดินหายเข้าไปในครัว ทิ้งให้ผมต้องนั่งประจันหน้ากับคุณพ่อขี้โวยวายตามลำพัง
-<0257> อากิโอะหยิบบุหรี่ขึ้นมาจุดสูบ พลางพ่นควันสีเทาจางๆ ออกมาทางหน้าต่าง
-<0258> \{秋生}เฮ้ย เจ้าหนู
-<0259> \{\m{B}}ครับ?
-<0260> \{秋生}แกสนิทกับยัยหนูนางิสะมากแค่ไหนวะ?
-<0261> \{\m{B}}ก็เพิ่งรู้จักกันเมื่อวานนี้เองครับ
-<0262> \{秋生}เมื่อวานนี้เรอะ...?
-<0263> เขาหรี่ตามองผมอีกครั้ง คราวนี้แววตาดูจริงจังและสุขุมขึ้นผิดกับเมื่อกี้ลิบลับ
-<0264> \{秋生}ยัยหนูน่ะ ร่างกายอ่อนแอมาตั้งแต่เด็กแล้ว แถมปีที่แล้วยังต้องหยุดเรียนไปทั้งปีเพราะป่วยหนักอีก
-<0265> \{秋生}พอต้องกลับมาเรียนซ้ำชั้น เพื่อนฝูงในรุ่นเดียวกันก็จบการศึกษากันไปหมด ทำให้ยัยหนูไม่กล้าคุยกับใครในห้องใหม่เลยสักคน
-<0266> \{\m{B}}...
-<0267> \{秋生}ตั้งแต่เปิดเทอมมา ยัยหนูมักจะกลับบ้านมาด้วยสีหน้าเศร้าๆ ตลอดเวลา...
-<0268> \{秋生}แต่วันนี้ ตอนที่ยัยหนูวิ่งกลับมาที่บ้านเพื่อชวนแกมากินข้าว หน้าตาของยัยหนูดูมีความสุขและสดใสมากเลยว่ะ
-<0269> \{\m{B}}...
-<0270> \{秋生}เพราะงั้น... ข้าก็เลยต้องขอบใจแกด้วยล่ะนะ ที่ยอมเป็นเพื่อนคุยกับยัยหนูน่ะ
-<0271> \{\m{B}}ผมก็ไม่ได้ทำอะไรมากมายขนาดนั้นหรอกครับ แค่บังเอิญเจอกันเฉยๆ
-<0272> \{秋生}ฮ่าๆๆ! ปากแข็งไม่เบานี่หว่าไอ้หนุ่ม!
-<0273> เขาตบโต๊ะเสียงดังลั่นแล้วหัวเราะร่าอย่างอารมณ์ดี
-<0274> \{秋生}ชอบทำตัวเย็นชาปากไม่ตรงกับใจแบบนี้แหละ ถูกใจข้าชะมัด!
-<0275> \{\m{B}}(คนบ้านนี้อารมณ์เปลี่ยนเร็วจนตามไม่ทันจริงๆ แฮะ...)
-<0276> \{早苗}อาหารเย็นเสร็จเรียบร้อยแล้วค่า!
-<0277> เสียงหวานๆ ของซานาเอะดังขึ้นพร้อมกับกลิ่นหอมของอาหารที่ลอยฟุ้งออกมาจากในครัว
-<0278> นางิสะกับซานาเอะช่วยกันยกจานชามอาหารหลากหลายเมนูออกมาวางเรียงรายจนเต็มโต๊ะ
-<0279> มีทั้งซุปมิโซะร้อนๆ ปลาทอดกรอบ สลัดผักสด และกับข้าวหน้าตาน่าทานอีกหลายอย่าง
-<0280> \{秋生}โอ้โห! วันนี้น่ากินเป็นบ้าเลยว่ะ!
-<0281> \{古河}เชิญทานให้อร่อยนะคะ คุณ
-<0282>
-<0283> \{\m{B}}ขอบคุณครับ น่ากินมากเลยครับ
-<0284> \{Furukawa & Mother}จะทานแล้วนะคะ / จะทานแล้วนะค้า~
-<0285> \{秋生}จะกินแล้วโว้ยยยย!
-<0286> \{\m{B}}จะทานแล้วนะครับ
-<0287> พวกเราทุกคนประสานมือกล่าวขอบคุณก่อนเริ่มลงมือทานอาหาร
-<0288> ผมคีบเนื้อปลาทอดเข้าปาก รสชาติกลมกล่อม กรอบนอกนุ่มใน อร่อยจนต้องเบิกตากว้าง
-<0289> \{\m{B}}อร่อยมากเลยครับ!
-<0290> \{早苗}แหม ดีใจจังเลยค่ะที่ชอบ ทานเยอะๆ เลยนะคะ
-<0291> \{古河}หนูดีใจจังเลยค่ะที่คุณ
-<0292>  ชอบน่ะค่ะ
-<0293> \{秋生}เฮ้ยๆ อย่ามัวแต่กินกับข้าวนะเว้ย! ลองนี่ด้วยสิ!
-<0294> อากิโอะคีบกับข้าวอีกจานส่งมาวางในถ้วยของผม
-<0295> บรรยากาศบนโต๊ะอาหารเต็มไปด้วยเสียงหัวเราะและการพูดคุยหยอกล้อกันอย่างสนุกสนาน
-<0296> อากิโอะคอยเล่าเรื่องตลกและบ่นเรื่องลูกค้าในร้าน ซานาเอะคอยยิ้มรับและตบมุก ส่วนนางิสะก็นั่งหัวเราะอย่างมีความสุข
-<0297> นี่สินะ... สิ่งที่เรียกว่า "มื้อค่ำของครอบครัว"
-<0298> ภาพความทรงจำที่เลือนรางในวัยเด็กของผมผุดขึ้นมาในห้วงความคิด
-<0299> โต๊ะอาหารที่บ้านของผมมักจะเงียบเหงา เย็นเยียบ และว่างเปล่าอยู่เสมอ...
-<0300> แต่ที่นี่... มันกลับเต็มไปด้วยความอบอุ่นที่มีชีวิตชีวาอย่างน่าประหลาด
-<0301> \{古河}คุณ
-<0302>  เป็นอะไรไปเหรอคะ? นิ่งไปเลย...
-<0303> \{\m{B}}อ๊ะ เปล่าหรอก... แค่กำลังคิดว่าอาหารมันอร่อยมากจริงๆ น่ะ
-<0304> \{秋生}ฮ่าๆๆๆ! แน่นอนอยู่แล้วสิวะ! ฝีมือทำกับข้าวของซานาเอะกับยัยหนูน่ะ ระดับภัตตาคารห้าดาวยังอายเลยนะเว้ย!
-<0305> \{早苗}แหม อากิโอะนี่ล่ะก็ ปากหวานจังเลยนะคะ~
-<0306> \{秋生}หวานกับเธอคนเดียวแหละน่าที่รัก!
-<0307> \{古河}ฮะๆ คุณพ่อกับคุณแม่นี่ล่ะก็ หวานกันไม่เกรงใจคุณ
-<0308>  เลยนะคะ
-<0309> \{\m{B}}ไม่เป็นไรหรอก ดูเพลินดีออก
-<0310> หลังจากทานอาหารคาวเสร็จ ซานาเอะก็ยกชาเขียวร้อนๆ ออกมาเสิร์ฟ
-<0311> \{早苗}เอาล่ะค่ะ ถึงเวลาของหวานแล้วนะคะ!
-<0312> \{\m{B}}(ยะ อย่าบอกนะว่า...)
-<0313> ผมแอบสะดุ้งเล็กน้อยเมื่อนึกถึงขนมปังรสจับฉ่ายเมื่อตอนเย็น
-<0314> แต่สิ่งที่เธอยกออกมากลับเป็นเค้กฟองน้ำนุ่มฟูโรยด้วยน้ำตาลไอซิ่งหน้าตาน่าทานอย่างยิ่ง
-<0315> \{\m{B}}(ฟู่... ค่อยยังชั่วแฮะ นึกว่าจะเอาขนมปังประหลาดออกมาซะอีก...)
-<0316> \{秋生}เออจริงสิ เจ้าหนู
-<0317> \{\m{B}}ครับ?
-<0318> \{秋生}ชื่อจริงของแกน่ะ มันฟังดูธรรมดาไปหน่อยว่ะ
-<0319> \{\m{B}}หา? ชื่อผมเนี่ยนะธรรมดา?
-<0320> มั้งนะ?
-<0321> \{古河}เห็นมั้ยล่ะคะ? เข้ากันได้เป็นปี่เป็นขลุ่ยเลย
-<0322> \{秋生}แน่นอนอยู่แล้ว ยัยหนูของพ่อ ปล่อยให้เป็นหน้าที่พ่อได้เลย
-<0323> \{早苗}พวกเราไม่ยอมปล่อยให้เพื่อนของลูกต้องนั่งเหงาเบื่อหรอกจ้ะ
-<0324> ทั้งสามคนยื่นกำปั้นออกมาชูชนกันอย่างพร้อมเพรียง
-<0325> ผมได้แต่นั่งมองภาพตรงหน้าราวกับคนโง่
-<0326> \{秋生}ทำหน้าเอ๋ออะไรขนาดนั้นวะ?
-<0327> \{\m{B}}อ๋อ แค่คิดว่า ทางที่ดีฉันไม่ควรเอาตัวเองเข้าไปพัวพันกับครอบครัวนี้จะดีที่สุด แค่นั้นแหละ ไม่มีอะไรมากหรอก
-<0328> \{秋生}ฮ่าๆๆ! ดูนั่นสิ สนิทกันจนกล้าเล่นมุกจิกกัดแบบนี้แล้วเนี่ย!
-<0329> \{古河}วิเศษไปเลยนะคะ
-<0330> ฟุรุคาวะดูมีความสุขจากก้นบึ้งของหัวใจจริงๆ
-<0331> ผมสงสัยเหลือเกินว่า... \p
-<0332> ครอบครัวนี้มันยังไงกันแน่นะ?
-<0333> \{古河}มื้อเย็นวันนี้เราจะทานขนมปังกันเหรอคะ?
-<0334> \{秋生}เปล่าหรอก คืนนี้เป็นงานฉลอง เดี๋ยวค่อยให้หมอนี่หอบขนมปังกลับบ้านไปละกัน
-<0335> \{古河}หนูซื้อวัตถุดิบทำกับข้าวมาแล้วค่ะ เดี๋ยวหนูไปช่วยทำนะคะ
-<0336> \{早苗}พวกเธอสองคนนั่งรออยู่ตรงนี้นะจ๊ะ แล้วก็คุยกันดีๆ ล่ะ
-<0337> คุณแม่ของฟุรุคาวะเดินตามเธอเข้าไปในครัว
+<0096> She falls silent, seemingly worried that she's taken the conversation in an awkward direction.
+<0097> \{\m{B}}It's no big deal though, that's just how single-father households are.
+<0098> \{\m{B}}In fact, it'd be kinda weird if two guys lived that close and WERE friendly with each other.
+<0099> I tack some comments on in an attempt to smooth things over.
+<0100> \{古河}Is that so?
+<0101> \{古河}But, if there's somewhere...
+<0102> She puts her hands together in front of her chest.
+<0103> \{古河}Even if you do fight, I think it would be good if there's at least somewhere you can communicate.
+<0104> She comes to her conclusion.
+<0105> \{\m{B}}Yeah.
+<0106> I take a breath, filling my lungs and collecting my thoughts.
+<0107> It's strange. Why did I just tell her so much about my family stuff?
+<0108> \{古河}Um, if it's not too much trouble...
+<0109> \{古河}I'd be happy to invite you over for dinner.
+<0110> Maybe it was because I was waiting to hear those words.
+<0111> I just wanted to get as far away from my house as possible.
+<0112> \{\m{B}}Are you sure that's all right?
+<0113> \{古河}I don't mind. My parents would be happy to have you if they knew you were my friend. I'm certain of it.
+<0114> \{\m{B}}I see.
+<0115> They really must be a happy family.
+<0116> While I hesitate for a moment at the thought of barging into someone else's place, I'm even more reluctant to go back to my own home.
+<0117> So rather than being modest, I decide to take part in their meal.
+<0118> \{古河}If you go straight from here, you'll find a park. There's a bakery that faces it.
+<0119> \{\m{B}}Okay.
+<0120> \{古河}That bakery is my house.
+<0121> \{\m{B}}Got it.
+<0122> \{古河}So please head there and wait for me. I'll be leaving soon as well.
+<0123> \{\m{B}}Okay. See you there.
+<0124> \{古河}Yes?
+<0125> She says, after I grab the back of her collar.
+<0126> \{\m{B}}Hold on, why are we splitting up here first?
+<0127> \{古河}What? Is something the matter?
+<0128> \{\m{B}}Well yeah, kinda. I mean, if you're not around to introduce me to your parents, I can't just traipse into your place; they'll think I'm just some sketchy dude calling himself your friend.
+<0129> \{古河}It's fine. You're wearing our school uniform.
+<0130> \{\m{B}}You're missing the point.
+<0131> \{\m{B}}Hell, it'd be even weirder if your parents let a stranger right into their house and we all started watching TV together like one big happy family!
+<0132> \{古河}Like I said, I'm confident it'll all be okay, trust me.
+<0133> \{古河}My parents don't worry about things like that. It won't be weird. They'll treat you kindly, I promise.
+<0134> \{\m{B}}That's pretty nuts...
+<0135> What kind of family are they? I can't even imagine...
+<0136> I look up to the sky.
+<0137> \{\m{B}}Oh no.
+<0138> When I look back down, she's already far away, facing me and waving.
+<0139> \{古河}You'll have no trouble finding it if you just go to the park!
+<0140> She calls out the words from a distance, then leaves.
+<0141> I'm left all alone.
+<0142> \{\m{B}}(She really is ignorant about how society works, isn't she...)
+<0143> I'm now keenly aware of this fact.
+<0144> \{\m{B}}I guess I'll buy a box lunch again and head to Sunohara's room...
+<0145> I turn around and head back as I mutter under my breath.
+<0146> \{\m{B}}...
+<0147> But then my legs stop.
+<0148> ...What would she do if I disappeared right now?
+<0149> \{\m{B}}(She'd probably go look for me...)
+<0150> I've gotten myself into a rather sticky situation here, haven't I...
+<0151> \{\m{B}}*Sigh*
+<0152> I feel irritated all of a sudden.
+<0153> Irritated at myself for getting into this mess in the first place.
+<0154> Nothing would've happened if I hadn't done anything...
+<0155> \{\m{B}}(Agh, dammit.)
+<0156> I shake my head to snap out of it.
+<0157> Yeah... \p
+<0158> I just have to do what she told me.
+<0159> I need to be as natural as possible.
+<0160> If I am, then everything will go off without a hitch.
+<0161> And if that's the case, I won't have to regret today.
+<0162> All that'll happen is I'll eat dinner at her house, then head home. Nothing more, nothing less.
+<0163> \{\m{B}}(That's what I'll do...)
+<0164> I pivot on my heel and start walking once more, further thinking about how to turn this unnatural predicament into a natural one.
+<0165> \{\m{B}}So this is the place, huh?
+<0166> I see a bakery immediately across the street from the park.
+<0167> The billboard says "Furukawa Bread."
+<0168> \{\m{B}}(What a plain-looking store...)
+<0169> Its glass door is half-closed, but a brilliant light pours out from it like a knocked over soda without a cap.
+<0170> They seem to still be open.
+<0171> Even so, it feels hard to walk in. Do any customers other than regulars come here?
+<0172> If I was a someone looking to buy bread, I'd probably look elsewhere, even if it meant going farther down the road.
+<0173> But today, I'm here because Furukawa invited me. My only option is to go in.
+<0174> I step through the door and enter inside.
+<0175> \{\m{B}}...
+<0176> No one's here.
+<0177> \{\m{B}}Heyo!
+<0178> I try saying something.
+<0179> \{\m{B}}...
+<0180> But don't get anything in reply.
+<0181> \{\m{B}}So they've just left it unattended...?
+<0182> \{\m{B}}(In that case, someone could help themselves to as much food as they wanted...)
+<0183> I look at the different kinds of bread lined up on the shelves.
+<0184> \{\m{B}}(There's a lot left. What're they gonna do with all this...?)
+<0185> Though it's already quite late, the trays are covered in bread.
+<0186> They look like they'd taste good.
+<0187> \{\m{B}}You know, I think I'll help myself to a sample.
+<0188> I take one off a tray.
+<0189> But as I bring it to my mouth, I notice something off. My hand stops.
+<0190> \{\m{B}}(There's something in this...)
+<0191> \{声}Good evening.
+<0192> Suddenly, I hear a voice come from behind.
+<0193> I turn around in shock, only to find a woman standing right in front of me.
+<0194> Judging by the apron she's wearing, she probably works here.
+<0195> Could she be Furukawa's mom? She seems pretty young to be, if that's the case.
+<0196> \{Furukawa & Mother}That's this week's new product. Try it out, please!
+<0197> \{\m{B}}How much is it?
+<0198> \{Furukawa & Mother}You don't need to pay anything. It'll just go to waste otherwise.
+<0199> \{\m{B}}Lucky for me!
+<0200> \{Furukawa & Mother}The concept behind that piece is "calm."
+<0201> \{\m{B}}Huh? So I'll feel calm if I eat this?
+<0202> \{Furukawa & Mother}Yes. I think you'll feel quite calm.
+<0203> \{\m{B}}...
+<0204> I don't really understand, but I try eating it anyway.
+<0205> *Krak*
+<0206> *Crumble*
+<0207> \{Furukawa & Mother}It's full of rice crackers. Isn't it amazing? I think it's a winning idea.
+<0208> It's defeated me, at the very least.
+<0209> \{Furukawa & Mother}It's called... 
+<0210> rice cracker bread!
+<0211> Exactly as advertised, I see.
+<0212> \{Furukawa & Mother}I think that everyone from children to the elderly will love eating these.
+<0213> I'd expect a broad outpouring of disgust for them, to be frank.
+<0214> \{Furukawa & Mother}...
+<0215> I think my lull is making her anxious.
+<0216> \{Furukawa & Mother}Um... do you not like it?
+<0217> She asks me with fear in her voice.
+<0218> \{\m{B}}Yeah... I'm gonna give this to you straight: no one would ever buy this.
+<0219> \{Furukawa & Mother}Wh...what could be the problem...? Is it the name?
+<0220> \{Furukawa & Mother}I'm not very confident about the name, you know.
+<0221> \{Furukawa & Mother}Oh, what should I change it to...
+<0222> \{Furukawa & Mother}It's all crumbly, so... maybe, just, "crumbly bread"...?
+<0223> \{Furukawa & Mother}Or would "crackly bread" be better?
+<0224> \{\m{B}}Uh, may I?
+<0225> \{Furukawa & Mother}Please, go ahead.
+<0226> \{\m{B}}I think the problem is more fundamental than that.
+<0227> \{Furukawa & Mother}Oh?
+<0228> \{\m{B}}Where you went wrong was having the idea of putting rice crackers in bread in the first place.
+<0229> \{Furukawa & Mother}But... isn't it tasty?
+<0230> \{\m{B}}I'm saying this because it isn't.
+<0231> \{Furukawa & Mother}...
+<0232> Tears begin to well up in her eyes, then...
+<0233> *Dash*
+<0234> She turns around and runs away.
+<0235> \{\m{B}}Hey, what's wrong with you? Are you a child or something?!
+<0236> ......
+<0237> The store is empty once again.
+<0238> I just stand there, dumbfounded and alone.
+<0239> \{\m{B}}(Guess the apple doesn't fall too far from the tree...)
+<0240> I can't help but think of the saying.
+<0241> What kind of family environment is this exactly, anyway?
+<0242> ...I gradually start to feel more and more uneasy.
+<0243> I hope that her dad is normal at least.
+<0244> \{声}Hey, you! What're you gonna do about this?!
+<0245> I hear a menacing voice call out from behind me.
+<0246> I turn to face it. This time, I see a man with a threatening expression staring at me.
+<0247> Don't tell me... is this her dad?
+<0248> He's young, just like her mom. He seems like a teenage delinquent that aged, but never managed to grow up.
+<0249> \{古河・父}What you need to do is just eat it and tell her it's delicious.
+<0250> \{古河・父}It's called being decent. It's called having manners!
+<0251> That's not something I do for someone I'm meeting for the first time.
+<0252> \{古河・父}The truth is always harsh, you see.
+<0253> \{古河・父}How cold-hearted could you be to just come right out and give her the truth?!
+<0254> \{古河・父}Just imagine if your parents suddenly told you one day that they actually picked you up as a baby from under a bridge!
+<0255> \{古河・父}You'd feel a little blue, wouldn't ya?
+<0256> \{古河・父}That's why you should tell her that bread tastes good.
+<0257> \{古河・父}Well?! What do ya have to say?!
+<0258> \{\m{B}}...
+<0259> \{古河・父}I'm not gonna let you act like this isn't your problem just because you're a customer.
+<0260> \{古河・父}Everyone around here eats her bread and tells her it's delightful, like if clouds and rainbows had flavors, they'd taste like her bread.
+<0261> \{古河・父}It's an unspoken rule. A code. A law!
+<0262> This is absurd.
+<0263> \{古河・父}Don't break it.
+<0264> \{古河・父}'Cause if you do, I'mma stomp a mudhole in ya, then walk it dry!
+<0265> What kind of ridiculous home have I walked into?
+<0266> \{古河・父}Agh, that's a lot of leftover bread again.
+<0267> The man grumbles as he walks around the store.
+<0268> He starts grabbing bread off trays and stuffing them into plastic bags in front of me.
+<0269> \{古河・父}What the...
+<0270> \{古河・父}We've only sold one of Sanae's cracker breads!
+<0271> And it's in my hands.
+<0272> \{古河・父}...These guys are going to Isogai-san's house, then.
+<0273> So he goes around sharing the leftovers with neighbors? Yuck, no one likes THAT guy.
+<0274> \{古河・父}Aagh, this one hasn't sold at all either!
+<0275> \{\m{B}}(Now would be a good time to run...)
+<0276> I quietly do an about-face and attempt to exit the store.
+<0277> \{古河・父}Hey, you! I recognize that uniform. Don't you go to the same school as my kid?
+<0278> ...He noticed.
+<0279> \{古河・父}Hey, I said hold on.
+<0280> \{\m{B}}That's right, I do. So what?
+<0281> \{古河・父}Are you Nagisa's friend?
+<0282> \{\m{B}}Yeah, you got a problem with that?
+<0283> \{古河・父}Ugh... you should've said that earlier.
+<0284> \{古河・父}Hey, Sanae! We're going all-out tonight!
+<0285> He approaches me and grabs both of my shoulders.
+<0286> \{\m{B}}I'm going home!
+<0287> He then starts dragging me.
+<0288> ...With an uncanny amount of force, wow.
+<0289> There's no way I can resist.
+<0290> The table is absolutely covered with rows of leftover bread.
+<0291> \{早苗}I'm sorry. I didn't know you were Nagisa's friend.
+<0292> \{早苗}Heh heh... I feel embarrassed now. If I'd known, I wouldn't have acted like that in front of you...
+<0293> I guess that's a frequent sight to her customers.
+<0294> \{古河・父}Hah! Don't worry about it, Sanae. He's a little bit of a weirdo.
+<0295> \{早苗}You shouldn't say things like that to a customer.
+<0296> You can say that again.
+<0297> \{古河・父}In any case, this is something to celebrate. I can't believe Nagisa was able to bring a friend to the house this fast!
+<0298> \{早苗}Not only that, but a boy, Akio-san!
+<0299> \{秋生}What?! A man?!?!
+<0300> What, did he just now notice?
+<0301> \{早苗}Maybe he's even her boyfriend.
+<0302> \{秋生}Pfft! Like I'd hand Nagisa over to a wuss like him! Get lost, scram!
+<0303> \{\m{B}}Okay, I'll leave.
+<0304> \{秋生}Hey, and you call yourself a man?! A real man would take her from me, even if it's by way of a vicious duel where we both brandish broken bottles and switchblades!
+<0305> \{秋生}But even if you tried... Even. If. You tried... I still wouldn't hand her over!
+<0306> \{\m{B}}Uh, which is it, because you basically just contradicted yourself there.
+<0307> \{早苗}Now, now... Just eat up, okay?
+<0308> Furukawa's mom grins as she recommends different kinds of bread to me.
+<0309> \{早苗}This one is popular. I think it's really delicious.
+<0310> Furukawa's dad practically burns holes right through me with his menacing stare, his eyes filled with rage and malice all the while.
+<0311> ..."An unspoken rule. \p
+<0312> A code. \p
+<0313> A law."
+<0314> What an awful home...
+<0315> \{声}I'm home!
+<0316> \{秋生}Ah!
+<0317> \{秋生}The princess has returned.
+<0318> It seems like Furukawa is finally back.
+<0319> I'm saved... \p
+<0320> I think?
+<0321> \{古河}See? You're already getting along.
+<0322> \{秋生}That's right, my daughter. Just leave it to me.
+<0323> \{早苗}We wouldn't let your friend sit around and get bored.
+<0324> All three thrust their fists out toward one another.
+<0325> I just stare at the scene like an idiot.
+<0326> \{秋生}Why're you looking all stupid like that?
+<0327> \{\m{B}}Oh, I just thought it'd be best if I didn't get involved in anything having to do with this family. That's all. No big deal.
+<0328> \{秋生}Hah! Look at that, we're already such good friends that he's cracking snide jokes!
+<0329> \{古河}That's wonderful.
+<0330> Furukawa seems to be happy from the bottom of her heart.
+<0331> I wonder... \p
+<0332> What's with this family?
+<0333> \{古河}Are we having bread for dinner tonight?
+<0334> \{秋生}No, tonight's a celebration. We'll just have him take the bread home.
+<0335> \{古河}Well, I bought ingredients for dinner, so I'll help cook.
+<0336> \{早苗}You two wait and be nice to each other.
+<0337> Furukawa's mom follows after her.
 <0338> \{秋生}...
-<0339> ตอนนี้ผมเลยต้องอยู่ตามลำพังกับพ่อของเธอ...
-<0340> \{秋生}มื้อเย็นวันนี้ได้กินของดีๆ แน่นอน ไม่ต้องห่วง
+<0339> Now I'm all alone with her dad...
+<0340> \{秋生}You'll be eating something decent for dinner. Don't worry.
 <0341> \{\m{B}}...
-<0342> ...ดูเหมือนผมจะพลาดโอกาสหนีกลับบ้านไปซะแล้วสิ
-<0343> \{古河}ที่ร้านมีเนื้อหมูสวยๆ ขายพอดี พวกเราก็เลยทำทงคัตสึกันค่ะ
-<0344> \{古河}หน้าตาอาจจะดูไม่ค่อยสวยงามเท่าไหร่ แต่รสชาติอร่อยแน่นอนนะคะ
-<0345> \{古河}ตักกะหล่ำปลีฝอยใส่จานเยอะๆ แบบนี้ แล้วก็ราดซอสลงไปบนทุกอย่างเลยนะคะ
-<0346> นี่สินะคือตัวตนตามปกติของฟุรุคาวะ
-<0347> เธอพูดจ้อไม่หยุดเลยด้วย
-<0348> น่าแปลกดีที่เธอจะดูเปลี่ยนไปเป็นคนละคนเวลาอยู่กับครอบครัว แม้ว่าจะเป็นครอบครัวพิลึกๆ แบบนี้ก็ตาม
-<0349> ที่ผ่านมา ผมคงยังไม่สามารถดึงเอาความสดใสร่าเริงที่ซ่อนอยู่ในตัวเธอออกมาได้แม้เพียงครึ่งเดียวเลยสินะ
-<0350> ผมรู้สึกหงุดหงิดขึ้นมา
-<0351> ...หงุดหงิดตัวเองที่รู้สึกเหมือนพ่ายแพ้ให้กับครอบครัวนี้
-<0352> \{\m{B}}(แต่ก็นะ พวกเราเพิ่งจะรู้จักกันเองนี่นา...)
-<0353> \{\m{B}}(ความสัมพันธ์ของพวกเรามันเพิ่งจะเริ่มต้นขึ้นแท้ๆ...)
-<0354> \{\m{B}}(...เดี๋ยวสิ แล้วทำไมผมต้องมารู้สึกอยากเอาชนะอะไรแบบนี้ด้วยวะเนี่ย?)
-<0355> \{秋生}อร่อยเป็นบ้าเลยว่ะ!
-<0356> \{古河}จริงเหรอคะ? ดีใจจังเลยค่ะที่ได้ยินแบบนั้น
-<0357> \{秋生}ใช่มั้ยล่ะ เจ้าหนู?
-<0358> \{早苗}ว่าแต่ น้ายังไม่รู้ชื่อของเธอเลยนะจ๊ะ
-<0359> \{古河}เขาชื่อคุณ
-<0360>  ค่ะ
-<0361> คุณ
-<0362>
-<0363> \{秋生}เหอะ ชื่อโคตรเชยเลยว่ะ
-<0364> \{秋生}แกควรจะเปลี่ยนชื่อเป็น
-<0365>  กาแล็กซี่ ดีกว่านะเว้ย! โห ฟังดูยิ่งใหญ่ระดับจักรวาลเลยใช่มั้ยล่ะ?
-<0366> \{早苗}แหม เป็นชื่อที่วิเศษมากเลยนะคะ ถ้างั้นน้าขอเรียกเธอว่า คุณกาแล็กซี่ ได้มั้ยจ๊ะ?
-<0367> \{\m{B}}ไม่ได้เด็ดขาดครับ! ผมชื่อ
-<0368>  ต่างหากล่ะครับ
-<0369> \{秋生}อ๋อ งั้นข้ารู้ละ... เปลี่ยนนามสกุลเป็น ยูนิเวิร์ส เลยสิวะ! ยูนิเวิร์ส กาแล็กซี่! โคตรมหากาพย์เลย!
-<0370> \{早苗}อุ๊ย ดีจังเลยค่ะ ถ้างั้นขอเรียกเธอว่า คุณยูนิเวิร์ส ได้มั้ยจ๊ะ?
-<0371> \{\m{B}}ผมชื่อ
-<0372>  ครับ...
-<0373> \{秋生}เรื่องมากจริงโว้ย! ซานาเอะ เธอมีความคิดอะไรดีๆ มั่งมั้ย?
-<0374> \{早苗}อืม... ถ้าเป็น คอสโม
-<0375>  ล่ะคะ?
-<0376> \{秋生}ก๊ากฮ่าๆๆ! ยอดเยี่ยมไปเลย!
-<0377> \{早苗}ถ้าอย่างนั้น น้าขอเรียกเธอว่า คุณคอสโม ได้มั้ยจ๊ะ?
-<0378> \{\m{B}}ก็ผมเพิ่งบอกไปหยกๆ ไงครับว่าชื่อ
+<0342> ...Looks like I missed my chance to get away.
+<0343> \{古河}They were selling good meat at the store, so we made pork cutlet.
+<0344> \{古河}It might not look very well made, but it tastes good.
+<0345> \{古河}Put a bunch of shredded cabbage on your plate like this, then put this sauce on everything.
+<0346> So this is what Furukawa normally looks like.
+<0347> She's speaking a lot too.
+<0348> It's funny how different she is when she's around her family. Even this family.
+<0349> I must not be drawing out even half of the cheerfulness she normally has inside of her.
+<0350> I feel irritated.
+<0351> ...Irritated at myself for losing to this family.
+<0352> \{\m{B}}(Then again, we've only just met...)
+<0353> \{\m{B}}(I guess our relationship is just getting started...)
+<0354> \{\m{B}}(...Wait, why am I starting to feel this competitive?)
+<0355> \{秋生}This is tasty!
+<0356> \{古河}Really? I'm so glad to hear that.
+<0357> \{秋生}Isn't that right, kiddo?
+<0358> \{早苗}You know, I never learned your name.
+<0359> \{古河}He's 
+<0360> -san. 
+<0361> \ 
+<0362> -san.
+<0363> \{秋生}Pff, what a lame name.
+<0364> \{秋生}You should change it to 
+<0365> \ Galaxy. Now that's a name with scale, eh?
+<0366> \{早苗}What a wonderful name. May I call you Galaxy-san?
+<0367> \{\m{B}}Of course not! My name's 
+<0368> .
+<0369> \{秋生}Oh, I know then... Make your family name Universe. Universe Galaxy. Now that's epic!
+<0370> \{早苗}Oh that's good. May I call you Universe-san?
+<0371> \{\m{B}}My name's 
+<0372> ...
+<0373> \{秋生}You sure do like to nitpick. Sanae, do you have any ideas?
+<0374> \{早苗}Hmm... what about Cosmic 
+<0375> ?
+<0376> \{秋生}Gaahaha! That's great!
+<0377> \{早苗}May I call you Cosmic-san, then?
+<0378> \{\m{B}}I just told you, it's 
 <0379> ...
-<0380> \{秋生}เฮ้ย คอสโม แล้วชีวิตที่โรงเรียนของนางิสะเป็นไงมั่งวะ?
-<0381> \{\m{B}}ผมชื่อ
-<0382>  ครับ...
-<0383> \{古河}คิกๆ
-<0384> ฟุรุคาวะนั่งหัวเราะคิกคักตลอดเวลา เธอคงรู้แหละว่านี่คือมุกตลกลากยาว
-<0385> เธอดูมีความสุขอย่างจริงใจเหลือเกิน...
-<0386> \{秋生}เฮ้ย คอสโม่
-<0387> \{\m{B}}นี่เปลี่ยนชื่อผมไปกี่รอบแล้วเนี่ย?
-<0388> \{秋生}หา...?
-<0389> \{秋生}ชื่อแกมันฟังดูยิ่งใหญ่ระดับอวกาศดีออกนะเว้ย...
-<0390> \{秋生}แต่มันยังขาดอะไรบางอย่างไปว่ะ
-<0391> \{秋生}เดี๋ยวข้าจะคิดชื่อดีๆ ให้แกเอง
-<0392> \{秋生}ถ้าเป็น
-<0393>
-<0394>  ไซส์พกพา ล่ะเป็นไงวะ?
-<0395> นี่ผมเป็นสัตว์เลี้ยงหรือไงวะเนี่ย?
-<0396> \{秋生}เพราะไม่ว่าแกจะตัวโตแค่ไหน แกก็ยังอยู่ในกำมือของคนอื่นเสมอไงล่ะ
-<0397> \{早苗}พูดจาเสียมารยาทจังเลยนะคะ อากิโอะเนี่ย
-<0398> \{秋生}งั้นเธอก็ลองคิดชื่อดีๆ ให้หมอนี่ดูสิ
-<0399> \{早苗}ถ้าอย่างนั้น นอกจากเรื่องขนาดแล้ว ถ้าเพิ่มชื่อที่สื่อถึงตัวตนที่ก้าวข้ามกาลเวลาเข้าไปด้วยล่ะคะ...
+<0380> \{秋生}Hey, Cosmic. What's life like at Nagisa's school?
+<0381> \{\m{B}}It's 
+<0382> ...
+<0383> \{古河}Ehehe.
+<0384> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0385> She seems so honestly happy...
+<0386> \{秋生}Hey, Cosmo.
+<0387> \{\m{B}}How many name changes are we up to at this point?
+<0388> \{秋生}Wha...?
+<0389> \{秋生}That's a pretty large-scale name you got there...
+<0390> \{秋生}But something's still missing with your name.
+<0391> \{秋生}I'll think up a good name for you.
+<0392> \{秋生}How about Hand-sized 
+<0393> \ 
+<0394> ?
+<0395> Am I a pet or something?
+<0396> \{秋生}Because no matter how big you might be, you're always in the palm of someone's hand.
+<0397> \{早苗}That's a rude thing to say, Akio-san.
+<0398> \{秋生}Then you think up a good name for him.
+<0399> \{早苗}Well, how about a name that, in addition to size, symbolizes a being that has transcended the flow of time...
 <0400> \{早苗}
-<0401>
-<0402>  อีเทอร์นัล
-<0403> \{秋生}ซานาเอะ เธอนี่มีพรสวรรค์ด้านนี้จริงๆ ว่ะ
-<0404> \{早苗}ถ้างั้น น้าขอเรียกเธอว่า คุณ
-<0405>
-<0406>  อีเทอร์นัล ได้มั้ยจ๊ะ?
-<0407> \{\m{B}}เอ่อ ไม่ค่อยเวิร์กเท่าไหร่นะครับ
-<0408> เรียกแค่
-<0409>  เฉยๆ ก็พอแล้วครับ...
-<0410> \{秋生}โอ้ แล้วทำไมเราไม่ใส่ชื่อที่บ่งบอกว่าแกสามารถถูกควบคุมได้โดยคนที่สุดยอดเท่านั้นเข้าไปด้วยล่ะวะ?
+<0401> \ 
+<0402> \ Eternal.
+<0403> \{秋生}Sanae, you've got a real knack for this.
+<0404> \{早苗}May I call you 
+<0405> \ 
+<0406> \ Eternal, then?
+<0407> \{\m{B}}Mm, no, no not so much. 
+<0408> \ 
+<0409> \ will do just fine...
+<0410> \{秋生}Oh, and why don't we add a name that means that you can only be controlled by someone incredible?
 <0411> \{秋生}
-<0412>
-<0413>  อีเทอร์นัล รุ่นปรับแต่งพิเศษของอัสนาเบิล!
-<0414> \{早苗}ถ้างั้น น้าขอเรียกเธอว่า คุณ
-<0415>
-<0416>  อีเทอร์นัล รุ่นปรับแต่งพิเศษของอัสนาเบิล ได้มั้ยจ๊ะ?
-<0417> \{秋生}โห ชื่อยาวเป็นบ้าเลยว่ะ
-<0418> \{早苗}นั่นสิคะ ถ้างั้นย่อสั้นๆ เหลือแค่ คุณอัสนาเบิล ดีมั้ยคะ?
-<0419> \{\m{B}}นี่กะจะไม่ยอมปล่อยให้มุกนี้ตายเลยสินะครับ? ขยี้กันไม่หยุดหย่อนเลยนะพวกคุณเนี่ย
-<0420> \{秋生}เฮ้ย อัสนาเบิล แล้วชีวิตที่โรงเรียนของนางิสะเป็นไงมั่งวะ?
+<0412> \ 
+<0413> \ Eternal Aznable's Custom.
+<0414> \{早苗}May I call you 
+<0415> \ 
+<0416> \ Eternal Aznable's Custom, then?
+<0417> \{秋生}Man, that's long.
+<0418> \{早苗}You're right. Then how about Aznable-san for short?
+<0419> \{\m{B}}Wow, talk about not letting a joke die. You guys sure are keeping this one going, aren't ya?
+<0420> \{秋生}Hey, Aznable. What's life like at Nagisa's school?
 <0421> \{\m{B}}
-<0422>  ครับ
-<0423> \{古河}คิกๆ
-<0424> ฟุรุคาวะนั่งหัวเราะคิกคักไม่หยุด เธอคงเข้าใจดีว่านี่คือมุกตลกลากยาว
-<0425> เธอดูมีความสุขจากใจจริงเลยแฮะ...
-<0426> \{秋生}เฮ้ย ดาวหางสีแดง
-<0427> \{\m{B}}นี่ตกลงจะเปลี่ยนชื่อผมไปกี่รอบกันแน่ครับเนี่ย?
-<0428> \{秋生}โอ๊ะ แล้วเราควรจะใส่ชื่อภาคย่อยให้ฟังดูเหมือนเป็นจุดพีคของซีรีส์ด้วยสิวะ
+<0422> .
+<0423> \{古河}Ehehe.
+<0424> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0425> She seems so honestly happy...
+<0426> \{秋生}Hey, Red Comet.
+<0427> \{\m{B}}How many name changes are we up to at this point?
+<0428> \{秋生}Oh, and we should give you a subtitle that makes you sound like the high point in your series.
 <0429> \{秋生}
-<0430>
-<0431>  อีเทอร์นัล: ~สมบัติลับแห่งหุบเขามังกร~
-<0432> ฟังดูเหมือนชื่อเกมห่วยๆ แผ่นละร้อยเลยว่ะ
-<0433> \{早苗}ยาวจังเลยนะคะ...
-<0434> \{早苗}ถ้างั้นย่อสั้นๆ เรียก คุณดราก้อนแวลลีย์ ได้มั้ยจ๊ะ?
-<0435> \{\m{B}}ก็ได้นะครับ ถ้าหากนั่นมันเป็นชื่อผมจริงๆ แต่นี่มันไม่ใช่ไงครับ เพราะงั้น...
-<0436> \{秋生}เฮ้ย แวลลีย์ แล้วชีวิตที่โรงเรียนของนางิสะเป็นไงมั่งวะ?
+<0430> \ 
+<0431> \ Eternal: ~The Secret Treasure of the Dragon Valley~
+<0432> Sounds like a terrible video game.
+<0433> \{早苗}That's quite long...
+<0434> \{早苗}May I call you Dragon Valley-san for short?
+<0435> \{\m{B}}Sure, if that was my name. But, you know, it's not. So...
+<0436> \{秋生}Hey, Valley. What's life like at Nagisa's school?
 <0437> \{\m{B}}
-<0438>  ครับ
-<0439> \{古河}คิกๆ
-<0440> ฟุรุคาวะยังคงนั่งหัวเราะอย่างสนุกสนาน
-<0441> เธอดูมีความสุขอย่างจริงใจเหลือเกิน...
-<0442> \{秋生}เฮ้ย วาเลรี่
-<0443> \{\m{B}}นี่สรุปเปลี่ยนชื่อผมไปกี่ตลบแล้วเนี่ย?
-<0444> ผมเฝ้ามองดูการหยอกล้อปฏิสัมพันธ์ของครอบครัวนี้อย่างเงียบๆ
-<0445> \{古河}เริ่มดึกมากแล้วนะคะ... จะเป็นอะไรมั้ยคะ?
+<0438> .
+<0439> \{古河}Ehehe.
+<0440> Furukawa has been laughing the entire time. I guess she realizes this is one long joke.
+<0441> She seems so honestly happy...
+<0442> \{秋生}Hey, Valerie.
+<0443> \{\m{B}}How many name changes are we up to at this point?
+<0444> I watch closely as the family interacts with each other.
+<0445> \{古河}It's gotten pretty late... is that all right?
 <0446> \{\m{B}}...
-<0447> \{古河}คุณ
-<0448>  คะ?
-<0449> \{\m{B}}...โทษทีนะ แค่รู้สึกว่ามันแปลกตาดีน่ะ
-<0450> \{古河}คะ? อะไรแปลกเหรอคะ?
-<0451> \{\m{B}}ที่ยังมีครอบครัวแบบนี้อยู่น่ะ พวกเธอสนิทสนมกันดีจังเลยนะ
-<0452> \{古河}จริงเหรอคะ?
-<0453> สำหรับเธอแล้ว เรื่องพวกนี้คงดูเป็นเรื่องธรรมดาสามัญอย่างที่สุด
-<0454> หลังจากได้อยู่ร่วมกับพวกเขาสักพัก ผมกลับเริ่มรู้สึกอึดอัด และในขณะเดียวกัน ก็รู้สึกอับอายและหงุดหงิดใจอย่างประหลาด
-<0455> ทำไมกันนะ?
-<0456> จู่ๆ ผมก็ถูกโยนเข้าไปอยู่ในสถานการณ์ที่โดดเด่น... แล้วก็โดนปฏิบัติเหมือนเป็นเด็กๆ...
-<0457> ความรู้สึกที่แท้จริงในใจผมมันคืออะไรกันแน่นะ?
-<0458> ช่วงเวลาที่ผมเพิ่งใช้ร่วมกับครอบครัวของฟุรุคาวะ...
-<0459> บรรยากาศในบ้านหลังนั้นมันช่าง... แปลกแยกสำหรับผมเหลือเกิน ราวกับเป็นสิ่งที่เกิดขึ้นบนดาวเคราะห์ดวงอื่น
-<0460> อารมณ์ของผมดิ่งฮวบลงอย่างเห็นได้ชัด
-<0461> ผมแค่อยากจะกลับบ้านไปนอนให้ลืมๆ เรื่องในคืนนี้ไปซะ
-<0462> \{\m{B}}(แต่น่าเสียดายที่...)
-<0463> ห้องนั่งเล่นที่บ้านของผม
-<0464> พ่อนั่งคุดคู้อยู่ตรงมุมห้อง แผ่นหลังของเขางองุ้ม
-<0465> ทันทีที่เห็นสภาพของเขา ความโกรธก็พลุ่งพล่านขึ้นมาในอก
-<0466> \{\m{B}}นี่ ตาแก่ ถ้าจะนอนก็ไปนอนให้มันดีๆ สิ
-<0467> เนื่องจากไม่มีที่ให้ระบายอารมณ์ ผมจึงได้แต่สะกดกลั้นมันไว้แล้วเอ่ยออกมาด้วยน้ำเสียงเรียบนิ่ง
+<0447> \{古河}
+<0448> -san?
+<0449> \{\m{B}}...Sorry, it just seemed strange to me.
+<0450> \{古河}Hm? What did?
+<0451> \{\m{B}}That there were families like this. You're all so close.
+<0452> \{古河}Really?
+<0453> This seems to feel absolutely normal to her.
+<0454> After being with them for a while, I feel uncomfortable. At the same time, I also feel a sense of frustrated embarrassment. 
+<0455> Why is that?
+<0456> I was suddenly tossed into a situation where I stood out... then I was treated like a child...
+<0457> What exactly was I feeling?
+<0458> The time I just spent with Furukawa's family...
+<0459> The mood in there was so... foreign to me. It seemed like something that'd take place on a different planet.
+<0460> My spirits noticeably dampen.
+<0461> I just want to go home and sleep on this for the night.
+<0462> \{\m{B}}(But unfortunately...)
+<0463> The living room.
+<0464> My father is sitting in a corner, his back hunched over.
+<0465> As I see him, I'm overcome with anger.
+<0466> \{\m{B}}Hey, old man. If you're gonna sleep, you should at least lie down.
+<0467> With nowhere to channel my emotions, I simply suppress them and calmly say the words.
 <0468> \{親父}...
-<0469> ไม่มีเสียงตอบรับ
-<0470> เขาอาจจะหลับไปแล้ว หรือไม่ก็แค่ไม่อยากรับฟัง...
-<0471> ทุกวันนี้ผมแทบจะแยกความแตกต่างไม่ออกแล้ว
-<0472> \{\m{B}}นี่ พ่อ
-<0473> ผมลองเปลี่ยนสรรพนามเรียกดู
+<0469> No answer.
+<0470> Either he's sleeping, or he just doesn't feel like listening...
+<0471> I can't really tell the difference these days.
+<0472> \{\m{B}}Hey, Dad.
+<0473> I try calling him something else.
 <0474> \{親父}...
-<0475> เขาค่อยๆ เงยหน้าขึ้นแล้วหรี่ตาที่ปรือมองขึ้นมา
-<0476> เขาเงยหน้าขึ้นจ้องมองผม
-<0477> ผมสงสัยเหลือเกินว่าในสายตาของเขา ผมดูเป็นยังไงกันนะ...
-<0478> เขามองเห็นใบหน้าของผมเป็นใบหน้าของลูกชายตัวเองจริงๆ หรือเปล่า...?
-<0479> \{親父}โอ๊ะ นั่นใครกันล่ะเนี่ย...
-<0480> \{親父}หวังว่าผมคงไม่ได้สร้างความเดือดร้อนอะไรให้คุณอีกนะ คุณ
-<0481> คุง...
-<0482> ภาพเบื้องหน้าของผมกลายเป็นสีแดงฉานไปชั่วขณะด้วยความโกรธ
+<0475> He slowly raises his head and squints his eyes open.
+<0476> He peers up at me.
+<0477> I wonder how I look in his eyes...
+<0478> Does he really see my face as the face of his own son...?
+<0479> \{親父}Oh, now look at that...
+<0480> \{親父}I hope I didn't cause you any trouble again, 
+<0481> -kun...
+<0482> The scene before me turns red for a moment.
 <0483> \{\m{B}}...
-<0484> แต่หลังจากนั้น ผมก็เดินหันหลังก้าวออกจากบ้านมาเหมือนเช่นทุกครั้ง
-<0485> เบื้องหลังของผม แว่วเสียงเรียกชื่อของผมซ้ำๆ ด้วยน้ำเสียงวิงวอนอย่างสุภาพ
-<0486> ...พร้อมกับลงท้ายด้วยคำว่า "-คุง"
-<0487> ผมถ่อกลับมาที่นี่เพื่ออะไรกันแน่...?
-<0488> ผมคิดจะทำอะไรหลังจากกลับมาถึงที่นี่กันแน่นะ...?
-<0489> ความรู้สึกโหยหาอดีตถาโถมเข้าใส่ผมอย่างรุนแรง
-<0490> ความโหยหาต่อความอ่อนโยนที่ผมเคยสัมผัสเมื่อนานแสนนานมาแล้ว
-<0491> ผม... ไม่คิดว่าตัวเองเคยได้รู้จักกับสิ่งนั้นมาก่อนเลย
-<0492> ทว่า แม้ความทรงจำนั้นจะห่างไกลแสนไกล แต่มันกลับรู้สึกคุ้นเคยราวกับเพิ่งเกิดขึ้นเมื่อวานนี้เอง
-<0493> แต่เมื่อครู่นี้ ผมเพิ่งจะได้เฝ้ามองสิ่งเหล่านั้นเกิดขึ้นตรงหน้าผมอีกครั้ง
-<0494> ยามที่พวกเขาปฏิบัติกับผมเหมือนเป็นเด็ก... ผมก็ได้กลับไปเป็นเด็กอีกครั้ง...
-<0495> แต่ทั้งหมดที่ผมทำกลับเป็นแค่ความรู้สึกหงุดหงิดใจเท่านั้น
+<0484> But after that, I leave as I always do.
+<0485> Behind me, I hear an imploring voice repeating my name.
+<0486> ...With a "-kun" attached to it.
+<0487> What did I come all the way here for...?
+<0488> What'd I plan to do once I got here...?
+<0489> A feeling of nostalgia hits me like a truck.
+<0490> Nostalgia for a kindness I knew long, long ago.
+<0491> I... don't think I'd ever known something like that.
+<0492> And yet, despite how distant that memory is, it still feels so familiar. Like it happened only yesterday.
+<0493> But just a little earlier, I'd been watching on as something like that took place again right in front of me.
+<0494> When they treated me like a child... I returned to being a child...
+<0495> But all I did was feel annoyed by that.
 <0496> ......
-<0497> ถ้าหากคุณต้องการล่ะก็...
-<0498> ผมได้ยินเสียงแว่วดังขึ้นจากด้านหลัง
-<0499> ผมหันหลังกลับไปมองตามเสียงนั้น...
-<0500> แล้วก็พบ... เด็กสาวคนหนึ่ง
-<0501> เธอดูราวกับภาพลวงตา ─ ความบริสุทธิ์อันไร้เดียงสาที่แท้จริง
-<0502> \{古河}ฉันสามารถ...
-<0503> ถ้อยคำค่อยๆ พรั่งพรูออกมาจากริมฝีปากของเธอ
-<0504> \{古河}ฉันสามารถพาเธอไปได้นะ
-<0505> เธอค่อยๆ หลับตาลงอย่างช้าๆ...
-<0506> \{古河}ไปยังสถานที่ที่ความปรารถนาจะกลายเป็นจริง
-<0507> นั่นคือคำประกาศของเธอที่มีต่อผม
-<0508> ผู้นำสารตัวน้อย... จากอีกโลกหนึ่ง
-<0509> พวกเราสองคนยืนอยู่ตรงนั้นท่ามกลางบรรยากาศอันหนาวเหน็บ
-<0510> ในสถานที่ที่ใกล้ที่สุดกับทางเข้าสู่โลกใบนั้น
-<0511> \{\m{B}}อ๊ะ...
-<0512> ผมเค้นเสียงออกมา ร่างกายรู้สึกราวกับเป็นอัมพาตไปชั่วขณะ
-<0513> \{\m{B}}อืม...
-<0514> เสียงของผมสั่นเครือ... ขณะตอบรับกลับไป
-<0515> เด็กสาวลืมตาขึ้น
-<0516> และแล้ว...
-<0517> \{古河}คุณมาทำอะไรที่นี่เหรอคะ?
-<0518> สีหน้าของเธอกลับคืนสู่สภาพปกติ
-<0519> กลับมาเป็นเด็กสาวที่แสนซื่อและไร้เดียงสาคนเดิมที่ผมรู้จัก
+<0497> If you'd like...
+<0498> I hear a voice right behind me.
+<0499> I turn back to look in its direction...
+<0500> And see... a girl.
+<0501> She looks like an illusion ─ purity itself.
+<0502> \{古河}I can...
+<0503> The words flow from her mouth.
+<0504> \{古河}I can take you.
+<0505> She slowly closes her eyes...
+<0506> \{古河}To the place where wishes are granted.
+<0507> This is her declaration to me.
+<0508> This small... messenger from another world.
+<0509> We stand there in the freezing atmosphere.
+<0510> In the place closest to the entrance to that world.
+<0511> \{\m{B}}Ah...
+<0512> I force myself to make a sound. My body feels as though it's been paralyzed.
+<0513> \{\m{B}}Yeah...
+<0514> My voice trembles... as it answers.
+<0515> The girl opens her eyes.
+<0516> And then...
+<0517> \{古河}What are you doing here?
+<0518> Her face returns to normal.
+<0519> To the one of simple purity that I know.
 <0520> \{\m{B}}...
-<0521> \{\m{B}}เอ่อ... เปล่าหรอก ไม่มีอะไร...
-<0522> \{古河}แปลกจังนะคะ คุณเพิ่งจะกลับบ้านไปแท้ๆ
-<0523> \{\m{B}}ก็นะ...
-<0524> \{古河}มีธุระอะไรที่บ้านของหนูเหรอคะ?
-<0525> \{\m{B}}เปล่า ไม่ได้มีอะไรหรอก...
-<0526> ผมเริ่มกลับมาสงบสติอารมณ์ได้อีกครั้ง
-<0527> \{\m{B}}แค่รู้สึกว่ามันยังเร็วเกินไปที่จะกลับบ้านน่ะ...
-<0528> \{古河}แต่นี่มันดึกมากแล้วนะคะ...
-<0529> \{古河}อ๊ะ จริงสิ ก็คุณเป็นเด็กเกเรนี่คะ คุณ
-<0530>
-<0531> \{\m{B}}ใช่แล้ว ฉันเองแหละ
-<0532> \{古河}การเป็นเด็กเกเรคงจะลำบากน่าดูเลยนะคะ...
-<0533> \{\m{B}}ไม่หรอกน่า เธอไม่ต้องมาเป็นห่วงฉันหรอก ฉันทำเพราะฉันอยากทำเอง อย่าลืมสิ
-<0534> \{古河}ฟังดูน่าเบื่อออกนะคะ
-<0535> \{\m{B}}แล้วเธอล่ะ ฟุรุคาวะ? ออกมาซื้อของอีกแล้วเหรอ?
-<0536> \{古河}เปล่าค่ะ
-<0537> เธอตอบปฏิเสธกลับมาทันที
-<0538> \{古河}หนูออกมาซ้อมบทละครน่ะค่ะ
-<0539> อย่างนี้นี่เอง เข้าใจล่ะ
-<0540> \{古河}หนูมักจะออกมาซ้อมตอนกลางคืนที่สวนสาธารณะเป็นประจำค่ะ
-<0541> \{\m{B}}ดึกป่านนี้เนี่ยนะ...? มันไม่อันตรายไปหน่อยหรือไง?
-<0542> \{古河}วันนี้หนูซ้อมดึกกว่าปกตินิดหน่อยค่ะ ปกติจะซ้อมเร็วกว่านี้ แต่หนูไม่เป็นไรหรอกค่ะ
-<0543> \{古河}ความจริงตอนที่หนูกำลังจะเดินกลับ หนูก็เห็นคุณเข้าพอดี หนูก็เลยลองท่องบทละครให้คุณฟังน่ะค่ะ ที่หนูพูดไปเมื่อกี้นี้
-<0544> \{\m{B}}งั้นเหรอ...
-<0545> \{古河}หนูจะดีใจมากเลยนะคะถ้าคุณช่วยติชมให้หน่อยน่ะค่ะ
-<0546> \{\m{B}}เอ่อ...
-<0547> ถ้าทั้งหมดนั่นคือการแสดงละครล่ะก็... มันก็คู่ควรแก่การได้รับคำชมเชยอย่างยิ่งเลยล่ะ
-<0548> แต่ผมกลับหาคำพูดเหมาะๆ มาเอ่ยชมเธอไม่ออก
-<0549> \{\m{B}}รีบๆ กลับบ้านไปได้แล้วไป
+<0521> \{\m{B}}Uh... nothing really...
+<0522> \{古河}That's strange. You just went home.
+<0523> \{\m{B}}Well...
+<0524> \{古河}Is there something you need to do at my house?
+<0525> \{\m{B}}No, not really...
+<0526> I've calmed back down.
+<0527> \{\m{B}}It was just a little too early to go home...
+<0528> \{古河}But it's already so late...
+<0529> \{古河}Oh, that's right. You're a delinquent, 
+<0530> -san.
+<0531> \{\m{B}}Yep, that's me.
+<0532> \{古河}It's probably hard being that way, huh...
+<0533> \{\m{B}}Nah. You don't need to worry about me, though. I do this 'cause I want to, remember?
+<0534> \{古河}It seems like it'd get boring.
+<0535> \{\m{B}}What about you, Furukawa? Are you out shopping again?
+<0536> \{古河}No.
+<0537> She immediately replies in the negative.
+<0538> \{古河}I'm practicing for a play.
+<0539> I see. That makes sense.
+<0540> \{古河}I always practice at night in the park.
+<0541> \{\m{B}}This late at night...? Isn't that, you know, dangerous?
+<0542> \{古河}I was practicing a little later than normal today. I usually practice earlier, but I'm all right.
+<0543> \{古河}I was actually on my way back here when I saw you. I was reciting some of my lines for you; that's what I was saying before.
+<0544> \{\m{B}}I see...
+<0545> \{古河}I would be happy if you could give me some feedback.
+<0546> \{\m{B}}Well...
+<0547> If that was all a performance... then it's definitely worthy of praise.
+<0548> But I can't find the words to praise her with.
+<0549> \{\m{B}}Hurry up and go home.
 <0550> \{古河}...
-<0551> \{古河}...พรุ่งนี้หนูคงต้องหยุดเรียนซะแล้วล่ะค่ะ
-<0552> \{\m{B}}ฉันล้อเล่นเฉยๆ ยัยบ้า อย่าทำหน้าเหมือนโลกจะแตกแบบนั้นสิ
-<0553> \{古河}คุณ
-<0554>  มุกตลกของคุณใจร้ายจังเลยนะคะ
-<0555> \{古河}หนูเกือบจะร้องไห้จริงๆ แล้วนะเนี่ย
-<0556> เธอใช้นิ้วปาดคราบน้ำตาตรงหางตาเบาๆ
-<0557> เหมือนเด็กเล็กๆ ไม่มีผิด
-<0558> \{古河}คุณ
-<0559>  หลังจากนี้ยังไม่กลับบ้านอีกเหรอคะ?
-<0560> \{\m{B}}ยังหรอก กะว่าจะเดินเล่นข้างนอกอีกสักพัก
-<0561> \{古河}เดี๋ยวพรุ่งนี้คุณก็ไปโรงเรียนสายอีกหรอกนะคะ
-<0562> \{\m{B}}อืม ก็อาจจะมั้ง...
-<0563> \{\m{B}}แต่ก็ช่างมันเถอะ ยังไงฉันก็เป็นเด็กเกเรอยู่แล้วนี่นา
-<0564> \{古河}มันเป็นแบบนั้นจริงๆ เหรอคะ?
-<0565> \{古河}หนูยังรู้สึกทำใจเชื่อคำพูดของคุณได้ยากอยู่ดีค่ะ
-<0566> \{古河}คุณดูไม่เหมือนเด็กเกเรเลยสักนิดนะคะ คุณ
-<0567>
-<0568> \{\m{B}}พวกเด็กเกเรบางคนมันก็เป็นแบบนี้แหละน่า
-<0569> \{古河}คุณบอกว่าคุณทะเลาะกับคุณพ่อนี่คะ
-<0570> \{\m{B}}อืม ก็ใช่
-<0571> \{古河}มันเกี่ยวข้องกับเรื่องนั้นใช่มั้ยคะ?
-<0572> \{古河}ถ้าเจอกันก็จะทะเลาะกัน คุณก็เลยต้องเดินเตร็ดเตร่อยู่ข้างนอกจนกว่าคุณพ่อจะหลับไป...
-<0573> \{古河}นั่นทำให้คุณไปโรงเรียนสายเป็นประจำ แล้วทุกคนก็เลยพากันซุบซิบนินทาว่าคุณเป็นเด็กเกเร...
-<0574> \{古河}หนูพูดผิดตรงไหนมั้ยคะ?
-<0575> ช่างเป็นเด็กผู้หญิงที่เซนส์ไวชะมัด
-<0576> หรือไม่ก็เป็นเพราะผมเผลอเล่าเรื่องส่วนตัวให้เธอฟังมากเกินไปจนเดาทางได้ง่ายๆ
-<0577> \{\m{B}}เธอเข้าใจผิดแล้วล่ะ
-<0578> ผมไม่ยอมรับความจริงตรงๆ ผมอยากจะรักษามาดเท่ นิ่ง สุขุมเอาไว้
-<0579> \{古河}แน่ใจเหรอคะว่าหนูเข้าใจผิดน่ะ?
-<0580> \{\m{B}}พวกเราเพิ่งรู้จักกันแท้ๆ... ฉันล่ะทึ่งจริงๆ ที่เธออุตส่าห์มโนเรื่องพวกนั้นขึ้นมาได้เนี่ย
-<0581> \{古河}หนูทำได้... ก็เพราะเป็นคุณนะคะ คุณ
-<0582>
-<0583> \{古河}หนูคิดว่าต้องมีเหตุผลบางอย่างแน่ๆ ที่ทำให้คุณทำเรื่องแบบนั้นลงไป นั่นก็เพราะ...
-<0584> \{古河}นั่นเป็นความรู้สึกที่หนูสัมผัสได้ล่ะมั้งคะ
+<0551> \{古河}...I think I'm going to take tomorrow off from school.
+<0552> \{\m{B}}It's a joke, stupid. Don't act so devastated.
+<0553> \{古河}
+<0554> -san, your jokes are cruel.
+<0555> \{古河}I was actually starting to cry.
+<0556> She starts wiping the edges of her eyes with her finger.
+<0557> She's like a small child.
+<0558> \{古河}
+<0559> -san, are you still not going to go home after this?
+<0560> \{\m{B}}Nope, gonna stay out a while longer.
+<0561> \{古河}You'll be late again for school tomorrow.
+<0562> \{\m{B}}Yeah, maybe...
+<0563> \{\m{B}}But that's fine. I'm a delinquent, after all.
+<0564> \{古河}I wonder if that's really true.
+<0565> \{古河}I still have a hard time believing you.
+<0566> \{古河}You don't seem like a delinquent at all, 
+<0567> -san.
+<0568> \{\m{B}}That's just how some of us delinquents are.
+<0569> \{古河}You said that you got in fights with your father.
+<0570> \{\m{B}}Yeah, I did.
+<0571> \{古河}Does it have something to do with that?
+<0572> \{古河}You'll get in a fight with your father if you see each other, so you walk around outside until he falls asleep...
+<0573> \{古河}That makes you late to school all the time, which causes everyone to whisper that you're a delinquent...
+<0574> \{古河}Am I wrong?
+<0575> What a sharp girl.
+<0576> Either that, or I said so much about my personal life that it was easy to guess all of that.
+<0577> \{\m{B}}You're wrong.
+<0578> I don't confirm it for her. I want to look cool. Calm. Collected.
+<0579> \{古河}Are you sure I'm wrong?
+<0580> \{\m{B}}We barely know each other... I'm shocked you're able to come up with all of that.
+<0581> \{古河}I can... because of you, 
+<0582> -san.
+<0583> \{古河}I thought there must be some sort of reason for why you do the things you do. That's...
+<0584> \{古河}That's just the feeling I had, I guess.
 <0585> \{\m{B}}...
-<0586> \{\m{B}}ถึงมันจะเป็นแบบนั้นจริงๆ...
-<0587> \{\m{B}}แล้วเธอคิดจะทำอะไรได้ล่ะ?
-<0588> ผมลองเอ่ยปากถามเธอ
-<0589> \{古河}คุณคือคนที่มอบความกล้าหาญให้แก่หนูนะคะ คุณ
-<0590> ...
-<0591> \{古河}เพราะงั้น หนูเลยอยากจะช่วยคุณเป็นการตอบแทนบ้างค่ะ
-<0592> \{古河}หนูอยากจะมอบความกล้าหาญให้แก่คุณค่ะ
-<0593> \{\m{B}}ความกล้าที่จะเผชิญหน้ากับตาแก่นั่นน่ะเหรอ...?
-<0594> \{古河}ไม่ใช่ค่ะ คุณไม่ควรเผชิญหน้าเพื่อปะทะกัน แต่พวกคุณจำเป็นต้องเข้าใจซึ่งกันและกันต่างหากค่ะ
-<0595> \{\m{B}}ยังไงล่ะ?
-<0596> \{古河}เรื่องนั้น...
-<0597> \{古河}มันเป็นเรื่องที่ต้องใช้เวลามากๆ เลยล่ะค่ะ
-<0598> \{\m{B}}อืม ฉันก็คิดว่างั้นแหละ
-<0599> \{\m{B}}พวกเรายังเป็นแค่เด็กกันอยู่เลยนี่นา
-<0600> ผมทอดสายตามองออกไปไกล เหนือหลังคาบ้านเรือนในเมือง เมฆยามค่ำคืนทอแสงสลัวจางๆ จากแสงจันทร์
-<0601> \{古河}ถ้าคุณไม่รังเกียจล่ะก็... คุณมาพักที่บ้านของหนูได้นะคะ
-<0602> เสียงของฟุรุคาวะปลุกผมให้ตื่นจากภวังค์
-<0603> นั่นคงเป็นข้อเสนอที่เธอพยายามเค้นคิดขึ้นมาอย่างสุดความสามารถในช่วงไม่กี่อึดใจที่ผ่านมา
-<0604> \{古河}หนูคิดว่ามันคงจะดีถ้าหากคุณลองเว้นระยะห่างระหว่างคุณกับคุณพ่อสักหน่อย เพื่อให้เวลาทั้งสองฝ่ายได้คิดทบทวนค่ะ
-<0605> \{古河}พวกคุณสองคนเป็นครอบครัวเดียวกันนะคะ... หนูมั่นใจว่าพอห่างกันไป คุณก็คงจะเริ่มคิดถึงกันเองค่ะ
-<0606> \{古河}การทำแบบนั้นจะช่วยทำให้คุณนึกขึ้นได้ว่าแท้จริงแล้วพวกคุณยังคงรักกันอยู่นะคะ...
-<0607> \{古河}แล้วพอถึงตอนนั้น เมื่อได้เจอกันในครั้งต่อไป บางทีพวกคุณอาจจะสามารถนั่งลงเปิดใจคุยกันได้ค่ะ
-<0608> \{古河}อีกอย่าง ด้วยวิธีนี้ อย่างน้อยคุณก็จะได้เข้านอนในเวลาที่เหมาะสม จะได้ไม่ต้องไปโรงเรียนสายอีกด้วยค่ะ
-<0609> \{古河}ยิงปืนนัดเดียวได้นกสองตัวเลยนะคะ
-<0610> เธอคงต้องรวบรวมความกล้าอย่างมากเพื่อที่จะพูดประโยคเหล่านั้นออกมา
-<0611> \{古河}คุณคิดว่ายังไงบ้างคะ คุณ
-<0612> ?
-<0613> \{古河}คุณอยากจะลองทำแบบนั้นดูมั้ยคะ?
-<0614> ก็อยากอยู่นะ
-<0615> คงทำแบบนั้นไม่ได้หรอก
-<0616> \{\m{B}}อืม ฉันก็คิดว่างั้นแหละนะ...
-<0617> \{\m{B}}ถ้าทำแบบนั้นได้ก็คงจะดี
-<0618> \{古河}ค่ะ งั้นมาทำแบบนั้นกันเถอะนะคะ
-<0619> \{\m{B}}ยัยบ้าเอ๊ย...
-<0620> \{\m{B}}เธอนี่ไว้ใจคนง่ายเกินไปแล้วนะ
-<0621> ผมหันหลังให้เธอ
-<0622> \{古河}ก็คุณคือคนที่ยอมเอ่ยปากพูดคุยกับคนอย่างหนูนะคะ คุณ
-<0623> ...
-<0624> น้ำเสียงของเธอฟังดูจริงจังและมุ่งมั่น
-<0625> \{古河}คุณคือคนที่บอกว่าจะช่วยหนูตามหาสมาชิกชมรมการละคร...
-<0626> \{古河}เพียงแค่เหตุผลข้อนั้นข้อเดียว มันก็เพียงพอแล้วที่จะทำให้คุณเป็นคนดีมากๆ ในสายตาของหนูค่ะ
-<0627> ผมเริ่มก้าวเท้าเดินจากไป
-<0628> ไม่มีคำพูดใดๆ หลุดลอยออกมาจากปากของเธออีก
-<0629> \{\m{B}}ฉันไม่มีทางทำเรื่องแบบนั้นได้หรอก...
-<0630> \{古河}ทำไมล่ะคะ?
-<0631> \{\m{B}}เธอเพิ่งจะรู้จักฉัน แถมฉันยังเป็นนักเรียนนิสัยเสีย แถมยังเป็นผู้ชายอีกต่างหาก
-<0632> \{\m{B}}การที่เธอชวนให้ไปอยู่บ้านด้วยกัน มันแทบไม่ต่างอะไรกับการบอกให้ฉันทำอะไรตามใจชอบกับเธอเลยนะ
-<0633> \{古河}หนู... ไม่รังเกียจหรอกนะคะ ถ้าคุณจะทำอะไรตามใจชอบน่ะค่ะ
+<0586> \{\m{B}}Even if that was the case...
+<0587> \{\m{B}}What were you gonna do about it?
+<0588> I try asking her.
+<0589> \{古河}You're the one who gave me courage, 
+<0590> -san...
+<0591> \{古河}So I want to help you in return.
+<0592> \{古河}I want to give you courage.
+<0593> \{\m{B}}The courage to face off against my old man...?
+<0594> \{古河}No, you shouldn't confront him. You need to understand each other.
+<0595> \{\m{B}}How?
+<0596> \{古河}That...
+<0597> \{古河}That's something that takes a lot of time.
+<0598> \{\m{B}}Yeah. I bet it does.
+<0599> \{\m{B}}We're just kids.
+<0600> I look far off into the distance. Above the roofs of the houses in town, the night clouds shine dimly from the light of the moon.
+<0601> \{古河}If you'd like... you can come to my house.
+<0602> Furukawa's voice breaks my trance.
+<0603> It must be the proposal she came up with after struggling to think of something in the last few moments.
+<0604> \{古河}I think it would be good if you put some distance between you and your father, and gave each other time to think.
+<0605> \{古河}You two are family... so I'm sure you'll start to miss each other once you're apart.
+<0606> \{古河}Doing that will make you remember that you really do love each other...
+<0607> \{古河}And then, maybe you'll be able to sit down and talk the next time you meet.
+<0608> \{古河}Also, this way you'll at least be able to go to sleep at a decent hour, so you won't be late for school.
+<0609> \{古河}Two birds with one stone.
+<0610> She must have had to make an effort to say all that.
+<0611> \{古河}What do you think, 
+<0612> -san?
+<0613> \{古河}Would you like to do that?
+<0614> I would
+<0615> I couldn't possibly
+<0616> \{\m{B}}Yeah, I guess so...
+<0617> \{\m{B}}It'd be nice if I could.
+<0618> \{古河}Okay. Then let's.
+<0619> \{\m{B}}You idiot...
+<0620> \{\m{B}}You trust people too easily.
+<0621> I turn my back to her.
+<0622> \{古河}You're the one who decided to speak to me of all people, 
+<0623> -san...
+<0624> Her voice is tense.
+<0625> \{古河}You're the one who said you'd help me find drama club members...
+<0626> \{古河}That alone is enough to make you a good person in my eyes.
+<0627> I start to walk off.
+<0628> I don't hear any other words from her.
+<0629> \{\m{B}}There's no way I could do that...
+<0630> \{古河}Why is that?
+<0631> \{\m{B}}You've only just met me, plus I'm a student with bad behavior, and I'm a guy.
+<0632> \{\m{B}}You're practically asking me to have my way with you by saying we should live together.
+<0633> \{古河}I... wouldn't mind if you had your way with me.
 <0634> \{\m{B}}...
-<0635> \{\m{B}}...ที่เธอพูดแบบนั้นหมายความว่ายังไงวะเนี่ย?
-<0636> \{古河}...คะ?
-<0637> เธอไม่มีความเข้าใจเลยสักนิดว่าผมกำลังสื่อถึงเรื่องอะไร
-<0638> \{\m{B}}อย่าพูดจาแบบนั้นให้ใครได้ยินอีกเป็นอันขาดเลยนะ
-<0639> \{古河}เอ่อ... อย่าพูดอะไรเหรอคะ?
-<0640> \{\m{B}}ทั้งหมดนั่นแหละ! ทั้งเรื่องที่จะให้ฉันไปค้างที่บ้าน ทั้งเรื่องที่ไม่รังเกียจที่จะให้ทำตามใจชอบ...
-<0641> \{古河}อ๊ะ ค่ะ... หนูเข้าใจแล้วค่ะ
+<0635> \{\m{B}}...What do you mean when you say that?
+<0636> \{古河}...What?
+<0637> She has no idea what I'm talking about.
+<0638> \{\m{B}}Don't ever say that again.
+<0639> \{古河}Um... say what?
+<0640> \{\m{B}}All of it. That you want me to stay at your house, that you don't mind me having my way with you...
+<0641> \{古河}Oh, okay... I understand.
 <0642> \{古河}...
-<0643> \{古河}หนู... คงเผลอพูดสิ่งที่ไม่สมควรออกไปสินะคะ... หนูขอโทษจริงๆ ค่ะ
-<0644> เธอก้มศีรษะขอโทษผมอย่างรู้สึกผิด
-<0645> ...ผมไม่อยากทนมองดูภาพนี้อีกต่อไปแล้ว
-<0646> \{\m{B}}ช่างมันเถอะ มันไม่ได้สำคัญอะไรหรอก
-<0647> \{\m{B}}เอาล่ะ ฉันจะกลับบ้านแล้ว
-<0648> \{古河}ค่ะ ราตรีสวัสดิ์นะคะ
-<0649> \{\m{B}}อืม...
+<0643> \{古河}I... seem to have said something I shouldn't have... I'm sorry.
+<0644> She bows her head.
+<0645> ...I don't want to see this any longer.
+<0646> \{\m{B}}It doesn't really matter.
+<0647> \{\m{B}}Well, I'm going home.
+<0648> \{古河}Okay. Good night.
+<0649> \{\m{B}}Yeah...

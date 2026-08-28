@@ -1,230 +1,223 @@
 // Resources for SEEN3417.TXT
 
-
-
 #character '＊Ｂ'
-
 #character '杏'
-
 #character '椋'
-
 #character '生徒'
 
-
-
-<0000> ผมเดินทอดน่องไปตามเส้นทางเดิมเพียงลำพัง
-<0001> ไม่มีใครที่ใส่เครื่องแบบนักเรียนเหมือนกับผมเดินอยู่แถวนี้เลยสักคน
-<0002> ก็แหงล่ะ คาบเรียนแรกมันเริ่มไปตั้งนานแล้วนี่นา
-<0003> ผมเห็นถนนเส้นนี้ในสภาพที่ว่างเปล่าไร้ผู้คน บ่อยกว่าตอนที่มีนักเรียนเดินกันขวักไขว่ซะอีก
+<0000> I walk down the usual path all alone.
+<0001> There is nobody wearing the same uniform as me around.
+<0002> Well of course. First period has already started after all.
+<0003> I see this road empty more frequently than I see it filled with students wearing school uniforms.
 <0004> \{\m{B}}...
-<0005> โดดเรียนแล้วแวะไปเถลไถลที่ไหนสักแห่งดีมั้ยนะ
-<0006> ถึงไปโรงเรียนตอนนี้ สุดท้ายก็คงลงเอยด้วยการนอนหลับอยู่ดี...
-<0007>
-<0008> *บรื๊นนน*size{}
-<0009> แต่ถึงอย่างนั้น ในเมื่อใส่เครื่องแบบนักเรียนอยู่แบบนี้ จะให้ไปเดินเพ่นพ่านในที่สาธารณะก็คงไม่เหมาะเท่าไหร่...
-<0010>
-<0011> *บรื๊นนน*size{}
-<0012> แวะไปนอนอืดฆ่าเวลาที่ห้องของสุโนะฮาระก็ฟังดูเป็นตัวเลือกที่ไม่เลวนะ...
-<0013>
-<0014> *บรื๊นนน*size{}
-<0015> แต่ก็นะ ถ้าไปนอนหลับในห้องเรียน อย่างน้อยก็ยังได้ชื่อว่ามาเช็กชื่อเข้าเรียนล่ะวะ
-<0016> *บรื๊นนน*
-<0017> *โครมมม!!*\shake{7}size{}
-<0018> \{\m{B}}โอ๊ยยยยย!
-<0019> จู่ๆ ก็มีอะไรบางอย่างพุ่งเข้าชนข้างหลังผมอย่างจัง
-<0020> แถมยังเป็นแรงกระแทกที่รุนแรงหนักหน่วงเอามากๆ เสียด้วย
-<0021> ชั่วพริบตานั้น ผมถึงกับจุกจนหายใจไม่ออก สายตาพร่ามัวไปหมด
-<0022> แผ่นหลังของผมรู้สึกแสบร้อนเหมือนโดนไฟลวก ผมเอื้อมมือไปกุมหลังพลางหันขวับกลับไปมอง และสิ่งที่ยืนอยู่ตรงนั้นก็คือ...
-<0023> \{杏}อ๊ะ โทษทีนะ!
-<0024> \{\m{B}}ย-ยัยบ้า...! อย่าบอกนะว่าเธอเอาไอ้คันนั้นพุ่งชนฉันน่ะ?!
-<0025> \{杏}อะฮะฮะฮ่า! พอดีฉันยังขี่เจ้านี่ไม่ค่อยคล่องมือน่ะสิ!
-<0026> \{杏}ก็แหม เพิ่งสอบใบขับขี่ผ่านเมื่อสัปดาห์ก่อนนี่เองนะยะ!
-<0027> \{杏}แน่นอนว่าสอบรอบเดียวผ่านฉลุยอยู่แล้ว! ฉันก็เลยถอยรถคันใหม่ป้ายแดงมาเป็นรางวัลให้ตัวเองยังไงล่ะ! รถคันใหม่ล่ะเธอว์!♪
-<0028> \{杏}เป็นไงบ้างล่ะ? เท่ระเบิดไปเลยใช่มั้ยล่ะ?
-<0029> \{\m{B}}หัดขอโทษอย่างจริงใจก่อนจะเริ่มอวดรถตัวเองได้มั้ยฮะ!
-<0030> \{杏}เอ๊ะ? เมื่อกี้ฉันก็พูดว่า "โทษที" ไปแล้วไม่ใช่หรือไงกันเล่า?
-<0031> \{\m{B}}แบบนั้นเขาไม่ได้เรียกว่าจริงใจโว้ย! แสดงความจริงใจให้มันเป็นรูปธรรมมากกว่านี้หน่อยสิ!
-<0032> \{\m{B}}ไปเปิดพจนานุกรมดูความหมายของคำว่า "ชดใช้ค่าเสียหาย" ซะไป๊!
-<0033> \{杏}พูดจาอะไรของนายยะ? นายนั่นแหละผิดที่ดันมาเดินอยู่กลางถนนเองแท้ๆ!
-<0034> \{\m{B}}ฉันเป็นคนเดินถนนที่บอบบางและไร้ทางสู้ต่างหากโว้ย! ขับรถชนคนบาดเจ็บแบบนี้เธอต้องโดนพักใบขับขี่แน่!
-<0035> \{杏}ขี้บ่นจังเลยนะนายน่ะ
-<0036> \{杏}ถ้าตัวเองบอบบางไร้ทางสู้นัก ก็หัดเดินชิดขอบฟุตบาทเหมือนที่คนเดินถนนปกติเขาทำกันสิยะ
-<0037> \{杏}ตัวเองไปหาเรื่องประลองกับสิ่งที่แข็งแกร่งกว่าแท้ๆ พอแพ้แล้วดันมาทำตัวเป็นเหยื่อผู้น่าสงสารเนี่ยนะ?
-<0038> \{杏}อย่ามาทำตัวใจปลาซิวหน่อยเลยน่า
-<0039> เดี๋ยวนะ ทำไมผมต้องมายืนทนฟังยัยนี่ด่าเป็นชุดแบบนี้ด้วยวะเนี่ย?
-<0040> ผมไม่ได้คิดจะไปประลองกำลังกับมอเตอร์ไซค์สักหน่อย
-<0041> อีกอย่าง ยัยนี่เป็นฝ่ายพุ่งเข้ามาชนข้างหลังผมเต็มๆ ฉันเป็นเหยื่อผู้เสียหายร้อยเปอร์เซ็นต์ชัดๆ!
-<0042> \{\m{B}}...ได้เลย
-<0043> \{杏}อะไรของนาย?
-<0044> \{\m{B}}ฉันจะโทรแจ้งตำรวจว่าเกิดอุบัติเหตุรถชนตรงนี้
-<0045> \{\m{B}}ไม่ว่าจะด้วยเหตุผลอะไรก็ตาม เธอโดนเพิกถอนใบขับขี่แน่นอนร้อยเปอร์เซ็นต์
-<0046> \{\m{B}}ขอให้สนุกกับการนั่งฟังอบรมกฎจราจรอันแสนน่าเบื่อทั้งวันนะจ๊ะ
-<0047> \{杏}ถ้าคิดจะทำแบบนั้นล่ะก็ ฉันจะบิดคันเร่งเหยียบร่างนายให้แบนติดถนนตรงนี้เลยคอยดู
+<0005> Maybe I should just ditch and hang somewhere.
+<0006> I'll just be sleeping anyway if I go to school...
+<0007> 　　　
+<0008> *Vrroom*\size{}
+<0009> Even so, since I'm wearing a uniform I can't really go anywhere public...
+<0010> 　　
+<0011> *Vrroom*\size{}
+<0012> Going to Sunohara's room to kill time wouldn't be a bad choice...
+<0013> 　
+<0014> *Vrroom*\size{}
+<0015> But hey, if I sleep in class at least I'll be counted as present.
+<0016> *Vrroom*
+<0017> *Wham*\shake{7}\size{}
+<0018> \{\m{B}}Argh!
+<0019> Suddenly, something hits me in the back.
+<0020> And it was a very intense impact at that.
+<0021> For an instant I can't breathe, and my eyes flicker.
+<0022> My back feels like it is on fire. I turn around as I reach behind me to hold my back, and there stands...
+<0023> \{杏}Ah, sorry!
+<0024> \{\m{B}}Y-You...! Don't tell me you hit me with that!
+<0025> \{杏}Ahahaha! Actually, I still am not very used to driving this!
+<0026> \{杏}I just got my license last week after all!
+<0027> \{杏}Of course I passed on my first try! So I bought myself a new bike! A new bike!♪
+<0028> \{杏}What do you think? Cool, isn't it?
+<0029> \{\m{B}}Apologize sincerely before you start boasting!
+<0030> \{杏}Eh? I did say "sorry" just now, didn't I?
+<0031> \{\m{B}}You call that being sincere? Show your sincerity in a more tangible way!
+<0032> \{\m{B}}Go look up the word "reparation" in the dictionary!
+<0033> \{杏}What are you talking about? It's your fault you're walking in the middle of the road!
+<0034> \{\m{B}}I'm a vulnerable pedestrian! You're going to get your license suspended for hurting someone!
+<0035> \{杏}You're such a whiner.
+<0036> \{杏}If you're so vulnerable, then walk along the edge of the street like a vulnerable pedestrian would.
+<0037> \{杏}You picked a fight with something stronger than you, and now that you lost you're playing the victim?
+<0038> \{杏}Don't be so petty.
+<0039> Hang on a minute. Why do I need to stand here and listen to her giving me crap?
+<0040> I wasn't trying to fight a bike.
+<0041> Hell, she rammed into me from behind. I am 100% the victim here.
+<0042> \{\m{B}}...Okay.
+<0043> \{杏}What is it?
+<0044> \{\m{B}}I'll call the cops and tell them there's been an accident here.
+<0045> \{\m{B}}No matter the reason, you are definitely getting your license revoked.
+<0046> \{\m{B}}Have fun spending all day listening to some boring lecture at traffic school.
+<0047> \{杏}If you even try to do that I'll turn you into roadkill.
 <0048> \{\m{B}}...
-<0049> แววตาของยัยนี่ไม่ได้ล้อเล่นเลยสักนิด
-<0050> \{\m{B}}ฉันแค่ล้อเล่นน่า
-<0051> \{杏}แต่ฉันเอาจริงนะยะ
-<0052> ก็แหงล่ะสิ...
-<0053> \{\m{B}}...ว่าแต่ว่า... ทำไมเธอถึงเพิ่งมาเอาป่านนี้เนี่ย?
-<0054> \{\m{B}}อีกอย่าง การขี่มอเตอร์ไซค์มาโรงเรียนมันผิดกฎโรงเรียนไม่ใช่เหรอไง?
-<0055> \{杏}ก็เพราะว่าฉันสายแล้วน่ะสิ ถึงได้ต้องขี่รถมา!
-<0056> \{杏}แถวนี้ก็ไม่ค่อยมีคน ฉันกำลังรีบ แถมลมพัดเย็นสบายจะตายไป!
-<0057> \{\m{B}}แต่เธอก็มาสายอยู่ดีนี่หว่า ไม่ว่าจะบิดเร็วแค่ไหน สุดท้ายผลลัพธ์มันก็สายเหมือนกันไม่ใช่เหรอ?
-<0058> \{杏}ถ้ามัวแต่คิดแบบคนขี้เกียจแบบนาย ชีวิตนี้ก็คงไม่ได้ก้าวหน้าไปไหนหรอกยะ
-<0059> \{\m{B}}การที่เธอขี่มอเตอร์ไซค์มาเพราะว่ามันสบาย มันก็เป็นความคิดของคนขี้เกียจเหมือนกันไม่ใช่เหรอไง?
-<0060> \{杏}ยานพาหนะคือผลผลิตจากสติปัญญาของมนุษยชาติยะ! มันคือจุดสูงสุดของอารยธรรม มีไว้ให้ใช้ก็ต้องใช้สิ!
-<0061> เป็นตรรกะที่แถน้ำขุ่นๆ ชะมัด...
-<0062> \{\m{B}}ถ้างั้น อย่างน้อยก็ช่วยให้ฉันซ้อนท้ายไปด้วยสิ
-<0063> \{杏}รถคันนี้นั่งได้คนเดียวเฟ้ย
-<0064> \{\m{B}}ถ้าฉันเบียดเข้าไป มันก็นั่งได้สองคนพอดีนั่นแหละ
-<0065> \{杏}อะไรนะ? หรือว่า... นายอยากจะกอดเอวฉันงั้นเหรอ?
-<0066> \{\m{B}}แปลว่ากอดได้งั้นเหรอ?
-<0067> \{杏}ถ้านายยอมกินได้แต่ข้าวต้มเป็นมื้อเที่ยงล่ะก็นะ
+<0049> Her eyes aren't laughing.
+<0050> \{\m{B}}I'm just kidding.
+<0051> \{杏}Well, I'm serious.
+<0052> I bet...
+<0053> \{\m{B}}...By the way... what are you doing here this late?
+<0054> \{\m{B}}Besides, isn't it against school rules to come by motorbike?
+<0055> \{杏}It's because I'm late that I'm riding my bike!
+<0056> \{杏}There aren't that many people around, I'm in a rush, and it's a breeze!
+<0057> \{\m{B}}Well, you're still late. No matter how fast you go it doesn't matter in the end, right?
+<0058> \{杏}If you think like such a sloth you're going to waste your life away.
+<0059> \{\m{B}}Doesn't riding a bike to school because it's a breeze make you a sloth too?
+<0060> \{杏}Vehicles are the fruit of human intelligence! They're the pinnacle of civilization. They only have a purpose if you use them!
+<0061> What terrible reasoning...
+<0062> \{\m{B}}Then, at least give me a ride to school.
+<0063> \{杏}This bike only seats one.
+<0064> \{\m{B}}If I squeeze in, there will be room for two.
+<0065> \{杏}What? Could it be that... you want to hug me?
+<0066> \{\m{B}}Are you saying it's okay to?
+<0067> \{杏}If you're okay with not being able to eat anything but rice porridge for lunch.
 <0068> \{\m{B}}...
-<0069> \{杏}อ๋อ ฉันหมายถึงว่า ฉันจะต่อยขากรรไกรนายให้หักถ้านายกล้าลองทำน่ะ
-<0070> \{\m{B}}ไม่ต้องมาอธิบายขยายความให้ฟังก็ได้โว้ย!
-<0071> \{杏}เอาล่ะ ฉันจะไปแล้วนะ!
-<0072> \{\m{B}}เออ รู้แล้วน่า
-<0073> ผมเดินไปที่ท้ายรถมอเตอร์ไซค์ของเคียวแล้วหย่อนก้นนั่งลงบนวิงหลัง
-<0074> \{\m{B}}ออกรถได้!
-<0075> *ผัวะ!*\shake{1}
-<0076> หมวกกันน็อกของยัยนั่นกระแทกเข้าใส่คางของผมอย่างไร้ความปรานี
-<0077> \{\m{B}}เจ็บนะเว้ย!
-<0078> \{杏}นายคิดว่าตัวเองกำลังนั่งอยู่ตรงไหนมิทราบยะ?! ถ้าวิงหลังฉันหักล่ะก็ ฉันจะหักจมูกนายแทนคอยดู!
-<0079> \{\m{B}}ไหนเธอบอกว่าตราบใดที่ไม่กอดเอวเธอก็ไม่มีปัญหาไงล่ะ?
-<0080> \{杏}ถ้างั้น ก็นั่งบนเบาะแล้วชูมือขึ้นฟ้าไว้สิยะ
-<0081> \{\m{B}}แบบนั้นฉันก็กระเด็นตกจากรถน่ะสิ!
-<0082> \{杏}ฉันไม่ขับเร็วขนาดนั้นหรอกน่า
-<0083> \{\m{B}}ถ้างั้นก็ช่วยขยับเบาะแบ่งพื้นที่ให้ฉันนั่งหน่อยสิ
-<0084> \{杏}ให้ตายสิ... ลงไปจากรถแป๊บหนึ่งสิยะ
-<0085> \{\m{B}}ก็ได้...
-<0086> ผมเลื่อนตัวลงมาจากวิงหลัง แล้วยืนอยู่ข้างๆ ตัวรถ
-<0087> \{\m{B}}เอาล่ะ ทีนี้ก็แบ่งที่ให─
-<0088> *บรื๊นนนน!*
-<0089> \{\m{B}}เฮ้ย! จะบิดหนีไปไหนวะเนี่ย?!
-<0090> \{杏}อะฮะฮะฮ่าๆๆ! นายนี่มันอ่อนต่อโลกชะมัดเลยนะ เจ้าโง่เอ๊ยยย!
-<0091> เสียงหัวเราะเยาะเย้ยของเคียวค่อยๆ แว่วไกลออกไปขณะที่เธอขี่รถจากไป
-<0092> \{\m{B}}คอยดูเถอะ คราวหน้าที่ฉันเห็นรถของเธอ ฉันจะเอาหมากฝรั่งไปอุดรูกุญแจให้ดู!
-<0093> ทันใดนั้นเอง ก็มีเสียงล้อบดถนนดังเอี๊ยด เคียวกลับรถ 180 องศาอยู่ไกลๆ
-<0094> แล้วพุ่งทะยานตรงกลับมาทางนี้ด้วยความเร็วสูง!
-<0095> *โครมมม!!*\shake{7}size{}
-<0096> \{\m{B}}โอ๊ยยยย!
-<0097> \{杏}...ถ้ากล้าทำแบบนั้นล่ะก็ ฉันจะเอาตะเกียบแทงยัดใต้ซอกเล็บนายเรียงนิ้วเลย คอยดู
-<0098> \{\m{B}}จะจำใส่กะโหลกไว้ละกัน...
-<0099> หลังจากจ้องเขม็งขู่ผม เคียวก็หมุนแฮนด์รถแล้วขี่ออกไปอีกครั้ง
-<0100> ยัยนี่เป็นคนที่เล่นมุกด้วยไม่ได้เลยจริงๆ แฮะ
-<0101> ผมถอนหายใจยาวพลางมองตามไฟท้ายรถที่ค่อยๆ ลับสายตาไป
+<0069> \{杏}Oh, I meant I will break your jaw if you try.
+<0070> \{\m{B}}I don't need you to spell it out for me!
+<0071> \{杏}Okay, I'm going, then!
+<0072> \{\m{B}}Yeah, okay.
+<0073> I walk to the back of Kyou's bike and sit on the rear wing.
+<0074> \{\m{B}}Go!
+<0075> *Whack*\shake{1}
+<0076> Her helmet mercilessly hits my jaw.
+<0077> \{\m{B}}That hurts!
+<0078> \{杏}Where the hell do you think you are sitting? If you break the wing, I'll break your nose!
+<0079> \{\m{B}}Didn't you say it's okay as long as I don't hug you?
+<0080> \{杏}In that case, sit on the seat and go throw your hands up in the air.
+<0081> \{\m{B}}I'll get thrown off the bike!
+<0082> \{杏}I won't go that fast.
+<0083> \{\m{B}}Then give me more room on the seat.
+<0084> \{杏}Sheesh... get off the bike for a second.
+<0085> \{\m{B}}Fine...
+<0086> I slip off the rear wing, and stand next to the bike.
+<0087> \{\m{B}}All right, now make me some roo─
+<0088> *Vrroom*
+<0089> \{\m{B}}Hey, where the hell are you going?!
+<0090> \{杏}Ahahahahaha! That's so naive of you, you dummy!
+<0091> Kyou's abusive words fade into the distance as she rides away from me.
+<0092> \{\m{B}}The next time I see your bike I'm sticking gum in its keyhole!
+<0093> With a screech, Kyou suddenly does a 180 in the distance.
+<0094> and charges this way!
+<0095> *Wham*\shake{7}\size{}
+<0096> \{\m{B}}Ow!
+<0097> \{杏}...If you do that, I'll jam chopsticks under your fingernails.
+<0098> \{\m{B}}I'll keep that in mind...
+<0099> After glaring at me, Kyou turns her bike around and rides away once more.
+<0100> She sure can't take a joke.
+<0101> I take a breath while glaring at the bike's tail light as it moves into the distance.
 <0102> ......
-<0103> จะว่าไปแล้ว... คำทำนายดวงของฟูจิบายาชิเมื่อวานนี้...
-<0104> "จะได้สัมผัสแรงกระแทกอันรุนแรงกับเด็กสาวผู้อ่อนหวาน" งั้นเหรอ...?
-<0105> "ทั้งร่างกายและจิตใจจะสดชื่นกระปรี้กระเปร่าขึ้นมาทันตา" งั้นเหรอ...?
-<0106> ...ให้ตายเถอะ... ยัยทึ่มเอ๊ย...
-<0107> \{椋}เอ่อ... คือว่า...
-<0108> \{\m{B}}อ้าว
-<0109> \{椋}ค-คะ...?
-<0110> \{\m{B}}เอ่อคือ...
-<0111> ผมค่อยๆ ยืดตัวขึ้นมานั่งตัวตรงแล้วหันหน้าไปหาฟูจิบายาชิ
-<0112> \{\m{B}}พี่สาวของเธอนี่ไม่ใช่เล่นๆ เลยนะเนี่ย
-<0113> \{椋}...เอ๊ะ? พี่สาวเหรอคะ...?
-<0114> \{\m{B}}ใช่ วันนี้ยัยนั่นมาสายใช่มั้ยล่ะ?
-<0115> \{椋}ค-ค่ะ... พอดีพี่เคียวเป็นคนที่ตื่นนอนยากน่ะค่ะ...
-<0116> \{\m{B}}เมื่อเช้าฉันเจอพี่สาวเธอระหว่างทาง ยัยนั่นขี่ไบ─
-<0117> *โป๊กก!*\shake{8}size{}
+<0103> That reminds me... Fujibayashi's fortune...
+<0104> I'll have an intense impact with a gentle girl...?
+<0105> Both my body and mind will be refreshed...?
+<0106> ...God damn... you imbecile...
+<0107> \{椋}Um... Well...
+<0108> \{\m{B}}Oh.
+<0109> \{椋}Y-Yes...?
+<0110> \{\m{B}}Uh...
+<0111> I gently sit up right and turn to face Fujibayashi.
+<0112> \{\m{B}}Your sister's no joke you know.
+<0113> \{椋}...Eh? Onee-chan is...?
+<0114> \{\m{B}}Yeah, she was late today wasn't she?
+<0115> \{椋}Y-Yeah... Onee-chan has a hard time waking up...
+<0116> \{\m{B}}I met her on my way here. She was on a bi─
+<0117> *Thud*\shake{8}\size{}
 <0118> \{\m{B}}...?
-<0119> \{椋}...มีอะไรหรือเปล่าคะ?
-<0120> \{\m{B}}เปล่า... เหมือนมีอะไรบางอย่างกระแทกหัวฉันน่ะ...
+<0119> \{椋}...Is something the matter?
+<0120> \{\m{B}}No... It just felt like something hit my head...
 <0121> \{椋}...?
-<0122> \{\m{B}}ช่างมันเถอะ สรุปก็คือ เมื่อเช้านี้ฉันโดนเคียวขี่ไบ─
-<0123> *โป๊กก!*\shake{8}size{}
+<0122> \{\m{B}}Whatever. Anyway, this morning I was hit in the back by Kyou with a bi─
+<0123> *Thud*\shake{8}\size{}
 <0124> \{\m{B}}...?
 <0125> \{椋}...
-<0126> คุง...?
-<0127> \{\m{B}}อืม โทษทีนะ ยัยนั่นขี่ไบ─
-<0128> *โป๊กก!*\shake{8}size{}
+<0126> -kun...?
+<0127> \{\m{B}}Yeah, sorry. With a bi─
+<0128> *Thud*\shake{8}\size{}
 <0129> \{\m{B}}...
-<0130> \{\m{B}}ขี่ไบ─
-<0131> *โป๊กก!*\shake{8}size{}
-<0132> \{\m{B}}เป็นไบ─
-<0133> *โป๊กก!*\shake{8}\wait{100}
-<0134> *โป๊กก!*\shake{8}size{}
-<0135> \{生徒}เฮ้ย ได้ยินมั้ยวะ เหมือนว่า
-<0136>  จะเป็น "ไบ" (Bisexual) ว่ะ
-<0137> \{生徒}เฮ้ยจริงดิ! หมอนั่นฟาดได้ทั้งชายทั้งหญิงเลยเรอะ?!
-<0138> \{\m{B}}พูดจาบ้าอะไรของพวกแกวะฮะ?!
-<0139> \{生徒}ชิบหายแล้ว! หมอนั่นหันมามองทางนี้แล้วเว้ย!
-<0140> \{生徒}รีบซ่อนตูดพวกแกไว้ให้ดีนะเว้ย! เดี๋ยวจะโดนหมอนั่นเจาะประตูหลังเอา!
-<0141> \{\m{B}}หน็อย พวกแก! แน่จริงก็ไปเคลียร์กันในห้องน้ำชายสิวะ!
-<0142> \{生徒}หมอนั่นพูดว่าห้องน้ำชายว่ะ!
-<0143> \{生徒}เชี่ยยย หมอนั่นเอาจริงหว่ะพวกเรา!
+<0130> \{\m{B}}With a bi─
+<0131> *Thud*\shake{8}\size{}
+<0132> \{\m{B}}A bi─
+<0133> *Thud*\shake{8}\wait{100}
+<0134> *Thud*\shake{8}\size{}
+<0135> \{生徒}Hey, sounds like 
+<0136> 's bi.
+<0137> \{生徒}Whoa, he swings both ways?
+<0138> \{\m{B}}What's that?!
+<0139> \{生徒}Crap! He's looking this way!
+<0140> \{生徒}Hide your asses! He's gonna dig into them!
+<0141> \{\m{B}}All right, assholes! Let's settle this in the restroom!
+<0142> \{生徒}He said restroom!
+<0143> \{生徒}Man, guess he's serious!
 <0144> \{椋}...
-<0145> คุง...
-<0146> \{\m{B}}เดี๋ยวก่อนสิ ฟูจิบายาชิ นี่มันเป็นการเข้าใจผิดครั้งใหญ่หลวงเลยนะ
-<0147> \{椋}คือว่า... ฉันก็เคยได้ยินมาบ้างเหมือนกันค่ะว่ามีคนรสนิยมแบบนั้นอยู่...
-<0148> \{\m{B}}ที่ฉันพยายามจะพูดก็คือ...! เคียวขี่ไบ─
-<0149> *เพียะ!*\shake{1}size{}
-<0150> จู่ๆ ก็มีวัตถุชิ้นเล็กพุ่งเข้ามากระทบหน้าผากของผมอย่างรวดเร็ว...
-<0151> มีของบางอย่างลอยละลิ่วมาทางผม...
-<0152> มันไม่ได้เจ็บอะไรมากมายหรอก แต่แรงกระแทกแหลมคมนั้นส่งเสียงก้องกังวานอยู่ในหูของผมอย่างชัดเจน
-<0153> แล้ว "สิ่งนั้น" ก็ร่วงหล่นลงมาบนตักของผม
+<0145> -kun...
+<0146> \{\m{B}}Wait, Fujibayashi. This is a terrible misunderstanding.
+<0147> \{椋}I... I heard there are those kind of people too...
+<0148> \{\m{B}}What I was trying to say was...! Kyou hit me with a bi─
+<0149> *Slap*\shake{1}\size{}
+<0150> All of a sudden, there is a small, quick thud on my forehead...
+<0151> Something came flying at me...
+<0152> It didn't really hurt, but I could feel the sharp impact ringing within my ears.
+<0153> Then, "it" falls on my lap.
 <0154> \{\m{B}}...
-<0155> มันคือยางลบ
-<0156> ดูเหมือนว่าด้านแบนของมันจะพุ่งชนเข้ากลางหน้าผากของผมอย่างแม่นยำไร้ที่ติ
-<0157> แถมยังมีรอยบิ่นแหว่งหายไปเป็นก้อนๆ ด้วย
-<0158> ไอ้สัมผัสกระแทกเล็กๆ ที่ผมรู้สึกเมื่อกี้... เป็นชิ้นส่วนของเจ้านี่เองสินะ?
-<0159> ...ไม่ว่าจะยังไงก็ตามเถอะ...!
-<0160> \{\m{B}}ใครเป็นคนปามาวะฮะ?!
-<0161> *ครืดดด*
-<0162> ทันทีที่ผมลุกขึ้นยืนแล้วตะโกนลั่น เคียวก็กระทืบเท้าเดินดุ่มๆ เข้ามาในห้องเรียน
-<0163> จากนั้นเธอก็กระชากเนกไทของผมแล้วลากตัวผมออกจากห้องเรียนไปอย่างไร้ความปรานี
-<0164> \{\m{B}}นี่เธอจะทำบ้าอะไรเนี่ย?!
-<0165> \{杏}นายนั่นแหละ! คิดว่าตัวเองกำลังพล่ามเรื่องอะไรอยู่กลางห้องเรียนมิทราบยะ?!
-<0166> \{\m{B}}หา? ก็เรื่องอะไรล่ะ? ก็เรื่องที่เธอขี่มอเตอร์ไซค์ชนฉันน่ะสิ─ อุ๊บ!
-<0167> เธอเอามือตะปบปิดปากผมไว้แน่น
-<0168> \{杏}นี่! นายกะจะทำให้ฉันโดนสั่งพักการเรียนหรือไงยะ?!
-<0169> \{\m{B}}หา? แล้วทำไมฉันต้องทำแบบนั้นด้วยล่ะ?
-<0170> ขณะที่ผมเลิกคิ้วถาม เคียวก็เอาแขนล็อกคอผมแล้วลากตัวผมเข้าไปใกล้ๆ
-<0171> แล้วเธอก็กระซิบข้างหูผมด้วยน้ำเสียงแผ่วเบาเพื่อไม่ให้คนอื่นได้ยิน
+<0155> It's an eraser.
+<0156> It seems the wider side got a clean hit on my forehead.
+<0157> It's also missing chunks.
+<0158> Were those tiny thuds I've been feeling... pieces of this?
+<0159> ...Regardless...!
+<0160> \{\m{B}}Who the hell is it?!
+<0161> *Slide*
+<0162> As I stand up and yell, Kyou stomps into the classroom.
+<0163> She then mercilessly drags me out of the classroom by my necktie.
+<0164> \{\m{B}}What's the big idea?!
+<0165> \{杏}You! What do you think you're saying in the middle of your class?!
+<0166> \{\m{B}}Huh? What else? That you ran me over with a bike─ mmph!
+<0167> She covers my mouth with her hand.
+<0168> \{杏}Hey! Are you trying to get me suspended?
+<0169> \{\m{B}}Huh? Why would I?
+<0170> As I raise my eyebrows, Kyou wraps her arm around my neck and drags me toward her.
+<0171> She then whispers to me in a soft voice so that only I can hear.
 <0172> \{杏}
-<0173> (การขี่มอเตอร์ไซค์มาโรงเรียนมันผิดกฎระเบียบ ถ้าพวกอาจารย์รู้เข้า มันจะเป็นเรื่องยุ่งยากมหาศาลเลยนะยะ!)size{}
-<0174> \{\m{B}}...ถ้างั้นก็อย่าขี่ของอันตรายพรรค์นั้นมาแต่แรกสิ
+<0173> (Since riding a bike to school is prohibited, it'll be a huge pain if the teachers find out, you know!)\size{}
+<0174> \{\m{B}}...Then don't ride here on something so dangerous.
 <0175> \{杏}
-<0176> (พูดบ้าอะไรของนายยะ? อุตส่าห์ซื้อมาทั้งที มันก็ต้องอยากเอาออกมาขี่เป็นธรรมดาอยู่แล้วสิ!)size{}
+<0176> (What are you talking about? Now that I bought it, of course I'm going to want to use it!)\size{}
 <0177> \{\m{B}}...
-<0178> ถึงจะพูดจาเอาแต่ใจแบบนั้นก็เถอะ...
+<0178> Even if you say something so selfish...
 <0179> \{杏}
-<0180> (สรุปก็คือ เรื่องที่ฉันขี่มอเตอร์ไซค์มาโรงเรียนน่ะ ต้องเก็บเป็นความลับสุดยอดเด็ดขาดเลยนะ!)size{}
-<0181> \{\m{B}}แล้วถ้าฉันเผลอหลุดปากพูดออกไปล่ะ?
-<0182> \{杏}ฉันก็จะควักลูกตานายออกมาแล้วยัดเข้าไปในรูจมูกนายยังไงล่ะยะ
+<0180> (Anyhow, this thing about me riding a bike to school is ab-so-lutely a secret!)\size{}
+<0181> \{\m{B}}And if I let it slip?
+<0182> \{杏}Then I'm pulling your eyeballs out and sticking them up your nose.
 <0183> \{\m{B}}...
-<0184> ยัยนี่พูดเรื่องน่าสยดสยองออกมาได้หน้าตาเฉยโดยไม่คิดอะไรเลยได้ยังไงกันนะ?
-<0185> \{杏}เอาล่ะ ทีนี้ก็กลับเข้าไปในห้องเรียนแล้วหาทางแก้ข่าวเรื่องเมื่อกี้ให้เรียบร้อยซะไป๊
-<0186> \{\m{B}}...เออๆ ก็ได้
-<0187> ผมถอนหายใจออกมาเฮือกใหญ่ แล้วเดินกลับเข้าไปในห้องเรียน
-<0188> \{\m{B}}เฮ้ ทุกคน! ความจริงแล้ว ฟูจิบายาชิ เคียว ห้อง 3-E ต่างหากที่เป็นไบ!
-<0189> *ครืดดด!*\shake{2}
-<0190> *หมับ!*
-<0191> \{杏}ไอ้บ้าเอ๊ยยย! นายไปพูดจาแบบนั้นทำซากอะไรยะ?!
-<0192> \{\m{B}}ก็แหม ฉันว่าฉันแก้ข่าวได้เนียนกริบเลยนะนั่น
-<0193> \{杏}ทำไมนายต้องไปพูดเรื่องบ้าๆ แบบนั้นด้วยเล่า?!
-<0194> \{\m{B}}ก็ถ้าฉันไม่พูดแบบนั้น คนที่เสียหายก็กลายเป็นฉันน่ะสิ
-<0195> \{杏}นายเสียหายคนเดียวมันก็ไม่เป็นไรนี่นา! เรื่องแบบนั้นมันเกิดขึ้นได้อยู่แล้ว!
-<0196> \{\m{B}}คำพูดนั้นฉันขอยกคืนให้เธอละกันนะ
-<0197> \{杏}แล้วถ้าเกิดคนอื่นเขาเข้าใจผิดขึ้นมาจริงๆ จะทำยังไงยะ? เรื่องแบบนี้มันล้อเล่นไม่ได้นะ!
-<0198> \{\m{B}}ล้อเล่นไม่ได้งั้นเหรอ? นี่เธอกำลังพยายามจะบอกอะไรฉันหรือเปล่าเนี่ย?
-<0199> \{杏}ฉ-ฉันไม่ได้หมายความถึงเรื่องอะไรเป็นพิเศษสักหน่อยยะ!
+<0184> Just how can this girl can say something so terrifying without a second thought?
+<0185> \{杏}Okay, now go back to your classroom and write it off somehow.
+<0186> \{\m{B}}...Fine.
+<0187> I let out a sigh, and return to my classroom.
+<0188> \{\m{B}}Hey guys! Actually, 3-E's Kyou Fujibayashi is bi!
+<0189> *Slide*\shake{2}
+<0190> *Grip*
+<0191> \{杏}You! What the hell was that for?!
+<0192> \{\m{B}}Well, I think I did a pretty fine job covering that up.
+<0193> \{杏}Why would you say something like that?!
+<0194> \{\m{B}}Well, if I didn't do that, I'd be the one who looked bad.
+<0195> \{杏}But that's okay! Things like that happen!
+<0196> \{\m{B}}Right back at you.
+<0197> \{杏}What happens if people take it the wrong way? This is no joke!
+<0198> \{\m{B}}No joke? You trying to tell me something?
+<0199> \{杏}I-I didn't mean anything in particular by that.
 <0200> \{\m{B}}...
-<0201> \{杏}สรุปก็คือ ถ้านายกล้าพูดแบบนั้นอีกคำเดียวล่ะก็ ฉันจะทุบนายให้เละคามือแน่
-<0202> \{\m{B}}โอเค เข้าใจแล้ว
-<0203> ผมเดาะลิ้นแล้วเดินกลับเข้าไปในห้องเรียนอีกรอบ
-<0204> \{\m{B}}ขอโทษทีนะทุกคน เมื่อกี้ฉันล้อเล่นน่ะ ความจริงแล้ว ฟูจิบายาชิ เคียว ห้อง 3-E ชอบผู้หญิงมากกว่าผู้ชายต่างหาก
-<0205> *ครืดดด!*\shake{2}
-<0206> เคียวกระชากลากตัวผมออกไปนอกห้องอีกครั้ง
-<0207> \{杏}นายนี่มัน...!
-<0208> \{杏}อยากตายนักใช่มั้ยยะ?!
-<0209> อยากให้ฉันบีบคอนายยี่สิบนาทีจนคอแทบหักเลยมั้ยฮะ?!
-<0210> หา?!
-<0211> \{\m{B}}โธ่เว้ย แล้วจะให้ฉันพูดว่าอะไรเล่า?
-<0212> \{杏}ก็ไม่ต้องพูดอะไรสักคำแล้วหุบปากเดินกลับไปนั่งที่ของตัวเองซะไป๊!
-<0213> \{\m{B}}ชิ... น่าเบื่อชะมัด...
-<0214> \{杏}หา? เมื่อกี้พูดว่าอะไรนะ?
-<0215> \{\m{B}}แค่บ่นพึมพำคนเดียวเฉยๆ น่ะ ไม่ต้องใส่ใจหรอก
+<0201> \{杏}Anyway, you say that again and I'll pound you to death.
+<0202> \{\m{B}}All right.
+<0203> I click my tongue and return to the classroom.
+<0204> \{\m{B}}Sorry guys. I was just kidding. 3-E's Kyou Fujibayashi actually likes girls more than guys.
+<0205> *Slide*\shake{2}
+<0206> Kyou pulls me away again.
+<0207> \{杏}You...!
+<0208> \{杏}Do you really want to die?! 
+<0209> Want me to strangle you for twenty minutes until I almost break your neck? 
+<0210> Huh?!
+<0211> \{\m{B}}Geez, what should I say, then?
+<0212> \{杏}Just don't say another word and go back to your seat!
+<0213> \{\m{B}}Tch... That's so boring...
+<0214> \{杏}Huh? What was that?
+<0215> \{\m{B}}Just talking to myself. Don't worry about it.

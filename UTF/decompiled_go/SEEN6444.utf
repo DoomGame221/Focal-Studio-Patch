@@ -2,13 +2,13 @@
 
 #character '％Ａ'
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 #character '渚'
 #character '男子生徒'
 #character '智代'
 #character '早苗'
 
-<0000> \{\l{A}}Good morning,
+<0000> \{\l{A}}Good morning, 
 <0001> .
 <0002> \{\m{B}}Yeah, 'morning...
 <0003> \{\m{B}}*Yawn*
@@ -20,14 +20,14 @@
 <0009> \{\l{A}}You'll do more than nod and agree with everything I say.
 <0010> \{\m{B}}What exactly are you expecting me to do...?
 <0011> \{\m{B}}I'm not the type that starts talking for no good reason, even if I'm wide awake...
-<0012> \{\l{A}}No, you talk to me quite a lot in the afternoons,
+<0012> \{\l{A}}No, you talk to me quite a lot in the afternoons, 
 <0013> .
 <0014> \{\l{A}}I end up talking a lot during the morning.
 <0015> \{\m{B}}Then why don't you keep quiet too?
-<0016> \{古Í}What...?
+<0016> \{古河}What...?
 <0017> \{\m{B}}There's no real need to try so hard to make conversation first thing in the morning, is there?
 <0018> \{\m{B}}And anyway, I'm just conserving my energy for classes.
-<0019> \{古Í}Oh, so that's what you were doing...
+<0019> \{古河}Oh, so that's what you were doing...
 <0020> \{\m{B}}You should try it too.
 <0021> \{\m{B}}It's not like I'm asking you to talk to me in the morning.
 <0022> \{渚}What...?
@@ -53,7 +53,7 @@
 <0042> \{\m{B}}...I was just thinking the same thing.
 <0043> \{\l{A}}Really?
 <0044> \{\m{B}}Yeah...
-<0045> \{\l{A}}Then I'd like you to talk too,
+<0045> \{\l{A}}Then I'd like you to talk too, 
 <0046> .
 <0047> \{\m{B}}...
 <0048> \{\l{A}}...
@@ -61,21 +61,21 @@
 <0050> \{\l{A}}...
 <0051> \{\m{B}}...
 <0052> ...I can't think of anything to talk about.
-<0053> Though I'm quiet for a while,
+<0053> Though I'm quiet for a while, 
 <0054> \ just sits there, waiting for me.
 <0055> \{\m{B}}(Dammit...)
 <0056> I'll just say whatever comes to mind. Who cares what it is.
-<0057> I look down at
+<0057> I look down at 
 <0058> , and then...
 <0059> \{\m{B}}You know, you're pretty cute.
 <0060> ...I say out loud.
 <0061> \{\m{B}}(Wait, did I really just say that? Gaaah!!)
 <0062> I start to blush.
 <0063> Furukawa does the same.
-<0064> \{古Í}No, I'm not cute at all.
-<0065> \{古Í}But thank you.
+<0064> \{古河}No, I'm not cute at all.
+<0065> \{古河}But thank you.
 <0066> \{\m{B}}You know, just yesterday there was a gigantic cockroach in my kitchen.
-<0067> \{古Í}Th-That sounds terrible.
+<0067> \{古河}Th-That sounds terrible.
 <0068> We force the conversation in the opposite direction. It must be because we're both feeling embarrassed.
 <0069> \{\m{B}}...I love you.
 <0070> ...I say out loud.
@@ -83,7 +83,7 @@
 <0072> I start to blush.
 <0073> Nagisa does the same.
 <0074> \{渚}Th...Thank you very much.
-<0075> \{渚}I like you too,
+<0075> \{渚}I like you too, 
 <0076> -kun.
 <0077> \{\m{B}}O-Oh...
 <0078> I'm horribly embarrassed.
@@ -121,7 +121,7 @@
 <0110> \{\m{B}}Well, it's your turn tomorrow.
 <0111> I start walking off again, leaving her with those words.
 <0112> \{\l{A}}Okay!
-<0113> The only thing I can hear behind me is
+<0113> The only thing I can hear behind me is 
 <0114> 's energetic response.
 <0115> I raise a hand to say goodbye then enter the classroom.
 <0116> Lunch break. Before I head to the cafeteria, I look to my side.
@@ -130,17 +130,17 @@
 <0119> After offering a prayer for the dearly departed, I step over the chair to leave the classroom.
 <0120> The two of us eat lunch side-by-side.
 <0121> I doubt I'll see Sunohara for a few days, so I'll be able to really enjoy some peace and quiet with just Furukawa.
-<0122> \{古Í}Sunohara-san isn't here.
+<0122> \{古河}Sunohara-san isn't here.
 <0123> \{\m{B}}Yeah... forget about him. He'll get better and show back up sooner or later.
-<0124> \{古Í}What could have happened to him? I'm concerned.
+<0124> \{古河}What could have happened to him? I'm concerned.
 <0125> \{\m{B}}Don't worry. This kind of thing happens to him all the time.
 <0126> Namely, being punished by the rugby team.
-<0127> \{古Í}I see.
+<0127> \{古河}I see.
 <0128> Furukawa breathes what sounds like a sigh of relief before biting back into the bread she's been eating.
 <0129> I roll out on the grass.
 <0130> Even after she finishes her bread, Furukawa doesn't stand up. She just stays there next to me.
 <0131> Our knees touch, warming me there.
-<0132> \{古Í}Hmm-hmm...
+<0132> \{古河}Hmm-hmm...
 <0133> Furukawa begins to quietly hum a tune.
 <0134> As I listen to her song... I slowly drift off into a nap.
 <0135> I'm together with Furukawa when we go home too.
@@ -153,7 +153,7 @@
 <0142> \{\m{B}}No idea...
 <0143> I recognize some of the students, so I go over to them and ask.
 <0144> \{\m{B}}What's wrong?
-<0145> \{男子生徒}Oh,
+<0145> \{男子生徒}Oh, 
 <0146> -kun...
 <0147> \{男子生徒}It was just here, right in this hallway...
 <0148> \{\m{B}}What was?
@@ -169,11 +169,11 @@
 <0158> \{男子生徒}That's right. It's another scary part about the ghost. It got its hand stuck between a car and a guard rail in a traffic accident, and...
 <0159> \{男子生徒}...They say the ghost is always dripping blood from that hand...
 <0160> \{\m{B}}She's just clumsy!
-<0161> \{\m{B}}Hey,
+<0161> \{\m{B}}Hey, 
 <0162> , come over here!
-<0163> I yank
+<0163> I yank 
 <0164> 's sleeve and run off.
-<0165> \{\l{A}}What's the matter,
+<0165> \{\l{A}}What's the matter, 
 <0166> ?
 <0167> \{\m{B}}Wanna meet a ghost?
 <0168> \{\l{A}}Is it a scary one?
@@ -182,7 +182,7 @@
 <0171> \{\m{B}}All right. I'll take you to it.
 <0172> It's probably something stupid, anyway.
 <0173> I ignore them, pass by, and go down the stairs.
-<0174> \{古Í}What could that have been?
+<0174> \{古河}What could that have been?
 <0175> \{\m{B}}Who knows.
 <0176> I go to school with Nagisa...
 <0177> ...spend lunch with Nagisa...
@@ -207,13 +207,13 @@
 <0196> This Tomoyo girl is a surprisingly understanding president.
 <0197> But in the end, we can't figure our next move. We really do need an advisor to do anything.
 <0198> Tomoyo is the student council president.
-<0199> Thinking that this would make the conversation easier,
+<0199> Thinking that this would make the conversation easier, 
 <0200> \ and I go to the student council room to speak with her directly.
 <0201> The topic of our conversations is, of course, the drama club.
 <0202> But in the end, we can't figure out our next move. We really do need an advisor to do anything.
 <0203> \{智代}I'll look into it too.
 <0204> \{智代}If I figure anything out, I promise to contact you as soon as I do.
-<0205> Tomoyo encourages
+<0205> Tomoyo encourages 
 <0206> \ as much as she possibly can before going back to her own work.
 <0207> \{\l{A}}Is there really nothing we can do...?
 <0208> \{\m{B}}Well, we shouldn't give up.
@@ -221,18 +221,18 @@
 <0210> \{\l{A}}I... don't think that happens very often...
 <0211> \{\m{B}}There are other ways too. You never know, something else surprising could happen that'll give us a chance to reform the club.
 <0212> \{\m{B}}That's why you shouldn't give up hope.
-<0213> I keep on trying to encourage
+<0213> I keep on trying to encourage 
 <0214> .
-<0215> I encourage
+<0215> I encourage 
 <0216> \ too.
 <0217> \{\l{A}}Hm...
 <0218> She groans for a moment.
 <0219> \{\l{A}}Okay... I understand.
-<0220> But in the end,
+<0220> But in the end, 
 <0221> \ nods, showing the positivity that I've come to know her for.
 <0222> We spend Founder's Festival, our equivalent to a school festival, together as well.
 <0223> But...
-<0224> It's the last day that I spend at school with
+<0224> It's the last day that I spend at school with 
 <0225> .
 <0226> \{\m{B}}Is she okay, Sanae-san?
 <0227> \{早苗}She will be fine. Please calm down.
@@ -250,32 +250,32 @@
 <0239> \{早苗}
 <0240> -san.
 <0241> \{\m{B}}Okay.
-<0242> \{早苗}Can I call you
+<0242> \{早苗}Can I call you 
 <0243> -san?
 <0244> \{\m{B}}Please do.
-<0245> \{早苗}Then,
+<0245> \{早苗}Then, 
 <0246> -san.
 <0247> \{\m{B}}Okay.
 <0248> \{早苗}Nagisa has always been a physically weak child... but please be by her side as long as possible. That's all I wish for.
 <0249> \{\m{B}}I should be the one saying that. I still don't understand how she can like someone like me...
 <0250> \{早苗}Nonsense. Stop doubting yourself. Plus, you have my full support.
 <0251> \{\m{B}}I'm glad to hear that.
-<0252> \{早苗}You must be tired too,
+<0252> \{早苗}You must be tired too, 
 <0253> -san. Please just leave Nagisa to me and go home for the day.
 <0254> \{\m{B}}I feel ashamed. All I did was play all day.
 <0255> \{早苗}Don't say that.
 <0256> \{\m{B}}Well, if you insist, then thank you.
 <0257> \{早苗}Okay!
-<0258> As for
+<0258> As for 
 <0259> ...
 <0260> The day after Founder's Festival, she's bedridden with a fever.
 <0261> \{\m{B}}
 <0262> ...
-<0263> I enter the room; it's hot with
+<0263> I enter the room; it's hot with 
 <0264> 's fever.
 <0265> \{\l{A}}
 <0266> -kun...
-<0267> As she lies in bed,
+<0267> As she lies in bed, 
 <0268> \ turns her face to look at me.
 <0269> \{\l{A}}...I was the one who couldn't keep going.
 <0270> \{\m{B}}Huh? What're you talking about?
@@ -295,7 +295,7 @@
 <0284> I'm sure we looked reality in the eye when we worked as hard as we did.
 <0285> And that's not going to change from here on, either.
 <0286> ......
-<0287> I didn't see it happen, but
+<0287> I didn't see it happen, but 
 <0288> 's eyes are now closed, and she's sleeping.
 <0289> \{\m{B}}(She's so defenseless...)
 <0290> I put my hand to cheek and feel her warmth.

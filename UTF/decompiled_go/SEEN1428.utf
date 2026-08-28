@@ -6,7 +6,7 @@
 #character '％Ａ'
 #character '女生徒'
 #character '三井'
-#character '古Í'
+#character '古河'
 #character '渚'
 #character '教師'
 #character '男子生徒'
@@ -181,13 +181,13 @@
 <0167> Under the circumstance, I can't let \l{A} be the only one to say that.
 <0168> \{\m{B}}Me, too. Can I be your friend, too?
 <0169> \{風子}No.
-<0170> \{\m{B}}(Argh... This little...)
-<0171> \{\l{A}}Even though
+<0170> \{\m{B}}(Argh... This little...) 
+<0171> \{\l{A}}Even though 
 <0172> \ never says anything pleasant, he's actually a very kind person.
 <0173> \{\l{A}}He's just too shy.
 <0174> \{\l{A}}But deep down inside, he really likes Fu-chan.
 <0175> \{\l{A}}A lot.
-<0176> \{古Í}I'm kind of jealous of that, ehehe...
+<0176> \{古河}I'm kind of jealous of that, ehehe...
 <0177> ...So you want me to like you?
 <0178> The question almost slipped out of my mouth, but now is not the time for that. Their conversation is more important.
 <0179> \{渚}But...
@@ -220,11 +220,11 @@
 <0206> Is she still angry at me for giving the starfish she gave me to someone else?
 <0207> I can't think of anything other than that.
 <0208> \{\m{B}}I don't think what I did to her was all that bad...
-<0209> \{古Í}Then it must be your way of talking.
-<0210> \{古Í}I've gotten used to it, but sometimes what you say can be really thorny.
-<0211> \{古Í}You're very kind deep down inside. If you'd just be more careful with your words...
+<0209> \{古河}Then it must be your way of talking.
+<0210> \{古河}I've gotten used to it, but sometimes what you say can be really thorny.
+<0211> \{古河}You're very kind deep down inside. If you'd just be more careful with your words...
 <0212> \{\m{B}}Yeah... I get it. I'll be careful.
-<0213> \{古Í}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
+<0213> \{古河}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
 <0214> \{渚}Then it must be your way of talking.
 <0215> \{渚}I've gotten used to it, but sometimes what you say can be really thorny.
 <0216> \{渚}I don't mind it myself, but please be careful when you're talking with Fu-chan.
@@ -234,12 +234,12 @@
 <0220> Is she still angry at me for giving the starfish she gave me to someone else?
 <0221> Well, I guess that wasn't the only "bad" thing I've done to her.
 <0222> \{\m{B}}It'd be a lie if I say "no," but...
-<0223> \{古Í}Then it must have been your fault!
+<0223> \{古河}Then it must have been your fault!
 <0224> \{\m{B}}Not really... it's more like we were just playing around... Actually, I would call it a form of communication...
-<0225> \{古Í}Well... I can't really say anything if you put it that way...
-<0226> \{古Í}But please be careful from now on.
+<0225> \{古河}Well... I can't really say anything if you put it that way...
+<0226> \{古河}But please be careful from now on.
 <0227> \{\m{B}}Yeah... I get it. I'll be careful.
-<0228> \{古Í}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
+<0228> \{古河}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
 <0229> \{渚}Then it must be your fault!
 <0230> \{\m{B}}Not really... it's more like we were just playing around... Actually, I would call it a form of communication...
 <0231> \{渚}Well... I can't really blame you if you put it that way...
@@ -248,17 +248,17 @@
 <0234> \{渚}Fu-chan, I've told him about it. You don't have to worry anymore.
 <0235> To be frank, I have done more than I can remember....
 <0236> But if I were to tell Furukawa that honestly, just what would she say to me...
-<0237> \{古Í}
+<0237> \{古河}
 <0238> -san seems to have figured it out.
 <0239> \{\m{B}}No, not at all...
-<0240> \{古Í}I can tell you're hiding something.
+<0240> \{古河}I can tell you're hiding something.
 <0241> \{\m{B}}(She's strangely sharp at this kind of thing...)
-<0242> \{古Í}If you've done something bad to her, please apologize properly.
+<0242> \{古河}If you've done something bad to her, please apologize properly.
 <0243> \{\m{B}}Not really... it's more like we were just playing around... Actually, I would call it a form of communication...
-<0244> \{古Í}Well... I can't really say anything if you put it that way...
-<0245> \{古Í}But please be careful from now on.
+<0244> \{古河}Well... I can't really say anything if you put it that way...
+<0245> \{古河}But please be careful from now on.
 <0246> \{\m{B}}Yeah... I get it. I'll be careful.
-<0247> \{古Í}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
+<0247> \{古河}Fu-chan, he said he would be careful. You don't have to worry about it anymore.
 <0248> But if I were to answer honestly, Nagisa would just scold me again.
 <0249> \{渚}
 <0250> -kun seems to have figured it out.
@@ -332,57 +332,57 @@
 <0318> \{\m{B}}Geh...
 <0319> He must have tailed me here.
 <0320> \{春原}Yo, everyone.
-<0321> \{春原}Tell me,
+<0321> \{春原}Tell me, 
 <0322> . Just what are you doing here?
 <0323> \{春原}You're so distant these days. What's happened to us?
 <0324> \{\m{B}}I told you "No" already, tonto.
 <0325> \{春原}It's so hard to please you.
 <0326> \{春原}To think that you would get along so well with someone else like this.
-<0327> \{古Í}Sunohara-san, it's been a while.
-<0328> \{古Í}Is something wrong?
+<0327> \{古河}Sunohara-san, it's been a while.
+<0328> \{古河}Is something wrong?
 <0329> \{春原}Please listen to me, Nagisa-chan.
 <0330> \{春原}It's all thanks to this guy...
 <0331> \{\m{B}}Sunohara the genius has attempted a technique that goes beyond the rank of mere professional.
 <0332> \{春原}Heh, gotta do it again today─!
 <0333> \{春原}I'M NOT THAT STUPID, YOU KNOW─!
 <0334> \{\m{B}}Such a noisy guy...
-<0335> \{古Í}So you attempted an awesome technique? That sounds really cool!
+<0335> \{古河}So you attempted an awesome technique? That sounds really cool!
 <0336> \{春原}Y-Yeah!
-<0337> \{古Í}Then are you going to keep practicing it from now on?
+<0337> \{古河}Then are you going to keep practicing it from now on?
 <0338> \{春原}Obviously!
-<0339> \{春原}That's why I'm going to have to borrow
+<0339> \{春原}That's why I'm going to have to borrow 
 <0340> .
 <0341> \{\m{B}}You don't get to make that call.
 <0342> \{春原}Nagisa-chan, please tell him.
 <0343> \{\m{B}}Is that okay with you, Furukawa?
-<0344> \{古Í}I would rather... you not go.
+<0344> \{古河}I would rather... you not go.
 <0345> \{\m{B}}Got that?
-<0346> \{春原}Why? If you want to be together with
+<0346> \{春原}Why? If you want to be together with 
 <0347> , just come along.
-<0348> \{古Í}But... Of course I want to be together with him.
-<0349> \{古Í}But this is another matter.
-<0350> \{古Í}To tell the truth...
+<0348> \{古河}But... Of course I want to be together with him.
+<0349> \{古河}But this is another matter.
+<0350> \{古河}To tell the truth... 
 <0351> -san and I have decided to help Fu-chan.
 <0352> \{春原}Fu-chan?
 <0353> \{春原}Who is that?
 <0354> \{\m{B}}That.
-<0355> I point at the little thing trying to stay hidden in the corner of the classroom.
+<0355> I point at the little thing trying to stay hidden in the corner of the classroom. 
 <0356> Sunohara tries to grab my shoulder.
 <0357> \{渚}Ah!
 <0358> For some reason, Nagisa stops his hand before it manages to touch me.
 <0359> \{春原}Huh? What's wrong, Nagisa-chan?
 <0360> \{渚}I... I just...
-<0361> \{渚}I don't think it's right to do that kind of thing...since
+<0361> \{渚}I don't think it's right to do that kind of thing...since 
 <0362> -kun doesn't seem to like it...
 <0363> \{\m{B}}(Argh....)
 <0364> ...Nagisa must genuinely believe that Sunohara has turned homo on me.
 <0365> \{\m{B}}(Just how naive can she be...)
 <0366> I find myself unexpectedly moved by her innocence.
-<0367> \{春原}But, you see, it's between
+<0367> \{春原}But, you see, it's between 
 <0368> \ and me.
 <0369> \{春原}I think it's totally okay to do things like this, considering our relationship.
 <0370> \{渚}I-It's not okay at all!
-<0371> \{渚}No matter how long you have been with
+<0371> \{渚}No matter how long you have been with 
 <0372> -kun...
 <0373> \{渚}He is now...
 <0374> \{渚}He is now my boyfriend!
@@ -390,7 +390,7 @@
 <0376> And she's taking it all by herself.
 <0377> Tears are just one thin line away from rolling down her reddened cheeks.
 <0378> \{\m{B}}(Ah... Nagisa... You are truly frighteningly cute...)
-<0379> \{春原}Say,
+<0379> \{春原}Say, 
 <0380> , how do you intend to explain this?
 <0381> Sunohara seems pretty stunned at what just happened.
 <0382> Clearly, explaining everything is probably the only way to calm Nagisa down now.
@@ -403,7 +403,7 @@
 <0389> \{渚}Wha...what...?
 <0390> \{渚}Ugh...
 <0391> Finally, the tears she was trying to hold back are flowing down her cheeks.
-<0392> \{渚}You're so terrible,
+<0392> \{渚}You're so terrible, 
 <0393> -kun...
 <0394> \{春原}Seriously, this is one horrible guy.
 <0395> \{春原}He's like a wolf in a demon's clothing.
@@ -420,7 +420,7 @@
 <0406> \{春原}Fu-chan?
 <0407> \{春原}Who is that?
 <0408> \{\m{B}}That.
-<0409> I point at the little thing trying to stay hidden in the corner of the classroom.
+<0409> I point at the little thing trying to stay hidden in the corner of the classroom. 
 <0410> \{春原}Ah, isn't that the rude brat who made fun of my hair color?
 <0411> \{春原}I didn't know she was your friend, Nagisa-chan.
 <0412> \{\l{A}}Yes she is.
@@ -454,7 +454,7 @@
 <0440> \{\m{B}}What do you mean?
 <0441> \{春原}You there! Have a match against me!
 <0442> Sunohara points at Fuko.
-<0443> \{春原}If I win,
+<0443> \{春原}If I win, 
 <0444> \ have to join the "3-on-3" club.
 <0445> \{春原}And if I lose, I'll do anything you guys tell me to.
 <0446> \{春原}How does that sound?
@@ -470,11 +470,11 @@
 <0456> \{春原}I'll accept any kind of duel. Just hit me with whatever you're good at.
 <0457> \{春原}There are tons of things girls are better at, aren't there?
 <0458> \{\l{A}}Yes, but then Fu-chan will have the advantage.
-<0459> \{\l{A}}What should we do,
+<0459> \{\l{A}}What should we do, 
 <0460> ?
 <0461> \{\m{B}}Isn't it fine like that?
 <0462> \{\m{B}}If Fuko wins, we will have an extra servant. Let's just make full use of him.
-<0463> \{\l{A}}But if she loses,
+<0463> \{\l{A}}But if she loses, 
 <0464> \ will...
 <0465> \{\m{B}}Nothing to worry about. I'll just keep running away.
 <0466> \{\l{A}}You must not do that! Promises are meant to be kept.
@@ -502,34 +502,34 @@
 <0488> He'll choose something so complex that even he himself can't carve it, and end up shooting himself in the foot.
 <0489> \{春原}Hmm... Let's see...
 <0490> He's now throwing a provoking look at Fuko.
-<0491> \{春原}How about a
+<0491> \{春原}How about a 
 <0492> ?
 <0493> \{風子}
 <0494> ...?
-<0495> \{春原}Yeah,
+<0495> \{春原}Yeah, 
 <0496> . Don't you know about it?
 <0497> \{春原}I got into this school on a sports recommendation and I know about it. So there's no way a cultured girl like you doesn't right?
 <0498> \{風子}Never heard of it before.
 <0499> An overly honest girl, she is.
 <0500> \{春原}'Tis gonna be an easy win.
-<0501> \{風子}Please tell Fuko what a
+<0501> \{風子}Please tell Fuko what a 
 <0502> \ is.
 <0503> \{春原}Look at how helpless you are. I'll say it only once, so listen carefully.
 <0504> \{春原}It's said to be a winged monster with the head of a monkey, the body of a raccoon, the tail of a snake, and the legs of a tiger.
 <0505> Talk about your useless knowledge.
 <0506> \{春原}Got it? I'm not telling you that again.
 <0507> \{風子}Hmm....
-<0508> \{風子}...It has a monkey head, a dog body, a pheasant tail, and its favorite food is
+<0508> \{風子}...It has a monkey head, a dog body, a pheasant tail, and its favorite food is 
 <0509> ?
-<0510> She's got everything mixed up with the
+<0510> She's got everything mixed up with the 
 <0511> \ story!
 <0512> \{\m{B}}Did you even listen?! No one said anything about its favorite food!
-<0513> \{春原}Slow down,
+<0513> \{春原}Slow down, 
 <0514> , you're not supposed to help her.
 <0515> \{\m{B}}Damn...
 <0516> \{春原}Well, then, let the match start already!
 <0517> The way things are going is giving me cold feet.
-<0518> There's no way in hell Sunohara could carve a
+<0518> There's no way in hell Sunohara could carve a 
 <0519> , and that means our chance of losing is nil... or that's how it's supposed to be...
 <0520> \{春原}
 <0521> , hurry up and give the signal to start.
@@ -549,7 +549,7 @@
 <0535> \{\l{A}}That's not true. Fu-chan and Sunohara-san are trying their best.
 <0536> \{\m{B}}Yeah... I guess so...
 <0537> I have to stay calm...
-<0538> In front of me, the two are concentrating on their task.
+<0538> In front of me, the two are concentrating on their task. 
 <0539> But the only one whose carving sounds are actually rhythmically pleasant to the ears is Fuko.
 <0540> It's no surprise considering all the carving she's done.
 <0541> Sunohara's just clumsily shaving the corners of the block.
@@ -584,29 +584,29 @@
 <0570> \{風子}It's done.
 <0571> \{春原}What, are you serious?!
 <0572> \{\l{A}}That was really quick!
-<0573> \{\m{B}}No, there's no way you could have carved a
+<0573> \{\m{B}}No, there's no way you could have carved a 
 <0574> \ so quickly...
 <0575> \{\l{A}}Well, then, please show me your carving, Fu-chan.
-<0576> \{\m{B}}(Please let it be a
+<0576> \{\m{B}}(Please let it be a 
 <0577> ...)
 <0578> I'm praying in my head.
-<0579> \{\m{B}}(No, it doesn't have to be a
+<0579> \{\m{B}}(No, it doesn't have to be a 
 <0580> ... just as long as it's some sort of demon...)
 <0581> \{風子}Okay!
 <0582> I look at the sculpture in Fuko's hands...
 <0583> It looks... like an anime character I have seen somewhere before.
 <0584> \{\m{B}}Say, Fuko...
 <0585> \{風子}Yeah?
-<0586> \{\m{B}}Tell me again what a
+<0586> \{\m{B}}Tell me again what a 
 <0587> \ is supposed to look like...
 <0588> \{風子}It doesn't have any ears, it has a pocket on its tummy, it has the body of a cat, and its favorite food is dorayaki.
-<0589> So
-<0590> \ is a
+<0589> So 
+<0590> \ is a 
 <0591> !
 <0592> \{\l{A}}It's so lovely!
 <0593> \{\m{B}}RIGHT, there's another idiot right here!!
 <0594> \{春原}Hah!... Easy win is easy.
-<0595> \{春原}With this, I can just leisurely spend my time finishing my
+<0595> \{春原}With this, I can just leisurely spend my time finishing my 
 <0596> \ and I've got the match in my pocket.
 <0597> \{\m{B}}If you could finish it, yeah.
 <0598> \{春原}Easy, man, easy.
@@ -623,7 +623,7 @@
 <0609> I give his butt a few kicks.
 <0610> \{春原}How dare you treat an injured person this way?!
 <0611> Leaving a few barks behind, Sunohara runs out to the corridor.
-<0612> \{\l{A}}That wasn't a nice thing to do,
+<0612> \{\l{A}}That wasn't a nice thing to do, 
 <0613> !
 <0614> \{\m{B}}It was a love tap.
 <0615> \{春原}
@@ -671,7 +671,7 @@
 <0657> \{風子}Wah─
 <0658> Scared, Fuko runs even farther away from Sunohara.
 <0659> \{\l{A}}I wonder if... she did it for my sake...?
-<0660> \{\l{A}}So that
+<0660> \{\l{A}}So that 
 <0661> \ wouldn't be taken away...
 <0662> \{\m{B}}Who knows...
 <0663> I don't think Fuko would be so considerate, though.
@@ -728,14 +728,14 @@
 <0714> Isn't that a bit too much...
 <0715> \{\l{A}}Ah, all right! I've got an idea!
 <0716> \l{A} is raising her hand.
-<0717> \{\m{B}}Don't tell me it's another Big
+<0717> \{\m{B}}Don't tell me it's another Big 
 <0718> \ Family idea.
-<0719> \{\m{B}}Very well, then let's combine Big
+<0719> \{\m{B}}Very well, then let's combine Big 
 <0720> \ Family with a back scratcher.
 <0721> \{\m{B}}Yes, it's perfect. The ultimate "
 <0722> 's hand."
 <0723> \{\l{A}}But dangos don't have hands!
-<0724> \{\m{B}}How about
+<0724> \{\m{B}}How about 
 <0725> ?
 <0726> \{風子}What are those?
 <0727> \{\m{B}}They are chopsticks with something which symbolizes longevity carved on the handle. Supposedly, using them increases your lifespan.
@@ -748,11 +748,11 @@
 <0734> Isn't that a bit too much...
 <0735> \{\l{A}}Ah, all right! I've got an idea!
 <0736> \l{A} is raising her hand.
-<0737> \{\m{B}}Don't tell me it's another Big
+<0737> \{\m{B}}Don't tell me it's another Big 
 <0738> \ Family idea.
-<0739> \{\m{B}}Very well, then let's combine Big
+<0739> \{\m{B}}Very well, then let's combine Big 
 <0740> \ Family with Longevity Starfish Chopsticks.
-<0741> \{\m{B}}Yes, it's perfect. We'll call them the Longevity Big
+<0741> \{\m{B}}Yes, it's perfect. We'll call them the Longevity Big 
 <0742> \ Family Chopsticks.
 <0743> \{\m{B}}Fuko, make a pattern with wrinkled dangos.
 <0744> \{\l{A}}Dangos don't get wrinkles no matter how old they become!
@@ -762,7 +762,7 @@
 <0748> \{\m{B}}That doesn't sound natural at all. Who came up with such a setting?
 <0749> \{\l{A}}I did!
 <0750> \{\m{B}}I bet you did...
-<0751> \{\m{B}}How about a
+<0751> \{\m{B}}How about a 
 <0752> ?
 <0753> \{\m{B}}It would fit perfectly in a traditional guest room.
 <0754> \{\m{B}}Right. We can replace the salmon with a starfish. The bear will walk with a starfish in its mouth.
@@ -773,12 +773,12 @@
 <0759> Isn't that a bit too much...
 <0760> \{\l{A}}Ah, all right! I've got an idea!
 <0761> \l{A} is raising her hand.
-<0762> \{\m{B}}Don't tell me it's another Big
+<0762> \{\m{B}}Don't tell me it's another Big 
 <0763> \ Family idea.
-<0764> \{\m{B}}Very well, then we can replace the fish with a
-<0765> . The bear will walk with a
+<0764> \{\m{B}}Very well, then we can replace the fish with a 
+<0765> . The bear will walk with a 
 <0766> \ in its mouth.
-<0767> \{\m{B}}Yes, it's perfect. We can call it the "Bear Carving featuring
+<0767> \{\m{B}}Yes, it's perfect. We can call it the "Bear Carving featuring 
 <0768> ."
 <0769> \{\l{A}}It's not "featuring," it's "feeding" on starfish!
 <0770> Not you, too...
@@ -802,7 +802,7 @@
 <0788> \{\l{A}}Ah, you are right... Ehehe.
 <0789> Having finished making several types of head sculptures, Fuko stands up and gives us the sign.
 <0790> \{\m{B}}Okay, let's go!
-<0791> \{春原}Wait,
+<0791> \{春原}Wait, 
 <0792> .
 <0793> \{\m{B}}Huh?
 <0794> \{春原}I don't know why I'm having to bring these along...
@@ -863,7 +863,7 @@
 <0849> \{\m{B}}Sorry, please leave with that afterimage imprinted in your heart...
 <0850> \{男子生徒}Tsk... Just what's wrong with you people? I got hyped up for nothing.
 <0851> The male student squares his shoulders as he walks away.
-<0852> \{\l{A}}What happened,
+<0852> \{\l{A}}What happened, 
 <0853> ?
 <0854> \{\m{B}}Just look at this...
 <0855> \{風子}Okay...
@@ -878,7 +878,7 @@
 <0864> right here...
 <0865> \{\m{B}}...Just for what reason did I almost faint over this?!
 <0866> \{\l{A}}Yes?
-<0867> Don't lose it,
+<0867> Don't lose it, 
 <0868> ....
 <0869> \{\m{B}}Tell me, Fuko. Why did you make a Moai...
 <0870> \{\m{B}}I admit he DID look like a Moai, though...
@@ -900,7 +900,7 @@
 <0886> \{\m{B}}When did she become your angel? She's mine.
 <0887> ...Just why the hell am I speaking something so embarrassing out loud like this...?
 <0888> \{渚}Please you two... keep it at that...
-<0889> \{古Í}Please you two... keep it at that...
+<0889> \{古河}Please you two... keep it at that...
 <0890> \{春原}Oh, no, we're not fighting at all. We're best buddies, ain't we?
 <0891> This bastard...
 <0892> \{\l{A}}...Fu-chan.
@@ -943,7 +943,7 @@
 <0929> \{男子生徒}Why? But this isn't how she said it'd go...
 <0930> \{\m{B}}Sorry.
 <0931> Even though not exactly satisfied with my explanation, the male student decides to walk away.
-<0932> \{\l{A}}What happened,
+<0932> \{\l{A}}What happened, 
 <0933> ?
 <0934> \{風子}Was it no good?
 <0935> \{\m{B}}You see...
@@ -963,7 +963,7 @@
 <0949> ......
 <0950> \{\l{A}}Ah... so it was the original copy?
 <0951> \{\m{B}}That's right. Where is it?
-<0952> \{\l{A}}Since I saw a billboard without our poster...
+<0952> \{\l{A}}Since I saw a billboard without our poster... 
 <0953> \{\l{A}}... I took it and stuck it here.
 <0954> \{\m{B}}Argh... Are you some kind of idiot?!
 <0955> ......
@@ -988,7 +988,7 @@
 <0974> \{\m{B}}Your Dumb Episodes Series.
 <0975> \{\l{A}}Dumb Episodes... what are they?
 <0976> \{\m{B}}I mean...
-<0977> Don't lose it,
+<0977> Don't lose it, 
 <0978> ....
 <0979> \{\m{B}}I think maybe we should stop this portrait thingy after all...
 <0980> \{風子}But the one just now looks exactly like the model.
@@ -1013,23 +1013,23 @@
 <0999> We gather again in the empty classroom.
 <1000> \{\m{B}}Our topic today is "what is the thing that is considered cute by everyone."
 <1001> \{\l{A}}Can I suggest something?
-<1002> Brace yourselves, it's Big
+<1002> Brace yourselves, it's Big 
 <1003> \ Family time.
 <1004> \{\l{A}}The national characters that everyone agrees are cute... that is...
-<1005> \{\l{A}}...the Big
+<1005> \{\l{A}}...the Big 
 <1006> \ Family!
 <1007> \{\m{B}}Right, right.
 <1008> \{春原}You bastard! Don't show that attitude to Nagisa-chan's idea!
 <1009> \{\m{B}}Then, do you think they are cute?
 <1010> \{春原}What are?
-<1011> \{\m{B}}Big
+<1011> \{\m{B}}Big 
 <1012> \ Family.
 <1013> \{春原}...
 <1014> He must be visualizing the thing in his brain.
 <1015> \{春原}Well, I would say...
 <1016> \{春原}Sometimes... depending on the occasion, I would think so...
-<1017> Can you come up with a less forced answer?
-<1018> \{\l{A}}Not sometimes! Big
+<1017> Can you come up with a less forced answer? 
+<1018> \{\l{A}}Not sometimes! Big 
 <1019> \ Family are always cute!
 <1020> \{\m{B}}Even if we hit our heads to the point where we can think they're cute...
 <1021> \{\m{B}}They're still basically just ball-ish things without any decoration. How do you suppose we should carve them?
@@ -1041,7 +1041,7 @@
 <1027> \{春原}Th-That is...
 <1028> \{春原}You can't rule out the possibility of occasional mental conditions that may actually make you feel that way...
 <1029> \{\l{A}}You don't have to be in any special mental condition to find them cute!
-<1030> \{\m{B}}Enough! Since when did this meeting become about Big
+<1030> \{\m{B}}Enough! Since when did this meeting become about Big 
 <1031> \ Family?!
 <1032> \{\l{A}}It's one of the potential solutions.
 <1033> \{\m{B}}I have already turned it down.
@@ -1051,7 +1051,7 @@
 <1037> \{\m{B}}Then stop stressing your presence here!
 <1038> \{\l{A}}Can we... calm down a little?
 <1039> \{\l{A}}Everyone is getting so emotional. We won't get anywhere like this.
-<1040> \{\m{B}}That's nice, coming from the person pushing Big
+<1040> \{\m{B}}That's nice, coming from the person pushing Big 
 <1041> \ Family toward election...
 <1042> \{\l{A}}...To where?
 <1043> I glance around the classroom looking for Fuko, just to find her looking this way from a distance. Maybe our heated conversation scared her away.
@@ -1062,15 +1062,15 @@
 <1048> She takes light, childish steps to come before us, then looks directly at \l{A}.
 <1049> \{風子}Actually...
 <1050> \{風子}Nagisa-san, sorry, but...
-<1051> \{風子}Fuko thinks starfish are cuter than Big
+<1051> \{風子}Fuko thinks starfish are cuter than Big 
 <1052> \ Family!
-<1053> ...A war between Starfish and Big
+<1053> ...A war between Starfish and Big 
 <1054> \ Family is breaking out?!
 <1055> \{\l{A}}Of course starfish are cute, too.
-<1056> \{\l{A}}But Big
+<1056> \{\l{A}}But Big 
 <1057> \ Family wins just by a thin margin.
 <1058> \{\m{B}}(To think that the usually tame \l{A} could become this stubborn!)
-<1059> \{風子}Big
+<1059> \{風子}Big 
 <1060> \ Family's cuteness is undeniable.
 <1061> \{風子}But upon that acknowledgement, Fuko still wants to vote for starfish.
 <1062> \{\m{B}}(Not good... If we let them go on like this, things won't stop at anything short of a scuffle!)
@@ -1078,11 +1078,11 @@
 <1064> \{風子}Yes!
 <1065> *Sliiiiiide*
 <1066> I can't help dropping onto the ground.
-<1067> \{\l{A}}What's wrong,
+<1067> \{\l{A}}What's wrong, 
 <1068> ?
 <1069> \{\m{B}}You two are supposed to put up more of a fight! Fight!
 <1070> \{\l{A}}A fight against what?
-<1071> \{\m{B}}A bloody scuffle between Team
+<1071> \{\m{B}}A bloody scuffle between Team 
 <1072> \ and Team Starfish!
 <1073> \{\l{A}}The Dangos would never turn violent toward anyone!
 <1074> \{\l{A}}Because they don't even have hands!
@@ -1103,7 +1103,7 @@
 <1089> \{\m{B}}...
 <1090> All the members seem tired as they drink their juices in silence.
 <1091> \{\m{B}}*Sigh* ...I wonder what we're going to do...
-<1092> \{\l{A}}I still think the Big
+<1092> \{\l{A}}I still think the Big 
 <1093> \ Family... is the perfect solution...
 <1094> \l{A} seems to be murmuring something, but let's just ignore her for now.
 <1095> I don't know since when, but Fuko has lost interest in her juice and is playing around with a starfish on the table.
@@ -1133,7 +1133,7 @@
 <1119> \{風子}Yes.
 <1120> \{\m{B}}Just what could have gone wrong for that to happen...
 <1121> \{風子}Nothing went wrong at all. If you'd led a normal life, you would become fond of them, too!
-<1122> \{風子}Something really bad must have happened to
+<1122> \{風子}Something really bad must have happened to 
 <1123> -san involving starfish.
 <1124> \{風子}Did your father not let you raise starfish when you were little?
 <1125> \{\m{B}}Nope. The thought of keeping a starfish as a pet has never occurred to me.

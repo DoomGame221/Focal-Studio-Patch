@@ -4,7 +4,7 @@
 #character '＊Ｂ'
 #character '春原'
 #character '男子生徒'
-#character '仁È'
+#character '仁科'
 #character '担任'
 #character '親父'
 
@@ -55,7 +55,7 @@
 <0044> I sit down, pretending not to know him.
 <0045> Lunch break.
 <0046> \{\m{B}}(What are you doing here again...?)
-<0047> \{春原}Man, was I amazing yesterday or what?
+<0047> \{春原}Man, was I amazing yesterday or what? 
 <0048> \{渚}Yes, Sunohara-san. You did a wonderful job.
 <0049> Sunohara is happily talking over yesterday's match with Nagisa.
 <0050> \{春原}Success isn't about effort, you see.
@@ -102,7 +102,7 @@
 <0091> \{渚}I'd feel awful if someone showed up, so I'll go and check just to be safe.
 <0092> All that's going to happen is she's going to see an empty club room and feel empty herself, all over again.
 <0093> But still, I know Nagisa's personality, so I stand up without a word.
-<0094> \{渚}You're coming too,
+<0094> \{渚}You're coming too, 
 <0095> -kun? Thank you.
 <0096> \{\m{B}}I'm your helper, after all.
 <0097> \{\m{B}}What about you, you gofer?
@@ -119,22 +119,22 @@
 <0108> \{渚}Nishina-san and Sugisaka-san.
 <0109> Nagisa walks up to the pair.
 <0110> \{渚}Why have you come here today?
-<0111> \{仁È}We want to discuss something with you.
+<0111> \{仁科}We want to discuss something with you.
 <0112> The girl named Nishina quietly starts to talk.
 <0113> Their proposal is that Koumura be the adviser for both drama club and choral club.
 <0114> However, according to the rules, club activities must not be performed without an advisor present. Therefore, each club will have to alternate weeks.
-<0115> \{仁È}We think it's the ideal solution, but only if it's okay with you...
+<0115> \{仁科}We think it's the ideal solution, but only if it's okay with you...
 <0116> \{渚}No, no... it's totally fine with me.
 <0117> \{渚}I'm very happy you kept us that much in mind.
-<0118> \{仁È}Well, then. It's us this week, the choral club. Next week will be the drama club's turn.
+<0118> \{仁科}Well, then. It's us this week, the choral club. Next week will be the drama club's turn.
 <0119> \{渚}Ah, please wait a moment.
-<0120> \{仁È}Is something wrong?
+<0120> \{仁科}Is something wrong?
 <0121> \{渚}Well, actually...
 <0122> \{渚}The drama club doesn't have enough members.
 <0123> She sounds pained as she tells them.
 <0124> \{渚}So... I wouldn't be able to form it anyway.
-<0125> \{仁È}But you just need three people. It looks like you have that.
-<0126> \{渚}No.
+<0125> \{仁科}But you just need three people. It looks like you have that.
+<0126> \{渚}No. 
 <0127> -kun and Sunohara-san are...
 <0128> \{春原}Club members.
 <0129> Sunohara announces the fact.
@@ -146,7 +146,7 @@
 <0135> \{渚}Of course, that's fine with me. Thank you very much.
 <0136> With things going this way, I can't stand around silently either.
 <0137> \{\m{B}}And I make three. There, you have enough.
-<0138> \{渚}What...?
+<0138> \{渚}What...? 
 <0139> -kun, will you act on stage?
 <0140> \{\m{B}}Hold up, don't get ahead of yourself now. I just mean that I'll join the club, nothing more.
 <0141> \{\m{B}}I don't want to take the stage, either. Just the thought makes me cringe a little.
@@ -155,47 +155,47 @@
 <0144> \{渚}Thank you all so much.
 <0145> \{渚}I'm really grateful for what you've done.
 <0146> Nagisa keeps bowing down over and over again.
-<0147> \{仁È}One more thing, if you'd like to...
+<0147> \{仁科}One more thing, if you'd like to...
 <0148> Nishina speaks again.
-<0149> \{仁È}Please have the drama club enter the Founder's Festival.
+<0149> \{仁科}Please have the drama club enter the Founder's Festival.
 <0150> \{渚}Excuse me?
 <0151> \{春原}What's the Founder's Festival again?
-<0152> \{仁È}...
-<0153> \{仁È}Are you even a student here?
+<0152> \{仁科}...
+<0153> \{仁科}Are you even a student here?
 <0154> \{\m{B}}Yeah, of course. I'm just not up on what actually happens around here. So tell me.
-<0155> \{仁È}In short, it's the founder's birthday. Starting that morning, the cultural clubs do presentations on their activities in the gym.
+<0155> \{仁科}In short, it's the founder's birthday. Starting that morning, the cultural clubs do presentations on their activities in the gym.
 <0156> \{春原}In the morning? ...Guess that's why I didn't know about it.
-<0157> \{仁È}Do you have plans for your club to enter?
+<0157> \{仁科}Do you have plans for your club to enter?
 <0158> \{渚}Thank you very much for the invitation.
 <0159> \{渚}We'd really like to enter.
-<0160> \{渚}Let's do it.
+<0160> \{渚}Let's do it. 
 <0161> -kun, Sunohara-san?
 <0162> Nagisa looks back and asks us.
 <0163> \{\m{B}}Whoa, you'll be the only one entering here.
 <0164> \{渚}What...?
-<0165> \{\m{B}}We're just gofers. Stagehands.
+<0165> \{\m{B}}We're just gofers. Stagehands. 
 <0166> \{\m{B}}So if you want to enter, enter. We'll support you.
 <0167> \{渚}So would that mean... Entering alone...?
 <0168> \{\m{B}}Yeah. There are one-person shows, right?
 <0169> \{渚}Even if there are... The thought makes me feel a little, no, very discouraged.
-<0170> \{春原}It'd be cool. You'd be like
+<0170> \{春原}It'd be cool. You'd be like 
 <0171> !
 <0172> \{\m{B}}He's a comedian!
 <0173> \{春原}Either way, I'm just trying to say that there are plenty of actors like that.
 <0174> \{渚}That may be so, but...
-<0175> \{仁È}What do you want to do? There isn't much time until the Festival... Maybe not, after all?
+<0175> \{仁科}What do you want to do? There isn't much time until the Festival... Maybe not, after all?
 <0176> \{\m{B}}When is it?
-<0177> \{仁È}It's on May 11th, a Monday.
+<0177> \{仁科}It's on May 11th, a Monday.
 <0178> \{\m{B}}So, like, ten days from now?
 <0179> \{\m{B}}That's not happening... There's not enough time...
-<0180> \{仁È}Each club's presentation is limited to 20 minutes. It's not that long.
-<0181> \{仁È}That's why there's nothing to worry about. If you really want to do it, just a little preparation should suffice.
+<0180> \{仁科}Each club's presentation is limited to 20 minutes. It's not that long.
+<0181> \{仁科}That's why there's nothing to worry about. If you really want to do it, just a little preparation should suffice.
 <0182> \{渚}...
 <0183> \{春原}Well, what are you gonna do, Nagisa-chan?
 <0184> \{渚}May I... think it over a little more?
-<0185> \{仁È}I don't mind. If you want to do it, please talk to Koumura-sensei.
+<0185> \{仁科}I don't mind. If you want to do it, please talk to Koumura-sensei.
 <0186> \{渚}Got it.
-<0187> \{仁È}Well then, I hope we'll be able to stand on the same stage together.
+<0187> \{仁科}Well then, I hope we'll be able to stand on the same stage together.
 <0188> \{渚}Thank you. I'll try to think positively about it.
 <0189> \{渚}I really appreciate your coming today.
 <0190> The two members of the choral club leave.
@@ -241,12 +241,12 @@
 <0230> \{\m{B}}*Sigh*
 <0231> I exhale quietly so that she doesn't hear me.
 <0232> \{\m{B}}(So, nothing but practice starting today...)
-<0233> \{担任}Hey,
+<0233> \{担任}Hey, 
 <0234> .
 <0235> Just as class ends, my homeroom teacher calls my name.
 <0236> \{\m{B}}...
 <0237> I don't reply and just wait for him to come up to me.
-<0238> \{担任}Hey,
+<0238> \{担任}Hey, 
 <0239> . I'm going to your house today.
 <0240> \{\m{B}}Wha?
 <0241> I sound absolutely dumbfounded at the idea; an idea that I categorize as completely ridiculous, by the way.
@@ -268,7 +268,7 @@
 <0257> \{渚}Um... I'm about to start practicing. Will you come with me?
 <0258> \{\m{B}}Forget about that, stupid. We're heading straight back.
 <0259> \{渚}What?
-<0260> \{渚}That's nothing like what you were saying earlier,
+<0260> \{渚}That's nothing like what you were saying earlier, 
 <0261> -kun...
 <0262> \{\m{B}}It doesn't matter. We just need to get away from here.
 <0263> \{渚}You said... I should reach out and grab my dreams with joy.
@@ -299,12 +299,12 @@
 <0288> She could move back, but she doesn't...
 <0289> You know, the thought of our first time happening in the club room isn't so bad...
 <0290> I keep approaching, until I put my mouth to Nagisa's, and...
-<0291> \
+<0291> \ 
 <0292> \ of class 3-D, please come to the teachers' room immediately.
 <0293> ...A school broadcast.
 <0294> \{\m{B}}What...?
 <0295> \{渚}Ah...
-<0296> \{渚}They're calling you,
+<0296> \{渚}They're calling you, 
 <0297> -kun...
 <0298> \{\m{B}}Nah... They're probably talking about someone else...
 <0299> \{渚}They called your class and year too.
@@ -312,7 +312,7 @@
 <0301> \{渚}Um... I feel a little sad...
 <0302> \{渚}Actually, quite a bit sad...
 <0303> \{\m{B}}No, that really happened without me thinking about it. You're just so cute, Nagisa...
-<0304> \{渚}You're a liar,
+<0304> \{渚}You're a liar, 
 <0305> -kun...
 <0306> \{渚}You should hurry up and go.
 <0307> \{渚}The teachers will get mad at you.
@@ -378,7 +378,7 @@
 <0367> \{渚}It's just that you're doing exactly what my dad does.
 <0368> \{\m{B}}What...?
 <0369> \{渚}My dad does that all the time to my mom to try to get on her good side.
-<0370> \{渚}You act a lot like my dad,
+<0370> \{渚}You act a lot like my dad, 
 <0371> -kun.
 <0372> I'm in shock... I was doing the same thing as her old man...?
 <0373> \{渚}You seemed so like him that it was funny.
@@ -389,16 +389,16 @@
 <0378> \{\m{B}}...
 <0379> \{渚}Let's go in.
 <0380> Nagisa takes my hand and opens the door as I stand there unmoving.
-<0381> \{担任}What's this,
+<0381> \{担任}What's this, 
 <0382> ? You brought a girl with you?
 <0383> \{\m{B}}No, she brought me...
 <0384> \{担任}Whaaaat?!
-<0385> \{渚}Yes. Because
+<0385> \{渚}Yes. Because 
 <0386> -kun is a liar.
-<0387> \{担任}Heh, now this is quite the sight.
+<0387> \{担任}Heh, now this is quite the sight. 
 <0388> , of all people, being dragged around by a woman?
 <0389> \{渚}Er, no... I'm not dragging him around.
-<0390> \{渚}If anything,
+<0390> \{渚}If anything, 
 <0391> -kun is normally the one pulling me from place to place.
 <0392> Is she trying to let the whole world know we're dating or something...?
 <0393> \{担任}Huh? What, are you two going out?
@@ -406,14 +406,14 @@
 <0395> \{渚}No... It's not like...
 <0396> \{渚}But then again, I wouldn't say that we're not going out...
 <0397> ...That counts as an unambiguous yes.
-<0398> \{担任}You really have calmed down,
+<0398> \{担任}You really have calmed down, 
 <0399> , haven't you?
 <0400> \{担任}At this rate, I might be able to get you to go to college.
 <0401> I pinch Nagisa around her elbow.
-<0402> \{渚}That hurts,
+<0402> \{渚}That hurts, 
 <0403> -kun!
 <0404> She doesn't get it at all...
-<0405> \{担任}So,
+<0405> \{担任}So, 
 <0406> -kun. Let's get going.
 <0407> \{\m{B}}Tsk...
 <0408> \{渚}Where are you going?
@@ -424,7 +424,7 @@
 <0413> \{渚}Oh, that's right. That's important too.
 <0414> \{\m{B}}More important, in fact.
 <0415> \{\m{B}}Sheesh, you shouldn't be going off and skipping practice...
-<0416> \{渚}That's the
+<0416> \{渚}That's the 
 <0417> -kun I know.
 <0418> \{渚}I'm glad to hear that.
 <0419> \{\m{B}}Is that so...
@@ -442,10 +442,10 @@
 <0431> \{\m{B}}Yeah.
 <0432> \{渚}Well, I'd better be going.
 <0433> Nagisa leaves with a smile.
-<0434> \{担任}All right. So,
+<0434> \{担任}All right. So, 
 <0435> , ready to go?
 <0436> \{\m{B}}Dammit all...
-<0437> \{担任}Say,
+<0437> \{担任}Say, 
 <0438> .
 <0439> \{\m{B}}Hunh?
 <0440> \{担任}It's just been you and your dad since you were little, right?
@@ -504,14 +504,14 @@
 <0493> Images of Nagisa's face close to mine float into my head.
 <0494> \{\m{B}}Nagisa, I'll be right there!
 <0495> I rush back toward school.
-<0496> \{渚}Okay,
+<0496> \{渚}Okay, 
 <0497> -kun. Let's go to your house.
 <0498> ...I was the naive one, not my teacher.
 <0499> \{渚}So you tried to run?
 <0500> \{\m{B}}No, we're done. My father wasn't around, so...
 <0501> \{渚}Then may I go check?
 <0502> \{\m{B}}...
-<0503> \{渚}It shouldn't be a problem if you're not lying,
+<0503> \{渚}It shouldn't be a problem if you're not lying, 
 <0504> -kun.
 <0505> \{\m{B}}(I'm starting to feel like she really is dragging me around...)
 <0506> \{渚}Let's go.
@@ -532,7 +532,7 @@
 <0521> \{渚}What do you mean by that?
 <0522> \{\m{B}}You know, like you see in games. A statistic, basically.
 <0523> \{\m{B}}It goes down if someone figures out you're lying to them, or if they're in a bad mood.
-<0524> \{渚}My number for you,
+<0524> \{渚}My number for you, 
 <0525> -kun?
 <0526> \{\m{B}}Yeah.
 <0527> \{渚}That would never go down.
@@ -542,7 +542,7 @@
 <0531> \{渚}Even now. There's no way it could go down.
 <0532> \{\m{B}}Are you serious...?
 <0533> \{渚}I'm serious.
-<0534> \{渚}That's why I think you're going to have a hard time,
+<0534> \{渚}That's why I think you're going to have a hard time, 
 <0535> -kun.
 <0536> \{\m{B}}Why?
 <0537> \{渚}Because I don't think my number for you will ever decrease.
@@ -584,7 +584,7 @@
 <0573> \{担任}Yes, but he's still a student. His guardian's opinion is just as...
 <0574> \{親父}No, that's not true.
 <0575> \{親父}
-<0576> -kun is
+<0576> -kun is 
 <0577> -kun.
 <0578> I can't believe how this man can keep such a kind face...
 <0579> ...As he says such terrible things...
@@ -623,7 +623,7 @@
 <0612> I want you to support me.
 <0613> I'm about to fall apart, and I want you to support me.
 <0614> \{渚}...
-<0615> \{渚}Um,
+<0615> \{渚}Um, 
 <0616> -kun...?
 <0617> \{渚}If it hurts to be here...
 <0618> \{渚}Would you like to come... to my home?

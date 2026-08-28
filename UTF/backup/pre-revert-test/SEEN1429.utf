@@ -1,0 +1,391 @@
+// Resources for SEEN1429.TXT
+
+#character '＊Ｂ'
+#character '％Ａ'
+#character '早苗'
+#character '秋生'
+#character '風子'
+#character '声'
+#character '伊吹'
+#character '古Í'
+#character '渚'
+#character '公子'
+
+<0000> April 29 (Tue.)
+<0001> \{\m{B}}'Morning!
+<0002> ......
+<0003> No one is around today, either...
+<0004> The whole family must be gathering in that room to carve again.
+<0005> \{\l{A}}Ah, 
+<0006> . Welcome.
+<0007> \{早苗}Welcome, 
+<0008> -san.
+<0009> \{秋生}It's you again! Go home as soon as you're done here.
+<0010> \{\m{B}}What about the store, old man?
+<0011> \{秋生}When a customer comes, I'll fly out right away to greet them. It's none of your damn business.
+<0012> \{\m{B}}If you say so...
+<0013> \{\m{B}}Yo! Fuko.
+<0014> I sit down next to Fuko.
+<0015> \{風子}Ah, 
+<0016> -san.
+<0017> \{\m{B}}So that's all you're doing today again?
+<0018> As always, she's working on a wooden block with her knife.
+<0019> \{風子}Yes, it's obvious. There is nothing else worth doing.
+<0020> \{\m{B}}I'm not sure that's true...
+<0021> \{声}Hello?
+<0022> It's a customer.
+<0023> \{秋生}Tsk, how bothersome... let 'em think no one is here.
+<0024> \{\m{B}}What happened to what you said about flying out right away to greet them?!
+<0025> \{\m{B}}Sanae-san, please say something to him.
+<0026> \{早苗}Akio-san!
+<0027> \{早苗}We're making so much noise here, there's no way the customer wouldn't know!
+<0028> \{\m{B}}That sounds kind of wrong, Ma'am.
+<0029> \{秋生}Damn... That makes sense.
+<0030> Does it?!
+<0031> \{秋生}But... you see, Sanae.
+<0032> \{秋生}I don't want to work today. I just want to be by Fuko's side... and to carve with her...
+<0033> \{秋生}That's... how I feel right now...
+<0034> \{早苗}A...
+<0035> kio-san...
+<0036> \{\m{B}}Wait a moment, Sanae-san. That wasn't a touching line at all. He's just being selfish.
+<0037> \{秋生}Hey, asshole, shut your noisy trap!
+<0038> The old man grabs my shirt.
+<0039> \{秋生}...
+<0040> But... something doesn't look right.
+<0041> \{秋生}
+<0042> N-Nooooooooooooooooo─────!!\size{}
+<0043> The old man drops down on the floor and starts rolling around.
+<0044> Blood is gushing out from the back of his foot.
+<0045> \{秋生}Sa-Sanae-! M-My finger...
+<0046> \{秋生}Please suck it!
+<0047> He stretches his hand outward as he says that.
+<0048> \{\m{B}}The cut is on the back of your foot!
+<0049> *PUNCH*\shake{1}
+<0050> Gotta punch him a few times now that he's weakened. 
+<0051> \{早苗}Nagisa!
+<0052> \{\l{A}}Yes?
+<0053> \{早苗}Please take care of the store. I'll be looking after your father.
+<0054> \{\l{A}}Yes?
+<0055> She quickly stands up.
+<0056> Follow Nagisa
+<0057> Stay here
+<0058> \{\m{B}}I'll go with you.
+<0059> \{\l{A}}But you are a guest here, 
+<0060> .
+<0061> \{\m{B}}Please stop with that already. Are we still just strangers to each other?
+<0062> \{\l{A}}O-Okay...
+<0063> I somewhat forcefully convince her and follow her out to the store.
+<0064> \{\l{A}}I'm very sorry for the wait.
+<0065> \l{A} bows down as she steps out to the store.
+<0066> On the other side of the counter...
+<0067> \{伊吹}Nagisa-chan, good afternoon.
+<0068> It's Ibuki, Fuko's older sister.
+<0069> \{\l{A}}Wah... Err...
+<0070> \{\m{B}}Huh, what...?
+<0071> *Bang*\shake{2}
+<0072> Panicked, \l{A} and I bump our faces into each other.
+<0073> Ibuki chuckles, looking at us.
+<0074> \{伊吹}You two are getting along so well.
+<0075> \{古Í}Y-Yes... he's helping me out a lot.
+<0076> \{渚}Y-Yes... we're getting along. Very well.
+<0077> ...You don't have to stress it like that. So embarrassing.
+<0078> \{伊吹}So both of you are looking after the store now?
+<0079> \{\l{A}}Yes, my dad got injured...
+<0080> \{伊吹}That's terrible... Is he okay?
+<0081> \{\l{A}}Yes. It's not that serious an injury...
+<0082> \{声}
+<0083> Nooooooooo! It really huuuuuuurts!!\size{}
+<0084> \{声}Please do it more gentlyyyyyyyyy!
+<0085> \{伊吹}...
+<0086> \{\l{A}}Ehehe...
+<0087> \{\m{B}}(Despite her looks.... Sanae-san sure knows what to do when it counts...)
+<0088> \{伊吹}It must be really hard on your side. Please let me help.
+<0089> \{\l{A}}No, not at all... We are fine.
+<0090> \{\m{B}}Yeah, he just stepped on a thumbtack. It's nothing serious.
+<0091> \{\l{A}}Yes. My dad just loves to exaggerate things.
+<0092> \{伊吹}If you say so...
+<0093> \{\m{B}}Yeah, don't worry about it.
+<0094> \{\l{A}}Here, please use this tray.
+<0095> \{伊吹}Ah, thank you.
+<0096> \{\l{A}}I'm going to let you on an insider secret. The bread on this side is more freshly baked.
+<0097> \{伊吹}Really? Now that's quite a special treatment.
+<0098> \{\l{A}}It's a special treatment. Ehehe.
+<0099> Somehow the conversation seems to be going at \l{A}'s pace.
+<0100> The two ladies really seem to enjoy themselves choosing the bread.
+<0101> \{\m{B}}(Seriously... my heart skipped a beat back there...)
+<0102> \{\m{B}}...
+<0103> But... why did \l{A} and I get so panicked?
+<0104> If Fuko and her sister meet each other here... wouldn't that just solve everything?
+<0105> That's one way to look at it.
+<0106> But... Fuko told me it would be cheating to do so...
+<0107> ...and that it wouldn't work.
+<0108> Is it really such a bad thing to want to make sure she's right?
+<0109> If I do it... would anyone get hurt as the result...?
+<0110> I can't seem to make up my mind.
+<0111> \{\l{A}}You sure are buying a lot!
+<0112> \{伊吹}Yes. It's not just for me.
+<0113> \{伊吹}I'm buying lunch for two.
+<0114> \{\m{B}}For you and...
+<0115> It pains me to ask her that having already known the answer.
+<0116> \{伊吹}Fu-chan really loved the bread here.
+<0117> \{伊吹}On my days off, I always came here to buy bread.
+<0118> \{伊吹}And when I got home, I would wake her up... then it's lunch time.
+<0119> \{伊吹}Even now that she won't wake up...
+<0120> \{伊吹}I can't buy it just for myself.
+<0121> \{伊吹}Because I don't know when she's going to wake up.
+<0122> \{伊吹}It could be today, or tomorrow.
+<0123> \{\m{B}}...
+<0124> Right... I have to say something back to her.
+<0125> I have to hide the bewilderment that is gripping me, and tell her something with a gentle voice...
+<0126> ...all while pretending to be a stranger to Fuko.
+<0127> \{\l{A}}She will...
+<0128> \l{A} beats me to it...
+<0129> \{\l{A}}Deffidily wage ub subbday...
+<0130> ...In a tearful voice.
+<0131> \{\m{B}}(You're getting too emotional!)
+<0132> I turn and whisper into \l{A}'s ear.
+<0133> \{\l{A}}(I can't help it... I've never heard something so sad... *Sob*)
+<0134> \{\m{B}}(Stop talking!)
+<0135> \{\l{A}}(I can't manage the store without talking...)
+<0136> \{\m{B}}(It's enough. I'll take care of it.)
+<0137> \{\l{A}}(I'm sorry...)
+<0138> \{\l{A}}...
+<0139> \l{A} is standing in silence. Her tears are just waiting for a chance to break out.
+<0140> Maybe she's trying too hard; her body is trembling slightly.
+<0141> \{\m{B}}(Come on, try to act natural...)
+<0142> \{伊吹}Is something wrong, Nagisa-chan?
+<0143> \{\m{B}}She must be fighting against the call of nature.
+<0144> \{伊吹}Is that so? Please don't mind me. Go ahead.
+<0145> \l{A} shakes her head.
+<0146> And in that instant, her tears start to flow out.
+<0147> \{伊吹}Nagisa-chan?!
+<0148> \{\m{B}}(\l{A}, give it up. Just pretend to go to the washroom and go back to your room.)
+<0149> \{\l{A}}(Y-Yes... Please take care of the rest.)
+<0150> \{\l{A}}Ibuki-sensei, please excuse me. Bye.
+<0151> \l{A} wipes her tears as she clumsily makes her retreat.
+<0152> \{伊吹}...
+<0153> \{伊吹}I hope she's okay... Nagisa-chan.
+<0154> \{\m{B}}(Woah... sure hope she doesn't think \l{A} wet herself at that age...)
+<0155> \{\m{B}}She's always... such a crybaby.
+<0156> That excuse isn't going to help, but it's better than nothing.
+<0157> \{\m{B}}Is that all? I'll ring you up.
+<0158> \{伊吹}Yes, please.
+<0159> Then, as I stand in front of the register...
+<0160> \{\m{B}}(Crap...I don't know the prices...)
+<0161> \{\m{B}}(Guess I'll just make it an Everything at 50 Yen Special Sale Day...)
+<0162> \{\m{B}}(But even with that... I don't know if I should apply sales tax or not...)
+<0163> \{\m{B}}(Hmmmph...)
+<0164> \{\m{B}}Congratulations.
+<0165> \{伊吹}Eh?
+<0166> \{\m{B}}All products are free today.
+<0167> \{伊吹}Are you kidding?
+<0168> \{\m{B}}Totally honest, Ma'am.
+<0169> \{伊吹}So you don't know the prices. Let me tell you, okay?
+<0170> \{\m{B}}Y-Yes... please.
+<0171> ...She can see through me.
+<0172> \{\m{B}}Are you going to visit your sister now?
+<0173> \{伊吹}Yes.
+<0174> \{\m{B}}That girl... I mean your sister...
+<0175> \{\m{B}}Is she... \p
+<0176> really there?
+<0177> \{伊吹}Huh?
+<0178> I immediately regret my question. She must be judging my mental condition now.
+<0179> \{伊吹}You sure asked a strange question... umm, 
+<0180> -san, is it?
+<0181> \{\m{B}}Yep, it's 
+<0182> .
+<0183> \{伊吹}You sure are a strange person.
+<0184> At least I made her laugh.
+<0185> \{\m{B}}(Bah, now both of the Ibuki sisters have me registered as a weirdo in their heads...)
+<0186> \{伊吹}Of course she's always been there.
+<0187> \{\m{B}}Yeah, obviously...
+<0188> \{\m{B}}Sorry... can I call you Ibuki... no, Kouko-san?
+<0189> \{伊吹}Yes, of course.
+<0190> \{\m{B}}Then, Kouko-san.
+<0191> \{公子}Yes.
+<0192> \{\m{B}}Please don't give up.
+<0193> \{\m{B}}If you keep on believing... that day will come... definitely.
+<0194> Why am I saying this to her?
+<0195> I have no idea.
+<0196> \{公子}Well, I'd better get going.
+<0197> \{\m{B}}Right.
+<0198> Even after bidding farewell, I keep on watching until her back vanishes from my vision. That's when I realize something.
+<0199> \{\m{B}}(I can't find myself disliking this person...)
+<0200> That's it.
+<0201> I'm the same as \l{A}.
+<0202> \{\m{B}}(Now that I think about it, if I had enrolled one year earlier, I could have taken her classes...)
+<0203> \{\m{B}}(Damn... That would be so nice...)
+<0204> \{早苗}I'm so sorry for making you help us, 
+<0205> -san.
+<0206> As she sees me entering the room, Sanae-san bows down and apologizes to me.
+<0207> \{\m{B}}No, it's no problem...
+<0208> I don't see \l{A} and her dad in the room.
+<0209> Fuko's still busily working on her carving.
+<0210> \{\m{B}}The customer just now...
+<0211> \{\m{B}}It was Kouko Ibuki-san.
+<0212> I announce in a clear voice to make sure it reaches a certain someone.
+<0213> \{早苗}Is that so? I wish I could have greeted her properly.
+<0214> \{早苗}I'll give her a call later.
+<0215> \{\m{B}}Are you two close?
+<0216> \{早苗}Yes.
+<0217> She answers me immediately with a smile.
+<0218> I try to imagine how it would turn out if both Sanae-san and Kouko-san were in the same place...
+<0219> ...but can't seem to.
+<0220> I decide to stay.
+<0221> \{\l{A}}I'll go take care of the store!
+<0222> \l{A} leaves the room alone.
+<0223> Sanae-san then goes out and comes back with a medical kit in her hand.
+<0224> From the kit, she takes out a small bottle, a pair of tweezers, and some cotton.
+<0225> \{早苗}I'm going to apply some merbromin.
+<0226> \{秋生}Okay, do it...
+<0227> She picks up some cotton with the tweezers and soaks it in the red liquid. After that, she proceeds to press it on the old man's foot.
+<0228> \{早苗}Please tell me if it hurts.
+<0229> Then she violently moves her wrist and paints the whole wound in red.
+<0230> \{秋生}
+<0231> Nooooooooo! It really huuuuuuurts!!\size{}
+<0232> \{早苗}Yes, it may hurt a little. But please bear with it.
+<0233> \{秋生}Please do it more gentlyyyyyyyyy!
+<0234> \{早苗}I won't.
+<0235> \{\m{B}}(Sanae-san sure knows what to do when it counts...)
+<0236> \{声}
+<0237> -kun!
+<0238> \l{A} is sticking her head into the room through the half-opened door behind me.
+<0239> \{\m{B}}What's wrong?
+<0240> \{\l{A}}Could you come here for a moment...
+<0241> Following her sign, I stand up and go outside.
+<0242> \{\l{A}}It's Ibuki-sensei.
+<0243> \{\m{B}}What about her?
+<0244> \{\l{A}}She's come as a customer.
+<0245> \{\m{B}}Seriously...?
+<0246> \{\l{A}}Yes.
+<0247> \{\l{A}}I didn't know what to do... so I got panicked and...
+<0248> \{\m{B}}What happened? ...Don't tell me you told her about Fuko...
+<0249> \{\l{A}}No... I hit my head on the shelf.
+<0250> She lifts up her bangs to show me a reddened spot on her forehead.
+<0251> \{\m{B}}There, there.
+<0252> I stroke her head to calm her down.
+<0253> \{\l{A}}Thank you very much.
+<0254> \{\l{A}}So she's busy choosing the bread, but...
+<0255> \{\l{A}}Could you come and stay with me, 
+<0256> ?
+<0257> \{\l{A}}If I'm alone... I don't know what I may tell her.
+<0258> \{\l{A}}Please.
+<0259> \{\m{B}}Guess it can't be helped...
+<0260> I follow \l{A} and go down to the ground floor.
+<0261> \{\l{A}}I'm so sorry for the wait.
+<0262> \{伊吹}Please don't worry about it. I had plenty of time to look around.
+<0263> \{\m{B}}Hi.
+<0264> \{伊吹}So 
+<0265> -san is here, too. Good afternoon.
+<0266> \{伊吹}You two are getting along so well.
+<0267> \{古Í}Y-Yes... he's helping me out a lot.
+<0268> \{伊吹}So both of you are looking after the store now?
+<0269> \{古Í}Yes, my dad got injured...
+<0270> \{伊吹}So the scream I heard a moment ago must have been his. Is he okay?
+<0271> \{\m{B}}What you heard was his scream during first aid.
+<0272> \{伊吹}Then Sanae-san must be taking care of him?
+<0273> \{\m{B}}Right.
+<0274> Ibuki starts chuckling as soon as I finish my answer.
+<0275> \{伊吹}I hope the injury is nothing serious?
+<0276> \{古Í}My dad just loves to exaggerate things.
+<0277> \{伊吹}Your family must be a lot of fun to be around.
+<0278> \{古Í}My dad is just too loud. I hope it won't bother the neighbors.
+<0279> The thought comes back to me as I'm looking at Ibuki's smiling face.
+<0280> If she and Fuko could meet here and now... wouldn't every single problem they have be solved?
+<0281> But... Fuko told me it would be cheating to do so...
+<0282> ...and that it wouldn't work.
+<0283> Is it really such a bad thing to want to make sure she's right?
+<0284> If I do it... would anyone get hurt as a result...?
+<0285> I can't seem to make up my mind.
+<0286> \{伊吹}Nagisa-chan, are you trying to show off by bringing your boyfriend here?
+<0287> \{渚}No, I didn't mean that at all.
+<0288> \{渚}Because 
+<0289> -kun said he wanted to know you better...
+<0290> \{伊吹}Is that true?
+<0291> \{\m{B}}Yes. I would very much like to talk to you now and then.
+<0292> \{伊吹}If that's the case, I would love to.
+<0293> I keep looking at Ibuki's smiling face.
+<0294> If Fuko and her sister meet each other here... wouldn't that just solve everything?
+<0295> The thought occurs to me.
+<0296> But... Fuko told me it would be cheating to do so...
+<0297> ...and that it wouldn't work.
+<0298> Is it really such a bad thing to want to make sure she's right?
+<0299> If I do it... would anyone get hurt as a result...?
+<0300> I can't seem to make up my mind.
+<0301> \{渚}
+<0302> -kun...
+<0303> I can see Nagisa's waving hand at the edge of my vision.
+<0304> \{\m{B}}Huh?
+<0305> \{渚}You're staring too much...
+<0306> \{\m{B}}Eh?
+<0307> \{渚}Even though... I said you wanted to know her better, it doesn't mean you should do that...
+<0308> ...She's getting jealous.
+<0309> \{\m{B}}You silly girl...
+<0310> \{渚}Err... Was I wrong?
+<0311> \{\m{B}}Totally.
+<0312> \{渚}I must have jumped to a conclusion... sorry!
+<0313> \{\m{B}}Nah, it's fine.
+<0314> Nagisa turns around and glances at Ibuki's silhouette for a while.
+<0315> As the sun sets, the Furukawa family becomes busy with closing the store and preparation for dinner.
+<0316> \{\l{A}}
+<0317> , please join us for dinner.
+<0318> \{\m{B}}Sure.
+<0319> \{\l{A}}I have to help prepare dinner now. Please excuse me.
+<0320> \l{A} stands up and leaves the room.
+<0321> Only Fuko and I are left.
+<0322> *Skritch* *Skritch*
+<0323> And even that Fuko is totally focused on her task.
+<0324> \{\m{B}}(Just what should I do...)
+<0325> There is no one to talk to.
+<0326> ......
+<0327> The sounds come to a halt. 
+<0328> I turn my head to look at Fuko. She's gently stroking the newly made starfish.
+<0329> \{\m{B}}You finished another one?
+<0330> \{風子}Yes, it's the cutest one yet.
+<0331> \{\m{B}}Even if you put it next to another for me to compare, they all look the same to me.
+<0332> \{風子}The arms are very well balanced.
+<0333> \{\m{B}}It would look way better without the arms, though.
+<0334> \{風子}It would just be a flat circle then.
+<0335> \{\m{B}}Even a flat circle is about one hundred times better than starfish.
+<0336> \{風子}Who on earth would think that a circle is cuter than a starfish?!
+<0337> \{\m{B}}The opposite is pretty questionable, too, don't you think...?
+<0338> \{風子}You're unbelievably rude!
+<0339> \{\m{B}}And you are being extremely rude to the circle!
+<0340> \{風子}No one would pick up a circle falling on the ground.
+<0341> \{\m{B}}So are you going to pick up a starfish on the ground...
+<0342> \{風子}Fuko would pick it up AND embrace it!
+<0343> \{\m{B}}...
+<0344> \{\m{B}}...Good night.
+<0345> I turn to face the wall and lie down.
+<0346> \{風子}Please don't go to sleep in the middle of a conversation.
+<0347> \{\m{B}}Our values are too vastly different. It's pointless to talk.
+<0348> \{風子}You're unbelievably rude!
+<0349> Why are there so many people around me who have tastes for such unusual things?
+<0350> \{\m{B}}(It would be fun to make Fuko and \l{A} to have a debate on cuteness superiority between Big 
+<0351> \ Family and starfish...)
+<0352> \{\m{B}}(It would probably go on forever...)
+<0353> \{\m{B}}(The first step would be to let them decide which is cuter, Big 
+<0354> \ Family or starfish...)
+<0355> \{\m{B}}(It would go on like this...)
+<0356> \{\l{A}}Because dangos are cute, so they have their own song. Starfish are not cute, so they don't!
+<0357> \{風子}That's rude! Of course 
+<0358> , too!
+<0359> \{\l{A}}Then try singing it.
+<0360> \{風子}Fine.
+<0361> \{風子}"YO!" I was born in Tokyo Bay   and grew up as a tetrapod!   Anything that can grow hands is probably my friend.
+<0362> \{\l{A}}That's a rip-off!
+<0363> 1 - 0 for dangos.
+<0364> \{\m{B}}(But damn it, why am I using hiphop shit... That's no different from Sunohara...)
+<0365> Guess I'll just sleep here until dinner.
+<0366> \{\m{B}}(No, wait...)
+<0367> I give it another thought.
+<0368> \{\m{B}}(Isn't this very moment one of the rare chances to talk with Fuko...?)
+<0369> \{\m{B}}(Ever since she came to this house, all she's been doing is carving...)
+<0370> \{\m{B}}Seriously...
+<0371> I half-assedly get up and turn to Fuko...
+<0372> \{風子}...
+<0373> \{\m{B}}...
+<0374> ...But she's already gone to that other world.
+<0375> \{\m{B}}Geez, you hopeless case... Just when I've decided to talk to you...
+<0376> ...I guess it's just a waste of time trying to talk to her now.
+<0377> After finishing dinner later that day, I decide to make my retreat.

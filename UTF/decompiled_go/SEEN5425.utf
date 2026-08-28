@@ -1,7 +1,7 @@
 // Resources for SEEN5425.TXT
 
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 #character '春原'
 #character '宮沢'
 #character '声'
@@ -12,30 +12,30 @@
 <0002> On the way to the classroom, a familiar face passes by me in the corridor.
 <0003> \{\m{B}}Ah, Furukawa!
 <0004> I quickly call out to her.
-<0005> \{古Í}Eh?
-<0006> \{古Í}Ah,
+<0005> \{古河}Eh?
+<0006> \{古河}Ah, 
 <0007> -san.
 <0008> She stops and smiles as she recognizes me.
-<0009> \{古Í}It's been a while.
+<0009> \{古河}It's been a while.
 <0010> \{\m{B}}Yeah...
-<0011> \{古Í}Is something the matter?
+<0011> \{古河}Is something the matter?
 <0012> \{\m{B}}So I heard... your family was pretty complicated...
 <0013> \{\m{B}}It makes me feel ashamed of myself...
-<0014> \{古Í}Huh?
+<0014> \{古河}Huh?
 <0015> \{\m{B}}Anyway... I have been entrusted with a message for you.
-<0016> \{古Í}From who?
+<0016> \{古河}From who?
 <0017> \{\m{B}}From your... \p
 <0018> father.
-<0019> \{古Í}From Dad?
+<0019> \{古河}From Dad?
 <0020> \{\m{B}}Here's what he said.
 <0021> \{\m{B}}My daughter... \p
 <0022> I love you.
 <0023> \{\m{B}}Remember that I'm always watching you from the shadows...
-<0024> \{古Í}...?
-<0025> \{古Í}Yes, it certainly does seem that way...
+<0024> \{古河}...?
+<0025> \{古河}Yes, it certainly does seem that way...
 <0026> \{\m{B}}Never forget those words... Do your best, don't lose to any adversities that may come your way.
 <0027> \{\m{B}}Remember: I'm always cheering for you.
-<0028> \{古Í}Haah... Thank you very much.
+<0028> \{古河}Haah... Thank you very much.
 <0029> \{\m{B}}See ya.
 <0030> I tap her shoulder and walk away.
 <0031> It's the kind of morning that makes me feel like taking on a little more positive attitude in life...
@@ -63,7 +63,7 @@
 <0053> Miyazawa informs us as she looks down at her watch.
 <0054> A few moments later, the window suddenly slides open with a bang.
 <0055> \{春原}What? From the window?!
-<0056> I turn my head to see a darkish hand holding onto the window frame.
+<0056> I turn my head to see a darkish hand holding onto the window frame. 
 <0057> \{声}Yu...
 <0058> \{声}Yukinee...
 <0059> \{声}Is Yukinee... here?
@@ -113,7 +113,7 @@
 <0103> \{春原}Eeek!
 <0104> You're eek-ing way too much.
 <0105> \{宮沢}Sorry. Please let me handle this from here on.
-<0106> In the end, Miyazawa alone helps the man walk out of the room.
+<0106> In the end, Miyazawa alone helps the man walk out of the room. 
 <0107> \{宮沢}Sorry for the wait.
 <0108> \{\m{B}}Nice work.
 <0109> \{\m{B}}So...

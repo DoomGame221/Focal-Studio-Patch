@@ -2442,7 +2442,7 @@ goto @8
 intA[120] = intA[110]
 intA[20] = 0
 intA[21] = 0
-intA[1000] = strcmp (strS[0], 'ª崎')
+intA[1000] = strcmp (strS[0], '岡崎')
 intA[1001] = strcmp (strS[1], '朋也')
 intA[1002] = 0
 intA[1003] = 0
@@ -2502,7 +2502,7 @@ intA[20] = intA[1002]
 intA[21] = intA[1003]
 
   @486
-intA[1000] = strcmp (strS[0], 'ª崎')
+intA[1000] = strcmp (strS[0], '岡崎')
 intA[1001] = strcmp (strS[1], 'Tomoya')
 intA[1002] = 0
 intA[1003] = 0

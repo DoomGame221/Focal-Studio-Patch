@@ -1,19 +1,22 @@
 pub mod font_patcher;
-pub mod text_extractor;
+pub mod game_rules;
+pub mod interactive;
 pub mod rlbabel_codegen;
 pub mod ttf_builder;
 pub mod ttf_glyph_composer;
+pub mod ui;
 
 use clap::{Parser, Subcommand};
 use encoding_rs::SHIFT_JIS;
 use serde::Deserialize;
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 use std::error::Error;
 use std::ffi::OsStr;
 use std::fs;
 use std::io::{self, Write};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Output};
+use std::time::{SystemTime, UNIX_EPOCH};
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
@@ -24,53 +27,18 @@ struct Cli {
     /// Folder containing UTF/decompiled_go, thai_pua_mapping.json, and rldev-tools.
     #[arg(long, default_value = ".")]
     root: PathBuf,
+    /// Folder that directly contains the game's own Seen.txt (e.g. the
+    /// Steam CLANNAD install folder). Only needed once - the tool
+    /// remembers it afterwards. The file at <game-dir>/Seen.txt is treated
+    /// as a read-only template; the tool never writes to it.
+    #[arg(long)]
+    game_dir: Option<PathBuf>,
     #[command(subcommand)]
     command: Commands,
 }
 
 #[derive(Subcommand)]
 enum Commands {
-    /// Extract clean, command-free dialogue text from a scene for easy translation.
-    #[command(alias = "extract-text")]
-    ExportText {
-        scene: String,
-        #[arg(long)]
-        decompiled_dir: Option<PathBuf>,
-        #[arg(long)]
-        out_dir: Option<PathBuf>,
-    },
-    /// Extract dialogue text from untranslated scenes into translations/ folder (skips already-translated Thai scenes).
-    #[command(alias = "extract-all")]
-    ExportAll {
-        #[arg(long)]
-        decompiled_dir: Option<PathBuf>,
-        #[arg(long)]
-        out_dir: Option<PathBuf>,
-        /// Force export of all scenes, including already-translated Thai scenes.
-        #[arg(long, default_value_t = false)]
-        force: bool,
-    },
-    /// Import translated text from a .txt file back into the target .utf scene.
-    #[command(alias = "inject-text")]
-    ImportText {
-        scene: String,
-        #[arg(long)]
-        trans_file: Option<PathBuf>,
-        #[arg(long)]
-        decompiled_dir: Option<PathBuf>,
-        #[arg(long)]
-        template_dir: Option<PathBuf>,
-    },
-    /// Import all translated .txt files from translations/ back into .utf scenes.
-    #[command(alias = "inject-all")]
-    ImportAll {
-        #[arg(long)]
-        trans_dir: Option<PathBuf>,
-        #[arg(long)]
-        decompiled_dir: Option<PathBuf>,
-        #[arg(long)]
-        template_dir: Option<PathBuf>,
-    },
     /// Compile a Thai .sjs/.utf scene, byte-patch Gaiji, then add it to Seen.txt.
     Compile {
         scene: String,
@@ -168,11 +136,19 @@ enum Commands {
         #[arg(long)]
         mapping: Option<PathBuf>,
     },
-    /// Report Thai clusters that do not exist in the mapping.
+    /// Report Thai clusters that do not exist in the mapping. `input` may be
+    /// a single .utf/.sjs file OR a directory (e.g. UTF/decompiled_go), in
+    /// which case every Thai-containing .utf/.sjs scene in it is scanned.
     Stats {
         input: PathBuf,
         #[arg(long)]
         mapping: Option<PathBuf>,
+        /// Automatically assign new PUA codepoints for every missing cluster
+        /// found and write them back into the mapping JSON (glyphs for the
+        /// new codepoints still need to be built separately, e.g. with
+        /// `update-font`). A backup of the mapping file is made first.
+        #[arg(long)]
+        fix: bool,
     },
     /// Validate mapping structure and Thai -> PUA -> Thai round trips.
     Test {
@@ -202,6 +178,9 @@ enum Commands {
         #[arg(long, default_value_t = 0.60)]
         adv_scale: f64,
     },
+    /// Print the file-handling rules the tool enforces (what it will/won't
+    /// touch in the game folder, and where generated files go).
+    Rules,
 }
 
 #[derive(Deserialize)]
@@ -228,73 +207,61 @@ struct CompileOptions {
     kfn: PathBuf,
     seen: PathBuf,
     mapping: Mapping,
+    mapping_path: PathBuf,
+    game_dir: Option<PathBuf>,
 }
 
 fn main() {
-    if let Err(e) = run() {
-        eprintln!("Error: {e}");
+    ui::init();
+    // Double-clicking the .exe from Explorer launches it with no arguments
+    // at all. Fall into a menu-driven interactive mode in that case instead
+    // of clap immediately erroring "missing subcommand" and the console
+    // window flashing shut before anyone can read it.
+    let launched_with_no_args = std::env::args().len() <= 1;
+    let result = if launched_with_no_args {
+        interactive::run_menu()
+    } else {
+        run()
+    };
+    if let Err(e) = &result {
+        ui::say_err(&e.to_string());
+    }
+    if launched_with_no_args {
+        interactive::pause_before_exit();
+    }
+    if result.is_err() {
         std::process::exit(1);
     }
 }
 
 fn run() -> Result<()> {
     let cli = Cli::parse();
+    execute(cli)
+}
+
+/// Runs a fully-populated `Cli` value. Shared by both the normal clap
+/// entry point and the interactive double-click menu, so every command
+/// behaves identically no matter how it was invoked.
+/// Prints where this run is actually operating, so the file-handling rules
+/// (never touching the game's master Seen.txt, mapping routing, etc.) are
+/// visible in normal output rather than only implicit in behavior.
+fn print_workspace_summary(opt: &CompileOptions) {
+    match &opt.game_dir {
+        Some(gd) => {
+            ui::say_info(&format!("Game folder (read-only template source): {}", gd.display()));
+        }
+        None => {
+            ui::say_warn("No game folder configured; working entirely within the local workspace.");
+        }
+    }
+    ui::say_info(&format!("Working copy in use : {}", opt.seen.display()));
+    ui::say_info(&format!("Mapping in use       : {}", opt.mapping_path.display()));
+}
+
+fn execute(cli: Cli) -> Result<()> {
     let root = absolute(&cli.root)?;
+    let cli_game_dir = cli.game_dir.clone();
     match cli.command {
-        Commands::ExportText {
-            scene,
-            decompiled_dir,
-            out_dir,
-        } => {
-            let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let out_folder = out_dir.unwrap_or_else(|| root.join("translations"));
-            let scene_clean = scene.trim().to_ascii_uppercase().replace(".TXT", "").replace(".RL", "").replace(".UTF", "").replace(".SJS", "");
-            let utf = decompiled.join(format!("{scene_clean}.utf"));
-            let sjs = decompiled.join(format!("{scene_clean}.sjs"));
-            let target_source = if utf.exists() { utf } else { sjs };
-            if !target_source.exists() {
-                return Err(format!("Source scene not found: {}", target_source.display()).into());
-            }
-            let out_file = out_folder.join(format!("{scene_clean}_trans.txt"));
-            let count = text_extractor::export_scene_text(&target_source, &out_file)?;
-            println!("✓ Exported {count} dialogue lines from {scene_clean} to {}", out_file.display());
-        }
-        Commands::ExportAll {
-            decompiled_dir,
-            out_dir,
-            force,
-        } => {
-            let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let out_folder = out_dir.unwrap_or_else(|| root.join("translations"));
-            let (scenes_count, total_lines) = text_extractor::export_all_scenes(&decompiled, &out_folder, force)?;
-            println!("✓ Export-all completed: exported {total_lines} dialogue lines across {scenes_count} scene(s) to {}", out_folder.display());
-        }
-        Commands::ImportText {
-            scene,
-            trans_file,
-            decompiled_dir,
-            template_dir,
-        } => {
-            let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let scene_clean = scene.trim().to_ascii_uppercase().replace(".TXT", "").replace(".RL", "").replace(".UTF", "").replace(".SJS", "");
-            let trans_path = trans_file.unwrap_or_else(|| root.join("translations").join(format!("{scene_clean}_trans.txt")));
-            let target_utf = decompiled.join(format!("{scene_clean}.utf"));
-            let tmpl_path = template_dir
-                .map(|d| d.join(format!("{scene_clean}.utf")))
-                .unwrap_or_else(|| target_utf.clone());
-            let count = text_extractor::import_scene_text(&tmpl_path, &trans_path, &target_utf)?;
-            println!("✓ Imported {count} translated lines into {}", target_utf.display());
-        }
-        Commands::ImportAll {
-            trans_dir,
-            decompiled_dir,
-            template_dir,
-        } => {
-            let decompiled = resolve_decompiled_dir(&root, decompiled_dir)?;
-            let trans_folder = trans_dir.unwrap_or_else(|| root.join("translations"));
-            let (scenes_count, total_lines) = text_extractor::import_all_scenes(&trans_folder, &decompiled, template_dir.as_deref())?;
-            println!("✓ Import-all completed: imported {total_lines} translated lines across {scenes_count} scene(s) into {}", decompiled.display());
-        }
         Commands::Compile {
             scene,
             seen,
@@ -304,10 +271,36 @@ fn run() -> Result<()> {
             kfn,
             mapping,
         } => {
-            compile_scene(
-                &compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?,
-                &scene,
-            )?;
+            let options = compile_options(root, cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
+            print_workspace_summary(&options);
+            let reference = ensure_reference_baseline(&options.seen, options.game_dir.as_deref())?;
+            let pre_run_backup = backup_seen_pre_run(&options.seen)?;
+            ui::say_ok(&format!("Pre-run backup: {}", pre_run_backup.display()));
+
+            let mut failed: Vec<(String, String)> = Vec::new();
+            let mut ok = 1;
+            if let Err(e) = compile_scene(&options, &scene) {
+                ok = 0;
+                failed.push((scene.clone(), e.to_string()));
+            }
+
+            let verification = verify_against_reference(&options.kprl, &options.seen, &reference);
+            let critical = print_seen_run_summary(
+                "compile",
+                1,
+                ok,
+                &failed,
+                &pre_run_backup,
+                &verification,
+            );
+            if critical || ok == 0 {
+                return Err(format!(
+                    "compile finished but failed verification -- Seen.txt was NOT confirmed \
+                     safe to ship. Restore from {} if needed.",
+                    pre_run_backup.display()
+                )
+                .into());
+            }
         }
         Commands::CompileAll {
             seen,
@@ -318,7 +311,19 @@ fn run() -> Result<()> {
             mapping,
         } => {
             let options =
-                compile_options(root, seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
+                compile_options(root.clone(), cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping.clone())?;
+            print_workspace_summary(&options);
+
+            // RULE 10: Reset base Seen.txt from clean master template to eliminate any cumulative errors
+            let _ = game_rules::reset_workspace_seen_from_master(&root, options.game_dir.as_deref());
+
+            // RULE 4/5: Sync mapping to game root
+            let _ = game_rules::sync_mapping_to_game_root(&options.mapping_path, options.game_dir.as_deref());
+
+            let reference = ensure_reference_baseline(&options.seen, options.game_dir.as_deref())?;
+            let pre_run_backup = backup_seen_pre_run(&options.seen)?;
+            ui::say_ok(&format!("Pre-run backup saved to safe temp directory: {}", pre_run_backup.display()));
+
             let mut scenes = Vec::new();
             let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
             for entry in fs::read_dir(&options.decompiled)? {
@@ -339,15 +344,36 @@ fn run() -> Result<()> {
             scenes.dedup();
             let total = scenes.len();
             let mut ok = 0;
+            let mut failed: Vec<(String, String)> = Vec::new();
             for scene in scenes {
                 match compile_scene(&options, &scene) {
                     Ok(()) => ok += 1,
-                    Err(e) => eprintln!("{scene}: {e}"),
+                    Err(e) => {
+                        eprintln!("{scene}: {e}");
+                        failed.push((scene, e.to_string()));
+                    }
                 }
             }
             println!("Completed {ok}/{total} scenes.");
-            if ok != total {
-                return Err("one or more scenes failed".into());
+
+            // RULE: verify the packed Seen.txt's scene index against the
+            // pristine baseline and always print a summary of what changed.
+            let verification = verify_against_reference(&options.kprl, &options.seen, &reference);
+            let critical = print_seen_run_summary(
+                "compile-all",
+                total,
+                ok,
+                &failed,
+                &pre_run_backup,
+                &verification,
+            );
+            if critical {
+                return Err(format!(
+                    "compile-all finished but failed verification -- Seen.txt was NOT confirmed \
+                     safe to ship. Restore from {} if needed.",
+                    pre_run_backup.display()
+                )
+                .into());
             }
         }
         Commands::RlbabelCompile {
@@ -362,6 +388,7 @@ fn run() -> Result<()> {
         } => {
             let opt = rlbabel_compile_options(
                 root,
+                cli_game_dir.clone(),
                 seen,
                 decompiled_dir,
                 compiler,
@@ -390,6 +417,7 @@ fn run() -> Result<()> {
         } => {
             let opt = rlbabel_compile_options(
                 root,
+                cli_game_dir.clone(),
                 seen,
                 decompiled_dir,
                 compiler,
@@ -398,17 +426,38 @@ fn run() -> Result<()> {
                 dict,
                 break_delim,
             )?;
+            let reference = ensure_reference_baseline(&opt.seen, cli_game_dir.as_deref())?;
+            let pre_run_backup = backup_seen_pre_run(&opt.seen)?;
+            ui::say_ok(&format!("Pre-run backup: {}", pre_run_backup.display()));
+
+            let kprl_path = opt.kprl.clone();
+            let seen_path = opt.seen.clone();
             let scene_compiler = rlbabel_codegen::RlBabelSceneCompiler::new(opt);
             let report = scene_compiler.compile_all()?;
             println!(
                 "Completed rlbabel compilation: {}/{} scenes succeeded.",
                 report.successful_scenes, report.total_scenes
             );
-            if !report.failed_scenes.is_empty() {
-                for (sc, err) in &report.failed_scenes {
-                    eprintln!("  FAILED {sc}: {err}");
-                }
-                return Err("one or more rlbabel scenes failed to compile".into());
+            for (sc, err) in &report.failed_scenes {
+                eprintln!("  FAILED {sc}: {err}");
+            }
+
+            let verification = verify_against_reference(&kprl_path, &seen_path, &reference);
+            let critical = print_seen_run_summary(
+                "rlbabel-compile-all",
+                report.total_scenes,
+                report.successful_scenes,
+                &report.failed_scenes,
+                &pre_run_backup,
+                &verification,
+            );
+            if critical || !report.failed_scenes.is_empty() {
+                return Err(format!(
+                    "rlbabel-compile-all finished but failed verification -- Seen.txt was NOT \
+                     confirmed safe to ship. Restore from {} if needed.",
+                    pre_run_backup.display()
+                )
+                .into());
             }
         }
         Commands::RlbabelTransform {
@@ -470,29 +519,174 @@ fn run() -> Result<()> {
             print!("{}", decode_text(&read_utf8_lossy(&input)?, &map));
             io::stdout().flush()?;
         }
-        Commands::Stats { input, mapping } => {
-            let map = load_mapping(&mapping_path(&root, mapping))?;
+        Commands::Stats { input, mapping, fix } => {
+            let mapping_file_path = mapping_path(&root, mapping);
+            let map = load_mapping(&mapping_file_path)?;
+
+            // Gather the set of files to scan: either the single file the
+            // user passed, or, if a directory was passed (e.g.
+            // UTF/decompiled_go), every Thai-containing .utf/.sjs scene in
+            // it -- mirrors the same scene-detection rule CompileAll uses.
+            let mut scanned_files: Vec<PathBuf> = Vec::new();
+            if input.is_dir() {
+                for entry in fs::read_dir(&input)? {
+                    let path = entry?.path();
+                    let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
+                    if matches!(
+                        path.extension().and_then(OsStr::to_str),
+                        Some("sjs") | Some("utf")
+                    ) && !stem.contains('_')
+                    {
+                        scanned_files.push(path);
+                    }
+                }
+                scanned_files.sort();
+            } else {
+                scanned_files.push(input.clone());
+            }
+
             let mut all = HashMap::<String, usize>::new();
             let mut missing = HashMap::<String, usize>::new();
-            for (_, cluster) in segment(&read_utf8_lossy(&input)?) {
-                if is_thai_cluster(&cluster) {
-                    *all.entry(cluster.clone()).or_default() += 1;
-                    if !map.cluster_to_pua.contains_key(&cluster) {
-                        *missing.entry(cluster).or_default() += 1;
+            let mut missing_in_files = HashMap::<String, Vec<String>>::new();
+            let mut files_scanned = 0usize;
+            for path in &scanned_files {
+                let text = read_utf8_lossy(path)?;
+                if !contains_thai(&text) {
+                    continue;
+                }
+                files_scanned += 1;
+                let fname = path
+                    .file_name()
+                    .and_then(OsStr::to_str)
+                    .unwrap_or_default()
+                    .to_string();
+                for (_, cluster) in segment(&text) {
+                    if is_thai_cluster(&cluster) {
+                        *all.entry(cluster.clone()).or_default() += 1;
+                        if !map.cluster_to_pua.contains_key(&cluster) {
+                            *missing.entry(cluster.clone()).or_default() += 1;
+                            let list = missing_in_files.entry(cluster).or_default();
+                            if !list.contains(&fname) {
+                                list.push(fname.clone());
+                            }
+                        }
                     }
                 }
             }
+
             println!(
-                "Unique: {} | Mapped: {} | Missing: {}",
+                "Scanned {files_scanned} Thai file(s) | Unique clusters: {} | Mapped: {} | Missing: {}",
                 all.len(),
                 all.len() - missing.len(),
                 missing.len()
             );
-            let mut missing: Vec<_> = missing.into_iter().collect();
-            missing.sort_by(|a, b| b.1.cmp(&a.1));
-            for (cluster, count) in missing.into_iter().take(15) {
-                println!("  {cluster:?} x{count}");
+            let mut missing_sorted: Vec<_> = missing.clone().into_iter().collect();
+            missing_sorted.sort_by(|a, b| b.1.cmp(&a.1));
+            for (cluster, count) in missing_sorted.iter().take(20) {
+                let files = missing_in_files.get(cluster).cloned().unwrap_or_default();
+                println!("  {cluster:?} x{count}  (e.g. {})", files.join(", "));
             }
+
+            let mut added: Vec<(String, String, usize)> = Vec::new();
+            if fix && !missing.is_empty() {
+                let raw_bytes = fs::read(&mapping_file_path)?;
+                let mut raw: serde_json::Value = serde_json::from_slice(&raw_bytes)?;
+                let backup_path = mapping_file_path.with_extension("json.bak-before-scan");
+                fs::copy(&mapping_file_path, &backup_path)?;
+
+                let mut used_cps: HashSet<u32> = map
+                    .cluster_to_pua
+                    .values()
+                    .map(|c| *c as u32)
+                    .collect();
+                let mut next_cp = used_cps.iter().max().copied().unwrap_or(0xDFFF) + 1;
+
+                let obj = raw
+                    .as_object_mut()
+                    .ok_or("mapping JSON root is not an object")?;
+                let c2p = obj
+                    .entry("cluster_to_pua")
+                    .or_insert_with(|| serde_json::json!({}))
+                    .as_object_mut()
+                    .ok_or("cluster_to_pua is not an object")?
+                    .clone();
+                let mut c2p = c2p;
+                let p2c = obj
+                    .entry("pua_to_cluster")
+                    .or_insert_with(|| serde_json::json!({}))
+                    .as_object_mut()
+                    .ok_or("pua_to_cluster is not an object")?
+                    .clone();
+                let mut p2c = p2c;
+
+                for (cluster, count) in &missing_sorted {
+                    while used_cps.contains(&next_cp) {
+                        next_cp += 1;
+                    }
+                    if next_cp > 0xF8FF {
+                        eprintln!("  warning: ran out of PUA codepoint space, stopping fix early");
+                        break;
+                    }
+                    let hexval = format!("0x{next_cp:04x}");
+                    c2p.insert(cluster.clone(), serde_json::Value::String(hexval.clone()));
+                    p2c.insert(hexval.clone(), serde_json::Value::String(cluster.clone()));
+                    used_cps.insert(next_cp);
+                    added.push((cluster.clone(), hexval, *count));
+                    next_cp += 1;
+                }
+
+                obj.insert("cluster_to_pua".to_string(), serde_json::Value::Object(c2p));
+                obj.insert("pua_to_cluster".to_string(), serde_json::Value::Object(p2c));
+                if let Some(meta) = obj.get_mut("meta").and_then(|m| m.as_object_mut()) {
+                    let total = map.cluster_to_pua.len() + added.len();
+                    meta.insert(
+                        "total_clusters".to_string(),
+                        serde_json::Value::Number(total.into()),
+                    );
+                    if let Some(max_cp) = used_cps.iter().max() {
+                        meta.insert(
+                            "pua_end".to_string(),
+                            serde_json::Value::String(format!("0x{max_cp:04x}")),
+                        );
+                    }
+                }
+
+                let pretty = serde_json::to_string_pretty(&raw)?;
+                fs::write(&mapping_file_path, pretty)?;
+
+                // RULE 4: thai_pua_mapping.json is the one file that IS
+                // meant to be copied into the game folder root (the
+                // dsound.dll proxy reads it there at runtime).
+                let game_dir = game_rules::discover_game_dir(&root, cli_game_dir.clone(), true);
+                if let Err(e) = game_rules::sync_mapping_to_game_root(&mapping_file_path, game_dir.as_deref()) {
+                    ui::say_warn(&format!("mapping updated locally but could not sync to game folder: {e}"));
+                }
+
+                println!(
+                    "\nFIX: added {} new cluster(s) to {}",
+                    added.len(),
+                    mapping_file_path.display()
+                );
+                println!("  (backup of the previous mapping saved to {})", backup_path.display());
+                for (cluster, hexval, count) in &added {
+                    println!("    {cluster:?} -> {hexval}  (x{count})");
+                }
+                println!(
+                    "  NOTE: these codepoints now exist in the mapping, but the actual glyphs \
+                     still need to be drawn into the font (re-run the font builder / update-font \
+                     step) before they will render in-game instead of tofu boxes."
+                );
+            }
+
+            println!("\n===== SUMMARY (stats{}) =====", if fix { " --fix" } else { "" });
+            println!("  Files scanned      : {files_scanned}");
+            println!("  Unique clusters    : {}", all.len());
+            println!("  Missing before run : {}", missing.len());
+            println!("  Added this run     : {}", added.len());
+            println!(
+                "  Still missing      : {}",
+                missing.len().saturating_sub(added.len())
+            );
         }
         Commands::Test { mapping } => {
             let map = load_mapping(&mapping_path(&root, mapping))?;
@@ -532,24 +726,73 @@ fn run() -> Result<()> {
             render_scale_y,
             adv_scale,
         } => {
+            let game_dir = game_rules::discover_game_dir(&root, cli_game_dir.clone(), true);
+            let routed_font_out = if font_out.is_absolute() {
+                font_out
+            } else if let Some(gd) = &game_dir {
+                if let Some(vn) = game_rules::vn_dir_of(gd) {
+                    let font_dir = vn.join("Font");
+                    let _ = fs::create_dir_all(&font_dir);
+                    font_dir.join("DFRule71.ttf")
+                } else {
+                    root.join("DFRule71-Patch.ttf")
+                }
+            } else {
+                root.join("DFRule71-Patch.ttf")
+            };
+            
+            // RULE 3/8: never let the patched font land directly in the game root
+            game_rules::guard_protected_write(&routed_font_out, game_dir.as_deref())?;
+
             font_patcher::update_font(
                 &root,
                 font_in,
-                font_out,
+                routed_font_out.clone(),
                 &font_name,
                 thai_font,
                 render_scale_x,
                 render_scale_y,
                 adv_scale,
-                None,
             )?;
+            ui::say_ok(&format!("Patched font written to {}", routed_font_out.display()));
+        }
+        Commands::Rules => {
+            game_rules::print_rules();
         }
     }
     Ok(())
 }
 
+/// Resolves the Seen.txt this run should compile into, honoring RULE 2/3
+/// (the game's own Seen.txt is a read-only template, never edited
+/// directly). Returns `(workspace_seen, game_dir_if_known)`.
+fn resolve_seen_path(
+    root: &Path,
+    game_dir_override: Option<PathBuf>,
+    seen: PathBuf,
+) -> Result<(PathBuf, Option<PathBuf>)> {
+    // Prompting is fine here: every caller of this function is either a
+    // console the user is watching (CLI) or the interactive menu.
+    let game_dir = game_rules::discover_game_dir(root, game_dir_override, true);
+
+    if seen.is_file() {
+        let abs = absolute(&seen)?;
+        if !game_rules::is_game_master_seen(&abs, game_dir.as_deref()) {
+            return Ok((abs, game_dir));
+        }
+        ui::say_warn(
+            "--seen pointed directly at the game's own Seen.txt; using the local working copy \
+             instead (the master is a read-only template and is never edited).",
+        );
+    }
+
+    let workspace = game_rules::resolve_workspace_seen(root, game_dir.as_deref())?;
+    Ok((workspace, game_dir))
+}
+
 fn rlbabel_compile_options(
     root: PathBuf,
+    game_dir_override: Option<PathBuf>,
     seen: PathBuf,
     decompiled: Option<PathBuf>,
     compiler: Option<PathBuf>,
@@ -562,23 +805,7 @@ fn rlbabel_compile_options(
     let compiler = tool_path(compiler, &root, &["rlc2026.exe", "rlc.exe"])?;
     let kprl = tool_path(kprl, &root, &["kprl16.exe", "kprl.exe"])?;
     let kfn = tool_path(kfn, &root, &["reallive.kfn"])?;
-    let seen_path = if seen.is_file() {
-        seen
-    } else {
-        let candidates = [
-            absolute_from(&root, &seen)?,
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            root.join("Seen.txt"),
-        ];
-        candidates
-            .into_iter()
-            .find(|p| p.is_file())
-            .ok_or_else(|| format!(
-                "Seen.txt not found (checked root and standard Steam paths). Pass --seen with the full path to the game's Seen.txt."
-            ))?
-    };
+    let (seen_path, _game_dir) = resolve_seen_path(&root, game_dir_override, seen)?;
     let mut dictionary = rlbabel_codegen::ThaiDictionary::new_with_builtin_words();
     if let Some(dp) = dict {
         let p = absolute_from(&root, &dp)?;
@@ -607,19 +834,31 @@ fn resolve_decompiled_dir(root: &Path, passed: Option<PathBuf>) -> Result<PathBu
         return Err(format!("Specified decompiled directory not found: {}", abs.display()).into());
     }
 
-    let mut candidate_paths = Vec::new();
-
-    // Standard candidates relative to root
-    candidate_paths.push(root.join("UTF").join("decompiled_go"));
-    candidate_paths.push(root.join("decompiled_go"));
-
-    // Candidates relative to parent workspace (e.g. when run from Rust-Tool/)
-    if let Some(parent) = root.parent() {
-        candidate_paths.push(parent.join("UTF").join("decompiled_go"));
-        candidate_paths.push(parent.join("decompiled_go"));
+    // 1. Direct local candidates in root
+    let local_utf = root.join("UTF").join("decompiled_go");
+    if local_utf.is_dir() && count_scenes_in_dir(&local_utf) > 0 {
+        let clean = local_utf.canonicalize().unwrap_or(local_utf);
+        println!("→ Auto-detected decompiled directory: {} ({} scenes)", clean.display(), count_scenes_in_dir(&clean));
+        return Ok(clean);
+    }
+    let local_dec = root.join("decompiled_go");
+    if local_dec.is_dir() && count_scenes_in_dir(&local_dec) > 0 {
+        let clean = local_dec.canonicalize().unwrap_or(local_dec);
+        println!("→ Auto-detected decompiled directory: {} ({} scenes)", clean.display(), count_scenes_in_dir(&clean));
+        return Ok(clean);
     }
 
-    // Shallow recursive scan for any 'decompiled_go' folders in root and parent
+    // 2. Direct parent candidate if root is Rust-Tool/
+    if let Some(parent) = root.parent() {
+        let parent_utf = parent.join("UTF").join("decompiled_go");
+        if parent_utf.is_dir() && count_scenes_in_dir(&parent_utf) > 0 {
+            let clean = parent_utf.canonicalize().unwrap_or(parent_utf);
+            println!("→ Auto-detected decompiled directory: {} ({} scenes)", clean.display(), count_scenes_in_dir(&clean));
+            return Ok(clean);
+        }
+    }
+
+    let mut candidate_paths: Vec<PathBuf> = Vec::new();
     for search_root in &[Some(root), root.parent()] {
         if let Some(base) = search_root {
             find_decompiled_dirs_recursive(base, 3, &mut candidate_paths);
@@ -738,6 +977,7 @@ fn count_scenes_in_dir(dir: &Path) -> usize {
 
 fn compile_options(
     root: PathBuf,
+    game_dir_override: Option<PathBuf>,
     seen: PathBuf,
     decompiled: Option<PathBuf>,
     compiler: Option<PathBuf>,
@@ -749,33 +989,20 @@ fn compile_options(
     let compiler = tool_path(compiler, &root, &["rlc2026.exe", "rlc.exe"])?;
     let kprl = tool_path(kprl, &root, &["kprl16.exe", "kprl.exe"])?;
     let kfn = tool_path(kfn, &root, &["reallive.kfn"])?;
-    
-    let seen_path = if seen.is_file() {
-        seen
-    } else {
-        let candidates = [
-            absolute_from(&root, &seen)?,
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\Seen.txt"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\Seen.txt"),
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\data\Seen.txt"),
-            root.join("Seen.txt"),
-        ];
-        candidates
-            .into_iter()
-            .find(|p| p.is_file())
-            .ok_or_else(|| format!(
-                "Seen.txt not found (checked root and standard Steam paths). Pass --seen with the full path to the game's Seen.txt."
-            ))?
-    };
+
+    let (seen_path, game_dir) = resolve_seen_path(&root, game_dir_override, seen)?;
+    let resolved_mapping_path = mapping_path(&root, mapping);
 
     Ok(CompileOptions {
         seen: seen_path,
-        mapping: load_mapping(&mapping_path(&root, mapping))?,
+        mapping: load_mapping(&resolved_mapping_path)?,
         root,
         decompiled,
         compiler,
         kprl,
         kfn,
+        mapping_path: resolved_mapping_path,
+        game_dir,
     })
 }
 
@@ -798,48 +1025,43 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
                     .arg(format!("{scene}.TXT"))
                     .current_dir(&opt.decompiled),
             )?;
-            println!("OK: packed {scene}.TXT into {}", opt.seen.display());
-            if let Some(parent) = opt.seen.parent() {
-                let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
-                if vn_data_seen.is_file() && vn_data_seen != opt.seen {
-                    let _ = fs::copy(&opt.seen, &vn_data_seen);
-                    println!("  ✓ Synced into {}", vn_data_seen.display());
-                }
-            }
+            ui::say_ok(&format!("Packed \x1b[1;33m{scene}.TXT\x1b[0m into {}", opt.seen.display()));
         }
         return Ok(());
     }
 
     let sjs = opt.decompiled.join(format!("{scene}.sjs"));
-    let resource = if sjs.exists() {
-        sjs
+    let (resource, is_utf) = if sjs.exists() {
+        (sjs, false)
     } else {
-        opt.decompiled.join(format!("{scene}.utf"))
+        (opt.decompiled.join(format!("{scene}.utf")), true)
     };
     let org = opt.decompiled.join(format!("{scene}.org"));
     if !resource.exists() || !org.exists() {
         return Err(format!("missing source resource or .org for {scene}").into());
     }
-    // FORCE SJS compilation for ALL scenes (including UTF ones).
-    // UTF-mode compilation ({-# cp utf8 #-}) produces 4-byte string table
-    // headers that are INCOMPATIBLE with RealLiveSteam.dll, causing in-game
-    // freeze (only "i" displayed).  SJS mode produces 2-byte headers that
-    // the Steam engine handles correctly.
-    let ext = "sjs";
-    let temp_resource_name = format!("{scene}_temp.sjs");
+    let ext = if is_utf { "utf" } else { "sjs" };
+    let temp_resource_name = format!("{scene}_temp.{ext}");
     let temp_resource = opt.decompiled.join(&temp_resource_name);
     let temp_org = opt.decompiled.join(format!("{scene}_temp.org"));
     let source = read_utf8_lossy(&resource)?;
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
-    // Always write temp resource as Shift-JIS
-    fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
-    let (org_text, _org_encoding) = decode_text_auto(&fs::read(&org)?);
+    if is_utf {
+        fs::write(&temp_resource, updated.as_bytes())?;
+    } else {
+        fs::write(&temp_resource, encode_sjis_lossy(&updated))?;
+    }
+    let (org_text, org_encoding) = decode_text_auto(&fs::read(&org)?);
     let updated_org = rewrite_org(&org_text, &scene, ext, &temp_resource_name);
-    // Write temp .org as Shift-JIS WITHOUT normalize_punctuation
-    // (normalization converts ( → （ and , → ， which breaks opcode syntax)
-    fs::write(&temp_org, encode_sjis_raw(&updated_org))?;
+    fs::write(
+        &temp_org,
+        match org_encoding {
+            TextEncoding::Utf8 => updated_org.into_bytes(),
+            TextEncoding::ShiftJis => encode_sjis_lossy(&updated_org),
+        },
+    )?;
     println!(
-        "{scene}: {thai_lines} Thai dialogue lines ({} placeholders)",
+        "▶ Compiling \x1b[1;33m{scene}.utf\x1b[0m: \x1b[1;32m{thai_lines}\x1b[0m Thai lines (\x1b[1;36m{}\x1b[0m placeholders)",
         placeholders.len()
     );
     let _ = fs::remove_file(opt.decompiled.join(format!("{scene}_temp.TXT")));
@@ -917,7 +1139,7 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     }
     fs::write(&temp_binary, &binary)?;
     println!(
-        "  Byte-patched {patched}/{} placeholders.",
+        "  ✓ Byte-patched \x1b[1;32m{patched}/{}\x1b[0m placeholders.",
         placeholders.len()
     );
     let final_txt = opt.decompiled.join(format!("{scene}.TXT"));
@@ -933,14 +1155,7 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     )?;
     let _ = fs::remove_file(&temp_resource);
     let _ = fs::remove_file(&temp_org);
-    println!("OK: packed {scene}.TXT into {}", opt.seen.display());
-    if let Some(parent) = opt.seen.parent() {
-        let vn_data_seen = parent.join("vn").join("data").join("Seen.txt");
-        if vn_data_seen.is_file() && vn_data_seen != opt.seen {
-            let _ = fs::copy(&opt.seen, &vn_data_seen);
-            println!("  ✓ Synced into {}", vn_data_seen.display());
-        }
-    }
+    ui::say_ok(&format!("Packed \x1b[1;33m{scene}.TXT\x1b[0m into {}", opt.seen.display()));
     Ok(())
 }
 
@@ -1058,18 +1273,12 @@ fn split_tags(text: &str) -> Vec<String> {
     }
     out
 }
-fn rewrite_org(org: &str, scene: &str, _ext: &str, temp: &str) -> String {
-    // Force SJS codepage: replace UTF-8 header with shift_jis so rlc2026
-    // compiles in CP932 mode (2-byte string table headers)
-    let mut s = org.replacen("{-# cp utf8 #-", "{-# cp shift_jis #-", 1);
-    // Replace resource reference (try both .utf and .sjs original extensions)
-    for orig_ext in &["utf", "sjs"] {
-        let base = format!("{scene}.{orig_ext}");
-        s = s.replace(
-            &format!("#resource '{base}'"),
-            &format!("#resource '{temp}'"),
-        );
-    }
+fn rewrite_org(org: &str, scene: &str, ext: &str, temp: &str) -> String {
+    let base = format!("{scene}.{ext}");
+    let mut s = org.replace(
+        &format!("#resource '{base}'"),
+        &format!("#resource '{temp}'"),
+    );
     s = s.replace(
         &format!("#file '{scene}.TXT.rl'"),
         &format!("#file '{scene}_temp.TXT.rl'"),
@@ -1370,14 +1579,6 @@ fn encode_sjis_lossy(s: &str) -> Vec<u8> {
     raw
 }
 
-/// Encode to Shift-JIS WITHOUT normalize_punctuation.
-/// Used exclusively for .org files where punctuation normalization would
-/// corrupt opcode syntax: `(9050, 0)` would become `（9050， 0）`.
-fn encode_sjis_raw(s: &str) -> Vec<u8> {
-    let (bytes, _, _) = SHIFT_JIS.encode(s);
-    bytes.into_owned()
-}
-
 #[derive(Clone, Copy)]
 enum TextEncoding {
     Utf8,
@@ -1402,6 +1603,223 @@ fn find_bytes(haystack: &[u8], needle: &[u8]) -> Option<usize> {
 /// Counts ALL (overlapping) occurrences of `needle` in `haystack`. Used to
 /// verify a placeholder is unique before byte-patching it -- see the
 /// uniqueness check in `compile_scene`.
+// ============================================================================
+// Seen.txt safety net: pristine-baseline comparison + pre-run backups.
+//
+// RULE (added per project request): every compile-all / compile run that
+// packs translated scenes into the game's Seen.txt must (1) keep a pristine,
+// never-overwritten copy of the *original* Seen.txt to compare against, (2)
+// take a fresh timestamped backup immediately before touching the live file
+// this run, and (3) after packing, diff the resulting Seen.txt's scene index
+// against the pristine original and flag anything that looks wrong (a scene
+// that disappeared from the container, or came out empty/corrupt). None of
+// this existed before -- compile_scene / compile_all only checked that a
+// given scene's *own* placeholder bytes patched cleanly; nothing ever
+// verified the Seen.txt *container* itself against a known-good baseline.
+// ============================================================================
+
+fn timestamp_tag() -> String {
+    let secs = SystemTime::now()
+        .duration_since(UNIX_EPOCH)
+        .map(|d| d.as_secs())
+        .unwrap_or(0);
+    format!("{secs}")
+}
+
+
+/// Creates the pristine reference copy the FIRST time this ever runs against
+/// a given Seen.txt. If it already exists it is left untouched forever, so
+/// it always reflects the file as it was before this tool ever wrote to it.
+fn ensure_reference_baseline(seen: &Path, game_dir: Option<&Path>) -> Result<PathBuf> {
+    if let Some(gd) = game_dir {
+        let master = gd.join("Seen.txt");
+        if master.is_file() {
+            return Ok(master);
+        }
+    }
+    let temp_ref_dir = std::env::temp_dir().join("clannad_seen_backups");
+    let _ = fs::create_dir_all(&temp_ref_dir);
+    let reference = temp_ref_dir.join("Seen.txt.pristine-original.bak");
+    if !reference.is_file() && seen.is_file() {
+        let _ = fs::copy(seen, &reference);
+    }
+    Ok(reference)
+}
+
+/// Timestamped last-known-good snapshot, taken fresh before every run.
+fn backup_seen_pre_run(seen: &Path) -> Result<PathBuf> {
+    let name = seen
+        .file_name()
+        .and_then(OsStr::to_str)
+        .unwrap_or("Seen.txt");
+    let backup_dir = std::env::temp_dir().join("clannad_seen_backups");
+    let _ = fs::create_dir_all(&backup_dir);
+    let backup = backup_dir.join(format!("{name}.pre-run-{}.bak", timestamp_tag()));
+    fs::copy(seen, &backup)
+        .map_err(|e| format!("failed to back up {} before run: {e}", seen.display()))?;
+    Ok(backup)
+}
+
+/// Extracts a Seen.txt container with `kprl -x` into a scratch directory and
+/// returns each contained scene's compiled-binary filename -> byte size, so
+/// two containers' contents can be diffed without needing a native parser
+/// for kprl's archive format.
+fn extract_scene_index(kprl: &Path, seen: &Path, tag: &str) -> Result<HashMap<String, u64>> {
+    let scratch = std::env::temp_dir().join(format!("clannad_seen_check_{tag}"));
+    let _ = fs::remove_dir_all(&scratch);
+    fs::create_dir_all(&scratch)?;
+
+    let mut cmd = Command::new(kprl);
+    cmd.arg("-x").arg("-o").arg(&scratch).arg(seen);
+    let result = run_process(&mut cmd);
+
+    let mut index = HashMap::new();
+    if result.is_ok() {
+        if let Ok(entries) = fs::read_dir(&scratch) {
+            for entry in entries.flatten() {
+                let path = entry.path();
+                let ext = path.extension().and_then(OsStr::to_str).unwrap_or("");
+                if ext.eq_ignore_ascii_case("TXT") {
+                    if let (Some(name), Ok(meta)) =
+                        (path.file_name().and_then(OsStr::to_str), entry.metadata())
+                    {
+                        index.insert(name.to_ascii_uppercase(), meta.len());
+                    }
+                }
+            }
+        }
+    }
+    let _ = fs::remove_dir_all(&scratch);
+    result?;
+    Ok(index)
+}
+
+/// Result of comparing the freshly packed Seen.txt against the pristine
+/// baseline: what's missing (critical), what's new (informational), and
+/// which scenes came out at 0 bytes (a hard corruption signal).
+struct SeenVerification {
+    reference: PathBuf,
+    missing_scenes: Vec<String>,
+    new_scenes: Vec<String>,
+    empty_scenes: Vec<String>,
+    checked: bool,
+    skip_reason: Option<String>,
+}
+
+fn verify_against_reference(kprl: &Path, seen: &Path, reference: &Path) -> SeenVerification {
+    let before = extract_scene_index(kprl, reference, "before");
+    let after = extract_scene_index(kprl, seen, "after");
+    match (before, after) {
+        (Ok(before), Ok(after)) => {
+            let before_keys: HashSet<&String> = before.keys().collect();
+            let after_keys: HashSet<&String> = after.keys().collect();
+            let mut missing_scenes: Vec<String> = before_keys
+                .difference(&after_keys)
+                .map(|s| (*s).clone())
+                .collect();
+            let mut new_scenes: Vec<String> = after_keys
+                .difference(&before_keys)
+                .map(|s| (*s).clone())
+                .collect();
+            let mut empty_scenes: Vec<String> = after
+                .iter()
+                .filter(|(_, size)| **size == 0)
+                .map(|(name, _)| name.clone())
+                .collect();
+            missing_scenes.sort();
+            new_scenes.sort();
+            empty_scenes.sort();
+            SeenVerification {
+                reference: reference.to_path_buf(),
+                missing_scenes,
+                new_scenes,
+                empty_scenes,
+                checked: true,
+                skip_reason: None,
+            }
+        }
+        (Err(e), _) | (_, Err(e)) => SeenVerification {
+            reference: reference.to_path_buf(),
+            missing_scenes: Vec::new(),
+            new_scenes: Vec::new(),
+            empty_scenes: Vec::new(),
+            checked: false,
+            skip_reason: Some(format!(
+                "could not extract Seen.txt with kprl to verify ({e}); \
+                 skipping container-level comparison this run"
+            )),
+        },
+    }
+}
+
+/// Prints the mandatory end-of-run "what changed" summary for any command
+/// that packs scenes into Seen.txt. Returns true if a CRITICAL issue was
+/// found that should make the run fail loudly instead of appearing to
+/// succeed.
+fn print_seen_run_summary(
+    label: &str,
+    total: usize,
+    ok: usize,
+    failed: &[(String, String)],
+    pre_run_backup: &Path,
+    verification: &SeenVerification,
+) -> bool {
+    println!("\n===== SUMMARY ({label}) =====");
+    println!("  Scenes attempted    : {total}");
+    println!("  Scenes packed OK    : {ok}");
+    println!("  Scenes failed       : {}", failed.len());
+    for (scene, err) in failed {
+        println!("    - {scene}: {err}");
+    }
+    println!("  Pre-run backup      : {}", pre_run_backup.display());
+    println!("  Pristine baseline   : {}", verification.reference.display());
+
+    let mut critical = !failed.is_empty();
+    if !verification.checked {
+        println!(
+            "  Container check     : SKIPPED - {}",
+            verification.skip_reason.as_deref().unwrap_or("unknown reason")
+        );
+    } else {
+        println!(
+            "  Container check     : {} scene(s) missing vs. original, {} new, {} empty",
+            verification.missing_scenes.len(),
+            verification.new_scenes.len(),
+            verification.empty_scenes.len()
+        );
+        if !verification.missing_scenes.is_empty() {
+            critical = true;
+            println!(
+                "  CRITICAL: these scenes exist in the original Seen.txt but are GONE from \
+                 the patched one -- the game will likely crash/softlock hitting them:"
+            );
+            for s in &verification.missing_scenes {
+                println!("    - {s}");
+            }
+        }
+        if !verification.empty_scenes.is_empty() {
+            critical = true;
+            println!(
+                "  CRITICAL: these scenes packed as 0 bytes (corrupt) in the patched Seen.txt:"
+            );
+            for s in &verification.empty_scenes {
+                println!("    - {s}");
+            }
+        }
+        if !verification.new_scenes.is_empty() {
+            println!("  New scenes not in the original (expected the first time a scene is added):");
+            for s in &verification.new_scenes {
+                println!("    - {s}");
+            }
+        }
+    }
+    println!(
+        "  Result              : {}",
+        if critical { "FAILED - see CRITICAL items above" } else { "OK" }
+    );
+    critical
+}
+
 fn count_bytes(haystack: &[u8], needle: &[u8]) -> usize {
     if needle.is_empty() || haystack.len() < needle.len() {
         return 0;

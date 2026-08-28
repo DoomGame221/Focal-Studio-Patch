@@ -369,19 +369,6 @@ pub fn select_thai_font_interactive(root: &Path, explicit: Option<PathBuf>) -> R
     Ok(chosen.path.clone())
 }
 
-pub fn ask_sync_patch_installed() -> Result<bool, Box<dyn std::error::Error>> {
-    print!("\n❓ Have you installed the Thai patch in your Steam CLANNAD game? Sync to vn/? (y/N) [Enter = N]: ");
-    let _ = io::stdout().flush();
-    let mut input = String::new();
-    if io::stdin().read_line(&mut input).is_ok() {
-        let trimmed = input.trim().to_ascii_lowercase();
-        if trimmed == "y" || trimmed == "yes" || trimmed == "1" {
-            return Ok(true);
-        }
-    }
-    Ok(false)
-}
-
 pub fn update_font(
     root: &Path,
     font_in: Option<PathBuf>,
@@ -391,7 +378,6 @@ pub fn update_font(
     _render_scale_x: f64,
     _render_scale_y: f64,
     _adv_scale: f64,
-    sync_game: Option<bool>,
 ) -> Result<(), Box<dyn std::error::Error>> {
     println!("============================================================");
     println!("  CLANNAD Thai Font Updater (Native Pure Rust Engine)");
@@ -556,43 +542,6 @@ pub fn update_font(
     fs::write(&output_font_path, &output_bytes)?;
 
     println!("✓ Patched font created: {}", output_font_path.display());
-
-    // 5. Check if user wants to sync to Steam vn/Font/
-    let do_sync = match sync_game {
-        Some(b) => b,
-        None => ask_sync_patch_installed()?,
-    };
-
-    if do_sync {
-        let steam_vn_font_targets = [
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\vn\Font\DFRule71.ttf"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\vn\Font\DFRule71.ttf"),
-            PathBuf::from(r"C:\Program Files (x86)\Steam\steamapps\common\CLANNAD\DFRule71.ttf"),
-            PathBuf::from(r"C:\Program Files\Steam\steamapps\common\CLANNAD\DFRule71.ttf"),
-        ];
-
-        let mut synced = 0;
-        for target in &steam_vn_font_targets {
-            if let Some(parent) = target.parent() {
-                if parent.is_dir() {
-                    if let Err(e) = fs::copy(&output_font_path, target) {
-                        eprintln!("  [WARN] Failed to sync font to {}: {e}", target.display());
-                    } else {
-                        println!("  ✓ Synced font to: {}", target.display());
-                        synced += 1;
-                    }
-                }
-            }
-        }
-
-        if synced > 0 {
-            println!("✓ Font sync completed successfully to {} vn/Font location(s)!", synced);
-        } else {
-            println!("  [INFO] CLANNAD/vn/Font/ not found on standard Steam path. Font saved locally at {}", output_font_path.display());
-        }
-    } else {
-        println!("→ Skipping Steam sync: Font saved locally at {}", output_font_path.display());
-    }
     println!("============================================================");
 
     Ok(())

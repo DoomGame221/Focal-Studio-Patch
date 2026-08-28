@@ -1,7 +1,7 @@
 // Resources for SEEN4501.TXT
 
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 #character '椋'
 #character '杏'
 #character '春原'
@@ -40,19 +40,19 @@
 <0025> I put on my campus shoes and head to the drama club room.
 <0026> If she's here at school already, she's probably taken the violin from the room.
 <0027> I see two familiar girls in the hallway in front of the drama club room.
-<0028> \{古Í}Oh,
+<0028> \{古河}Oh, 
 <0029> -san. Good morning.
 <0030> \{椋}Um... good morning.
 <0031> \{椋}You're... um... very early today...
 <0032> \{\m{B}}Yeah, good morning. You guys are even earlier than me.
-<0033> \{古Í}Kotomi-chan was here even earlier.
+<0033> \{古河}Kotomi-chan was here even earlier.
 <0034> \{\m{B}}I knew it...
 <0035> I'm a little gratified to learn that my prediction was right.
 <0036> \{\m{B}}So what are you doing?
 <0037> \{\m{B}}...
 <0038> \{\m{B}}Uh, what's that?
 <0039> I ask while pointing at the poster they're trying to put up.
-<0040> \{古Í}It's a poster.
+<0040> \{古河}It's a poster.
 <0041> \{椋}Nagisa-chan drew it.
 <0042> I look at the poster again.
 <0043> "Kotomi Ichinose's violin recital..."
@@ -60,39 +60,39 @@
 <0045> "...Free admission."
 <0046> \{\m{B}}...
 <0047> The parts without writing are full of the expected round shapes.
-<0048> I have no idea why you keep trying to spread the Big
+<0048> I have no idea why you keep trying to spread the Big 
 <0049> \ Family, Furukawa...
-<0050> \{古Í}We'll attract a huge audience with this.
-<0051> \{古Í}I'm sure lots of people will come.
+<0050> \{古河}We'll attract a huge audience with this.
+<0051> \{古河}I'm sure lots of people will come.
 <0052> \{椋}And if Kotomi-chan plays her violin...
 <0053> There will probably be casualties.
-<0054> \{古Í}I'm getting excited just thinking about it.
+<0054> \{古河}I'm getting excited just thinking about it.
 <0055> \{椋}I'm sure it'll be a great success.
 <0056> These two young terrorists are looking forward to an unprecedented disaster.
 <0057> \{\m{B}}Just checking, but this isn't the only poster, right?
-<0058> \{古Í}It is. I only had enough time to draw this one.
+<0058> \{古河}It is. I only had enough time to draw this one.
 <0059> \{\m{B}}I see.
 <0060> *Rip*
 <0061> I tear the frightening poster off the wall.
-<0062> \{古Í}Um... what are you...
+<0062> \{古河}Um... what are you...
 <0063> \{\m{B}}Not many people will see it here.
 <0064> \{\m{B}}I'll put it somewhere more effective.
 <0065> I say the first thing that comes into my head. Taking the poster, I roll it up.
-<0066> \{古Í}All right. In that case, I'll be counting on you.
+<0066> \{古河}All right. In that case, I'll be counting on you.
 <0067> \{\m{B}}Yeah. Leave it to me.
-<0068> I feel sorry for the
+<0068> I feel sorry for the 
 <0069> , but this is in defense of the peace of the school.
 <0070> I'll put it up somewhere secluded in order to advertise the recital... quietly.
 <0071> \{\m{B}}By the way, when did you and Kotomi split up yesterday?
-<0072> \{古Í}Yesterday?
+<0072> \{古河}Yesterday?
 <0073> She looks at Fujibayashi.
-<0074> \{古Í}Um... the three of us were looking for a place to play the violin...
+<0074> \{古河}Um... the three of us were looking for a place to play the violin...
 <0075> \{椋}All of a sudden, there was an announcement calling Kotomi-chan to the teacher's office right away.
 <0076> \{椋}So that's where she went. I guess she went home on her own later.
 <0077> \{\m{B}}All right...
 <0078> She must have ditched it again...
-<0079> \{古Í}Ryou-chan and I went back to the club room, but...
-<0080> \{古Í}We felt bad about waking you up, so we just went home.
+<0079> \{古河}Ryou-chan and I went back to the club room, but...
+<0080> \{古河}We felt bad about waking you up, so we just went home.
 <0081> \{\m{B}}You didn't have to feel bad about that...
 <0082> \{椋}Um... but... Onee-chan was also asleep...
 <0083> \{\m{B}}She was sleeping too?!
@@ -100,24 +100,24 @@
 <0085> \{椋}I tried waking her, but she wouldn't budge.
 <0086> \{椋}So we thought it'd be best to just leave her.
 <0087> \{\m{B}}...
-<0088> \{古Í}I'm sorry for going home without saying anything.
+<0088> \{古河}I'm sorry for going home without saying anything.
 <0089> \{\m{B}}It's all right. It's my fault for falling asleep.
 <0090> \{椋}Um... Nagisa-chan, we should get going soon...
 <0091> Fujibayashi picks up her bag as she timidly says that.
 <0092> \{\m{B}}Is there something you need to do?
-<0093> \{古Í}We're practicing together this morning because we didn't have much time yesterday.
+<0093> \{古河}We're practicing together this morning because we didn't have much time yesterday.
 <0094> \{\m{B}}Did you find a place to practice?
-<0095> \{古Í}Yes. We found a place where Kotomi can make lots of noise without causing any trouble.
+<0095> \{古河}Yes. We found a place where Kotomi can make lots of noise without causing any trouble.
 <0096> \{\m{B}}Is there really a convenient place like that here at school?
-<0097> \{古Í}Yes. Um, but...
-<0098> \{椋}Kotomi-chan said to keep it a secret from you,
+<0097> \{古河}Yes. Um, but...
+<0098> \{椋}Kotomi-chan said to keep it a secret from you, 
 <0099> -san.
 <0100> \{\m{B}}...
 <0101> She hates me.
 <0102> \{\m{B}}Well, whatever. Just give her my regards then.
 <0103> \{\m{B}}If you can't take it anymore, just plug your ears.
 <0104> When I say that, they both laugh.
-<0105> \{古Í}It's okay. Kotomi-chan is really serious about this.
+<0105> \{古河}It's okay. Kotomi-chan is really serious about this.
 <0106> \{椋}I'm sure she'll get much better by the end of the day.
 <0107> \{\m{B}}I'm trusting you...
 <0108> *Ding dong*
@@ -179,7 +179,7 @@
 <0164> I look toward his desk, but no one is there.
 <0165> He must have gone out to buy some bread or something.
 <0166> *Rustle* *Rustle*
-<0167> I take out the Big
+<0167> I take out the Big 
 <0168> \ Family poster from this morning.
 <0169> I walk slowly toward the empty desk.
 <0170> \{\m{B}}Better find something to tape it down with.
@@ -209,7 +209,7 @@
 <0194> \{\m{B}}You're a slow learner, aren't you?
 <0195> \{春原}Besides, Kotomi Ichinose is nothing but bad luck for me.
 <0196> \{\m{B}}Why's that?
-<0197> \{春原}Back at the library, she toooootally
+<0197> \{春原}Back at the library, she toooootally 
 <0198> ignored me.
 <0199> \{\m{B}}Oh yeah, that did happen...
 <0200> \{春原}I even had a dream the other day.
@@ -233,10 +233,10 @@
 <0218> \{\m{B}}"I want you to listen to how I feel about you, Sunohara-kun..."
 <0219> \{\m{B}}"...No matter how many people are in the audience, my music is only for you..."
 <0220> \{\m{B}}"...Heart mark."
-<0221> \{\m{B}}Can't you feel it oozing from the poster? Especially from around the
+<0221> \{\m{B}}Can't you feel it oozing from the poster? Especially from around the 
 <0222> .
 <0223> \{春原}...
-<0224> The dancing
+<0224> The dancing 
 <0225> \ are staring at him.
 <0226> \{春原}Now that you mention it, I do feel something.
 <0227> Sunohara is feeling something that normal people can't understand.
@@ -305,11 +305,11 @@
 <0290> Standing nearby are Furukawa and Fujibayashi, who is carrying the violin case.
 <0291> \{\m{B}}Is she better at playing now?
 <0292> \{椋}...
-<0293> \{古Í}...
+<0293> \{古河}...
 <0294> \{\m{B}}Hey, Fujibayashi! Club President!
 <0295> \{\m{B}}Hey! Can you hear me?!
 <0296> \{椋}Oh... Um... sorry.
-<0297> \{古Í}My ears have been ringing since lunchtime.
+<0297> \{古河}My ears have been ringing since lunchtime.
 <0298> \{\m{B}}...
 <0299> I want to run away.
 <0300> \{杏}Here are yours.
@@ -341,7 +341,7 @@
 <0326> \{\m{B}}You're the worst.
 <0327> \{杏}Earplugs! Get your earplugs right here for the fun concert!
 <0328> \{\m{B}}What kind of concert is that?!
-<0329> \{春原}Hey. What are you doing here,
+<0329> \{春原}Hey. What are you doing here, 
 <0330> ?
 <0331> The next idiot is here.
 <0332> \{春原}Hey, isn't it a little crowded here? The love confession will be ruined if we have an audience.
@@ -410,7 +410,7 @@
 <0395> *Clap* *Clap* *Clap* *Clap* *Clap* *Clap*
 <0396> \{\m{B}}She's definitely better, but still not great.
 <0397> \{椋}Kotomi-chan did well during practice.
-<0398> \{古Í}She's just nervous because she's playing in front of people.
+<0398> \{古河}She's just nervous because she's playing in front of people.
 <0399> \{\m{B}}She's putting too much strength into it which sometimes causes that explosive noise.
 <0400> \{ことみ}Um...
 <0401> \{ことみ}This is my second song.
@@ -463,7 +463,7 @@
 <0448> ......
 <0449> ...
 <0450> I open my eyes.
-<0451> \{ことみ}Good morning,
+<0451> \{ことみ}Good morning, 
 <0452> -kun.
 <0453> Kotomi is peering into my face.
 <0454> \{杏}I'm surprised you could sleep through that noise...
@@ -488,11 +488,11 @@
 <0473> \{ことみ}It's okay...
 <0474> \{ことみ}That makes me a little happy.
 <0475> She smiles softly.
-<0476> \{古Í}I think you played the last song well, too.
+<0476> \{古河}I think you played the last song well, too.
 <0477> \{椋}Yeah, Kotomi-chan. You looked like you were really enjoying playing it.
 <0478> \{杏}Just so you know, that performance by you two is out of the question.
 <0479> \{椋}Onee-chan, you're harsh...
-<0480> \{古Í}Um, if only we'd had more time...
+<0480> \{古河}Um, if only we'd had more time...
 <0481> \{ことみ}I need to practice more...
 <0482> She goes to play the violin again, and just at that moment...
 <0483> \{ことみ}Oh...
@@ -500,7 +500,7 @@
 <0485> \{\m{B}}Whoa...
 <0486> Acting on reflex, I reach out.
 <0487> I manage to catch it right before it hits the ground.
-<0488> \{古Í}Are you okay?
+<0488> \{古河}Are you okay?
 <0489> \{椋}Kotomi-chan, your hand...
 <0490> \{ことみ}Um, it's nothing.
 <0491> \{杏}Just let me see it.
@@ -517,14 +517,14 @@
 <0502> \{\m{B}}I'll take her to the nurse's office.
 <0503> \{杏}We're all going.
 <0504> \{椋}Yeah.
-<0505> \{古Í}Yes, let's go.
+<0505> \{古河}Yes, let's go.
 <0506> \{ことみ}Thank you for today, everyone.
 <0507> Kotomi bows in her usual way at the usual place.
 <0508> The hot compress on her left hand looks painful.
 <0509> It's not as bad as it looks. They said it'll be better in two or three days.
 <0510> \{椋}Kotomi-chan, um... I'm sorry I didn't notice.
 <0511> \{\m{B}}It's not your fault.
-<0512> \{古Í}But she tried too hard because we were with her.
+<0512> \{古河}But she tried too hard because we were with her.
 <0513> \{\m{B}}It's her fault for not telling you.
 <0514> \{椋}But...
 <0515> \{杏}The recital ended fine, so it's okay.
@@ -534,7 +534,7 @@
 <0519> \{ことみ}Ryou-chan, see you tomorrow.
 <0520> \{椋}Yeah. See you tomorrow.
 <0521> \{ことみ}Nagisa-chan, see you tomorrow.
-<0522> \{古Í}Yes. See you tomorrow.
+<0522> \{古河}Yes. See you tomorrow.
 <0523> \{ことみ}Kyou-chan, see you tomorrow.
 <0524> \{杏}Yeah, yeah. See you tomorrow. Seriously, don't use that hand tonight, okay?
 <0525> \{ことみ}Yes.
@@ -562,7 +562,7 @@
 <0547> She looks at me and quietly smiles.
 <0548> \{ことみ}After we eat lunch together...
 <0549> \{ことみ}I have to return the violin.
-<0550> \{ことみ}Will you come with me,
+<0550> \{ことみ}Will you come with me, 
 <0551> -kun?
 <0552> \{ことみ}I might cry if I go by myself.
 <0553> \{\m{B}}Yeah.

@@ -1,0 +1,609 @@
+// Resources for SEEN3424.TXT
+
+#character '＊Ｂ'
+#character '春原'
+#character '杏'
+#character '椋'
+#character '声'
+
+<0000> *Tap* *Tap* *Tap* *Tap*
+<0001> \{\m{B}}...
+<0002> I am walking down the hallway by myself.
+<0003> *Tap* *Tap* *Tap* *Tap*
+<0004> \{\m{B}}*Sigh*
+<0005> I'm holding something wrapped in a fancy flower-patterned handkerchief.
+<0006> *Tap* *Tap* *Tap* *Tap*
+<0007> \{\m{B}}...
+<0008> I stop to look behind me, and in the distance, Kyou is there.
+<0009> She's holding her hip, and staring at me.
+<0010> Reluctantly, I start walking again.
+<0011> *Tap* *Tap* *Tap* *Tap*
+<0012> \{\m{B}}*Sigh*
+<0013> I can't stop sighing.
+<0014> The flower-patterned object in my hand... feels awfully heavy.
+<0015> Inside, there is a lunch box.
+<0016> Apparently Kyou made it...
+<0017> ...I wonder if the food inside is actually edible...
+<0018> No, that's not the problem.
+<0019> The problem is...
+<0020> \{\m{B}}The yard, huh...?
+<0021> I say my destination out loud and let out yet another sigh.
+<0022> How did it end up this way...?
+<0023> About ten minutes ago─
+<0024> \{春原}Anyway, let's hurry up and go to the store.
+<0025> \{春原}We need to work out a plan to deal with my sister while we eat.
+<0026> \{春原}It's going to be X-Day the day after tomorrow.
+<0027> \{\m{B}}I'll have a curry bread and a melon bread.
+<0028> \{春原}So, let's hurry up and go to the...
+<0029> \{\m{B}}Oh, I want a coffee too. Put it on my tab.
+<0030> \{春原}You're making me run errands for you, aren't you?
+<0031> \{\m{B}}Come back in three.
+<0032> \{春原}I wouldn't have minded if you had asked nicely, but with the way you said it? No way.
+<0033> \{\m{B}}Please hurry up and get me my lunch.
+<0034> \{春原}Saying it in a deadpan voice isn't any better!
+<0035> \{\m{B}}Let's decide by rock-paper-scissors, then.
+<0036> \{\m{B}}And if you lose, no hard feelings.
+<0037> \{春原}Perfect. Whoever loses will go.
+<0038> \{\m{B}}By the way, I'm throwing rock.
+<0039> I say and pull my arm out while clenching my fist.
+<0040> \{春原}Heheheh, psychological tactics aren't going to work on me.
+<0041> \{春原}If you want to blame something, blame your naivety! Rock, paper...
+<0042> \{春原}Scissors!
+<0043> Sunohara forcefully throws his hand out with scissors.
+<0044> In the meantime, I keep holding rock.
+<0045> \{春原}Noooooooo!!
+<0046> Sunohara screams with his scissors held up high.
+<0047> \{春原}No way! Why did you actually throw rock?!
+<0048> \{春原}Didn't you say you would throw rock to lure me into throwing paper so that you could throw scissors, and then by anticipating that I would figure that out and throw rock,
+<0049> \{春原}wouldn't that mean you should have thrown paper?!
+<0050> \{\m{B}}What the hell are you talking about?
+<0051> \{春原}That game doesn't count! That was practice! This time, it's for real!
+<0052> \{\m{B}}Quit acting as if you were still in grade school. Hurry up and go!
+<0053> \{\m{B}}If they sell out, you're running off campus to buy lunch.
+<0054> \{春原}No mercy, huh?
+<0055> \{杏}While you're at it, get me my lunch as well.
+<0056> \{春原}Huh? Kyou?!
+<0057> \{杏}Hmm... Pork cutlet sandwich and a croissant. Let's go with fruit milk for my drink.
+<0058> \{杏}Put it on my tab.
+<0059> \{春原}Why would I run errands for someone who just whacked my head out of nowhere?!
+<0060> \{春原}Besides, what are you even doing here?
+<0061> \{杏}Just delivering something.
+<0062> \{春原}...Wait, why are you looking at me while pumping your fist? You punching my face this time?
+<0063> \{春原}Whoa! Kyou Fujibayashi! What are you doing in our classroom?!
+<0064> \{杏}Just here while I'm delivering something.
+<0065> \{杏}So, I'll have a pork cutlet sandwich and a croissant. Let's go with fruit milk for my drink.
+<0066> \{杏}Put it on my tab.
+<0067> \{春原}Wait a minute!
+<0068> \{春原}Why am I running errands for you too...?
+<0069> \{春原}...Wait, why are you looking at me while pumping your fist? You going to punch me?
+<0070> \{杏}We can decide this by rock-paper-scissors, right?
+<0071> She says with a smile that doesn't suit her. Actually, upon second thought it is quite fitting because of how mischievous she is.
+<0072> \{春原}Heheheh... Okay, okay.
+<0073> \{春原}You'll lose this one easily!
+<0074> \{春原}I'm throwing scissors, okay? Scissors!
+<0075> \{杏}Okay, okay. Let's go, then.
+<0076> \{杏}Rock, paper...
+<0077> Kyou's fist wobbles up and down slightly. On the other hand, Sunohara keeps his hand in a scissors shape.
+<0078> \{杏}There!
+<0079> Sunohara threw scissors.
+<0080> Kyou threw rock. Hell, that's what her hand's been like the whole time.
+<0081> \{春原}Why?!
+<0082> Once again, Sunohara holds his scissors up above his head; his scream spreads through the classroom.
+<0083> \{杏}Hm, that wasn't hard.
+<0084> \{春原}But, but...! I told you I'd throw scissors!
+<0085> \{春原}In that case, wouldn't you think I was luring you into throwing rock, and so conclude that I would throw paper,
+<0086> \{春原}leading you to pick scissors, but since I might've gone with rock, you would throw paper instead?!
+<0087> \{杏}Speak in a language that makes sense, okay?
+<0088> \{春原}I can't accept this!
+<0089> \{杏}Urgh, geez! You lost, so stop complaining about everything and go play errand boy!
+<0090> \{杏}If they sell out, you're going off campus to get them!
+<0091> \{\m{B}}Of course he is.
+<0092> \{春原}The two of you are too alike! Like husband, like wife!
+<0093> \{春原}Eek! I-I'm going right away!
+<0094> Under our stares, Sunohara scrambles away as fast as he can.
+<0095> As he runs away, the two of us look at his back and sigh at the same time.
+<0096> \{\m{B}}By the way, what were you going to do if you lost?
+<0097> \{杏}Rock is basically a fist, right?
+<0098> \{\m{B}}Yeah.
+<0099> \{杏}Don't you think it's easy to start punching him with my hand already in the appropriate shape?
+<0100> \{\m{B}}What a coincidence? I was thinking the same thing.
+<0101> I suppose since he got to run errands without having to suffer at all, Sunohara's actually the winner here.
+<0102> \{\m{B}}So, what are you doing here?
+<0103> \{杏}Didn't I just say I'm here to deliver something?
+<0104> She says and holds up the thing she is carrying in her hand to show me.
+<0105> It looks like a lunch box.
+<0106> It's wrapped in a fancy looking flower-patterned napkin.
+<0107> \{杏}Actually, I made this myself.
+<0108> \{\m{B}}And...?
+<0109> \{杏}Isn't that amazing?
+<0110> \{\m{B}}So...?
+<0111> \{杏}Quit nitpicking and express your amazement!
+<0112> \{\m{B}}What the hell are you talking about?!
+<0113> \{\m{B}}If you're here to deliver it, then hurry up and do it!
+<0114> \{\m{B}}Your sister's already outside!
+<0115> \{杏}I know!
+<0116> With her voice raised, she thrusts the object in her hand right in front of me.
+<0117> \{\m{B}}...What the hell do you want...?
+<0118> \{杏}Can't you tell?
+<0119> \{\m{B}}I'm asking because I can't tell.
+<0120> \{杏}You are really a mach idiot, aren't you...?
+<0121> Is that supposed to mean I'm a supersonic idiot?
+<0122> \{\m{B}}Are you... giving it to me?
+<0123> \{杏}Nope.
+<0124> \{\m{B}}What is it then?
+<0125> \{杏}I'm letting go.
+<0126> \{\m{B}}H-Hey?!
+<0127> Unrelentingly, Kyou lets go.
+<0128> In a panic, I catch the free-falling object.
+<0129> \{杏}The front yard.
+<0130> \{\m{B}}Huh?
+<0131> \{杏}Take that to the yard near the gate.
+<0132> \{\m{B}}And do what with it?
+<0133> \{杏}Ryou's there, so eat it with her.
+<0134> \{\m{B}}...Who...?
+<0135> \{杏}You.
+<0136> \{\m{B}}...
+<0137> I don't quite understand what's going on.
+<0138> Just what is this girl talking about?
+<0139> \{杏}That means you're spending lunch time in the front yard with Ryou.
+<0140> \{\m{B}}...
+<0141> \{杏}Hm? What's wrong?
+<0142> \{\m{B}}...What... did you just say?
+<0143> \{杏}I told you, take that lunch box to the front yard right now, and have lunch there with Ryou.
+<0144> \{\m{B}}...And why am I doing that?
+<0145> \{杏}Isn't it obvious? This is my big plan to get you and Ryou together.
+<0146> Well, even if you just come right out and tell me that...
+<0147> \{杏}Didn't I tell you yesterday, "Prepare yourself."?
+<0148> \{\m{B}}...
+<0149> \{杏}And so... go!
+<0150> *Clatter*
+<0151> \{杏}Hey, why're you leaving the lunch box on your desk?
+<0152> \{\m{B}}I'm having bread.
+<0153> \{杏}That won't do. You're eating this lunch.
+<0154> \{\m{B}}Stop fooling around!
+<0155> \{杏}Sheesh, you don't give up, do you? Or what is it? You're scared?
+<0156> \{\m{B}}...What's that?
+<0157> \{杏}Even though you always act like a delinquent, you're actually scared of hanging out alone with a girl?
+<0158> \{杏}Well, if that's the case, I guess it really can't be helped...
+<0159> \{杏}That just makes you as much of a loser as Youhei, you know.
+<0160> Kyou sighs exaggeratedly and raises her hands up to her shoulders and shrugs.
+<0161> However, there's something that annoyed me even more than that.
+<0162> It was just one simple sentence.
+<0163> I'm as much of a loser as Sunohara?
+<0164> \{\m{B}}Fine, let's do it!
+<0165> I pick up the lunch box once more.
+<0166> \{\m{B}}The yard next to the school gate, right?
+<0167> \{杏}Yeah. Yep!
+<0168> And then─
+<0169> *Tap* *Tap* *Tap* *Tap*
+<0170> \{\m{B}}...
+<0171> And now...
+<0172> \{\m{B}}She tricked me into this, didn't she...
+<0173> She got me good there...
+<0174> It wasn't until I stepped out of the classroom that I came to my senses.
+<0175> The lunch box feels heavier and heavier.
+<0176> If I just go ahead and ditch...
+<0177> \{\m{B}}...
+<0178> Just thinking about it scares me...
+<0179> The bright spring sunlight shines down on me.
+<0180> The breeze still carries a slight chill.
+<0181> There are several groups of students joyfully enjoying lunch in this weather.
+<0182> And─
+<0183> I find her a little farther down.
+<0184> \{椋}*Sigh*
+<0185> She's sitting on the stone fence by herself, seemingly waiting for somebody. On her lap, there is a lunch box bag... that looks just like the one I have in my hand.
+<0186> Did she know I was coming?
+<0187> Or... was she told to wait for someone else?
+<0188> The latter seems much more likely.
+<0189> Kyou most likely told Fujibayashi that they would eat lunch together there.
+<0190> \{\m{B}}Geez, I'm irritated by how easy it is to figure out her thought process.
+<0191> I let out a deep sigh and start walking.
+<0192> As I step on the grass, there is a small crunching sound.
+<0193> \{椋}...Ah...
+<0194> With only that muffled sound, Fujibayashi's shoulders flinch.
+<0195> She turns to face me, and her face reddens.
+<0196> \{椋}A...wawa...
+<0197> She's flustered.
+<0198> \{\m{B}}...?
+<0199> Why is she reacting like this...?
+<0200> \{\m{B}}...Er, hey...
+<0201> \{椋}Um... thank you.
+<0202> \{\m{B}}...Eh?
+<0203> \{椋}I-I'm really... um, happy that you invited me... to lunch...
+<0204> \{\m{B}}...?
+<0205> I invited her?
+<0206> What's going on?
+<0207> \{椋}O-Onee-chan... well... told me about it.
+<0208> Don't tell me... Kyou...
+<0209> \{椋}...that 
+<0210> -kun... w-wanted to have lunch with me...
+<0211> \{\m{B}}...
+<0212> ...She got me good...
+<0213> That was completely unexpected...
+<0214> "I" did, huh...?
+<0215> Tsk... I didn't see this one coming.
+<0216> With her face still blushing, Fujibayashi looks at me.
+<0217> It would be easy to tell her the truth, but...
+<0218> \{椋}...
+<0219> -kun...?
+<0220> ...it'd probably make her cry.
+<0221> \{\m{B}}Y-Yeah... I thought we might as well once in a while...
+<0222> \{椋}Ah...
+<0223> Her face, seemingly happy, turns deep red.
+<0224> This reaction...
+<0225> \{杏}...I'll be frank with you.
+<0226> \{\m{B}}What is it?
+<0227> \{杏}What do you think of Ryou?
+<0228> \{\m{B}}What do you mean?
+<0229> \{杏}...
+<0230> \{\m{B}}Get to the point.
+<0231> \{杏}Do you like her or hate her?
+<0232> \{\m{B}}...Can't say it's either of those.
+<0233> \{杏}What an unclear answer.
+<0234> \{\m{B}}We only been in the same class for a little bit, so of course I can't give you an answer.
+<0235> \{杏}But you don't hate her, right?
+<0236> \{\m{B}}Well, I don't have a reason to... What are you getting at?
+<0237> \{杏}Don't you more or less know by now?
+<0238> \{\m{B}}...
+<0239> Her big plan to get us together, huh.
+<0240> This isn't good...
+<0241> I think I'm falling deeper and deeper into her plot...
+<0242> \{椋}Ah... 
+<0243> -kun...?
+<0244> \{\m{B}}Eh? What's the matter?
+<0245> \{椋}Um... your lunch box...
+<0246> \{\m{B}}Ah... this...?
+<0247> \{椋}Is it Onee-chan's?
+<0248> Kyou... Your big plan is full of holes...
+<0249> If you think about it, there's not much of a chance I would have a lunch box wrapped in exactly the same cloth.
+<0250> \{椋}...Why do you have...
+<0251> \{\m{B}}...The truth is I was attacked on my way here...
+<0252> \{椋}Eh? You were... attacked?
+<0253> \{\m{B}}Yeah.
+<0254> \{\m{B}}As I was headed here with my bread, I bumped into your sister.
+<0255> \{\m{B}}And she forced me to trade my bread for her lunch.
+<0256> \{椋}I see...
+<0257> \{\m{B}}I really wanted that curry bread and melon bread too, but they were gone just like that.
+<0258> \{\m{B}}What a selfish, troublesome person... geez...
+<0259> \{\m{B}}Well, if I refused I would probably be laying on floor of the hallway right now.
+<0260> \{椋}Oh... She's actually a kind person.
+<0261> \{椋}Onee-chan woke up early this morning to prepare my lunch box.
+<0262> \{\m{B}}...So that means she made these together, huh?
+<0263> \{椋}She was already up at six in the morning.
+<0264> \{椋}Um, Onee-chan is better than me at cooking, so...
+<0265> \{\m{B}}That's a surprise. Based on your personalities, people would assume you would be the one who's the better cook.
+<0266> \{椋}N-Not at all...
+<0267> \{椋}If I have to say... I'm not good at cooking at all...
+<0268> \{\m{B}}Hm, is that so?
+<0269> \{椋}Oh... but, I'm kind of good at cleaning.
+<0270> \{椋}People tell me I'm good at keeping things tidy.
+<0271> That I can understand.
+<0272> \{\m{B}}By the way...
+<0273> \{椋}Y-Yes...?
+<0274> \{\m{B}}Mind if I sit next to you?
+<0275> \{椋}Eh...? N-Next to me?!
+<0276> \{\m{B}}Well, if it bothers you I can just eat while I stand.
+<0277> \{椋}Ah... P-Please go ahead and sit.
+<0278> As Fujibayashi blushes, she scoots over to make me a little room for me to sit down.
+<0279> She left about half a seat of room. I sit down on the stone fence as well.
+<0280> Then, I place the lunch box that Kyou forced onto me on my lap.
+<0281> \{椋}Ah...
+<0282> \{\m{B}}Hm?
+<0283> \{椋}Ah... They match...
+<0284> It's a little awkward, but she smiles a little and blushes even more.
+<0285> \{\m{B}}...
+<0286> It's true. They do match.
+<0287> \{\m{B}}Since they were made by the same person, I guess their contents would be the same.
+<0288> \{椋}I-I think so too.
+<0289> \{\m{B}}Let's dig in.
+<0290> \{椋}Y-Yes.
+<0291> We untie the cloth wrapped around each of our lunch boxes at the same time.
+<0292> Next, I take the lid off.
+<0293> *Slide*
+<0294> In less than a second I shut it again.
+<0295> \{\m{B}}...
+<0296> \{椋}Hm...? Is something the matter?
+<0297> \{\m{B}}Just... a little...
+<0298> I open it up once again.
+<0299> Just enough that I can peek at what's inside.
+<0300> \{\m{B}}...
+<0301> I can see a big heart mark...
+<0302> ...sitting on top of the rice. It was probably made with mashed fish.
+<0303> ...Like I can actually open and eat such an embarrassing lunch?!
+<0304> Is this meant to harass me?!
+<0305> \{椋}...
+<0306> -kun?
+<0307> \{\m{B}}Fujibayashi, can I see what's in your lunch box?
+<0308> \{椋}Eh? My lunch box?
+<0309> With a mysterious expression, Fujibayashi's head tilts her head.
+<0310> she then stares at her lunch box.
+<0311> \{椋}Um... this is what it looks like.
+<0312> She holds up and tilts the lunch box on her lap to show me.
+<0313> \{\m{B}}... a bear... no, a panda...?
+<0314> \{椋}Onee-chan likes these kinds of things.
+<0315> She giggles and says.
+<0316> \{椋}Ah... can I see yours, 
+<0317> -kun?
+<0318> \{\m{B}}L-Let's eat!
+<0319> I exaggeratedly open the lunch box's lid, and immediately starts sweeping the rice into my mouth with my chopsticks.
+<0320> \{\m{B}}Urgh... *Cough* *Cough*
+<0321> \{椋}Wa... A-Are you okay?!
+<0322> \{\m{B}}*Cough* *Cough* I-I'm fine. The rice just went down the wrong pipe... *Cough*
+<0323> \{椋}A-Ah... Um, tea... I-I'll pour you a cup of tea.
+<0324> \{\m{B}}Thanks...
+<0325> She looks at me cough, and with her hands shaking, pours a cup of tea from her thermos.
+<0326> \{椋}H-Here.
+<0327> \{\m{B}}Merci.
+<0328> *Gulp* *Gulp* *Gulp* *Gulp*
+<0329> \{\m{B}}...Phew...
+<0330> \{椋}Um... Are you okay?
+<0331> \{\m{B}}Yeah, I'm okay now.
+<0332> \{椋}Um... Were you that hungry...?
+<0333> \{\m{B}}Eh?
+<0334> \{椋}Well... You were eating really quickly...
+<0335> \{\m{B}}Y-Yeah, I forgot to eat breakfast, so I was starving.
+<0336> \{椋}I-I see...
+<0337> Fujibayashi says, and stares at her own lunch box.
+<0338> Then, her hand touches her lips as if she's considering something.
+<0339> \{椋}Um... would you like to eat my lunch as well?
+<0340> \{\m{B}}Eh?
+<0341> \{椋}Um... since you seem to be really hungry, I thought just that much wouldn't be enough...
+<0342> \{\m{B}}No, it's okay. It may not look it, but I don't actually eat a whole lot.
+<0343> \{椋}I see...
+<0344> \{椋}By the way... what did Onee-chan draw on your lunch box, 
+<0345> -kun?
+<0346> \{\m{B}}It was a panda.
+<0347> \{椋}Ah... the same as mine.
+<0348> \{\m{B}}I guess so.
+<0349> \{椋}...the same... a match...
+<0350> \{椋}...a pair... *Blushes*
+<0351> You're getting it wrong...
+<0352> \{\m{B}}You should eat too.
+<0353> \{椋}Y-Yes. I-I'll eat, then.
+<0354> *Munch* *Munch*
+<0355> The 
+<0356> \ is delicious.
+<0357> \{\m{B}}...
+<0358> \{椋}...
+<0359> *Munch* *Munch*
+<0360> The pork cutlet has a mysterious flavor...
+<0361> However, it's still really delicious.
+<0362> \{\m{B}}...
+<0363> \{椋}...
+<0364> *Munch* *Munch*
+<0365> The potato salad... I think there's some egg yolk mixed into it.
+<0366> She's strangely conscientious about the weirdest details.
+<0367> \{\m{B}}...
+<0368> \{椋}...
+<0369> *Munch* *Munch*
+<0370> We aren't talking at all...
+<0371> It's true she's not really the type who would start a conversation.
+<0372> And I guess you can't really be telling fortunes while you are eating...
+<0373> As I chow down on my lunch box, I glance sideways.
+<0374> And at the exact same time, Fujibayashi also looks at me.
+<0375> Our eyes met.
+<0376> \{椋}Wah...
+<0377> Immediately, she turns away as she blushes bright red.
+<0378> Does she really need to get so worked up about it...?
+<0379> She frantically moves her chopsticks as she stares downward.
+<0380> \{\m{B}}Thanks for the meal.
+<0381> \{椋}Eh?
+<0382> \{\m{B}}That was surprisingly delicious.
+<0383> \{椋}Y-You eat really fast.
+<0384> \{\m{B}}I don't really think so myself.
+<0385> I think it's just down to how we didn't talk at all, and were silently going at our lunch.
+<0386> Though I say that, Fujibayashi still has about half of her lunch left.
+<0387> \{椋}Um, well... are you leaving already...?
+<0388> \{\m{B}}Nope, not really.
+<0389> \{\m{B}}I'll wait until you're done.
+<0390> \{椋}I-I'm sorry... I eat slowly...
+<0391> \{\m{B}}You're a girl, so don't worry about it.
+<0392> \{\m{B}}I'd actually be pretty bothered if you finished it before me.
+<0393> \{椋}R-Really...?
+<0394> \{\m{B}}Yeah, so just eat it slowly.
+<0395> \{椋}Th-Thank you very much...
+<0396> Seemingly happy though still embarrassed, she moves her chopsticks.
+<0397> \{椋}Ah...
+<0398> \{\m{B}}Hm?
+<0399> \{椋}Um... There's a grain rice stuck on your face around your mouth.
+<0400> Having heard her say that, my hand reaches for my mouth.
+<0401> \{椋}I-It's over here.
+<0402> She says, and reaches her hand toward my face.
+<0403> Her slender fingers touch the edge of my lip.
+<0404> She's surprisingly bold.
+<0405> \{椋}I got it off.
+<0406> \{\m{B}}Thanks.
+<0407> \{椋}Oh, no... it's not a big deal at all.
+<0408> She says with a slightly abashed smile.
+<0409> Then, she brings the grain of rice to her mouth.
+<0410> \{椋}...!
+<0411> That's when her expression freezes.
+<0412> \{\m{B}}F-Fujibayashi...?
+<0413> You can tell just by looking. She's blushing so hard her face is tinted completely red.
+<0414> It's redder than I've ever seen.
+<0415> \{椋}A...wawa... I-I...
+<0416> \{椋}J-Just now... I...
+<0417> \{椋}Just now... 
+<0418> -kun's... w-wawa...
+<0419> \{\m{B}}Calm down, Fujibayashi!
+<0420> \{椋}But... but... I... what have I done...
+<0421> \{椋}~~~~~
+<0422> As her eyes begin to water, Fujibayashi stands up.
+<0423> \{椋}I... I-I'm sorry!
+<0424> Then she quickly speeds off with the lunch box still in her hands.
+<0425> \{\m{B}}Ah...
+<0426> Before I could stop her, she is nowhere to be found.
+<0427> I'm left behind here all by myself...
+<0428> \{\m{B}}...Well, let's see...
+<0429> Even if I wanted to go after her, I have no idea where she ran off to.
+<0430> Once lunch ends, she'll be back in the classroom anyway.
+<0431> Guess I'll go back first.
+<0432> I sigh and start to wrap up my lunch box again.
+<0433> \{\m{B}}...!
+<0434> Suddenly, I hear something cutting through the air.
+<0435> Something is rapidly approaching from behind.
+<0436> Instead of turning around, my body moves to the side.
+<0437> *Swoosh*\shake{1}
+<0438> It flies through the area where my head was a moment ago, and digs into the grass.
+<0439> It's an encyclopedia (Vol. I)
+<0440> \{\m{B}}...
+<0441> There's only one person who would do something like this...
+<0442> \{\m{B}}Kyou!
+<0443> I turn around as I yell.
+<0444> The first thing I see is a Japanese-English dictionary flying toward my face.
+<0445> \{\m{B}}Ku!
+<0446> Since I was in the process of turning around, I start my dodge just a split second late.
+<0447> I barely manage to avoid it, but it still scrapes my ear.
+<0448> The resulting pain has a frigid feeling to it, telling me how powerful the throw was.
+<0449> While I feel shivers run down my spine, I turn around to face my attacker.
+<0450> \{\m{B}}Whoa!
+<0451> \{杏}You!
+<0452> She looks awfully pissed.
+<0453> She's holding what I guess is her next bullet, an English-Japanese dictionary.
+<0454> \{杏}What the hell were you trying to pull?!
+<0455> \{\m{B}}That's my line!
+<0456> \{\m{B}}Why the hell did you suddenly start throwing dictionaries at me?!
+<0457> \{杏}You made Ryou cry, and you're giving me a, "so what?" kind of attitude?!
+<0458> \{\m{B}}Huh?
+<0459> *Woosh*
+<0460> \{\m{B}}Whoa! Geez, stop throwing!
+<0461> \{杏}Stop dodging already! I'll finish you off once you're on the ground! 
+<0462> \{\m{B}}Don't be absurd!
+<0463> \{杏}You worthless piece of shit! Just what did you say to make her cry?
+<0464> \{\m{B}}Nothing! Hell, she wasn't even crying!
+<0465> \{杏}Stop lying!
+<0466> \{\m{B}}It's true! Weren't you watching?!
+<0467> \{杏}I-I wasn't trying to!
+<0468> \{\m{B}}Then tell me how you managed to pop up at the perfect time!
+<0469> \{杏}Uh... Well... About that...
+<0470> \{杏}...
+<0471> \{杏}I happened to walk by by coincidence.
+<0472> You're a terrible liar.
+<0473> \{杏}A-Anyway...! If she wasn't crying, then why was she running away with her face all red?!
+<0474> \{杏}Her eyes were tearing up!
+<0475> And we're back to the beginning again...
+<0476> In any case, how much of it did she actually see...?
+<0477> I let out a big sigh.
+<0478> \{\m{B}}Wouldn't that be because she was embarrassed...?
+<0479> \{杏}E-Embarr─
+<0480> \{杏}Hey... what the hell were you doing during school?!
+<0481> \{\m{B}}...
+<0482> What the hell is wrong with her...?
+<0483> \{杏}W-Well, I can sort of understand that guys are interested in that kind of stuff...
+<0484> \{杏}But even so, at school? And during lunch of all times...?
+<0485> \{杏}No, first off, the two of you aren't even going out yet, and you're already... I think that's just wrong...
+<0486> \{杏}But... But...
+<0487> \{杏}...
+<0488> \{杏}Urgh, geez! I'm killing you myself!
+<0489> She's going to lynch me?!
+<0490> \{\m{B}}Calm down! I didn't do anything at all!
+<0491> \{\m{B}}Rather... it's more like... she was the one who...
+<0492> \{杏}She did?
+<0493> \{杏}...
+<0494> \{杏}...
+<0495> \{杏}...
+<0496> \{杏}Whoa... Ryou... doing something like that...?
+<0497> I really want to know what's running through her head right now.
+<0498> \{杏}W-Well, if you are really a gentleman... y-you should reprimand her for that kind of thing!
+<0499> What are you talking about?
+<0500> \{\m{B}}You know, even though you two are twins, your personalities are nothing alike.
+<0501> \{\m{B}}Well, I guess you two are also kind of similar in other ways...
+<0502> \{杏}Is that... a compliment?
+<0503> \{\m{B}}Nah, like I said, kind of...
+<0504> \{杏}I'm killing you after all.
+<0505> She grips the kanji dictionary in her hand very tightly, and steps forward.
+<0506> \{\m{B}}Calm down, geez! All she did was take off a grain of rice that was stuck to my mouth!
+<0507> \{杏}...Rice...?
+<0508> \{\m{B}}Yeah. It was around here.
+<0509> I point to the edge of my lip that Fujibayashi had touched.
+<0510> \{\m{B}}And she ate that grain of rice.
+<0511> \{杏}...Who did?
+<0512> \{\m{B}}Your sister.
+<0513> \{杏}...And?
+<0514> \{\m{B}}Nah, that's it.
+<0515> \{杏}...That's it?
+<0516> \{\m{B}}It sure didn't seem like that was just a "that's it" to her.
+<0517> \{杏}Ah. Yeah... Well, I guess that kind of stuff does get her pretty worked up...
+<0518> \{\m{B}}And that's all there is.
+<0519> Looks like she accepts it this time.
+<0520> I hand Kyou the now empty lunch box.
+<0521> \{杏}Oh, you finished all of it.
+<0522> \{\m{B}}It was surprisingly delicious. Thanks.
+<0523> \{杏}I can't really say I like that "surprisingly" part.
+<0524> \{\m{B}}It really was delicious, though.
+<0525> \{杏}Well, of course...
+<0526> \{\m{B}}The pork cutlet, in particular. That was really good. It's not how it's normally made, right?
+<0527> \{\m{B}}It kind of had this subtle yet familiar taste to it.
+<0528> \{杏}Hehe, the secret ingredient is a trade secret.
+<0529> \{杏}But if you liked it so much, I guess it was worth making.
+<0530> \{杏}Want me to make it again?
+<0531> Really? You will?
+<0532> Nah, I don't want any more
+<0533> \{\m{B}}Really? You will?
+<0534> \{杏}Well, I'm not going to make it every day, but if I have the ingredients left over, I'll make you some extra while I am at it.
+<0535> \{\m{B}}While you're at it, huh...
+<0536> \{杏}If you have a problem with that, I won't make it.
+<0537> \{\m{B}}No, if you're making me some, then whatever's fine.
+<0538> \{\m{B}}Getting a free meal is nice.
+<0539> \{杏}Rather than that, be happy you're getting a handmade lunch.
+<0540> \{\m{B}}Ah, I'm so happy... Yay. It's a handmade lunch box...
+<0541> \{杏}I'm going to put something really weird in your next lunch box.
+<0542> \{\m{B}}I'm sorry. It's my fault.
+<0543> \{\m{B}}Nah, I don't want any more.
+<0544> \{杏}Oh, come on. You're just going to flatly refuse someone's generosity like that?
+<0545> \{杏}That's so disgusting.
+<0546> \{\m{B}}What are you talking about? Hell, even your lunch today felt like it was a trap.
+<0547> \{杏}Geez, how disrespectful.
+<0548> \{杏}Didn't I tell you? That was my big plan to get Ryou and you together.
+<0549> \{\m{B}}And that's going to be on my mind every time you bring me lunch.
+<0550> \{杏}That's good. It'll make your otherwise boring school life much more exciting.
+<0551> \{杏}When you were there, do you know how many people were looking at the two of you with envy?
+<0552> \{\m{B}}Just how long have you been watching...?
+<0553> \{杏}Ah... Um... nah, I meant there were a lot of people talking about the two of you in the hallway.
+<0554> She's really bad at lying...
+<0555> \{\m{B}}Anyway, I'm done with the lunch boxes.
+<0556> \{杏}Well, I'm not feeling up for making them anymore either.
+<0557> \{声}Finally! Found you!
+<0558> \{春原}What are you doing out here when someone is running errands for you?
+<0559> \{春原}The curry bread and croissant sold out, so I had to go outside to buy them.
+<0560> \{春原}I went everywhere to find them.
+<0561> \{春原}And after I got back to the classroom, the two of you aren't there anymore!
+<0562> \{春原}And you in particular, 
+<0563> ! We need to figure out what to do about my sister─
+<0564> \{春原}...Wait, what's with that lunch box...?
+<0565> \{\m{B}}Eh? This...?
+<0566> \{春原}D-Don't tell me... the two of you actually have that kind of relationship...?
+<0567> \{春原}Eeek! I'm just kidding! It's nothing!
+<0568> \{\m{B}}Stop saying stupid things and give me my bread.
+<0569> \{杏}Eh? You're still hungry?
+<0570> \{\m{B}}A small lunch box like that isn't enough to fill me up.
+<0571> \{杏}Geez, what else could I've done? That lunch box is just right for me.
+<0572> \{春原}So you two really are...
+<0573> \{春原}Eeek! I'm just kidding! It's nothing!
+<0574> The first bell rings.
+<0575> The students return to the classroom one by one as they chit-chat to prepare for afternoon classes.
+<0576> I sit down on my chair while watching.
+<0577> Fujibayashi still hasn't returned.
+<0578> \{\m{B}}(Just where did she go?)
+<0579> As far as I know, she always returns to her seat to prepare for the next class when the first bell rings...
+<0580> *Clatter*
+<0581> \{\m{B}}Hm?
+<0582> In a somewhat reserved manner, the door opens.
+<0583> Shortly thereafter, I see a hand.
+<0584> Somebody then slowly starts to peek into the classroom.
+<0585> It's Fujibayashi...
+<0586> She nervously peeks inside.
+<0587> And... our eyes meet.
+<0588> \{椋}~~~
+<0589> Her face immediately turns red.
+<0590> I thought she would run away without entering the classroom, but instead she swiftly heads to her seat.
+<0591> She sits down, clumsily puts away her lunch box into her bag, and takes out a textbook in its place.
+<0592> \{椋}...
+<0593> She steals a glance at me.
+<0594> Of course, our eyes meet again.
+<0595> \{椋}~~~
+<0596> Flustered, she faces forward.
+<0597> You can easily tell that her body is very stiff.
+<0598> \{\m{B}}*Sigh*
+<0599> She doesn't really have to be that worked up about it...
+<0600> I think, and do nothing but sigh.

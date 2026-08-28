@@ -94,7 +94,7 @@ strS[2] = 'The glorious Furukawa Bakers!'
 goto @24
 
   @21
-strS[2] = 'Welcome to the Heartbeat�Academy'
+strS[2] = 'Welcome to the Heartbeat☆Academy'
 goto @24
 
   @22
@@ -223,12 +223,12 @@ goto @133
 
   @37
 strS[0] = 'Akutagawa'
-strS[1] = 'Ryuunosuke Akutagawa was a Japanese writer from the Taisho period. He is well known for his short stories, and is often considered to be the ”Father of Japanese Short Stories.�'
+strS[1] = 'Ryuunosuke Akutagawa was a Japanese writer from the Taisho period. He is well known for his short stories, and is often considered to be the ”Father of Japanese Short Stories.”'
 goto @133
 
   @38
 strS[0] = 'Alice'
-strS[1] = 'Alice is Japanese folk band whose hit songs include the 1977 ”Fuyu no Inazuma.�'
+strS[1] = 'Alice is Japanese folk band whose hit songs include the 1977 ”Fuyu no Inazuma.”'
 goto @133
 
   @39
@@ -238,12 +238,12 @@ goto @133
 
   @40
 strS[0] = 'Bomaye'
-strS[1] = 'Meaning ”Kill him� in the Lingala language, bomaye was known for being chanted in the form ”Ali bomaye!� during Mohammed Ali\'s 1974 boxing classic against George Foreman. Incidentally, it sounds like the words ”Bomb a head!�'
+strS[1] = 'Meaning ”Kill him” in the Lingala language, bomaye was known for being chanted in the form ”Ali bomaye!” during Mohammed Ali\'s 1974 boxing classic against George Foreman. Incidentally, it sounds like the words ”Bomb a head!”'
 goto @133
 
   @41
 strS[0] = 'Bomb A Head!'
-strS[1] = 'First released in 1993, ”Bomb a Head!� was a hit Japanese hip-hop song by the artist m.c.A.T.'
+strS[1] = 'First released in 1993, ”Bomb a Head!” was a hit Japanese hip-hop song by the artist m.c.A.T.'
 goto @133
 
   @42
@@ -273,7 +273,7 @@ goto @133
 
   @47
 strS[0] = 'The cat robot from the future'
-strS[1] = 'The cat robot from the future is a reference to the classic manga ”Doraemon.�'
+strS[1] = 'The cat robot from the future is a reference to the classic manga ”Doraemon.”'
 goto @133
 
   @48
@@ -283,7 +283,7 @@ goto @133
 
   @49
 strS[0] = 'Chiruchirumichiru'
-strS[1] = 'Chiruchiru and Michiru are the Japanese transliterations of two characters from the play ”The Blue Bird� by Maurice Maeterlinck. They are brother and sister whose original names are Tyltyl and Mytyl, respectively.'
+strS[1] = 'Chiruchiru and Michiru are the Japanese transliterations of two characters from the play ”The Blue Bird” by Maurice Maeterlinck. They are brother and sister whose original names are Tyltyl and Mytyl, respectively.'
 goto @133
 
   @50
@@ -318,7 +318,7 @@ goto @133
 
   @56
 strS[0] = 'Doronjo'
-strS[1] = 'Doronjo is the villian boss in the anime ”Yatterman.� She is a strong and intelligent leader who sports a sexy black one-piece bathing suit and skull pipe.'
+strS[1] = 'Doronjo is the villian boss in the anime ”Yatterman.” She is a strong and intelligent leader who sports a sexy black one-piece bathing suit and skull pipe.'
 goto @133
 
   @57
@@ -348,7 +348,7 @@ goto @133
 
   @62
 strS[0] = 'Futarou'
-strS[1] = '�-tarou� is a common suffix for male names, such as Momotarou, Kintarou, etc.'
+strS[1] = '”-tarou” is a common suffix for male names, such as Momotarou, Kintarou, etc.'
 goto @133
 
   @63
@@ -378,7 +378,7 @@ goto @133
 
   @68
 strS[0] = 'Harigane Rock'
-strS[1] = 'Harigane Rock is a Japanese comedian duo which was active from 1995 to 2014. The name originated from the fact that one of the members, Ooue, is as ”thin as harigane (steelwire)� while the the other member, Yuuki, loves rock music.'
+strS[1] = 'Harigane Rock is a Japanese comedian duo which was active from 1995 to 2014. The name originated from the fact that one of the members, Ooue, is as ”thin as harigane (steelwire)” while the the other member, Yuuki, loves rock music.'
 goto @133
 
   @69
@@ -398,7 +398,7 @@ goto @133
 
   @72
 strS[0] = 'The Jukai under mount Fuji'
-strS[1] = 'The Jukai under mount Fuji, also known as the ”Sea of trees,� lies at the base of Mount Fuji.'
+strS[1] = 'The Jukai under mount Fuji, also known as the ”Sea of trees,” lies at the base of Mount Fuji.'
 goto @133
 
   @73
@@ -428,7 +428,7 @@ goto @133
 
   @78
 strS[0] = 'Keep on trying at this pace'
-strS[1] = 'The grades in elementary schools in Japan are not based on numbers but rather vague expressions such as ”Very well done,� ”Well done,� ”Let\'s try harder,� etc.'
+strS[1] = 'The grades in elementary schools in Japan are not based on numbers but rather vague expressions such as ”Very well done,” ”Well done,” ”Let\'s try harder,” etc.'
 goto @133
 
   @79
@@ -488,12 +488,12 @@ goto @133
 
   @90
 strS[0] = 'Milk Fight'
-strS[1] = '”Milk Fight� is a comedy sketch by the people from Yoshimoto Kogyo, where they get people to drink milk while others try to make them laugh.'
+strS[1] = '”Milk Fight” is a comedy sketch by the people from Yoshimoto Kogyo, where they get people to drink milk while others try to make them laugh.'
 goto @133
 
   @91
 strS[0] = 'Momoi-san'
-strS[1] = 'Kaori Momoi is a Japanese Academy Award-winning actress who has appeared in many films throughout the years, including the 2005 American film adaptation of ”Memoirs of a Geisha.�'
+strS[1] = 'Kaori Momoi is a Japanese Academy Award-winning actress who has appeared in many films throughout the years, including the 2005 American film adaptation of ”Memoirs of a Geisha.”'
 goto @133
 
   @92
@@ -503,7 +503,7 @@ goto @133
 
   @93
 strS[0] = 'Names of seasons in Japanese'
-strS[1] = 'The names of the seasons in Japanese are as follows: natsu (�) is summer, aki (�) is fall, fuyu (冬) is winter, and haru (春) is spring. The first kanji, or Chinese character, in Sunohara\'s name (春�) is also haru.'
+strS[1] = 'The names of the seasons in Japanese are as follows: natsu (夏) is summer, aki (秋) is fall, fuyu (冬) is winter, and haru (春) is spring. The first kanji, or Chinese character, in Sunohara\'s name (春原) is also haru.'
 goto @133
 
   @94
@@ -528,7 +528,7 @@ goto @133
 
   @98
 strS[0] = 'Issey Ogata'
-strS[1] = 'A Japanese actor and comedian best known for his one-man performances as well as his work in TV, art-house films, and in the 2005 Aleksandr Sokurov\'s film, ”The Sun,� as the Japanese Emperor Hirohito.'
+strS[1] = 'A Japanese actor and comedian best known for his one-man performances as well as his work in TV, art-house films, and in the 2005 Aleksandr Sokurov\'s film, ”The Sun,” as the Japanese Emperor Hirohito.'
 goto @133
 
   @99
@@ -583,7 +583,7 @@ goto @133
 
   @109
 strS[0] = 'The Starfish song'
-strS[1] = '”The Starfish Song� is a spoof of the song ”Grateful Days� by Dragon Ash. In the original piece, the line goes ”I was born in Tokyo and grew up with hip-hop; anyone who looks badass-ish is probably my friend.�'
+strS[1] = '”The Starfish Song” is a spoof of the song ”Grateful Days” by Dragon Ash. In the original piece, the line goes ”I was born in Tokyo and grew up with hip-hop; anyone who looks badass-ish is probably my friend.”'
 goto @133
 
   @110
@@ -593,7 +593,7 @@ goto @133
 
   @111
 strS[0] = 'Surumepan'
-strS[1] = 'Surumepan, literally meaning ”Squid bread,� is bread baked with squid inside. It is considered a rare product, and is extremely difficult to find, even in bakeries.'
+strS[1] = 'Surumepan, literally meaning ”Squid bread,” is bread baked with squid inside. It is considered a rare product, and is extremely difficult to find, even in bakeries.'
 goto @133
 
   @112
@@ -608,12 +608,12 @@ goto @133
 
   @114
 strS[0] = 'Takefuji'
-strS[1] = 'Takefuji is a consumer finance company who produced a famous series of commercials featuring the song ”Synchronized Love� by Joe Rinoie. '
+strS[1] = 'Takefuji is a consumer finance company who produced a famous series of commercials featuring the song ”Synchronized Love” by Joe Rinoie. '
 goto @133
 
   @115
 strS[0] = 'Takeshi'
-strS[1] = 'Takeshi Kitano, or ”Beat� Takeshi, is a Japanese director, comedian, singer (mostly as part of his comic career), actor, show host, film editor, presenter, screenwriter, author, poet, painter, and one-time video game designer who has received critical acclaim, both in his native Japan and abroad, for his idiosyncratic cinematic work. Despite his accolades, he is possibly known best for his comedy.'
+strS[1] = 'Takeshi Kitano, or ”Beat” Takeshi, is a Japanese director, comedian, singer (mostly as part of his comic career), actor, show host, film editor, presenter, screenwriter, author, poet, painter, and one-time video game designer who has received critical acclaim, both in his native Japan and abroad, for his idiosyncratic cinematic work. Despite his accolades, he is possibly known best for his comedy.'
 goto @133
 
   @116
@@ -638,12 +638,12 @@ goto @133
 
   @120
 strS[0] = 'Tell me love me 24 hours a day'
-strS[1] = 'Tell me love me 24 hours a day is a line from the song ”Manatsu no kajitsu� (The Midsummer\'s Fruits) by Keisuke Kuwata.'
+strS[1] = 'Tell me love me 24 hours a day is a line from the song ”Manatsu no kajitsu” (The Midsummer\'s Fruits) by Keisuke Kuwata.'
 goto @133
 
   @121
 strS[0] = 'There is nothing unnecessary, right?'
-strS[1] = '”There is nothing unnecessary, right?� is the first line from the song ”Say Yes� performed by CHAGE&ASKA.'
+strS[1] = '”There is nothing unnecessary, right?” is the first line from the song ”Say Yes” performed by CHAGE&ASKA.'
 goto @133
 
   @122
@@ -663,7 +663,7 @@ goto @133
 
   @125
 strS[0] = 'Unagipan'
-strS[1] = 'Unagipan, literally meaning ”Eel bread,� is sweet-tasting bread shaped like an eel.'
+strS[1] = 'Unagipan, literally meaning ”Eel bread,” is sweet-tasting bread shaped like an eel.'
 goto @133
 
   @126
@@ -683,12 +683,12 @@ goto @133
 
   @129
 strS[0] = 'Where\'s Waldo/Wally'
-strS[1] = '”Where\'s Waldo/Wally� is a book series that challenges readers to find a character by the name of Waldo (or Wally, depending on the country in which it is published) hidden on a page filled with dozens or more of other characters.'
+strS[1] = '”Where\'s Waldo/Wally” is a book series that challenges readers to find a character by the name of Waldo (or Wally, depending on the country in which it is published) hidden on a page filled with dozens or more of other characters.'
 goto @133
 
   @130
 strS[0] = 'You were up all night crying, right?'
-strS[1] = '”You were up all night crying, right?� is a line from the song ”Mou hitotsu no doyoubi� (Another Saturday) by Hamada Shougo.'
+strS[1] = '”You were up all night crying, right?” is a line from the song ”Mou hitotsu no doyoubi” (Another Saturday) by Hamada Shougo.'
 goto @133
 
   @131
@@ -870,8 +870,28 @@ intA[0] = WindowLen
 intA[0] = intA[0] % 60
 rtl
 #entrypoint 041
+farcall (9820, 40)
+strK[0] = GetName(0)
+intA[1] = strlen (strK[0])
+intA[0] = intA[0] + intA[1]
+goto_unless (intA[0] > 60) @165
+\r
+
+  @165
+{- kidoku 031 line 730 -}
+#res<0016>
 rtl
 #entrypoint 042
+farcall (9820, 40)
+strK[0] = GetName(1)
+intA[1] = strlen (strK[0])
+intA[0] = intA[0] + intA[1]
+goto_unless (intA[0] > 60) @166
+\r
+
+  @166
+{- kidoku 033 line 744 -}
+#res<0017>
 rtl
 #entrypoint 045
 farcall (9820, 40)

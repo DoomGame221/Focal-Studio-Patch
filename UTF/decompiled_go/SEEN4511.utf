@@ -1,7 +1,7 @@
 // Resources for SEEN4511.TXT
 
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 #character '椋'
 #character '杏'
 #character '店主'
@@ -108,7 +108,7 @@
 <0099> Going to school on a Sunday? Wait, the Founder's Festival ceremony is today.
 <0100> I wonder what Furukawa and the others are doing.
 <0101> One of them turns around on the bench and sees me.
-<0102> \{古Í}
+<0102> \{古河}
 <0103> -san?
 <0104> \{椋}Oh...
 <0105> \{杏}What are you doing here?
@@ -138,7 +138,7 @@
 <0129> The owner is a former member of the choral club and completely forgot about abandoning the violin there.
 <0130> \{杏}She said she didn't have a use for it anymore, so we could have it. We even got the music club to agree to it.
 <0131> The three were so happy and wanted to get the violin polished up.
-<0132> \{古Í}We talked to Nishina-san and she suggested that we have someone do some maintenance work on it.
+<0132> \{古河}We talked to Nishina-san and she suggested that we have someone do some maintenance work on it.
 <0133> \{椋}So we all pitched in and decided to go to a shop...
 <0134> Furukawa and Fujibayashi must have been really happy.
 <0135> They were walking across the street, totally carefree and unaware while holding the violin case.
@@ -163,7 +163,7 @@
 <0154> Unable to think of a good joke to ease the situation, I just look up at the sky.
 <0155> \{\m{B}}First a bus, now a motorcycle...
 <0156> They say that when it rains it pours, but why now of all times?
-<0157> \{古Í}I'm sorry...
+<0157> \{古河}I'm sorry...
 <0158> \{椋}If only I had been more alert, this wouldn't have happened...
 <0159> \{杏}You two feel way too responsible. Stop being depressed!!
 <0160> \{\m{B}}I'm just glad that none of you were hurt.
@@ -173,7 +173,7 @@
 <0164> I ask this while pointing at the violin case.
 <0165> \{杏}That's why we're feeling down.
 <0166> Kyou morosely mumbles to herself.
-<0167> \{古Í}We asked the person in the instrument shop over there whether it could be fixed.
+<0167> \{古河}We asked the person in the instrument shop over there whether it could be fixed.
 <0168> \{椋}And then Onee-chan got into a fight with him...
 <0169> \{杏}It's his fault. He was taking advantage of us by trying to sell us a new one.
 <0170> \{\m{B}}You mean the one on clearance for 140,000 yen?
@@ -216,7 +216,7 @@
 <0207> I'm running late, but there's still time.
 <0208> \{\m{B}}No thanks, I have some other stuff to do.
 <0209> \{杏}What "other stuff" are you doing at this time of day?
-<0210> \{古Í}Um...
+<0210> \{古河}Um... 
 <0211> -san, are you doing something for us?
 <0212> \{\m{B}}It's not that at all.
 <0213> \{\m{B}}If I run out of time, I'll still have tomorrow.
@@ -240,7 +240,7 @@
 <0231> The end result isn't important.
 <0232> If I don't do everything I can right now, I'll definitely regret it later.
 <0233> Fujibayashi and Furukawa place their hands on the tattered violin case.
-<0234> \{古Í}Please let us carry it.
+<0234> \{古河}Please let us carry it.
 <0235> \{椋}We definitely won't drop it again.
 <0236> I nod and hand over the case.
 <0237> \{杏}Oh, fine...
@@ -253,22 +253,22 @@
 <0244> The owner of the instrument shop is just as stubborn as Kyou.
 <0245> \{店主}I have a cheaper one if you're just looking for a beginner's violin, and I'll even give you a discount. What's the big deal with this broken one?
 <0246> \{椋}But, um... it has to be this violin.
-<0247> \{古Í}It's very important.
+<0247> \{古河}It's very important.
 <0248> Fujibayashi and Furukawa try their best to explain.
 <0249> \{店主}You kept it in pretty horrible shape for something so important...
-<0250> \{杏}We have our own crap to deal with! Don't talk like you know our business!
+<0250> \{杏}We have our own crap to deal with! Don't talk like you know our business! 
 <0251> Hey, let me go! Whose side are you on?!
 <0252> \{\m{B}}Just calm down!
 <0253> Kyou is ready to attack like a pit bull, and I have to rein her in.
 <0254> \{椋}Um... this is a gift, and we're not the original owners, and...
-<0255> \{古Í}We need to give it as a gift to a close friend the day after tomorrow. She really likes this violin.
+<0255> \{古河}We need to give it as a gift to a close friend the day after tomorrow. She really likes this violin.
 <0256> \{店主}If you're giving a gift, then I'd recommend one that you know the history of.
 <0257> He opens a catalog and points at a beginner's violin.
 <0258> \{店主}See? This one is affordable and...
 <0259> Furukawa shakes her head to stop the explanation she must have heard numerous times already.
-<0260> \{古Í}Other violins don't have the same meaning.
+<0260> \{古河}Other violins don't have the same meaning.
 <0261> \{椋}We'll work something out with the repair cost...
-<0262> \{古Í}Please. Please.
+<0262> \{古河}Please. Please.
 <0263> This continues for about an hour.
 <0264> The owner finally caves.
 <0265> \{店主}If you insist, then I'll hold onto it and prepare an estimate...
@@ -298,7 +298,7 @@
 <0289> \{\m{B}}...I would if I could.
 <0290> \{杏}Actually, so would I...
 <0291> Furukawa murmurs something under her breath.
-<0292> \{古Í}July at the earliest...
+<0292> \{古河}July at the earliest...
 <0293> She goes silent again.
 <0294> Her silence spreads to the rest of us like it's contagious.
 <0295> The violin is broken.

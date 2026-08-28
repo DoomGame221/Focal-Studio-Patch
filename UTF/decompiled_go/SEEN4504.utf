@@ -4,7 +4,7 @@
 #character 'ことみ'
 #character '杏'
 #character '椋'
-#character '古Í'
+#character '古河'
 #character '椋＆渚'
 #character '店員'
 #character '全員'
@@ -23,8 +23,8 @@
 <0010> My eyes focus on my surroundings.
 <0011> The usual room. The usual ceiling.
 <0012> I try to think through the haze clouding my blood-deprived brain.
-<0013> My name is
-<0014> \
+<0013> My name is 
+<0014> \ 
 <0015> . Today is May 4th and I'm meeting up with Kotomi at 10:00 am.
 <0016> I glance at the clock by my bed.
 <0017> My face goes pale.
@@ -36,7 +36,7 @@
 <0023> But Kotomi is waiting for me.
 <0024> \{ことみ}Oh.
 <0025> She's standing in a sunny spot with her head down, but her face lights up when she sees me.
-<0026> \{ことみ}Hello,
+<0026> \{ことみ}Hello, 
 <0027> -kun.
 <0028> \{\m{B}}Yeah...
 <0029> I try to catch my breath.
@@ -92,7 +92,7 @@
 <0079> \{\m{B}}Is there anywhere you want to go?
 <0080> \{ことみ}Um...
 <0081> \{ことみ}I know a very wonderful place.
-<0082> \{ことみ}I'm sure you'd like it too,
+<0082> \{ことみ}I'm sure you'd like it too, 
 <0083> -kun.
 <0084> She must have already decided because her eyes glitter as she says that.
 <0085> \{\m{B}}I don't mind if it's somewhere you want to go.
@@ -100,7 +100,7 @@
 <0087> \{ことみ}No, it's a short walk from here.
 <0088> \{\m{B}}Oh? There's a place like that in the neighborhood? I didn't know that...
 <0089> \{ことみ}No, that's not it.
-<0090> \{ことみ}It's somewhere you're familiar with,
+<0090> \{ことみ}It's somewhere you're familiar with, 
 <0091> -kun.
 <0092> \{\m{B}}Is it?
 <0093> I think about it again.
@@ -144,7 +144,7 @@
 <0131> \{杏}You're as naive as always.
 <0132> \{杏}Ryou! Club Prez! Get out here!
 <0133> \{椋}Ugh... I told you we shouldn't do this...
-<0134> \{古Í}Um... hello,
+<0134> \{古河}Um... hello, 
 <0135> -san. We're having such nice weather today.
 <0136> The usual members come out from behind a corner.
 <0137> Facepalm.
@@ -152,14 +152,14 @@
 <0139> \{杏}It's divine retribution. Yeah.
 <0140> \{\m{B}}...
 <0141> \{ことみ}Oh, Nagisa-chan. Hello.
-<0142> \{古Í}Kotomi-chan, hello.
+<0142> \{古河}Kotomi-chan, hello.
 <0143> \{ことみ}Ryou-chan, too. Hello.
 <0144> \{椋}Kotomi-chan, hello.
 <0145> \{椋}Um... sorry for bothering you two...
 <0146> They make their usual heartwarming exchanges.
 <0147> \{ことみ}Is that your lunch?
-<0148> \{古Í}Yes. Ryou-chan, Kyou-chan, and I woke up early to make it together.
-<0149> \{椋}Tomorrow is a
+<0148> \{古河}Yes. Ryou-chan, Kyou-chan, and I woke up early to make it together.
+<0149> \{椋}Tomorrow is a 
 <0150> , so I wanted to make rice dumplings.
 <0151> \{ことみ}I've never made them before.
 <0152> \{ことみ}Are rice dumplings hard to make?
@@ -244,7 +244,7 @@
 <0231> Even Kyou didn't expect this.
 <0232> \{杏}What are you doing?! After them! Hurry!
 <0233> \{椋}Huh? But...
-<0234> \{古Í}Didn't you just say you wouldn't interfere?
+<0234> \{古河}Didn't you just say you wouldn't interfere?
 <0235> \{杏}I was lying!
 <0236> \{椋＆渚}...
 <0237> I hear that conversation in the distance.
@@ -277,7 +277,7 @@
 <0264> She smiles from ear to ear.
 <0265> \{\m{B}}Then I'll watch you as you read.
 <0266> \{ことみ}Okay.
-<0267> \{ことみ}I feel happy when you watch me,
+<0267> \{ことみ}I feel happy when you watch me, 
 <0268> -kun...
 <0269> She laughs a little.
 <0270> I feel guilt deep inside my heart.
@@ -323,7 +323,7 @@
 <0310> \{\m{B}}And I'm telling you that the parts you're being considerate about don't make any sense!
 <0311> \{杏}Say, isn't everyone hungry?
 <0312> \{\m{B}}Don't ignore me!
-<0313> \{古Í}I don't think there are many places where we can eat our lunch boxes...
+<0313> \{古河}I don't think there are many places where we can eat our lunch boxes...
 <0314> \{椋}O-Onee-chan, maybe we should go somewhere else...
 <0315> \{杏}Hey, look. There's a spot over there.
 <0316> She points at the open terrace of a hamburger shop reserved for weekends and holidays.
@@ -376,7 +376,7 @@
 <0363> \{杏}But we gotta have something sweet to top it off.
 <0364> \{杏}I'm gonna make another order.
 <0365> After saying that selfish statement, the dessert-eating monster goes back into the shop.
-<0366> \{古Í}Um, what are we going to do now?
+<0366> \{古河}Um, what are we going to do now?
 <0367> Furukawa asks timidly.
 <0368> \{椋}I think we should go our separate ways this afternoon.
 <0369> Fujibayashi secretly agrees now that her sister is away.
@@ -406,7 +406,7 @@
 <0393> She glances at me and whispers.
 <0394> \{ことみ}May 13th.
 <0395> \{椋}Oh really. So since today is May 4th...
-<0396> \{古Í}It's almost your birthday.
+<0396> \{古河}It's almost your birthday.
 <0397> Fujibayashi and Furukawa throw me into the grave I dug for myself.
 <0398> \{杏}Then it's set. Let's look for your birthday present this afternoon!
 <0399> \{\m{B}}...
@@ -427,15 +427,15 @@
 <0414> Furukawa and Fujibayashi seem to enjoy window shopping the most out of all of us.
 <0415> They stop at almost every window and use Kotomi as a model for the choices on display.
 <0416> All I can do is follow behind.
-<0417> \{古Í}
+<0417> \{古河}
 <0418> -san, this outfit is cute.
 <0419> Furukawa points at something as she says that.
 <0420> A trendy mannequin made from planks is wearing a white dress.
 <0421> It has ribbons and frills; a puffy, childish dress.
 <0422> It's the exact opposite of what Kotomi is wearing right now.
-<0423> \{古Í}I think it'd look good on her.
+<0423> \{古河}I think it'd look good on her.
 <0424> \{椋}The size is just right, too.
-<0425> \{古Í}How is it?
+<0425> \{古河}How is it?
 <0426> \{椋}What do you think?
 <0427> \{\m{B}}Don't gang up on me.
 <0428> I really don't know what to do.
@@ -453,7 +453,7 @@
 <0440> That'd be embarrassing. Way too embarrassing.
 <0441> \{ことみ}...
 <0442> The girl next to me is already blushing.
-<0443> \{古Í}These shoes are really cute too.
+<0443> \{古河}These shoes are really cute too.
 <0444> I hear Furukawa calling out from a few stores down.
 <0445> Fujibayashi and Kotomi run over to her.
 <0446> I start to follow them, but something on the other side of the street catches my eye.
@@ -485,9 +485,9 @@
 <0472> She's aiming for a giant stuffed beagle with a white body and black ears and nose... \p
 <0473> It's over a meter tall.
 <0474> \{椋}No matter how many times I look, it's surprisingly big.
-<0475> \{古Í}What do you think of a stuffed animal larger than the real thing?
+<0475> \{古河}What do you think of a stuffed animal larger than the real thing?
 <0476> \{\m{B}}Dunno...
-<0477> \{杏}Make it so it's close to falling right off and...
+<0477> \{杏}Make it so it's close to falling right off and... 
 <0478> yeah, that's right. That's good.
 <0479> \{店員}There. All done.
 <0480> \{杏}Thanks!
@@ -506,14 +506,14 @@
 <0493> *Plink* *Plink*
 <0494> Two of my few remaining 100 yen coins are ruthlessly snatched from my hand.
 <0495> \{杏}Let's go, Club Prez!
-<0496> \{古Í}Okaaay!
+<0496> \{古河}Okaaay!
 <0497> Furukawa lets out a weird shout as she places her fingers on the two buttons.
 <0498> The crane moves.
 <0499> *Vreen*
 <0500> *Vreeeeeeeeeen*
 <0501> *Vreeeeeen*
 <0502> *Slip*
-<0503> \{古Í}Sorry. I wasn't even close.
+<0503> \{古河}Sorry. I wasn't even close.
 <0504> Furukawa loses in six seconds.
 <0505> That's a rate of 100 yen per three seconds.
 <0506> It makes me want to cry.
@@ -534,12 +534,12 @@
 <0521> The crane shakes a little and drops the stuffed animal off to the side.
 <0522> \{椋}Awwww... that was so close...
 <0523> \{ことみ}That was very close.
-<0524> \{古Í}Big
+<0524> \{古河}Big 
 <0525> \ Family...
 <0526> \{杏}Hey! Don't go for that puny local craze!
 <0527> \{杏}Our goal is to get the globally strategic dog from that comic strip named after a legume!
 <0528> \{椋}But...
-<0529> \{古Í}The Big
+<0529> \{古河}The Big 
 <0530> \ Family isn't just a local craze...
 <0531> \{杏}Whatever! Next!
 <0532> \{\m{B}}Sorry to interrupt while you're having fun, Kyou...
@@ -583,7 +583,7 @@
 <0570> Kyou's two 100 yen coins are inserted into the undefeatable machine.
 <0571> \{杏}Go for it, Kotomi!
 <0572> \{椋}Kotomi-chan, you can do it!
-<0573> \{古Í}Good luck!
+<0573> \{古河}Good luck!
 <0574> The crane moves, carrying the hopes and dreams of everyone with it.
 <0575> *Vreeeeeen*
 <0576> \{ことみ}I have to stop it right here on the x-axis.
@@ -602,14 +602,14 @@
 <0589> The orange sunshine paints the familiar town a different color.
 <0590> We find a small bench, and Kotomi and the others race to sit on it.
 <0591> The bench is practically overflowing. The girls are still enjoying the afterglow of today's events, their hair fluttering from side to side.
-<0592> \{古Í}I think there's enough room for you if we bunch up some more,
+<0592> \{古河}I think there's enough room for you if we bunch up some more, 
 <0593> -san.
 <0594> \{\m{B}}No, I'm fine.
 <0595> I answer with a wry smile and simply lean against a utility pole.
 <0596> I can feel the heat of the whole day radiating from my shirt. All of a sudden, I realize how exhausted I am.
 <0597> Kotomi is still excited from the day's events.
 <0598> Next to her, Furukawa and Fujibayashi are whispering to each other.
-<0599> \{古Í}Um,
+<0599> \{古河}Um, 
 <0600> -san, would you like some ice cream?
 <0601> I look where Furukawa is pointing. An ice cream truck is by the side of the road.
 <0602> There aren't many customers around, so maybe it's past the ice cream rush hour.
@@ -618,7 +618,7 @@
 <0605> Fujibayashi joins in the conversation.
 <0606> These two were trying to avoid giving us any trouble the whole day.
 <0607> \{\m{B}}Then sure, if you don't mind.
-<0608> \{古Í}Okay. Kotomi-chan, do you like ice cream?
+<0608> \{古河}Okay. Kotomi-chan, do you like ice cream?
 <0609> \{ことみ}Yes. I love it.
 <0610> \{椋}Then we'll go buy some.
 <0611> They stand up and run off.
@@ -639,7 +639,7 @@
 <0626> \{杏}Not me.
 <0627> Arms overflowing with soft serves, Furukawa and Fujibayashi return.
 <0628> They're walking as if they might trip at any moment, but they manage to make it back safely.
-<0629> \{古Í}Thank you for waiting. Here you go, Kotomi-chan.
+<0629> \{古河}Thank you for waiting. Here you go, Kotomi-chan.
 <0630> \{ことみ}Nagisa-chan, thank you.
 <0631> \{椋}I wanted to buy different flavors, but they only had vanilla soft serve left...
 <0632> \{\m{B}}No, it's fine. Thanks.
@@ -649,7 +649,7 @@
 <0636> \{\m{B}}Whatever...
 <0637> I trade mine with Kyou's.
 <0638> \{椋}Wow... It's so cold and delicious...
-<0639> \{古Í}The texture is a little rough, but the flavor is really strong.
+<0639> \{古河}The texture is a little rough, but the flavor is really strong.
 <0640> \{杏}It's not bad for coming from an ice cream truck.
 <0641> They all express their thoughts as they eat.
 <0642> As for Kotomi... she's staring at me for some reason.
@@ -664,7 +664,7 @@
 <0651> \{渚＆椋＆杏}...
 <0652> Everyone witnesses it.
 <0653> \{\m{B}}Oh, fine. Say whatever you want.
-<0654> \{古Í}Oh...
+<0654> \{古河}Oh...
 <0655> Furukawa suddenly looks up at the sky.
 <0656> I follow suit.
 <0657> There's a contrail.
@@ -675,7 +675,7 @@
 <0662> \{杏}That's rare.
 <0663> Kyou is looking up, her left hand cupping her face.
 <0664> Furukawa and Fujibayashi stare at the large arc drawn grandly in the sky.
-<0665> \{古Í}It's beautiful...
+<0665> \{古河}It's beautiful...
 <0666> \{椋}Yeah...
 <0667> They resemble twin sunflowers so much that I have to hold back my laughter.
 <0668> \{\m{B}}Hey, Kotomi...
@@ -692,7 +692,7 @@
 <0679> Still no answer.
 <0680> I reword the question and ask again.
 <0681> I can see my reflection in Kotomi's dilating pupils.
-<0682> \{ことみ}I'm sure I'll be happy with anything as long as it's from you,
+<0682> \{ことみ}I'm sure I'll be happy with anything as long as it's from you, 
 <0683> -kun.
 <0684> As twilight draws near, her childish hair decoration quivers.
 <0685> \{\m{B}}But if you had to choose, what would you want the most?
@@ -712,7 +712,7 @@
 <0699> \{椋＆渚}...
 <0700> They're still looking at the contrail.
 <0701> \{杏}Hey! Your ice cream is melting!
-<0702> \{古Í}Huh?! Oh! Oh...
+<0702> \{古河}Huh?! Oh! Oh...
 <0703> \{椋}Oh no... I think I got some on my clothes...
 <0704> \{杏}Oh, geez. What am I gonna do with you? Come on, there's a water fountain over there.
 <0705> While taking care of the careless duo, she turns to me.
@@ -722,7 +722,7 @@
 <0709> She says that matter-of-factly, deciding to be considerate in the end.
 <0710> \{杏}Well Kotomi, see you at school the day after tomorrow.
 <0711> \{ことみ}Yes. Kyou-chan, see you the day after tomorrow.
-<0712> \{古Í}Kotomi-chan,
+<0712> \{古河}Kotomi-chan, 
 <0713> -san, see you the day after tomorrow.
 <0714> \{ことみ}Nagisa-chan, see you the day after tomorrow.
 <0715> \{ことみ}Ryou-chan, see you the day after tomorrow.
@@ -737,7 +737,7 @@
 <0724> She walks away, waving at us without turning around.
 <0725> \{杏}And why are you still eating? It's all melted, so throw it away!
 <0726> \{椋}But I don't want to waste food...
-<0727> \{古Í}Yes, and the bottom part is still crunchy...
+<0727> \{古河}Yes, and the bottom part is still crunchy...
 <0728> They soon vanish into the crowd of people.
 <0729> \{\m{B}}...
 <0730> \{ことみ}...
@@ -767,7 +767,7 @@
 <0754> \{\m{B}}Hey...
 <0755> \{ことみ}Um...
 <0756> We speak at almost the same moment.
-<0757> \{ことみ}Um... go ahead,
+<0757> \{ことみ}Um... go ahead, 
 <0758> -kun.
 <0759> \{\m{B}}Okay...
 <0760> \{\m{B}}If you'd like...

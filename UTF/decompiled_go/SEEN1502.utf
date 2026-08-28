@@ -1,7 +1,7 @@
 // Resources for SEEN1502.TXT
 
 #character '％Ａ'
-#character '古Í'
+#character '古河'
 #character '＊Ｂ'
 #character '渚'
 #character '公子'
@@ -22,9 +22,9 @@
 <0010> Is there really a meaning to our being here by her side?
 <0011> I share my thought with \l{A}.
 <0012> \{\l{A}}Please... don't say such a sad thing.
-<0013> \{古Í}We may not be of much help to her...
-<0014> \{古Í}But it's way better than being alone.
-<0015> \{古Í}Being by yourself is... really lonely.
+<0013> \{古河}We may not be of much help to her...
+<0014> \{古河}But it's way better than being alone.
+<0015> \{古河}Being by yourself is... really lonely.
 <0016> \{\m{B}}Yeah... you're right.
 <0017> Nagisa comes to my side and takes my hand.
 <0018> I can feel the warmth passing through to my palm.
@@ -52,9 +52,9 @@
 <0040> Just like the time we first met, Kouko-san is watering the flowers in front of her house.
 <0041> \{\m{B}}Hi.
 <0042> I greet her.
-<0043> \{\m{B}}It's
+<0043> \{\m{B}}It's 
 <0044> .
-<0045> \{公子}Good afternoon,
+<0045> \{公子}Good afternoon, 
 <0046> -san. Of course I remember you.
 <0047> \{公子}Is something the matter?
 <0048> \{\m{B}}No... Not anything in particular... Did I come at a bad time?
@@ -151,21 +151,21 @@
 <0139> \{秋生}Try saying "
 <0140> " real fast! It sounds the same as "Furukawa"!
 <0141> \{\m{B}}No, it doesn't!
-<0142> \{\m{B}}Besides, is there even a
+<0142> \{\m{B}}Besides, is there even a 
 <0143> \ here in this store?!
 <0144> \{秋生}Of course not!
 <0145> \{\m{B}}Then how did you mishear me?!
 <0146> \{秋生}A customer may come thinking we have it here!
-<0147> \{古Í}Dad, you shouldn't fight with customers!
+<0147> \{古河}Dad, you shouldn't fight with customers!
 <0148> Furukawa has made her way to the ground floor.
 <0149> \{\m{B}}It's just me, though.
-<0150> \{古Í}
+<0150> \{古河}
 <0151> -san!
 <0152> \{秋生}He just mixed up your name with "
 <0153> "! Kick him to the curb!
-<0154> \{古Í}There's no way he could have!
+<0154> \{古河}There's no way he could have!
 <0155> She denies it without any hesitation.
-<0156> \{古Í}And even if he did, there is no way I would cut ties with him.
+<0156> \{古河}And even if he did, there is no way I would cut ties with him.
 <0157> \{秋生}Rumekawa!
 <0158> \{\m{B}}Nagisa!
 <0159> I call out her name the moment I enter the store.
@@ -179,7 +179,7 @@
 <0167> \{秋生}Try saying "
 <0168> " real fast! It sounds the same as "Nagisa"!
 <0169> \{\m{B}}No, it doesn't!
-<0170> \{\m{B}}Do you even have
+<0170> \{\m{B}}Do you even have 
 <0171> \ in this store?
 <0172> \{秋生}Of course not!
 <0173> \{\m{B}}Then how could you mishear me?!
@@ -189,7 +189,7 @@
 <0177> \{\m{B}}It's just me, though.
 <0178> \{渚}
 <0179> -kun!
-<0180> \{秋生}He just mixed up your name with
+<0180> \{秋生}He just mixed up your name with 
 <0181> ! Break up with him!
 <0182> \{渚}There's no way he could have!
 <0183> She denies it without any hesitation.
@@ -224,17 +224,17 @@
 <0212> After handing me the list, \l{A} sits down on the floor next to me. I can't help noticing her pleasant smell.
 <0213> \{\l{A}}Which teacher should we call first?
 <0214> Putting the list down on the ground, we look through the names together. Sometimes, our heads would bump into each other's.
-<0215> \{古Í}Should I take charge of the list and just tell you the numbers?
+<0215> \{古河}Should I take charge of the list and just tell you the numbers?
 <0216> I can almost feel her breath on my skin as she said that. We're just that close to each other.
-<0217> \{古Í}Ah...
+<0217> \{古河}Ah...
 <0218> Suddenly, Furukawa looks up at the clock.
 <0219> \{\m{B}}What's wrong?
-<0220> \{古Í}It's almost time for me to go help with dinner.
-<0221> \{古Í}I'm sorry,
+<0220> \{古河}It's almost time for me to go help with dinner.
+<0221> \{古河}I'm sorry, 
 <0222> -san, but you'll have to take it from here.
-<0223> \{古Í}In return, I'll make sure to make a dinner you'll like.
+<0223> \{古河}In return, I'll make sure to make a dinner you'll like.
 <0224> \{\m{B}}Sure. I'll look forward to it.
-<0225> \{古Í}I'm going now.
+<0225> \{古河}I'm going now.
 <0226> She walks out of the room.
 <0227> It's kind of disappointing.
 <0228> We let our heads touch each other as we look down, searching through the list.
@@ -245,7 +245,7 @@
 <0233> \{\m{B}}What's wrong?
 <0234> \{渚}It's almost time for me to go help with dinner.
 <0235> \{\m{B}}Is... that so...
-<0236> \{渚}I'm sorry,
+<0236> \{渚}I'm sorry, 
 <0237> -kun, but you'll have to take it from here.
 <0238> \{渚}In return, I'll make sure dinner is up to your taste.
 <0239> \{\m{B}}Sure. I look forward to it.
@@ -297,11 +297,11 @@
 <0285> \{\m{B}}Not to mention we'd prefer a young female teacher over a senile old geezer any day.
 <0286> I start looking through the directory again, this time focusing on female names.
 <0287> \{\m{B}}(There's no one I can just make a casual request of...)
-<0288> \{\m{B}}(And now that I think about it, I haven't actually talked to anyone other than grandpop...)
+<0288> \{\m{B}}(And now that I think about it, I haven't actually talked to anyone other than grandpop...) 
 <0289> ...Mission failed.
 <0290> \{\m{B}}(Regrettably, Kouko-san would be the perfect person for the task...)
-<0291> But after all we've been through, we can't just let her meet Fuko like that.
-<0292> There is no other candidate.
+<0291> But after all we've been through, we can't just let her meet Fuko like that. 
+<0292> There is no other candidate. 
 <0293> \{\m{B}}(It can't be helped...)
 <0294> \{\m{B}}(One of us is going to have to play the teacher...)
 <0295> If it's come down to this, I guess the teacher doesn't have to be an adult. As long as it feels like a real class.

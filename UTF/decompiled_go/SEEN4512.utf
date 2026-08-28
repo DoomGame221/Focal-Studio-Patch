@@ -1,7 +1,7 @@
 // Resources for SEEN4512.TXT
 
 #character '＊Ｂ'
-#character '^転手'
+#character '運転手'
 #character 'ことみ'
 #character '母'
 #character '女の子'
@@ -47,11 +47,11 @@
 <0038> Just as I thought, it's a truck bearing the hardware store's logo.
 <0039> A tall guy I assume to be the driver is looking at the nameplate in front of the house.
 <0040> \{\m{B}}Hello.
-<0041> \{^転手}You are...
+<0041> \{運転手}You are... 
 <0042> -san, correct?
 <0043> \{\m{B}}Yes, that's right.
 <0044> My name is different from the one on the nameplate, which explains his confusion.
-<0045> \{^転手}I'm here to deliver the stuff you purchased yesterday.
+<0045> \{運転手}I'm here to deliver the stuff you purchased yesterday.
 <0046> \{\m{B}}Can you drop them off inside the gate? I'll carry them the rest of the way.
 <0047> \{\m{B}}Phew...
 <0048> I take a break after bringing the stuff to the corner of the garden.
@@ -185,7 +185,7 @@
 <0176> \{\m{B}}Here's your half, Kotomi-chan.
 <0177> I put a lot of the clay cooking onto her paper plate.
 <0178> \{ことみ}Yes. This is my half.
-<0179> \{ことみ}Halfsies with
+<0179> \{ことみ}Halfsies with 
 <0180> -kun.
 <0181> She gave a big smile.
 <0182> In the end, I never told my other friends about that garden.
@@ -208,7 +208,7 @@
 <0199> She was always smiling.
 <0200> I was envious.
 <0201> This is what I wanted most in the world.
-<0202> \{母}Say, Kotomi-chan. Since the weather's so nice, why don't you go play outside with
+<0202> \{母}Say, Kotomi-chan. Since the weather's so nice, why don't you go play outside with 
 <0203> -kun?
 <0204> Kotomi always looked troubled whenever she was told to do that.
 <0205> \{ことみ}But we're already outside.
@@ -262,7 +262,7 @@
 <0253> \{ことみ}He said it's because there's lots of stuff I still have to learn.
 <0254> \{ことみ}I want to read all of the books in the world.
 <0255> \{ことみ}If I can learn lots of stuff, that would be very, very wonderful.
-<0256> \{ことみ}Don't you think so,
+<0256> \{ことみ}Don't you think so, 
 <0257> -kun?
 <0258> \{\m{B}}Yeah, I guess...
 <0259> She smiled at me despite my halfhearted answer.
@@ -279,7 +279,7 @@
 <0270> \{ことみ}I'll have a birthday party soon.
 <0271> She told me that with the setting sun shining on her cheeks.
 <0272> We were tired from playing and were sitting down, looking out at the garden.
-<0273> \{ことみ}I want you to come,
+<0273> \{ことみ}I want you to come, 
 <0274> -kun.
 <0275> \{\m{B}}How many people will be there?
 <0276> I didn't want to meet people I didn't know.
@@ -486,7 +486,7 @@
 <0477> \{ことみ}I knew... I knew it...
 <0478> \{ことみ}Doing this wouldn't bring anything back.
 <0479> \{ことみ}My clothes are different. I don't have my violin. My hair ornament is different, too.
-<0480> \{ことみ}And
+<0480> \{ことみ}And 
 <0481> -kun, you're not a little child anymore.
 <0482> \{ことみ}My mother and father will never come back.
 <0483> \{ことみ}No matter how many books I read, I'll never become a great person.
@@ -514,7 +514,7 @@
 <0505> To take her out into the vast and bright outside world.
 <0506> I will never again leave her all alone in that house.
 <0507> \{ことみ}Me, too...
-<0508> \{ことみ}I love you too,
+<0508> \{ことみ}I love you too, 
 <0509> -kun.
 <0510> \{ことみ}I really, really love you.
 <0511> \{ことみ}I've loved you ever since we met.
@@ -558,7 +558,7 @@
 <0549> -kun, if you ever go away, I know I'd cry.
 <0550> \{ことみ}I don't think my tears would ever stop.
 <0551> \{ことみ}I might not notice even when you're by my side.
-<0552> \{ことみ}I might even hate you,
+<0552> \{ことみ}I might even hate you, 
 <0553> -kun...
 <0554> \{ことみ}Even so...
 <0555> \{ことみ}Will you always be with me?
@@ -576,9 +576,9 @@
 <0567> \{ことみ}
 <0568> -kun, you're here.
 <0569> \{ことみ}You're here to get me.
-<0570> \{ことみ}You're really warm,
+<0570> \{ことみ}You're really warm, 
 <0571> -kun.
-<0572> \{ことみ}And I really, really love you,
+<0572> \{ことみ}And I really, really love you, 
 <0573> -kun.
 <0574> \{ことみ}That's why...
 <0575> \{ことみ}Just watching isn't enough for me.
@@ -649,11 +649,11 @@
 <0640> ..."
 <0641> \{ことみ}"...and today, you."
 <0642> Our eyes lock.
-<0643> \{ことみ}You are
+<0643> \{ことみ}You are 
 <0644> -kun.
 <0645> A light comes back into her.
 <0646> \{ことみ}
-<0647> -kun is
+<0647> -kun is 
 <0648> -kun.
 <0649> She whispers my name.
 <0650> \{ことみ}My dearest one.

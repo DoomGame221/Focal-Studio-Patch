@@ -1,0 +1,614 @@
+// Resources for SEEN1503.TXT
+
+#character '％Ａ'
+#character '＊Ｂ'
+#character '風子'
+#character '春原'
+#character '幸村'
+#character '声'
+#character '早苗'
+
+<0000> May 3 (Sat.)
+<0001> \{\l{A}}It is kind of exciting to go to school on a holiday.
+<0002> \{\m{B}}Yeah, I guess so...
+<0003> The air smells different from usual, too.
+<0004> This is the smell of a building without people. I find it refreshing.
+<0005> \{風子}...
+<0006> Fuko swings her eyes around the empty corridor.
+<0007> \{\l{A}}But why is school still open during a holiday?
+<0008> \{\m{B}}Maybe the teacher in charge just got negligent?
+<0009> \{\l{A}}If that's the case, we must tell them. What if a thief gets in?
+<0010> \{\m{B}}No... It's fine.
+<0011> \{\l{A}}Huh? Why is that?
+<0012> \{\m{B}}It must be our luck.
+<0013> \{\m{B}}Because we're trying to do something good for her, God's made things easier for us...
+<0014> \{\l{A}}Then we should be thankful to God.
+<0015> \{\m{B}}Yeah.
+<0016> \{春原}Yo. So you've finally come.
+<0017> Sunohara calls out to us as he walks closer.
+<0018> \{春原}How did I do? Seriously though, stealing the keys was way too easy...
+<0019> *CRACK*\shake{3}
+<0020> \{春原}THAT HURTS! What are you trying to do?!
+<0021> \{\l{A}}
+<0022> -kun, don't you feel sorry for Sunohara-san, suddenly hitting him like that?
+<0023> \{\m{B}}It's a greeting.
+<0024> \{春原}What kind of greeting is that?!
+<0025> \{\m{B}}Just take us to the classroom already.
+<0026> \{春原}You must be a demon after all...
+<0027> We follow Sunohara to the second floor, where the First Year classrooms are located.
+<0028> \{春原}Here we are.
+<0029> Sunohara quickly opens the door.
+<0030> He must have prepared the key to the classroom beforehand.
+<0031> \{\m{B}}If we were in an RPG, you'd be the thief.
+<0032> I slap his shoulder lightly as I say that.
+<0033> \{春原}Don't act like you're taking pity on me!
+<0034> \{\l{A}}It's my classroom from my first year. This sure takes me back!
+<0035> \{\m{B}}Sounds about right. You've got like one year's worth of nostalgia more than us.
+<0036> \{\l{A}}Hmm... 
+<0037> , do you hate me?
+<0038> \{\m{B}}Nope, I love you.
+<0039> \{\l{A}}Th-Thank you very much...
+<0040> \{\l{A}}...
+<0041> \{\l{A}}Ah! I almost got distracted just now!
+<0042> \{\m{B}}About what?
+<0043> \{\l{A}}If you really love me... please stop saying that stuff about my being a repeater so much...
+<0044> \{\m{B}}I told you before, you care about that way too much!
+<0045> \{春原}Listen, listen, you two.
+<0046> Sunohara taps our shoulders at the same time.
+<0047> \{\m{B}}What?
+<0048> \{春原}Fuko-chan still hasn't come in. Are you okay with that?
+<0049> \{\m{B}}Huh?
+<0050> We turn our heads to see Fuko still standing before the entrance, staring dazedly in our direction.
+<0051> \{\m{B}}What are you doing?
+<0052> \{風子}...It's kind of unnerving.
+<0053> \{\m{B}}Why?
+<0054> \{風子}It's the first time Fuko's ever entered a classroom for an actual class.
+<0055> Now that she mentions it...
+<0056> Fuko's never taken a single class at this school.
+<0057> \{\l{A}}Fu-chan, come here.
+<0058> \{\l{A}}We're Fu-chan's classmates.
+<0059> \{\l{A}}We're friends.
+<0060> \{\l{A}}Let's talk until the class starts.
+<0061> *Nod*
+<0062> With a nod, Fuko slowly lifts one leg to go over the door threshold.
+<0063> She then hurries toward \l{A} with small steps, making pitter-patter sounds.
+<0064> \{\l{A}}Good morning, Fu-chan.
+<0065> \{風子}Good morning.
+<0066> \{\l{A}}What did you watch on TV yesterday?
+<0067> \{風子}We watched together.
+<0068> \{\l{A}}That's right, ehehe...
+<0069> They're just shooting the breeze.
+<0070> But I have no doubt that Fuko's finding such an ordinary thing to be pleasantly unfamiliar.  
+<0071> \{\l{A}}I'm so looking forward to the classes.
+<0072> \{風子}Fuko feels so nervous right now.
+<0073> \{\l{A}}It'll be fine. I'm sure the teacher's a very gentle person.
+<0074> \{\l{A}}Is that right, 
+<0075> ?
+<0076> \{\m{B}}Yeah, well, he's just a senile old geezer. So it's not so much being gentle as it is he just doesn't have any strength left to be angry.
+<0077> \{\l{A}}You're being rude to him.
+<0078> \{\l{A}}Koumura-sensei has helped me out a lot.
+<0079> \{\l{A}}He's a very kind teacher.
+<0080> \{春原}Don't tell me the teacher you recruited is old Koumura...
+<0081> \{\m{B}}That's exactly what I've been saying.
+<0082> \{春原}At the speed he talks, the sun will go down before first period's over.
+<0083> \{\m{B}}What's wrong with that? We're in no hurry.
+<0084> \{\l{A}}That's right. It's just as 
+<0085> \ said.
+<0086> Yes. This is not like our usual entrance exam geared classes.
+<0087> We're taking this class because we want to take it. That's all there is to it.
+<0088> \{春原}Are you serious...?
+<0089> \{春原}Did he really say he'd come? Why is he so late...?
+<0090> \{幸村}Here I am.
+<0091> \{春原}Eeek!
+<0092> I don't know how long he's been there, but Koumura is already standing at his podium.
+<0093> \{\l{A}}Good morning, Koumura-sensei!
+<0094> \{幸村}Hmm... 'Morning.
+<0095> \{春原}Why didn't you say anything when you arrived?! You almost gave me a heart attack!
+<0096> \{\l{A}}Sunohara-san, the way you're talking is too rough.
+<0097> \{\l{A}}We're the ones who need Koumura-sensei's help.
+<0098> \{春原}Who cares if we need his help? I've never been polite to any teachers before.
+<0099> \{幸村}Hmm, well... I'm used to it.
+<0100> \{\l{A}}I'm so sorry we are all inadequate students.
+<0101> \{\l{A}}We're under your care for the day.
+<0102> \l{A} bows deeply before him.
+<0103> \{幸村}Hmm, well... you're not the worst class I've taught.
+<0104> \{幸村}Well, then, can you return to your seats?
+<0105> We all sit in the front, making a row in front of the podium.
+<0106> \{幸村}Hm...
+<0107> \{\m{B}}What's wrong?
+<0108> \{幸村}There's someone I haven't seen before.
+<0109> \{\m{B}}Ah, you mean her?
+<0110> \{\l{A}}She's Fuko-chan. Her name is Fuko Ibuki.
+<0111> \l{A} has forgotten to hide the family name.
+<0112> \{\m{B}}You idiot!
+<0113> \{\l{A}}Ah...
+<0114> That's right. Fuko's sister used to be a teacher at this school.
+<0115> I'm sure Koumura remembers her.
+<0116> \{幸村}...
+<0117> I wonder what he thinks, hearing that unusual name...
+<0118> \{幸村}...How cute.
+<0119> *Fwump*
+<0120> I slip and fall down onto the floor.
+<0121> \{\l{A}}
+<0122> , you made your uniform dirty.
+<0123> \{\m{B}}Yeah, I know...
+<0124> As I stand up, \l{A} comes behind me and brushes the dirt off my back.
+<0125> It was silly of me to expect Koumura's senile brain to connect between Fuko and her sister...
+<0126> \{幸村}Well, then...
+<0127> \{幸村}For the first period...
+<0128> \{幸村}...
+<0129> \{幸村}Hmm...
+<0130> \{幸村}...
+<0131> \{幸村}...We'll learn modern Japanese.
+<0132> \{春原}Someone please wind him up─!
+<0133> \{\l{A}}Sunohara-san, please don't scream in the middle of class.
+<0134> \{\m{B}}You sound like the class rep.
+<0135> \{\l{A}}Huh? I didn't mean to...
+<0136> \{\l{A}}I'm so sorry. I just did that without thinking...
+<0137> \{\m{B}}No, it's fine. Hey, Grandpop, she's the class rep, okay?
+<0138> \{幸村}Hmm...
+<0139> \{\l{A}}Of course I am not! Someone... like me can't be the class rep.
+<0140> \{\m{B}}But you're the most respected person here.
+<0141> \{\l{A}}Not at all! No matter how you look at it, 
+<0142> \ is more...
+<0143> \{春原}If he's the class rep, I'm going home.
+<0144> \{\l{A}}But...
+<0145> \{\m{B}}That's how it is, \l{A}.
+<0146> \{\m{B}}Even though this class is full of inadequate students...
+<0147> \{\m{B}}They're all willing to listen to you. So be confident.
+<0148> \{\l{A}}...
+<0149> \{\l{A}}Okay... I understand.
+<0150> \{\l{A}}I'll do my best as the class rep.
+<0151> \{\l{A}}Everyone, please cooperate with me.
+<0152> \l{A} stands up, turns to us, and bows.
+<0153> There are not many of us here, but the applause for \l{A} as the new class rep echoes throughout the classroom.
+<0154> \{\l{A}}Thank you very much.
+<0155> Still somewhat embarrassed, \l{A} sits down.
+<0156> \{\m{B}}Well, then, please proceed with your first job.
+<0157> \{\l{A}}Huh, what could it be?
+<0158> \{\m{B}}Come on, the class can't start without it.
+<0159> \{\l{A}}Hmm... Right. I'll pass the snacks around to everyone!
+<0160> \{\m{B}}Have you ever seen any class reps doing that?
+<0161> \{\l{A}}I don't think so.
+<0162> \{\m{B}}This isn't kindergarten.
+<0163> \{\l{A}}But if that's not it, what else could it be...
+<0164> \{\m{B}}Try to remember. What's being class rep all about?
+<0165> \{\m{B}}Using your voice to pull everyone together toward the class.
+<0166> \{\l{A}}Ah...
+<0167> \{\l{A}}That's right. I'm so sorry. How could I have forgotten about that.
+<0168> \{\l{A}}All right, everyone, please do as I say.
+<0169> Here comes the overly serious class rep.
+<0170> \{春原}Of course, just leave it to me. Who do you think I am!
+<0171> Just what are you intending to do?
+<0172> \{\l{A}}Stand up!
+<0173> \l{A} gives out the first command.
+<0174> We all stand up.
+<0175> \{\l{A}}Bow!
+<0176> We lower our heads.
+<0177> \{\l{A}}Please take care of us!
+<0178> \{幸村}Hmm...
+<0179> \{\l{A}}Sit down!
+<0180> We sit down at the same time.
+<0181> \{\l{A}}Phew... that was intense...
+<0182> \{\l{A}}For someone like me to issue those orders...
+<0183> \{\l{A}}Everyone, thank you very much for your cooperation!
+<0184> OK. That sounds like something a representative would say, but not of a class.
+<0185> \{幸村}Well, then, let's begin class...
+<0186> \{幸村}...
+<0187> \{幸村}Open your books to...
+<0188> \{幸村}...
+<0189> \{幸村}... what page should I teach from?
+<0190> \{\m{B}}That's for you to decide...
+<0191> \{幸村}Hmm...
+<0192> \{幸村}All right, open your books to... page 9.
+<0193> In the end, he chooses to start from the beginning.
+<0194> \{幸村}Now, stand up and read that passage for the class...
+<0195> Koumura narrows his eyes at Fuko.
+<0196> \{風子}Mm...
+<0197> Fuko tightly closes her eyes.
+<0198> \{幸村}Hmm, Ibuki-kun.
+<0199> \{風子}How did you find Fuko?!
+<0200> You're not hiding at all!
+<0201> \{風子}If she had to choose, Fuko prefers listening to reading.
+<0202> \{幸村}Hmm... is that so? Nothing for it, then.
+<0203> \{\m{B}}Wait, don't you think something's wrong here?
+<0204> \{\m{B}}You! When the teacher assigns you something, you can't just turn it down! And you! When a student refuses to do what you tell them, do something about it!
+<0205> \{\l{A}}
+<0206> , please be quiet.
+<0207> \{\m{B}}So I'm the one in the wrong here─?!
+<0208> \{春原}Heh, in case you missed it, she just scolded you.
+<0209> \{\l{A}}Fu-chan, try your best to read the text.
+<0210> \{幸村}Hmm... Just as the class rep said.
+<0211> \{幸村}Even if it's not something you're good at... try and get better at it.
+<0212> \{幸村}If you do, new discoveries...
+<0213> \{幸村}...may occur to you.
+<0214> \{\l{A}}That's right. You may come to like reading aloud.
+<0215> \{風子}...
+<0216> \{\l{A}}Don't give up, Fu-chan. It's a challenge!
+<0217> \{風子}...Understood. Fuko will try to read it.
+<0218> Finally, Fuko works up enough courage to hold the textbook and stands up.
+<0219> \{風子}...
+<0220> But perhaps still not enough to start reading.
+<0221> Or is she trying to restrain the excitement of this very moment?
+<0222> \{風子}...
+<0223> \{風子}Fuko doesn't know the first word.
+<0224> *Slide* I fall out of my chair.
+<0225> \{幸村}Hmm... It's "zuisou."
+<0226> \{風子}Zuisou...
+<0227> She has finally started with the reading.
+<0228> \{幸村}Hmm... That's enough.
+<0229> Koumura calls stop at the end of a paragraph.
+<0230> \{風子}Phew...
+<0231> *Clap* *Clap*
+<0232> \l{A} is clapping her hands.
+<0233> Sunohara decides to follow \l{A} and starts clapping.
+<0234> \{\l{A}}Fu-chan, you read really well.
+<0235> \{\l{A}}How do I put it? It was like the scenery was right before my eyes. I was really moved.
+<0236> The reading was not very good, but her determination did reach me.
+<0237> That's why I'm clapping for her, too.
+<0238> \{幸村}Hmm... Well done.
+<0239> \{風子}Fuko has come to like reading now!
+<0240> Isn't that a bit too quick?!
+<0241> \{風子}...
+<0242> \{\m{B}}(So she can enter that state in this circumstance, too...)
+<0243> Fuko must be very pleased with the result. Ever since she sat back down, she's been swaying her legs about like a dog wagging its tail.
+<0244> \{幸村}Hmm...
+<0245> \{幸村}It's about time to end the class...
+<0246> Koumura says as he looks up at the reddish sky outside the window. 
+<0247> \{\m{B}}\l{A}.
+<0248> \{\l{A}}Ah, yes!
+<0249> \{\l{A}}Stand up!
+<0250> \{\l{A}}Bow!
+<0251> \{\l{A}}Thank you very much!
+<0252> All of us bow down to Koumura.
+<0253> And like that... the school day just for us comes to an end.
+<0254> \{\m{B}}Gracias, Grandpop.
+<0255> Everyone else has left the classroom, leaving only Koumura and me behind. It's time to thank him properly.
+<0256> \{\m{B}}Get plenty of rest tomorrow.
+<0257> \{幸村}Is that girl...
+<0258> \{\m{B}}What?
+<0259> \{幸村}Ibuki-sensei's little sister?
+<0260> I didn't expect him to ask that.
+<0261> \{\m{B}}Ah, well, not really...
+<0262> That's why... I can't deny it more naturally.
+<0263> \{幸村}Hmm... I'm glad she looks fine...
+<0264> So he did know after all.
+<0265> He knows about Fuko's accident...
+<0266> And even her condition in the hospital.
+<0267> \{\m{B}}Grandpop... Are you close to Kouko-san?
+<0268> \{幸村}Hmm... I would say so.
+<0269> \{\m{B}}I see...
+<0270> \{幸村}Hmm...
+<0271> \{幸村}She'd been tormented for so long...
+<0272> \{幸村}I'm really glad for her...
+<0273> \{\m{B}}...
+<0274> Ah, just what is this feeling I'm having...
+<0275> This very moment...
+<0276> From those few words Koumura uttered...
+<0277> I can feel the pain Kouko-san has been...
+<0278> Enduring all those days...
+<0279> And that pain...
+<0280> ...has not ended even now.
+<0281> \{\m{B}}Yep, very kind.
+<0282> \{\l{A}}See? I'm so glad.
+<0283> \{\m{B}}Because you're the teacher.
+<0284> \{\l{A}}Excuse me?
+<0285> \{\m{B}}You, the teacher role.
+<0286> \{\l{A}}I'm sorry, could you please repeat that again?
+<0287> \{\m{B}}You are going to play the teacher's role.
+<0288> \{\l{A}}The teacher's role means...
+<0289> \{\m{B}}Standing up in the front and teaching everyone.
+<0290> \{\l{A}}Now hang on. Not only is this the first I've heard of this, it's also not something I'm capable of!
+<0291> \{\m{B}}I couldn't find anyone to do it. There's nothing else I can do.
+<0292> \{\l{A}}Even so, I'm not the right person for the job.
+<0293> \{\l{A}}Not to mention there's still 
+<0294> \ and Sunohara-san.
+<0295> \{\m{B}}Sunohara's an idiot, so it's impossible for him.
+<0296> \{春原}It's unbelievable how rude you can be!
+<0297> \{\m{B}}And my grades ain't that good, either...
+<0298> \{\m{B}}How about yours?
+<0299> \{\l{A}}Mine are... just average.
+<0300> \{\m{B}}It's decided, then.
+<0301> \{\l{A}}Please wait! We can't decide who plays the teacher just based on the grades!
+<0302> \{\m{B}}Then we'll go with age. Whoever's oldest.
+<0303> \{\l{A}}...
+<0304> \{\l{A}}
+<0305> , do you hate me?
+<0306> \{\m{B}}I already told you I love you.
+<0307> \{\m{B}}Even more than that, I'm madly in love with you.
+<0308> \{\l{A}}Th-Thank you very much...
+<0309> \{\l{A}}...
+<0310> \{\l{A}}Ah, you're trying to distract me again!
+<0311> \{\m{B}}About what?
+<0312> \{\l{A}}I can't be the teacher. I'm best being a student.
+<0313> \{\l{A}}I want to sit next to Fu-chan for that class.
+<0314> \{\m{B}}Then who's gonna do it?
+<0315> \{\l{A}}I think 
+<0316> \ should do it.
+<0317> \{\l{A}}
+<0318> 's mode of speech is really rough, just like a teacher's.
+<0319> \{\m{B}}What the hell kind of reason is that?!
+<0320> \{春原}Now, now. Calm down, you two.
+<0321> \{春原}Rock-paper-scissors exists for a reason, you know?
+<0322> \{\m{B}}Yeah, I guess so...
+<0323> \{\l{A}}It's a good idea... Let's do it.
+<0324> \{\m{B}}...
+<0325> \{春原}Wait, why are you two looking at me?
+<0326> \{\m{B}}You have to join in, too!
+<0327> \{春原}Are you serious?!
+<0328> \{\m{B}}Of course I am. Don't think you can pretend to be an outsider, lowly underling!
+<0329> \{春原}I'm not an underling! I'm the servant!
+<0330> \{\m{B}}What's the difference?!
+<0331> \{\l{A}}Well, is everyone ready?
+<0332> \{\m{B}}Yeah...
+<0333> \{\l{A}}Rock-paper...
+<0334> Rock
+<0335> Scissors
+<0336> Paper
+<0337> \{\l{A}}Scissors!
+<0338> Mine is rock. \l{A}'s is scissors. Sunohara's is rock.
+<0339> \{\l{A}}Ah...
+<0340> \{\m{B}}It's you after all.
+<0341> \{\l{A}}Fu-chan, I'm sorry...
+<0342> \{\l{A}}I have to be the teacher...
+<0343> \{\l{A}}So I can't take the class with you...
+<0344> \{\l{A}}Scissors!
+<0345> Mine is scissors. \l{A}'s is also scissors. Sunohara's is rock.
+<0346> \{春原}Yes! I'm first place!
+<0347> \{\l{A}}Well, then, 
+<0348> , let's do it...
+<0349> \{\m{B}}Yeah...
+<0350> \{\l{A}}Rock-paper...
+<0351> Rock
+<0352> Scissors
+<0353> Paper
+<0354> \{\l{A}}Scissors!
+<0355> Mine is rock. \l{A}'s is paper.
+<0356> \{\l{A}}I won!
+<0357> \{\m{B}}Gaah...
+<0358> \{\m{B}}Me, the teacher...?
+<0359> \{\l{A}}That's right. 
+<0360> \ is the teacher.
+<0361> \{\m{B}}You there, what's with that hair? Did you dye it?
+<0362> \{\l{A}}I didn't dye it. And please don't start a hair examination out of the blue.
+<0363> \{\m{B}}I'm a stern teacher.
+<0364> \{\l{A}}That's not true. You may have a foul mouth, but I know you're kind.
+<0365> \{\m{B}}Tsk...
+<0366> \{\l{A}}Scissors!
+<0367> Mine is scissors. \l{A}'s is paper.
+<0368> \{\l{A}}Scissors!
+<0369> Mine is paper. \l{A}'s is also paper.
+<0370> \{\l{A}}Another...
+<0371> Rock
+<0372> Scissors
+<0373> Paper
+<0374> \{\l{A}}Match!
+<0375> Mine is rock. \l{A}'s is scissors.
+<0376> \{\l{A}}Match!
+<0377> Mine is scissors. Nagisa's is also scissors.
+<0378> \{\m{B}}Can't you choose another hand for a change?
+<0379> \{\l{A}}Even though you say that, you're obviously going to change your hand, too!
+<0380> If it goes on like this, the game won't end...
+<0381> I decide to choose another hand.
+<0382> \{\l{A}}Another...
+<0383> Rock
+<0384> Paper
+<0385> \{\l{A}}Match!
+<0386> Mine is rock. \l{A}'s is paper.
+<0387> \{\l{A}}Match!
+<0388> Mine is paper. \l{A}'s is rock.
+<0389> \{\l{A}}Match!
+<0390> Mine is paper. \l{A}'s is scissors.
+<0391> \{\l{A}}Scissors!
+<0392> Mine is paper. \l{A}'s is scissors. Sunohara's is rock.
+<0393> \{\l{A}}Another...
+<0394> Rock
+<0395> Scissors
+<0396> Paper
+<0397> \{\l{A}}Match!
+<0398> Mine is rock. \l{A}'s is scissors. Sunohara's is also scissors.
+<0399> \{\m{B}}Yes! I'm out.
+<0400> \{\l{A}}Sunohara-san... Are you ready?
+<0401> \{春原}Yeah!
+<0402> \{\l{A}}Rock-paper...
+<0403> \{\l{A}}Scissors!
+<0404> \l{A}'s is rock. Sunohara's is scissors.
+<0405> \{\l{A}}I won!
+<0406> \{春原}I-I have lost...
+<0407> \{\m{B}}To think that the most unsuitable candidate is to become the teacher...
+<0408> \{春原}Fine! I'll do it!
+<0409> \{春原}I'll leave you bastards without a second's rest with my awesome teaching method!
+<0410> \{\l{A}}Match!
+<0411> Mine is scissors. \l{A}'s is scissors. Sunohara's is also scissors.
+<0412> \{\m{B}}Someone please change the hand already!
+<0413> \{春原}You're gonna change your hand, too, aren't you? As if I would fall for that trick!
+<0414> If it goes on like this, the game won't end...
+<0415> I decide to choose another hand.
+<0416> \{\l{A}}Another...
+<0417> Rock
+<0418> Paper
+<0419> \{\l{A}}Match!
+<0420> Mine is paper. \l{A}'s is scissors. Sunohara's is also scissors.
+<0421> \{声}Everyone please go to your seats~
+<0422> Suddenly, a voice comes from the entrance.
+<0423> Surprised, we turn around to look and...
+<0424> \{早苗}The class is about to start~
+<0425> ...Sanae-san's already standing there.
+<0426> \{\l{A}}Mom!
+<0427> \{早苗}It's not "Mom." You have to call me "teacher" here.
+<0428> \{\l{A}}You surprised me... But I'm really glad you're going to be the teacher.
+<0429> \{早苗}I'll always be there when my daughter's in trouble.
+<0430> Must be the old man's scheme. He was there last night when I was talking to \l{A}.
+<0431> \{春原}Hang on. Who's this person?
+<0432> Sunohara comes next to me and asks.
+<0433> \{\m{B}}Actually, it's me who was in trouble.
+<0434> \{早苗}Is that so. Of course, I'll be there if 
+<0435> -san's in trouble, too!
+<0436> Seriously, I can't say how thankful I am.
+<0437> Must be the old man's scheme. He was there last night when I was talking to \l{A}.
+<0438> \{春原}Hang on. Who's this person?
+<0439> Sunohara comes next to me and asks.
+<0440> \{春原}Lucky~
+<0441> Sunohara's ass is saved.
+<0442> Must be the old man's scheme. He was there last night when I was talking to \l{A}.
+<0443> \{春原}Tell me, who is this person?
+<0444> \{\m{B}}She's Sanae-san, \l{A}'s mother.
+<0445> \{春原}Seriously?!
+<0446> \{\m{B}}What's wrong with you?
+<0447> \{春原}Yon damsel hath a pleasing form...
+<0448> \{\m{B}}Just what era were you born in?
+<0449> \{春原}So her name is Sanae-san... I wonder if she has a boyfriend. She must already have a boyfriend.
+<0450> \{\m{B}}She has a husband.
+<0451> \{春原}WHAAAAT?!
+<0452> This guy is an idiot...
+<0453> \{\m{B}}How did you think \l{A} came into being?
+<0454> \{春原}Well... it's because she doesn't look like she could have a kid already.
+<0455> \{\m{B}}You never listen to what people say, do you?
+<0456> \{春原}Wooo... this is going to be one exciting class.
+<0457> Someone here has gotten into the mood of school dramas from 10 years ago.
+<0458> We all sit in the front, making a row in front of the podium.
+<0459> \{早苗}All right, first I'll take attendance.
+<0460> \{春原}Yeeeeees!
+<0461> I'll say it again, he's an idiot.
+<0462> \{早苗}But since this is the first class, I think we should start by introducing ourselves.
+<0463> \{早苗}Let's start from the right.
+<0464> \{春原}Yes Ma'am. Number one, Youhei Sunohara.
+<0465> \{春原}It's written as "Spring" for "Su" and "Hara" from "Nohara" which means "field." Together they read "Sunohara."
+<0466> \{早苗}What a beautiful name.
+<0467> \{\m{B}}Sensei!
+<0468> I raise my hand.
+<0469> \{早苗}Yes, what is it?
+<0470> \{\m{B}}Sunohara-kun is an idiot.
+<0471> \{春原}Don't tell her things like that!
+<0472> \{早苗}Sunohara-kun.
+<0473> \{春原}Yes?
+<0474> \{早苗}You can cover for it with your vigor!
+<0475> \{春原}Gaah...
+<0476> \{春原}Sanae-sensei, I'm not an idiot!
+<0477> \{早苗}Next person, please.
+<0478> \{春原}Guohhh... She thinks I'm an idiot now...
+<0479> \{\m{B}}Don't worry. She would have known about it sooner or later.
+<0480> \{春原}
+<0481> , you bastard─!
+<0482> \{早苗}You there, private talk isn't allowed in class.
+<0483> \{早苗}If you want to say something, tell your teacher, okay?
+<0484> \{春原}Tsk...
+<0485> Sanae-san seems to be unnecessarily used to handling students. 
+<0486> \{\m{B}}
+<0487> \ 
+<0488> . I'm the school's official loafer.
+<0489> \{早苗}Very good. Going at your own pace is the best, right?
+<0490> \{春原}What's with the difference in treatment?!
+<0491> \{早苗}Next person, please.
+<0492> \{\l{A}}I'm Nagisa Furukawa.
+<0493> \{\l{A}}
+<0494> \ and Sunohara-san seem to be joking around, but... I want to take the class seriously!
+<0495> \{早苗}Thank you very much.
+<0496> \{\m{B}}What a disaster. To think that I would be put into the same category as this idiot!
+<0497> \{春原}I should be the one saying that!
+<0498> \{早苗}Next, please.
+<0499> \{風子}It's Ibuki...
+<0500> \{\l{A}}Wah...
+<0501> \l{A} covers Fuko's mouth with her hand right before she slips out the name.
+<0502> \{\l{A}}(It's not "Ibuki," it's "Isogai.")
+<0503> \{風子}(Ah, that's right...)
+<0504> \{風子}It's Fuko Isogai.
+<0505> \{風子}Favorite thing is starfish.
+<0506> \{早苗}Yes, very well done.
+<0507> \{早苗}Now that I've learned all your names, let's commence the class.
+<0508> \{春原}Ahh, I'm so excited─!
+<0509> \{春原}Why is she not wearing a skirt?!
+<0510> \{\l{A}}Sunohara-san, please don't scream out weird things during class.
+<0511> \{\m{B}}You sound like the class rep.
+<0512> \{\l{A}}Huh? I didn't mean to...
+<0513> \{\l{A}}I'm so sorry. I just did that without thinking...
+<0514> \{\m{B}}No, it's fine. Sanae-sensei, that's because she's the class rep.
+<0515> \{早苗}Okay, I got it.
+<0516> \{\l{A}}Of course I am not! Someone... like me can't be the class rep.
+<0517> \{\m{B}}But you're the most respected person here.
+<0518> \{\l{A}}Not at all! No matter how you look at it, 
+<0519> \ is more...
+<0520> \{春原}If he's the class rep, I'm going home.
+<0521> \{\l{A}}But...
+<0522> \{\m{B}}That's how it is, \l{A}.
+<0523> \{\m{B}}Even though this class is full of inadequate students...
+<0524> \{\m{B}}They're all willing to listen to you. So be confident.
+<0525> \{\l{A}}...
+<0526> \{\l{A}}Okay... I understand.
+<0527> \{\l{A}}I'll do my best as the class rep.
+<0528> \{\l{A}}Everyone, please cooperate with me.
+<0529> \l{A} stands up, turns to us, and bows.
+<0530> There are not many of us here, but the applause for \l{A} as the new class rep resounds through the classroom.
+<0531> \{\l{A}}Thank you very much.
+<0532> Still somewhat embarrassed, \l{A} sits down.
+<0533> \{\m{B}}Well, then, please proceed with your first job.
+<0534> \{\l{A}}Huh, what could it be?
+<0535> \{\m{B}}Come on, the class can't start without it.
+<0536> \{\l{A}}Hmm... Right. I'll pass the snacks around to everyone!
+<0537> \{\m{B}}Have you ever seen any class reps doing that?
+<0538> \{\l{A}}I don't think so.
+<0539> \{\m{B}}This isn't kindergarten.
+<0540> \{\l{A}}But if that's not it, what else could it be...
+<0541> \{\m{B}}Try to remember. What's being class rep all about?
+<0542> \{\m{B}}Using your voice to pull everyone together toward the class.
+<0543> \{\l{A}}Ah...
+<0544> \{\l{A}}That's right. I'm so sorry. How could I have forgotten about that?
+<0545> \{\l{A}}All right, everyone, please do as I say.
+<0546> Here comes the overly serious class rep.
+<0547> \{春原}Of course, just leave it to me. Who do you think I am?!
+<0548> Just what are you intending to do?
+<0549> \{\l{A}}Stand up!
+<0550> \l{A} gives out the first command.
+<0551> We all stand up.
+<0552> \{\l{A}}Bow!
+<0553> We lower our heads.
+<0554> \{\l{A}}Please take care of us!
+<0555> \{早苗}Yes, please take care of me, too.
+<0556> \{\l{A}}Sit down!
+<0557> We sit down at the same time.
+<0558> \{\l{A}}Phew... that was intense...
+<0559> \{\l{A}}For someone like me to issue those orders...
+<0560> \{\l{A}}Everyone, thank you very much for your cooperation!
+<0561> OK. That sounds like something a representative would say, but not of a class.
+<0562> \{早苗}Well, then, let us begin.
+<0563> \{早苗}We will use only the blackboard, without textbooks, so make sure you pay attention, okay?
+<0564> \{春原}You know I will!
+<0565> \{\m{B}}I wonder what you're going to pay attention to...
+<0566> The class covers high school math.
+<0567> I can't help but be amazed at how Sanae-san can write the solutions to the formulas on the blackboard without using a textbook.
+<0568> \{\m{B}}(Just what is she...)
+<0569> \{早苗}Now, about this problem...
+<0570> Sanae-san's eyes stop at Fuko.
+<0571> \{風子}Mm...
+<0572> Fuko tightly closes her eyes.
+<0573> \{早苗}Do you want to try solving it, Fuko-chan?
+<0574> \{風子}How did you find Fuko?!
+<0575> You're not hiding at all!
+<0576> \{風子}If you have to know, Fuko is bad at math.
+<0577> \{早苗}All the more reason to try.
+<0578> \{早苗}Let's solve this hard problem together and wake up your love for math!
+<0579> \{風子}It won't wake up.
+<0580> \{早苗}It will. If you can solve this hard problem, other problems will become really simple. It'll be a lot of fun.
+<0581> \{風子}...
+<0582> \{早苗}Come here quickly. I can't wait to solve this problem with Fuko-chan!
+<0583> \{風子}Fuko can wait.
+<0584> \{風子}But it'll be fun to try to solve it with you.
+<0585> \{早苗}Absolutely!
+<0586> Fuko stands up from her chair and walks to the blackboard.
+<0587> \{早苗}Firstly, let's try to remember what we learned just a moment ago.
+<0588> \{風子}Yes.
+<0589> Sanae-san is teaching her very patiently.
+<0590> Fuko writes the formulas on the board. They look kind of like earthworms.
+<0591> \{春原}Fwaaah... sleepy...
+<0592> After quite some time...
+<0593> \{風子}Ah... done.
+<0594> \{早苗}That's correct!
+<0595> \{早苗}Very well done. Not everyone can solve this.
+<0596> \{風子}Is that true...
+<0597> \{風子}Fuko has come to like math now!
+<0598> Isn't that a bit too quick?!
+<0599> \{風子}...
+<0600> \{\m{B}}(So she can enter that state in this circumstance, too...)
+<0601> She must be very pleased with the result. Ever since she sat back down, she's been swaying her legs about like a dog wagging its tail.
+<0602> And just like that, we spend the whole day at school.
+<0603> Even if it's only for a brief moment, we've become classmates.

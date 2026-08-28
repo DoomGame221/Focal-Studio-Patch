@@ -2,7 +2,7 @@
 
 #character '＊Ｂ'
 #character 'ことみ'
-#character '古Í'
+#character '古河'
 #character '椋'
 #character '杏'
 
@@ -108,7 +108,7 @@
 <0099> \{ことみ}Then...
 <0100> \{ことみ}Can I take you apart?
 <0101> \{\m{B}}Please put me back together when you're done.
-<0102> \{ことみ}How hard is it to put you back together,
+<0102> \{ことみ}How hard is it to put you back together, 
 <0103> -kun?
 <0104> \{\m{B}}I never took myself apart, so I don't know.
 <0105> \{ことみ}Are you easier to build than an alarm clock?
@@ -151,7 +151,7 @@
 <0142> \{ことみ}??
 <0143> I should change the subject.
 <0144> \{\m{B}}By the way, you're wearing the same dress as yesterday.
-<0145> \{ことみ}Um... you don't like it,
+<0145> \{ことみ}Um... you don't like it, 
 <0146> -kun?
 <0147> She looks down at her chest and asks quietly.
 <0148> \{\m{B}}No, I think it looks good on you. I said the same thing yesterday.
@@ -169,11 +169,11 @@
 <0160> \{\m{B}}Now then, where do you want to go today?
 <0161> \{ことみ}Um...
 <0162> \{ことみ}There's a very wonderful place I know.
-<0163> \{ことみ}I think you'd love it,
+<0163> \{ことみ}I think you'd love it, 
 <0164> -kun.
 <0165> \{\m{B}}Is it somewhere I know about?
 <0166> \{ことみ}Yes.
-<0167> \{ことみ}It's a place you know,
+<0167> \{ことみ}It's a place you know, 
 <0168> -kun.
 <0169> \{\m{B}}Where is it?
 <0170> \{ことみ}Um...
@@ -184,7 +184,7 @@
 <0175> Considering how that stupid joke didn't lure Kyou out of hiding, this proves she's home sleeping right now.
 <0176> \{ことみ}?
 <0177> \{\m{B}}Okay, let's go. Come on.
-<0178> \{ことみ}Okay. Let's go,
+<0178> \{ことみ}Okay. Let's go, 
 <0179> -kun.
 <0180> Kotomi and I walk side by side.
 <0181> Our shoulders touch as we walk.
@@ -311,7 +311,7 @@
 <0302> \{ことみ}...
 <0303> \{ことみ}Oh...
 <0304> Her wiring makes the connection.
-<0305> \{ことみ}Um,
+<0305> \{ことみ}Um, 
 <0306> -kun, is that...
 <0307> \{ことみ}Is that really true?
 <0308> \{\m{B}}It's really true.
@@ -368,7 +368,7 @@
 <0359> -kun, would you like more apple pie?
 <0360> \{\m{B}}Didn't you just say you were saving it for a snack later?
 <0361> \{ことみ}Um...
-<0362> \{ことみ}But I want you to eat the whole thing,
+<0362> \{ことみ}But I want you to eat the whole thing, 
 <0363> -kun...
 <0364> \{ことみ}I'm full right now.
 <0365> \{\m{B}}Then I'll have some.
@@ -431,11 +431,11 @@
 <0422> \{ことみ}No, I'm happy to do it.
 <0423> \{ことみ}
 <0424> -kun, you really care about me.
-<0425> \{ことみ}When I'm with you,
+<0425> \{ことみ}When I'm with you, 
 <0426> -kun, I feel really happy.
 <0427> \{ことみ}But I want to care about you too.
 <0428> \{ことみ}That's why...
-<0429> \{ことみ}I want to do everything you want to do,
+<0429> \{ことみ}I want to do everything you want to do, 
 <0430> -kun...
 <0431> She squints a little as if she's waiting for an answer.
 <0432> Because of her low-cut dress, Kotomi looks more mature than usual.
@@ -454,7 +454,7 @@
 <0445> \{\m{B}}You don't want to?
 <0446> The moment I ask, her expression becomes brighter.
 <0447> \{ことみ}Yes, I will. That's very, very wonderful.
-<0448> \{ことみ}What kind of book would you like to hear,
+<0448> \{ことみ}What kind of book would you like to hear, 
 <0449> -kun?
 <0450> \{\m{B}}Well... for starters, let's go with one written by a Japanese author.
 <0451> \{\m{B}}And something that makes you feel good after reading.
@@ -499,7 +499,7 @@
 <0490> \{\m{B}}Okay, now you're talking crazy.
 <0491> \{ことみ}It's the violin act.
 <0492> \{\m{B}}Uh-huh. So it's a new genre.
-<0493> \{ことみ}♪ When the
+<0493> \{ことみ}♪ When the 
 <0494> \ flowers bloom~ I love it~
 <0495> She starts humming an incomprehensible song and scratches at the violin strings.
 <0496> \{\m{B}}
@@ -507,20 +507,20 @@
 <0498> I get an ominous feeling and turn around to find Furukawa behind me.
 <0499> She's boiling something in a large pot.
 <0500> \{\m{B}}What's with the pot?
-<0501> \{古Í}I'm boiling bread.
+<0501> \{古河}I'm boiling bread.
 <0502> \{\m{B}}Why the hell are you boiling bread?! \p
 <0503> Actually, that pot kinda smells. It smells dangerous.
-<0504> \{古Í}Starting tonight, the
+<0504> \{古河}Starting tonight, the 
 <0505> \ will all fall in love.
 <0506> I peer into a box sitting on the floor.
 <0507> \{\m{B}}Whoa...
-<0508> The box is filled to the brim with
+<0508> The box is filled to the brim with 
 <0509> .
-<0510> Furukawa scoops up the bread juice with a ladle and pours it on the
+<0510> Furukawa scoops up the bread juice with a ladle and pours it on the 
 <0511> \ in love.
-<0512> The Big
+<0512> The Big 
 <0513> \ Family soon becomes lifeless and turns a blackish color.
-<0514> \{古Í}Oh, the
+<0514> \{古河}Oh, the 
 <0515> ...
 <0516> The whole family died, and Furukawa panics at the sight.
 <0517> Such an abnormal turn of events.
@@ -531,7 +531,7 @@
 <0522> The cards scatter to the ground in her clumsiness, and she tries to pick them up.
 <0523> \{椋}...
 <0524> \{椋}I got it.
-<0525> \{椋}According to the fortune,
+<0525> \{椋}According to the fortune, 
 <0526> -san, you have schizophrenia.
 <0527> \{\m{B}}Who are you calling a schizo?! \p
 <0528> And how could you tell that by fortune telling anyway?
@@ -549,10 +549,10 @@
 <0540> \{\m{B}}At least listen to me in my own dream!
 <0541> \{椋}Um, excuse me. It seems that I might have to go to the hospital.
 <0542> \{\m{B}}And nothing you say makes any sense either!
-<0543> \{古Í}The
-<0544> ... the
+<0543> \{古河}The 
+<0544> ... the 
 <0545> ...
-<0546> \{ことみ}♪ Micchi the grass-eating
+<0546> \{ことみ}♪ Micchi the grass-eating 
 <0547> \ is...
 <0548> *Brrring* *Brrring* *Brrring*
 <0549> *Brrrrrrrrrring*
@@ -575,7 +575,7 @@
 <0566> \{\m{B}}Sorry.
 <0567> I think I fell asleep after Kotomi started reading.
 <0568> \{ことみ}It's okay.
-<0569> \{ことみ}I like to look at you when you're sleeping,
+<0569> \{ことみ}I like to look at you when you're sleeping, 
 <0570> -kun.
 <0571> \{\m{B}}I also like to sleep wherever you are, Kotomi.
 <0572> I stretch while still on the chair and look around.
@@ -624,7 +624,7 @@
 <0615> As I watch, she takes something from the bottom of her cloth bag.
 <0616> It's an old book.
 <0617> The leather cover is completely worn, making the title illegible.
-<0618> \{ことみ}I want you to hold on to this,
+<0618> \{ことみ}I want you to hold on to this, 
 <0619> -kun.
 <0620> She puts it in front of me.
 <0621> \{\m{B}}But isn't this really important to you?
@@ -657,7 +657,7 @@
 <0648> \{ことみ}I'll try not to come here as much as possible.
 <0649> \{ことみ}Being here won't be as fun as it was before.
 <0650> \{ことみ}It's more fun being with everyone.
-<0651> \{ことみ}It's more fun being with you,
+<0651> \{ことみ}It's more fun being with you, 
 <0652> -kun.
 <0653> \{ことみ}That's why I'll be with everyone.
 <0654> \{ことみ}I'll go to class, listen to the teachers, and try to be friends with everyone in class.

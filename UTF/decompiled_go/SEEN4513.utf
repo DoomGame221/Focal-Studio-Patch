@@ -3,7 +3,7 @@
 #character '椋'
 #character 'ことみ'
 #character '杏'
-#character '古Í'
+#character '古河'
 #character '＊Ｂ'
 #character '声'
 #character '教師'
@@ -23,7 +23,7 @@
 <0010> She sees us and runs up the hill.
 <0011> \{杏}'Morning.
 <0012> \{椋}Good... morning.
-<0013> \{古Í}Good morning.
+<0013> \{古河}Good morning.
 <0014> \{\m{B}}Good morning, Kotomi.
 <0015> \{ことみ}...
 <0016> She tilts her head to the side in confusion and looks at all of us.
@@ -38,28 +38,28 @@
 <0025> \{杏}So, about your present...
 <0026> She nudges Furukawa with her elbow while saying that.
 <0027> \{杏}Did you make it, Club Prez?
-<0028> \{古Í}Oh, yes. I'm terrible at drawing, so I'm not so sure about this...
+<0028> \{古河}Oh, yes. I'm terrible at drawing, so I'm not so sure about this...
 <0029> \{杏}Here's the presentation ceremony!
 <0030> Furukawa takes something from her bag and hands it to Kotomi.
 <0031> It's a slip of paper resembling a movie ticket.
 <0032> The left half of the paper shows a brown, gourd-shaped object.
 <0033> The artist must have been trying to draw a violin.
-<0034> Numerous
+<0034> Numerous 
 <0035> \ are dancing on the corners of the ticket.
-<0036> \{ことみ}Big
+<0036> \{ことみ}Big 
 <0037> \ Family?
-<0038> \{古Í}Yes. It's the Big
+<0038> \{古河}Yes. It's the Big 
 <0039> \ Family.
 <0040> \{杏}Oh come on!
 <0041> \{杏}Did you really have to add weird drawings?
-<0042> \{古Í}They're not weird drawings. It's the Big
+<0042> \{古河}They're not weird drawings. It's the Big 
 <0043> \ Family.
-<0044> \{古Í}The
+<0044> \{古河}The 
 <0045> \ want to celebrate Kotomi-chan's birthday with her.
 <0046> \{椋}Happy birthday, Kotomi-chan.
 <0047> \{ことみ}Ryou-chan, thank you.
 <0048> \{ことみ}Nagisa-chan, thank you.
-<0049> \{ことみ}Thank you to the
+<0049> \{ことみ}Thank you to the 
 <0050> , too.
 <0051> \{椋}Now let's give everyone a round of applause~
 <0052> *Clap* *Clap* *Clap* *Clap*
@@ -78,7 +78,7 @@
 <0065> \{ことみ}???
 <0066> I haven't seen those three question marks over her head in a while.
 <0067> \{杏}We really wanted to give you the real thing.
-<0068> \{古Í}I'm sorry.
+<0068> \{古河}I'm sorry.
 <0069> \{椋}Um... I'm sorry, too.
 <0070> And we all explain what happened.
 <0071> How they were able to officially obtain the violin from the original owner.
@@ -92,7 +92,7 @@
 <0079> \{ことみ}I'm really looking forward to it.
 <0080> She gazes happily at the hand-drawn Violin Redemption Ticket.
 <0081> \{ことみ}Nagisa-chan, Ryou-chan, were you hurt?
-<0082> \{古Í}I'm completely fine.
+<0082> \{古河}I'm completely fine.
 <0083> \{椋}Um... yes, I'm okay, too.
 <0084> \{ことみ}That's good.
 <0085> \{ことみ}That's very good.
@@ -117,16 +117,16 @@
 <0104> \{椋}And I'd be satisfied being able to tell you if a day would be a good one...
 <0105> It's just like Fujibayashi, with her love of fortune telling, to say something like that.
 <0106> And now for Furukawa's turn...
-<0107> \{古Í}*Sniff* I don't know what to say.
-<0108> \{古Í}I talked about the Big
+<0107> \{古河}*Sniff* I don't know what to say.
+<0108> \{古河}I talked about the Big 
 <0109> \ Family and how we're all good friends without considering what you were going through.
 <0110> She's being moved to tears.
 <0111> Seems like Kotomi's childhood experiences really hit a soft spot.
-<0112> \{古Í}But I will never forget you, Kotomi-chan...
-<0113> \{古Í}You might not realize I'm there... but I'll always be next to you... until you notice me.
-<0114> \{古Í}*Sniff* I'll try my best.
+<0112> \{古河}But I will never forget you, Kotomi-chan...
+<0113> \{古河}You might not realize I'm there... but I'll always be next to you... until you notice me.
+<0114> \{古河}*Sniff* I'll try my best.
 <0115> \{\m{B}}Let's all stop crying now. It's bad mojo.
-<0116> \{古Í}Okay... I'b sowwy.
+<0116> \{古河}Okay... I'b sowwy.
 <0117> With her eyes filled with tears, she takes out a handkerchief.
 <0118> Next to Kyou, Kotomi is laughing at something she just remembered.
 <0119> \{杏}What are you grinning about?
@@ -162,7 +162,7 @@
 <0149> \{杏}I'll play bad cop.
 <0150> \{椋}Then I'll play timid cop.
 <0151> \{\m{B}}Why would a cop call herself timid?
-<0152> \{古Í}*Sniff* I guess I'll be the evil drama club president...
+<0152> \{古河}*Sniff* I guess I'll be the evil drama club president...
 <0153> \{杏}Yeah, yeah. Let's get to class. We'll continue this at lunch.
 <0154> \{声}Ichinose-san? I finally found you...
 <0155> We're completely caught off guard by that voice and spin around.
@@ -181,7 +181,7 @@
 <0168> It must be that gentleman who said he worked with Kotomi's parents.
 <0169> \{杏}Hey, are you talking about that "bad guy"?
 <0170> \{\m{B}}He's not exactly a bad guy.
-<0171> \{古Í}But he's your legal guardian, right?
+<0171> \{古河}But he's your legal guardian, right?
 <0172> \{椋}So he's someone who... looks after you?
 <0173> I look at Kotomi.
 <0174> As if she doesn't know what to do, she refuses to move.
@@ -200,7 +200,7 @@
 <0187> \{\m{B}}That's a bit much, don't you think?
 <0188> \{教師}This is a private matter for Ichinose-san, so I couldn't...
 <0189> The Class A teacher seems reluctant.
-<0190> \{古Í}Um... can I go, too?
+<0190> \{古河}Um... can I go, too?
 <0191> \{\m{B}}It'd be weird if the club president didn't go.
 <0192> \{椋}O-Onee-chan, can I go too?
 <0193> \{杏}You two don't need permission.
@@ -217,9 +217,9 @@
 <0204> \{全員}...
 <0205> I guess she wouldn't know.
 <0206> \{杏}Club President, explain it to her.
-<0207> \{古Í}Oh, yes. Um... the drama club isn't a formal club just yet.
+<0207> \{古河}Oh, yes. Um... the drama club isn't a formal club just yet.
 <0208> \{\m{B}}Never mind that. Just tell her where it is.
-<0209> \{古Í}Oh, yes. Um...
+<0209> \{古河}Oh, yes. Um...
 <0210> Furukawa awkwardly explains. Just hearing her directions makes me worry.
 <0211> \{椋}Kotomi-chan... are you okay?
 <0212> Kotomi is gripping both of her hands tightly together.
@@ -304,7 +304,7 @@
 <0291> Inside, the suitcase is stuffed with what at first glance appears to be a brown woolen blanket.
 <0292> For some reason, it's gazing kindly back at Kotomi...
 <0293> \{椋}Um... h-huh?
-<0294> \{古Í}A...
+<0294> \{古河}A...
 <0295> \{杏}...teddy bear?
 <0296> Kotomi's eyes are frozen, completely fixed on it.
 <0297> She can't believe what she's seeing.
@@ -324,7 +324,7 @@
 <0311> Whoever wrote it must have been in a hurry because the signature is cut off.
 <0312> \{杏}What does it mean?
 <0313> \{\m{B}}Don't ask me.
-<0314> \{古Í}I'm sorry, I don't know either.
+<0314> \{古河}I'm sorry, I don't know either.
 <0315> \{杏}Ryou, do you know?
 <0316> \{椋}Huh? Me...?
 <0317> \{椋}Um... "If you... find this suitcase..."
@@ -335,7 +335,7 @@
 <0322> \{ことみ}They always signed their joint research papers like this, by hand.
 <0323> No one says anything.
 <0324> The teddy bear in the suitcase looks like a bored actor waiting for his turn.
-<0325> \{古Í}Was this written by your mother and father?
+<0325> \{古河}Was this written by your mother and father?
 <0326> \{椋}Oh... Um... but I thought your parents were... for a long time, um...
 <0327> \{杏}What's going on? You have to explain it to us.
 <0328> \{\m{B}}Threaten me all you want, but I don't know what's going on.
@@ -489,9 +489,9 @@
 <0476> \{ことみ}He told me that he will always be with me.
 <0477> \{ことみ}That's why I went outside.
 <0478> \{ことみ}The outside world isn't scary at all.
-<0479> \{ことみ}When I said the sky is pretty,
+<0479> \{ことみ}When I said the sky is pretty, 
 <0480> -kun smiled for me.
-<0481> \{ことみ}I really, really like
+<0481> \{ことみ}I really, really like 
 <0482> -kun...
 <0483> \{ことみ}And I made lots of friends.
 <0484> \{ことみ}We're all really close, and they're all so kind to me.

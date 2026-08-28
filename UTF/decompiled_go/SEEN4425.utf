@@ -9,7 +9,7 @@
 #character '声'
 #character '杏'
 #character '椋'
-#character '古Í'
+#character '古河'
 #character '藤林姉妹'
 #character '椋＆渚'
 
@@ -51,7 +51,7 @@
 <0035> I head to the usual library.
 <0036> I put my hand on the handle of the sliding door.
 <0037> Seeing that it's open, I feel relieved.
-<0038> \{ことみ}Hello,
+<0038> \{ことみ}Hello, 
 <0039> -kun.
 <0040> Kotomi is reading barefoot. She hops up and smiles.
 <0041> \{\m{B}}You're here early.
@@ -123,7 +123,7 @@
 <0107> She doesn't believe a word I say.
 <0108> \{\m{B}}All right, Kotomi. Do your greeting.
 <0109> I push Kotomi out from her hiding spot behind me.
-<0110> \{ことみ}Hello,
+<0110> \{ことみ}Hello, 
 <0111> -kun.
 <0112> \{\m{B}}Not that one. The one we practiced.
 <0113> \{ことみ}Okay...
@@ -170,7 +170,7 @@
 <0154> The usual meal begins.
 <0155> The only difference is that Kotomi starts with the bread instead of her lunch box.
 <0156> She must want to check out what's inside.
-<0157> \{ことみ}Here. This is your share,
+<0157> \{ことみ}Here. This is your share, 
 <0158> -kun.
 <0159> \{\m{B}}Yeah, thanks.
 <0160> I take half of the bread she tore off.
@@ -243,7 +243,7 @@
 <0227> I'm so full, I feel like I'll pass out this afternoon.
 <0228> After school.
 <0229> Kotomi is already waiting at our usual meeting place.
-<0230> \{ことみ}Hello,
+<0230> \{ことみ}Hello, 
 <0231> -kun.
 <0232> \{\m{B}}Sorry. Were you waiting long?
 <0233> \{ことみ}No, I just got here.
@@ -259,19 +259,19 @@
 <0243> \{春原}Hey, this is Kotomi Ichinose.
 <0244> \{\m{B}}But seriously... I don't know any other normal people.
 <0245> \{春原}Why are you with someone like that...
-<0246> \ hey, listen to me,
+<0246> \ hey, listen to me, 
 <0247> !
 <0248> \{\m{B}}The only one left is the human waste, Sunohara.
 <0249> \{春原}
-<0250> !
-<0251> \
+<0250> ! 
+<0251> \ 
 <0252> -kun...
 <0253> \ Hey, are you listening?
 <0254> \{\m{B}}What should I do...?
 <0255> \{春原}I know you're looking at me. You know I'm right here, right?
 <0256> \{\m{B}}...
-<0257> \{春原}Please answer me! My best buddy,
-<0258> \
+<0257> \{春原}Please answer me! My best buddy, 
+<0258> \ 
 <0259> -kun!
 <0260> \{\m{B}}...
 <0261> \{春原}You're still ignoring me?
@@ -280,8 +280,8 @@
 <0264> \{春原}That's way too late!
 <0265> \{\m{B}}Besides, I'm not here in the flesh right now.
 <0266> \{春原}Uhh, what?
-<0267> \{\m{B}}I'm the apparition of
-<0268> \
+<0267> \{\m{B}}I'm the apparition of 
+<0268> \ 
 <0269> \ appearing in the dream you're having right now.
 <0270> \{\m{B}}That's why I'm smarter than you can imagine.
 <0271> \{春原}Did you get food poisoning or something?
@@ -292,7 +292,7 @@
 <0276> \{\m{B}}Unfortunately, it's not Sydney. It's Melbourne.
 <0277> \{春原}Ugh... Now that you mention it, I guess you're right...
 <0278> \{\m{B}}Think of Mel and Bourne as two sibling sheep.
-<0279> \{春原}You really are different from the usual idiot
+<0279> \{春原}You really are different from the usual idiot 
 <0280> ...
 <0281> \{ことみ}...
 <0282> \{春原}Does that mean she's part of my dream, too?
@@ -307,7 +307,7 @@
 <0291> \{ことみ}I'm Kotomi Ichinose from Class 3-A.
 <0292> \{ことみ}My hobby is reading.
 <0293> \{ことみ}If it's all right with you, will you please be my friend?
-<0294> \{春原}Hey,
+<0294> \{春原}Hey, 
 <0295> ...
 <0296> \{\m{B}}What, Sunohara?
 <0297> \{春原}If I heard her correctly, the smartest girl in school just asked me out.
@@ -378,7 +378,7 @@
 <0362> \{杏}I should check up top, too...
 <0363> \{杏}Whoa! You're huge!
 <0364> \{ことみ}...!!!
-<0365> \ ...?!?
+<0365> \ ...?!? 
 <0366> \ ...!!!
 <0367> *Fidget*\shake{0}
 <0368> \ *Fidget*\shake{2}
@@ -477,43 +477,43 @@
 <0461> \{声}Um...
 <0462> I hear a voice at the door.
 <0463> Aside from the preoccupied Kotomi, everyone is focused on the newcomer.
-<0464> \{古Í}...
-<0465> \{古Í}Um...
-<0466> \{古Í}Excuse me.
+<0464> \{古河}...
+<0465> \{古河}Um...
+<0466> \{古河}Excuse me.
 <0467> *Rattle* *Rattle* *Shut*
 <0468> \{\m{B}}...
 <0469> \{藤林姉妹}...
 <0470> \{\m{B}}Wait, Club President. It's me.
 <0471> Not knowing where to go, Furukawa is already turning around to leave. I frantically bring her back.
-<0472> \{古Í}Oh, sorry. I didn't see you there,
+<0472> \{古河}Oh, sorry. I didn't see you there, 
 <0473> -san.
-<0474> \{古Í}I saw a bunch of people having fun, so I thought I had the wrong room.
+<0474> \{古河}I saw a bunch of people having fun, so I thought I had the wrong room.
 <0475> You need to be prouder and more affectionate about your own club room.
-<0476> \{古Í}So who's this club president you're talking about?
+<0476> \{古河}So who's this club president you're talking about?
 <0477> And she doesn't even realize it.
 <0478> \{\m{B}}You. Who else?
-<0479> \{古Í}What?!
+<0479> \{古河}What?!
 <0480> \{\m{B}}You started the drama club on your own, right?
 <0481> \{\m{B}}That means you're the club president.
-<0482> \{古Í}No, but... there's no way I could...
+<0482> \{古河}No, but... there's no way I could...
 <0483> \{\m{B}}You started the club, and now you have this many people gathering here.
 <0484> \{\m{B}}Or are you saying that the drama club still doesn't exist?
-<0485> \{古Í}I...
+<0485> \{古河}I...
 <0486> \{\m{B}}Come on. Pull yourself together, Club President.
-<0487> \{古Í}Mm...
+<0487> \{古河}Mm...
 <0488> After thinking it over...
-<0489> \{古Í}All right. I'll be the club president.
+<0489> \{古河}All right. I'll be the club president.
 <0490> She declares it.
-<0491> \{古Í}I may be inexperienced, but I hope you'll all bear with me.
+<0491> \{古河}I may be inexperienced, but I hope you'll all bear with me.
 <0492> \{\m{B}}Good. I brought you a bunch of visitors today.
 <0493> You need to be prouder and more affectionate about your own club room, Club President.
 <0494> \{\m{B}}I brought you a bunch of visitors today.
-<0495> \{古Í}Visitors... you say?
+<0495> \{古河}Visitors... you say?
 <0496> \{\m{B}}Well, it's a long story.
 <0497> With Kyou shooting daggers at me and obviously wanting to say something, I stumble over an answer.
 <0498> That's when Furukawa notices Kotomi.
 <0499> She's still doing battle with the microphone cable in the corner of the room.
-<0500> \{古Í}Hello, Kotomi-chan.
+<0500> \{古河}Hello, Kotomi-chan.
 <0501> \{ことみ}Oh, Nagisa-chan...
 <0502> She manages to escape from her self-inflicted trap and runs over to Furukawa.
 <0503> She places her hands over each other on her skirt and bows.
@@ -523,19 +523,19 @@
 <0507> \{ことみ}If it's all right with you, will you please be my friend?
 <0508> She bows once more.
 <0509> Looks like she was itching to use her new greeting.
-<0510> \{古Í}Sure. Gladly.
+<0510> \{古河}Sure. Gladly.
 <0511> Without a second thought, Furukawa considerately accepts why Kotomi said "Nice to meet you" when they had already met.
-<0512> \{古Í}Hello. Nice to meet you.
-<0513> \{古Í}I'm Nagisa Furukawa from Class 3-B.
-<0514> \{古Í}My hobby is acting.
-<0515> \{古Í}If it's all right with you, will you please be my friend?
+<0512> \{古河}Hello. Nice to meet you.
+<0513> \{古河}I'm Nagisa Furukawa from Class 3-B.
+<0514> \{古河}My hobby is acting.
+<0515> \{古河}If it's all right with you, will you please be my friend?
 <0516> \{ことみ}Sure. Gladly.
 <0517> \{椋}Sure. Gladly.
 <0518> \{椋}Hello. Nice to meet you.
 <0519> \{椋}I'm Ryou Fujibayashi from Class 3-D.
 <0520> \{椋}My hobby is fortune telling.
 <0521> \{椋}If it's all right with you, will you please be my friend?
-<0522> \{古Í}Sure. Gladly.
+<0522> \{古河}Sure. Gladly.
 <0523> \{ことみ}Sure. Gladly.
 <0524> The Kotomi-style introduction with the weird mannerisms is spreading like a virus.
 <0525> \{椋}Come on, Onee-chan. You have to introduce yourself, too...
@@ -559,32 +559,32 @@
 <0543> One hour later.
 <0544> The room has taken on a relaxed atmosphere.
 <0545> \{ことみ}Nagisa-chan, what's this?
-<0546> \{古Í}I think it's a prop that was used by the drama club before.
+<0546> \{古河}I think it's a prop that was used by the drama club before.
 <0547> \{椋}It looks like a magic wand...
 <0548> The three seem to have opened up to each other. They're playing with the drama club props.
 <0549> \{ことみ}What's a magic wand?
 <0550> \{椋}Um... if you wave it while casting a spell, lots of stars shoot out and fairies appear...
 <0551> Fujibayashi tries her best to explain.
-<0552> \{古Í}What are spells like?
+<0552> \{古河}What are spells like?
 <0553> \{ことみ}I've read about them before.
 <0554> \{椋}I'm really interested in those kinds of things, so I want to see you cast one.
 <0555> \{ことみ}Um...
 <0556> \{ことみ}I'll try.
-<0557> \{古Í}Kotomi-chan, here's your wand.
+<0557> \{古河}Kotomi-chan, here's your wand.
 <0558> \{ことみ}Thank you.
 <0559> \{ことみ}...
 <0560> *Wave*
 <0561> \{ことみ}Tibi, magnum Innominandum, signa stellarum...
 <0562> \{ことみ}...nigrarum et bufoniformis Sadoquae sigillum.
 <0563> *Wave* *Wave* *Wave*
-<0564> \{古Í}...
+<0564> \{古河}...
 <0565> \{椋}Nothing seems to be happening...
 <0566> \{ことみ}Huh...?
 <0567> \{ことみ}Maybe my pronunciation was off.
-<0568> \{古Í}But that was still amazing, Kotomi-chan. I wish I could say lines as smoothly as you.
+<0568> \{古河}But that was still amazing, Kotomi-chan. I wish I could say lines as smoothly as you.
 <0569> \{椋}And the spell felt so real. It was amazing.
 <0570> \{ことみ}Um... let me try to cast it one more time.
-<0571> \{古Í}Sure. Good luck.
+<0571> \{古河}Sure. Good luck.
 <0572> *Wave* *Wave*
 <0573> \{ことみ}Tibi, magnum Innominandum...
 <0574> I don't know what's going on, but they seem to be having fun.
@@ -643,20 +643,20 @@
 <0627> \{杏}Put her back where you found her before you get attached to her.
 <0628> \{椋}But...
 <0629> \{\m{B}}You're adding "abandoned cat" into her character features.
-<0630> \{古Í}Um, what role should I play?
+<0630> \{古河}Um, what role should I play?
 <0631> \{\m{B}}You're playing the role of the evil drama club president who's trying to steal the weird all-purpose robot from the poor twins.
 <0632> \{杏}Who are you calling poor?!
 <0633> \{\m{B}}By the way, you're playing the mean older sister...
 <0634> \{杏}That role sounds like fun.
 <0635> \{\m{B}}Correction. The beautiful and kind older sister.
-<0636> \{古Í}Hello. I'm the evil drama club president.
+<0636> \{古河}Hello. I'm the evil drama club president.
 <0637> A new character appears out of nowhere.
-<0638> \{古Í}...
-<0639> \{古Í}This role is too difficult for me.
+<0638> \{古河}...
+<0639> \{古河}This role is too difficult for me.
 <0640> \{\m{B}}Then what role can you play?
-<0641> \{古Í}Um...
-<0642> \{古Í}...
-<0643> \{古Í}I might be able to play a regular drama club president.
+<0641> \{古河}Um...
+<0642> \{古河}...
+<0643> \{古河}I might be able to play a regular drama club president.
 <0644> \{\m{B}}Now, Kotomi.
 <0645> \{ことみ}???
 <0646> \{ことみ}Oh...
@@ -677,11 +677,11 @@
 <0661> \{ことみ}But it's okay.
 <0662> \{ことみ}I'll practice a lot and be part of a great comedian couple in the future.
 <0663> \{\m{B}}Who are you going to make your partner?
-<0664> \{古Í}That's amazing, Kotomi-chan. You're such a hard worker.
+<0664> \{古河}That's amazing, Kotomi-chan. You're such a hard worker.
 <0665> \{\m{B}}And you! Don't get emotional over all of this!
-<0666> \{古Í}I'll be rooting for you. Good luck.
+<0666> \{古河}I'll be rooting for you. Good luck.
 <0667> \{椋}Um... I'd like to cheer you on too.
-<0668> \{古Í}The three of us should work hard together.
+<0668> \{古河}The three of us should work hard together.
 <0669> Furukawa, Fujibayashi, and Kotomi get together and make a promise with each other.
 <0670> The role of the idiot fits them all better, so I doubt I'll see any progress.
 <0671> .........
@@ -696,18 +696,18 @@
 <0680> Kyou had said, "A man should be able to carry this easily." Now I'm carrying everyone's school bags.
 <0681> Kotomi had intended to carry her own, but the situation kind of forced her into making me carry it.
 <0682> \{杏}You know, this hill is just so annoying every morning.
-<0683> \{古Í}But it's beautiful during the
+<0683> \{古河}But it's beautiful during the 
 <0684> \ season.
 <0685> \{杏}
 <0686> , huh?
 <0687> \{\m{B}}You never look at the flowers anyway because you're too busy eating.
 <0688> \{杏}Oh shut up.
-<0689> \{古Í}In that case, why don't we all eat lunch together tomorrow?
+<0689> \{古河}In that case, why don't we all eat lunch together tomorrow?
 <0690> \{椋}Oh, that sounds like a great idea.
 <0691> \{杏}I'm wondering why you said "in that case."
 <0692> \{椋}Don't be like that, Onee-chan. You should join us.
 <0693> \{杏}Well, I have time to kill, so I don't mind.
-<0694> \{古Í}If it's all right with you, would you like to join us, Kotomi-chan?
+<0694> \{古河}If it's all right with you, would you like to join us, Kotomi-chan?
 <0695> \{ことみ}Um... me?
 <0696> \{\m{B}}You don't need to check with me.
 <0697> \{ことみ}Um...
@@ -722,7 +722,7 @@
 <0706> \{\m{B}}One of them is covered in sharp thorns.
 <0707> \{杏}Did you say something?
 <0708> \{\m{B}}Must have been your imagination.
-<0709> \{古Í}What about you,
+<0709> \{古河}What about you, 
 <0710> -san? About tomorrow's lunch...
 <0711> \{\m{B}}Well...
 <0712> \{\m{B}}I might want to join in, too.
@@ -732,12 +732,12 @@
 <0716> They take that as a signal to tell each other the ways they go home.
 <0717> \{杏}I'm going that way.
 <0718> \{椋}Oh, I'm taking the bus today.
-<0719> \{古Í}The two of you don't go home together?
+<0719> \{古河}The two of you don't go home together?
 <0720> \{杏}She takes the bus, but I don't.
 <0721> \{\m{B}}You're still riding that murdermobile?
 <0722> \{杏}Shut your trap!
 <0723> \{椋}Um, which way are you going, Nagisa-chan?
-<0724> \{古Í}I'll be taking that street.
+<0724> \{古河}I'll be taking that street.
 <0725> \{\m{B}}I'm going this way.
 <0726> I pull at Kotomi's sleeve since she's standing still.
 <0727> \{ことみ}...?
@@ -754,7 +754,7 @@
 <0738> While holding her bag, she adjusts the hem of her skirt.
 <0739> She then bows once to each person she met today.
 <0740> \{ことみ}Nagisa-chan, see you tomorrow.
-<0741> \{古Í}Yes. See you tomorrow.
+<0741> \{古河}Yes. See you tomorrow.
 <0742> \{ことみ}Ryou-chan, see you tomorrow.
 <0743> \{椋}See you tomorrow.
 <0744> \{杏}What about me?
@@ -768,11 +768,11 @@
 <0752> \{\m{B}}What's with that "hmmmmm"?
 <0753> \{椋}Um...
 <0754> \{\m{B}}Huh?
-<0755> \{椋}Um...
+<0755> \{椋}Um... 
 <0756> -kun... goodbye.
 <0757> \{\m{B}}Yeah. See ya.
 <0758> After I give that half-hearted response, the Fujibayashi sisters go off in separate directions.
-<0759> \{古Í}I'll be going now too.
+<0759> \{古河}I'll be going now too.
 <0760> Furukawa says that and walks away with steady strides.
 <0761> \{\m{B}}Today was a bit tiring.
 <0762> \{ことみ}Yes... but it was very fun.

@@ -3,7 +3,7 @@
 #character '声'
 #character '図書委員'
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 
 <0000> May 9 (Fri.)
 <0001> Morning.
@@ -95,91 +95,91 @@
 <0087> I hear someone's voice.
 <0088> I turn around and see Furukawa standing there.
 <0089> Her brownish hair flutters in the passing evening wind.
-<0090> \{古Í}This is Kotomi-chan's house, isn't it...?
+<0090> \{古河}This is Kotomi-chan's house, isn't it...?
 <0091> She meekly looks up at the second floor.
 <0092> Considering the state the house is in, Furukawa must realize it...
 <0093> It's a house that has been a stranger for over a decade to the warm sounds of a happy home and the aromas of dinner.
 <0094> It's too big of a house for one person to live in alone.
-<0095> \{古Í}How was Kotomi-chan?
+<0095> \{古河}How was Kotomi-chan?
 <0096> Furukawa asks me.
 <0097> \{\m{B}}Well...
 <0098> \{\m{B}}I didn't really get to talk to her.
 <0099> There's an awkward silence as neither of us speaks for a bit.
 <0100> \{\m{B}}...How did you find this place?
-<0101> \{古Í}I asked Kotomi-chan's teacher and she told me.
-<0102> \{古Í}But I got a little lost on the way here.
+<0101> \{古河}I asked Kotomi-chan's teacher and she told me.
+<0102> \{古河}But I got a little lost on the way here.
 <0103> \{\m{B}}Yeah, it's kind of hard to find.
-<0104> \{古Í}Yes, but I managed.
+<0104> \{古河}Yes, but I managed.
 <0105> Our conversation stalls again.
 <0106> \{\m{B}}She probably hasn't calmed down enough to pull herself together.
-<0107> \{古Í}Yes, I feel the same way.
-<0108> \{古Í}I don't know the details, but I think Kotomi-chan is worrying a lot right now.
-<0109> \{古Í}If she's in pain, then I can't leave her alone.
+<0107> \{古河}Yes, I feel the same way.
+<0108> \{古河}I don't know the details, but I think Kotomi-chan is worrying a lot right now.
+<0109> \{古河}If she's in pain, then I can't leave her alone.
 <0110> \{\m{B}}I see...
 <0111> I look at the road through the gatepost.
 <0112> Kids that look like they just entered elementary school are playing on their way home.
 <0113> \{\m{B}}So what happened with the club? It didn't meet yesterday or today.
-<0114> \{古Í}I decided to take a break for a while.
-<0115> \{古Í}We have much more important matters to deal with right now.
-<0116> \{古Í}I talked it over with Kyou-chan and Ryou-chan yesterday.
-<0117> \{古Í}We discussed what we could do for Kotomi-chan.
+<0114> \{古河}I decided to take a break for a while.
+<0115> \{古河}We have much more important matters to deal with right now.
+<0116> \{古河}I talked it over with Kyou-chan and Ryou-chan yesterday.
+<0117> \{古河}We discussed what we could do for Kotomi-chan.
 <0118> \{\m{B}}And what did you decide?
-<0119> \{古Í}It's a secret.
+<0119> \{古河}It's a secret.
 <0120> That sounds like something Kyou would say.
 <0121> Come to think of it, Kyou is probably the mastermind and told Furukawa to keep it a secret.
 <0122> \{\m{B}}Then at least give me a hint.
-<0123> \{古Í}A hint?
+<0123> \{古河}A hint?
 <0124> \{\m{B}}Yeah, a simple one.
-<0125> \{古Í}Um...
-<0126> \{古Í}Birthday...
+<0125> \{古河}Um...
+<0126> \{古河}Birthday...
 <0127> \{\m{B}}I get it.
 <0128> So they're probably getting together to give Kotomi some kind of present.
 <0129> It's something they would think about.
-<0130> \{古Í}Um... was the hint too easy?
+<0130> \{古河}Um... was the hint too easy?
 <0131> She asks that in such an earnest way that I can't help but laugh.
 <0132> No matter how complicated the situation, the simplest way forward might be to think about what you can actually do.
 <0133> Furukawa and the rest decided to do something for Kotomi.
 <0134> There has to be something only I can do for her.
 <0135> \{\m{B}}Kotomi's birthday is on the 13th, right?
-<0136> \{古Í}Yes. That's what Kotomi-chan said the other day.
+<0136> \{古河}Yes. That's what Kotomi-chan said the other day.
 <0137> \{\m{B}}Today is Friday the 9th, so that's Saturday, Sunday, Monday... There's only three days left.
 <0138> Is there enough time? I have no idea.
 <0139> But just thinking about it won't solve anything.
 <0140> \{\m{B}}Can you tell Kyou and Fujibayashi something for me?
 <0141> \{\m{B}}I'm gonna skip school tomorrow and Monday, but don't worry about me.
-<0142> \{古Í}Tomorrow and Monday?
+<0142> \{古河}Tomorrow and Monday?
 <0143> \{\m{B}}Yeah. I'll need the next three days.
-<0144> \{古Í}Um, the Founder's Festival is this weekend, and the ceremony's on Sunday. Monday will be used as a holiday to celebrate it.
+<0144> \{古河}Um, the Founder's Festival is this weekend, and the ceremony's on Sunday. Monday will be used as a holiday to celebrate it.
 <0145> \{\m{B}}Founder's Festival?
 <0146> Now that she mentions it, there's always something like that around this time of year.
-<0147> \{古Í}Yes. The culture clubs will have presentations on that day.
-<0148> \{古Í}The drama club still isn't considered a club, so we couldn't join in.
+<0147> \{古河}Yes. The culture clubs will have presentations on that day.
+<0148> \{古河}The drama club still isn't considered a club, so we couldn't join in.
 <0149> \{\m{B}}Oh...
 <0150> To the third-year students, these are the last school events they'll get to have in high school.
 <0151> It must be an important time for Furukawa.
 <0152> And yet, Furukawa would exchange it in a heartbeat for the sake of her friend.
 <0153> \{\m{B}}Thanks for coming here.
-<0154> \{古Í}I'm just glad to see that you're doing okay,
+<0154> \{古河}I'm just glad to see that you're doing okay, 
 <0155> -san.
 <0156> \{\m{B}}Yeah. Sorry to make you worry about me.
-<0157> \{古Í}
+<0157> \{古河}
 <0158> -san.
 <0159> She says my name again in a serious tone.
 <0160> \{\m{B}}...Yeah?
-<0161> \{古Í}Please bring Kotomi-chan back to school.
-<0162> \{古Í}I think you're the only one in the whole world who can do it.
+<0161> \{古河}Please bring Kotomi-chan back to school.
+<0162> \{古河}I think you're the only one in the whole world who can do it.
 <0163> \{\m{B}}You're exaggerating.
-<0164> \{古Í}It's not an exaggeration.
-<0165> \{古Í}Kotomi-chan really likes you,
+<0164> \{古河}It's not an exaggeration.
+<0165> \{古河}Kotomi-chan really likes you, 
 <0166> -san.
 <0167> Furukawa is peering into me.
 <0168> It isn't embarrassing. It just feels strange.
 <0169> It's like moonlight peeking through a snowy sky. It's quiet and reassuring, but also a little sad...
 <0170> \{\m{B}}I'll do my best.
 <0171> I answer her.
-<0172> \{古Í}Okay.
+<0172> \{古河}Okay.
 <0173> Furukawa nods.
-<0174> \{古Í}Well, I'll be going now.
+<0174> \{古河}Well, I'll be going now.
 <0175> \{\m{B}}Take care.
 <0176> As if dragging her long shadow with her shoes, Furukawa heads home.
 <0177> \{\m{B}}Phew...

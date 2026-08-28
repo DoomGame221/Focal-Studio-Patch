@@ -1,7 +1,7 @@
 // Resources for SEEN6425.TXT
 
 #character '＊Ｂ'
-#character '古Í'
+#character '古河'
 #character '渚'
 #character '％Ａ'
 #character '春原'
@@ -28,10 +28,10 @@
 <0015> One girl, sitting there on the street blankly, stands out among the students walking to school.
 <0016> \{\m{B}}'Morning...
 <0017> I greet her from behind.
-<0018> \{古Í}Oh, good morning,
+<0018> \{古河}Oh, good morning, 
 <0019> -san.
 <0020> She hops around as if she's dancing, and smiles.
-<0021> \{古Í}We were nearly late. Let's go.
+<0021> \{古河}We were nearly late. Let's go.
 <0022> \{\m{B}}Sure...
 <0023> Maybe my body has gotten used to this routine. It's really not such a bad life, actually.
 <0024> But I can't deny that it was hard to wake up this morning.
@@ -39,11 +39,11 @@
 <0026> \{\m{B}}(Going to school with a girl...? Well, I guess some people might consider that enough...)
 <0027> \{\m{B}}(But it is her...)
 <0028> I stare at her.
-<0029> \{古Í}...Is there something on my face?
+<0029> \{古河}...Is there something on my face?
 <0030> \{\m{B}}No.
 <0031> \{\m{B}}(I guess she would probably count as one of the cuter girls at this school...)
 <0032> \{\m{B}}(I never really considered that fact... I was too caught up in her timid personality.)
-<0033> \{古Í}We'll be late,
+<0033> \{古河}We'll be late, 
 <0034> -san.
 <0035> She seems cheerful, as if nothing is worrying her right now.
 <0036> Maybe that's why... she seems even cuter than ever.
@@ -88,7 +88,7 @@
 <0075> I begin walking... toward my girlfriend as of today.
 <0076> \{\m{B}}......
 <0077> \{\m{B}}Yo... 'Morning.
-<0078> \{古Í}Good morning,
+<0078> \{古河}Good morning, 
 <0079> -san.
 <0080> \{\m{B}}......
 <0081> ...I feel awkward.
@@ -101,69 +101,69 @@
 <0088> She just replied the way she did then just to avoid hurting me...
 <0089> Maybe she's right in the middle of trying to build up the courage to tell me to pretend that yesterday didn't happen.
 <0090> \{\m{B}}Hey, Furukawa...?
-<0091> \{古Í}Yes, what is it?
+<0091> \{古河}Yes, what is it?
 <0092> She's the same Furukawa as always.
 <0093> I feel slightly relieved.
 <0094> \{\m{B}}Er, it's nothing...
-<0095> \{古Í}I see.
-<0096> \{古Í}Then why don't we go?
+<0095> \{古河}I see.
+<0096> \{古河}Then why don't we go?
 <0097> \{\m{B}}Sure...
 <0098> We start walking.
 <0099> In that case... she must not believe I was serious.
 <0100> I stop at the bottom of the hill.
-<0101> \{古Í}Is something the matter?
+<0101> \{古河}Is something the matter?
 <0102> A stream of students pass by us as they walk up the hill.
 <0103> \{\m{B}}I want to let you know I didn't say that just as a compliment.
-<0104> \{古Í}Say what?
+<0104> \{古河}Say what?
 <0105> \{\m{B}}What I said yesterday.
-<0106> \{古Í}Um...
+<0106> \{古河}Um...
 <0107> Furukawa thinks for a bit...
-<0108> \{古Í}Okay.
+<0108> \{古河}Okay.
 <0109> She looks at the ground as she replies to me.
-<0110> \{古Í}Actually, today...
-<0111> \{古Í}I didn't have to think... about what kind of bread I'd eat for lunch before coming to school.
-<0112> \{古Í}Until now, that's what I've looked forward to in order to get me through the day.
+<0110> \{古河}Actually, today...
+<0111> \{古河}I didn't have to think... about what kind of bread I'd eat for lunch before coming to school.
+<0112> \{古河}Until now, that's what I've looked forward to in order to get me through the day.
 <0113> \{\m{B}}...
-<0114> \{古Í}But today, there was something else I had to look forward to. So I thought of that instead.
+<0114> \{古河}But today, there was something else I had to look forward to. So I thought of that instead.
 <0115> \{\m{B}}What was that?
-<0116> \{古Í}That you're my boyfriend... And that I'm your girlfriend...
-<0117> \{古Í}And how that's the way I'm going to start spending my time at school.
-<0118> \{古Í}I was able to come to school today because that's what I was looking forward to.
+<0116> \{古河}That you're my boyfriend... And that I'm your girlfriend...
+<0117> \{古河}And how that's the way I'm going to start spending my time at school.
+<0118> \{古河}I was able to come to school today because that's what I was looking forward to.
 <0119> \{\m{B}}...
 <0120> I feel that ticklish sensation in the corner of my heart again.
 <0121> \{\m{B}}Is that so...
-<0122> \{古Í}But it was a little different from how I imagined it.
+<0122> \{古河}But it was a little different from how I imagined it.
 <0123> \{\m{B}}What was?
-<0124> \{古Í}It wasn't all fun in the way that I thought it would be.
-<0125> \{古Í}I felt anxious too.
-<0126> \{古Í}It was half and half.
-<0127> \{古Í}I didn't know if I was really good enough for you...
+<0124> \{古河}It wasn't all fun in the way that I thought it would be.
+<0125> \{古河}I felt anxious too.
+<0126> \{古河}It was half and half.
+<0127> \{古河}I didn't know if I was really good enough for you...
 <0128> \{\m{B}}Are you still saying stuff like that...?
-<0129> \{古Í}Well,
+<0129> \{古河}Well, 
 <0130> -san... you're tall, and you're cool, and... you're a wonderful person.
-<0131> \{古Í}But I'm a shy crybaby who isn't even cute.
+<0131> \{古河}But I'm a shy crybaby who isn't even cute.
 <0132> \{\m{B}}Hey, Furukawa...?
-<0133> \{古Í}Okay.
-<0134> \{\m{B}}You know that Big
+<0133> \{古河}Okay.
+<0134> \{\m{B}}You know that Big 
 <0135> \ Family you like so much? How would you feel if someone badmouthed them by saying they weren't cute?
-<0136> \{古Í}It would make me feel... very sad.
+<0136> \{古河}It would make me feel... very sad.
 <0137> \{\m{B}}Right? That's how I feel right now.
-<0138> \{古Í}Excuse me...?
+<0138> \{古河}Excuse me...?
 <0139> \{\m{B}}There's a girl I like a lot, and her name is Nagisa Furukawa. Could you please not badmouth her?
-<0140> \{古Í}Oh, okay... I'm sorry.
-<0141> \{古Í}I think she's very cute.
-<0142> \{古Í}...Wait, hm?
+<0140> \{古河}Oh, okay... I'm sorry.
+<0141> \{古河}I think she's very cute.
+<0142> \{古河}...Wait, hm?
 <0143> I burst into laughter.
 <0144> Furukawa still doesn't seem to fully understand what I told her.
-<0145> \{古Í}I kind of feel like you just said something really embarrassing.
+<0145> \{古河}I kind of feel like you just said something really embarrassing.
 <0146> \{\m{B}}You're just imagining things.
-<0147> \{古Í}I wonder...
+<0147> \{古河}I wonder...
 <0148> \{\m{B}}C'mon, let's go. We'll be late.
 <0149> We start climbing the hill.
 <0150> \{\m{B}}Also, Furukawa?
-<0151> \{古Í}Okay.
+<0151> \{古河}Okay.
 <0152> \{\m{B}}Can I start calling you Nagisa from now on?
-<0153> \{古Í}Yes. And may I start calling you
+<0153> \{古河}Yes. And may I start calling you 
 <0154> -san?
 <0155> \{\m{B}}Yeah, of course. And you don't need to call me -san, -kun is fine.
 <0156> \{渚}
@@ -207,32 +207,32 @@
 <0194> .
 <0195> That ticklish feeling.
 <0196> \{\m{B}}Hm?
-<0197> \{\l{A}}What will you do,
+<0197> \{\l{A}}What will you do, 
 <0198> ?
-<0199> \{春原}Let's do this,
+<0199> \{春原}Let's do this, 
 <0200> .
 <0201> \{\m{B}}There's no way I can, and you know that.
 <0202> I hold my right shoulder with my opposite hand.
 <0203> \{春原}It's fine. Just leave the shooting to me. You can be the playmaker.
 <0204> \{\m{B}}There's no way I'm doing it.
 <0205> \{\m{B}}Why do I have to get dragged into this plot of yours? It's like something out of a shonen manga.
-<0206> \{春原}Because this involves you,
+<0206> \{春原}Because this involves you, 
 <0207> . What that girl said really didn't piss you off?
 <0208> \{\m{B}}Like I care. Go play shonen hero on your own.
-<0209> \{\m{B}}Let's go,
+<0209> \{\m{B}}Let's go, 
 <0210> .
 <0211> \{\l{A}}Oh, but─
-<0212> I yank
+<0212> I yank 
 <0213> 's arm and get away from Sunohara.
-<0214> \{春原}Hey, wait up!
+<0214> \{春原}Hey, wait up! 
 <0215> ii!!
 <0216> He keeps shouting angrily as we walk off.
-<0217> \{古Í}He's calling for you,
+<0217> \{古河}He's calling for you, 
 <0218> -san.
 <0219> \{\m{B}}Just ignore him. That's not something to get involved in.
 <0220> \{\m{B}}And I can't even shoot a basketball. It'll just be embarrassing for me when I drag the team down...
 <0221> \{渚}
-<0222> -kun.
+<0222> -kun. 
 <0223> -kun!
 <0224> \{\m{B}}Oh, be quiet. If you get wrapped up in that, then...
 <0225> \{渚}What is it?
@@ -240,27 +240,27 @@
 <0227> I can't just come out and tell her that straight.
 <0228> \{\m{B}}I can't even shoot a basketball. It'll just be embarrassing for me when I drag the team down...
 <0229> \{\l{A}}Sunohara-san said that you don't have to shoot.
-<0230> \{\l{A}}In that case, you'd be able to play,
+<0230> \{\l{A}}In that case, you'd be able to play, 
 <0231> .
 <0232> \{\m{B}}No, I can't...
 <0233> \{\l{A}}Hmm...
-<0234> \{\l{A}}Why don't we help Sunohara-san,
+<0234> \{\l{A}}Why don't we help Sunohara-san, 
 <0235> ?
 <0236> \{\m{B}}No matter how many times you ask me, I won't agree to it.
 <0237> I rush ahead.
 <0238> \{\l{A}}
-<0239> .
+<0239> . 
 <0240> !
 <0241> \{\m{B}}(Ah... How should I put it...)
 <0242> I would never have imagined that I'd be in this situation just a few weeks ago.
-<0243> So much has changed since I met
+<0243> So much has changed since I met 
 <0244> .
 <0245> And not just for me.
 <0246> For Sunohara too.
-<0247> Everyone who meets
+<0247> Everyone who meets 
 <0248> \ changes.
 <0249> While I don't know what direction we're heading in... we're at least headed in a better one.
-<0250> As always, I go to the school store to buy bread with
+<0250> As always, I go to the school store to buy bread with 
 <0251> , then make off to the courtyard.
 <0252> \{\l{A}}I'm sorry for always making you do this.
 <0253> \{\m{B}}Absolutely not!
@@ -287,49 +287,49 @@
 <0274> \{\m{B}}Again, no.
 <0275> \{春原}You sure are a contrarian...
 <0276> \{春原}Fine, whatever. Furukawa, come with me.
-<0277> \{古Í}What...? Me?
+<0277> \{古河}What...? Me?
 <0278> \{春原}I want you to help me.
-<0279> \{古Í}I can't run while dribbling the ball. And I can't shoot the ball without throwing it underhanded, either.
-<0280> \{古Í}Apparently, I'm what you call "unathletic."
+<0279> \{古河}I can't run while dribbling the ball. And I can't shoot the ball without throwing it underhanded, either.
+<0280> \{古河}Apparently, I'm what you call "unathletic."
 <0281> \{春原}That's fine. You just need to stand in front of the hoop.
-<0282> \{古Í}Is that all I'd need to do?
+<0282> \{古河}Is that all I'd need to do?
 <0283> \{春原}Yeah. Anyone could do it, no matter how unathletic.
-<0284> \{古Í}Okay.
-<0285> \{古Í}I'm going to go help Sunohara, then.
+<0284> \{古河}Okay.
+<0285> \{古河}I'm going to go help Sunohara, then.
 <0286> She stands up after telling me.
 <0287> Sunohara probably thinks that if he can just get her on his side, then I'll cave.
 <0288> He knows that Furukawa is the kind of person who can't turn down someone's request, either.
 <0289> In that case... I'll just make a request of my own.
 <0290> \{\m{B}}Hey, Furukawa.
-<0291> \{古Í}Yes?
+<0291> \{古河}Yes?
 <0292> \{\m{B}}I want to hang out with you, you know.
-<0293> \{古Í}Thank you very much.
+<0293> \{古河}Thank you very much.
 <0294> \{春原}Aren't you helping me out, Furukawa?
-<0295> \{古Í}That's right. I will help you, Sunohara-san.
+<0295> \{古河}That's right. I will help you, Sunohara-san.
 <0296> \{\m{B}}But I'm telling you that I want to hang out with you now. Are you just gonna ignore me and go with Sunohara instead?
-<0297> \{古Í}No... If you don't mind my company, then I would be happy to stay here with you.
+<0297> \{古河}No... If you don't mind my company, then I would be happy to stay here with you.
 <0298> \{春原}But you said you'd help me! Didn't you?
-<0299> \{古Í}Yes.
+<0299> \{古河}Yes.
 <0300> \{\m{B}}She said she's gonna be with me right now, though.
-<0301> \{古Í}Um... what should I do?
-<0302> \{古Í}I'm in quite the bind, aren't I...
+<0301> \{古河}Um... what should I do?
+<0302> \{古河}I'm in quite the bind, aren't I...
 <0303> \{春原}The answer is simple.
 <0304> \{春原}
 <0305> \ just has to join the team too.
 <0306> \{春原}If he does, then everyone'll be happy.
-<0307> \{古Í}That's right. Why don't you join us,
+<0307> \{古河}That's right. Why don't you join us, 
 <0308> -san?
-<0309> \{古Í}It's sure to be more fun if we all do this together.
+<0309> \{古河}It's sure to be more fun if we all do this together.
 <0310> So that's how it's going to be?
 <0311> I stuff the bread wrapper into my pocket and stand up.
 <0312> \{\m{B}}Well, sorry for stopping you. Just go. I'm heading back.
 <0313> After telling them, I start walking toward the school building.
-<0314> \{古Í}Please wait!
+<0314> \{古河}Please wait!
 <0315> \{春原}Let's hurry up and go, Furukawa. Lunch break is gonna end.
-<0316> \{古Í}
+<0316> \{古河}
 <0317> -san...
 <0318> \{春原}Just leave him be.
-<0319> \{古Í}But...
+<0319> \{古河}But...
 <0320> \{春原}C'mon.
 <0321> I hear the voices behind me fade into the distance. Sunohara probably forced Furukawa to go with him.
 <0322> Lunch break ends.
@@ -341,7 +341,7 @@
 <0328> \{\m{B}}Well isn't that wonderful...
 <0329> \{春原}It's great!
 <0330> ......
-<0331> \{椋}Um...
+<0331> \{椋}Um... 
 <0332> -kun...?
 <0333> Break comes around. As I waste time doing nothing in particular, the class president comes over to me.
 <0334> \{椋}Th...There's a girl named Furukawa... who wants to see you.
@@ -356,71 +356,71 @@
 <0343> \{椋}Yes.
 <0344> I try to act natural as I walk out of the classroom so that Sunohara doesn't notice.
 <0345> There, I find Furukawa waiting, looking apologetic.
-<0346> \{古Í}I'm sorry,
+<0346> \{古河}I'm sorry, 
 <0347> -san.
 <0348> \{\m{B}}Did something happen...?
-<0349> \{古Í}Um, could we go somewhere a little more private?
+<0349> \{古河}Um, could we go somewhere a little more private?
 <0350> \{\m{B}}Sure.
 <0351> The two of us walk briskly to the old school building.
 <0352> \{\m{B}}What's the matter?
-<0353> \{古Í}Well... there's something I was worried about.
+<0353> \{古河}Well... there's something I was worried about.
 <0354> \{\m{B}}What is it?
-<0355> \{古Í}I left you to be on your own during lunch,
+<0355> \{古河}I left you to be on your own during lunch, 
 <0356> -san.
 <0357> \{\m{B}}Oh... don't worry about it.
-<0358> \{古Í}Even though I told you I wanted to stay there with you, I left.
-<0359> \{古Í}I was thinking of you all during class... and couldn't concentrate.
-<0360> \{古Í}I promised Sunohara-san that I would go practice with him after school too.
-<0361> \{古Í}So the only time we'll be able to be alone is going to be during breaks like this.
-<0362> \{古Í}If you're all right with that... then I'll come to meet you.
-<0363> \{古Í}I know I'm not much to look forward to, of course...
+<0358> \{古河}Even though I told you I wanted to stay there with you, I left.
+<0359> \{古河}I was thinking of you all during class... and couldn't concentrate.
+<0360> \{古河}I promised Sunohara-san that I would go practice with him after school too.
+<0361> \{古河}So the only time we'll be able to be alone is going to be during breaks like this.
+<0362> \{古河}If you're all right with that... then I'll come to meet you.
+<0363> \{古河}I know I'm not much to look forward to, of course...
 <0364> I can't believe how responsible those few words make me feel.
 <0365> ...I wish I hadn't said anything.
 <0366> \{\m{B}}Don't worry so much about it...
 <0367> \{\m{B}}It's not like there's anything else I'd be doing.
-<0368> \{古Í}Even if you aren't doing anything else, I want to be sure you're okay with it.
-<0369> \{古Í}Um... I was very happy.
-<0370> \{古Í}When you... told me that you wanted to be with me, that is.
+<0368> \{古河}Even if you aren't doing anything else, I want to be sure you're okay with it.
+<0369> \{古河}Um... I was very happy.
+<0370> \{古河}When you... told me that you wanted to be with me, that is.
 <0371> \{\m{B}}You say that, Furukawa, but...
 <0372> \{\m{B}}I think there are tons of people who would want to be with you.
-<0373> \{古Í}There aren't.
+<0373> \{古河}There aren't.
 <0374> \{\m{B}}You just think that because you took time off from school.
 <0375> \{\m{B}}Have more confidence.
-<0376> \{古Í}Um, and if I can tell you the truth about one more thing...
-<0377> \{古Í}I was happy because it was you telling me,
+<0376> \{古河}Um, and if I can tell you the truth about one more thing...
+<0377> \{古河}I was happy because it was you telling me, 
 <0378> -san.
 <0379> \{\m{B}}Why thanks, then.
-<0380> \{古Í}Yes.
+<0380> \{古河}Yes.
 <0381> \{\m{B}}...
 <0382> What an unusually bold thing for Furukawa to say.
 <0383> Maybe she... really does like me after all?
 <0384> Furukawa stares straight at me.
 <0385> I think I know what this feeling in the air is going to lead to...
-<0386> \{古Í}If I can be absolutely honest with you about one more thing...
-<0387> \{古Í}I like you,
+<0386> \{古河}If I can be absolutely honest with you about one more thing...
+<0387> \{古河}I like you, 
 <0388> -san.
-<0389> \{古Í}If you wouldn't mind...
-<0390> \{古Í}Could you... and I...
+<0389> \{古河}If you wouldn't mind...
+<0390> \{古河}Could you... and I...
 <0391> What a turn of events...
-<0392> \{古Í}I said it... Ehehe.
+<0392> \{古河}I said it... Ehehe.
 <0393> It seems like what she just said was enough to make her happy...
-<0394> \{古Í}Um, so what should we do from here?
+<0394> \{古河}Um, so what should we do from here?
 <0395> Furukawa waits on my answer.
 <0396> All Sunohara wanted to do in the first place was drag me onto his team.
 <0397> Furukawa is nothing more than a tool for him, a dupe.
 <0398> I can't forgive him for that.
 <0399> \{\m{B}}Just get outta here.
-<0400> \{古Í}Is it okay if I come see you?
+<0400> \{古河}Is it okay if I come see you?
 <0401> \{\m{B}}You don't need to do that.
-<0402> \{古Í}But in that case...
+<0402> \{古河}But in that case...
 <0403> \{\m{B}}I told you not to worry about it, didn't I?
 <0404> \{\m{B}}Plus, if we went that far, it'd practically seem like we were going out.
-<0405> \{古Í}I wonder...
+<0405> \{古河}I wonder...
 <0406> \{\m{B}}Yeah. How am I supposed to ask a girl, who isn't even my girlfriend, to do something like that?
 <0407> \{\m{B}}So you don't need to do anything.
-<0408> \{\m{B}}Now c'mon, get going. The bell's about to ring.
-<0409> \{古Í}Ah, okay.
-<0410> \{古Í}Goodbye, then.
+<0408> \{\m{B}}Now c'mon, get going. The bell's about to ring. 
+<0409> \{古河}Ah, okay.
+<0410> \{古河}Goodbye, then.
 <0411> I hear the pitter-patter of her steps as she scuttles off.
 <0412> I follow behind her and head back to my own classroom.
 <0413> As I do, something small overtakes me.
@@ -458,7 +458,7 @@
 <0445> I kind of feel like I ended up wringing my own neck instead.
 <0446> I just hope this doesn't turn into something obnoxious...
 <0447> After school.
-<0448> \{春原}Hey,
+<0448> \{春原}Hey, 
 <0449> .
 <0450> I look to my side to find Sunohara standing there, hands on his hips while holding a basketball.
 <0451> \{\m{B}}Where the hell did you get that from...
@@ -514,23 +514,23 @@
 <0501> He's dragged the rest of the way down the hill.
 <0502> \{\m{B}}You know, Sunohara... in a way, I do think you've won me over...
 <0503> I go back to the classroom. Furukawa is by the entrance, waiting for me.
-<0504> \{古Í}
+<0504> \{古河}
 <0505> -san.
-<0506> \{古Í}Um, where is Sunohara-san?
+<0506> \{古河}Um, where is Sunohara-san?
 <0507> \{\m{B}}He went to play with some friends.
-<0508> \{古Í}What? Really?
+<0508> \{古河}What? Really?
 <0509> \{\m{B}}Well, I don't know if you can call it "playing," but he was definitely taken away by some guys who live in the same dorm as him.
-<0510> \{古Í}He seemed so intent on playing... I suppose he just couldn't turn his friends down?
+<0510> \{古河}He seemed so intent on playing... I suppose he just couldn't turn his friends down?
 <0511> \{\m{B}}Something like that.
-<0512> \{古Í}Well, I guess there's nothing we can do about that.
-<0513> \{古Í}You have to treat your friends dearly.
-<0514> \{古Í}I hope it's a good change of pace for him too.
+<0512> \{古河}Well, I guess there's nothing we can do about that.
+<0513> \{古河}You have to treat your friends dearly.
+<0514> \{古河}I hope it's a good change of pace for him too.
 <0515> He might not be able to come back to practice for a while, though.
-<0516> \{古Í}In that case...
-<0517> \{古Í}I can go home with you,
+<0516> \{古河}In that case...
+<0517> \{古河}I can go home with you, 
 <0518> -san.
 <0519> \{\m{B}}Sure.
-<0520> \{古Í}Will you leave school with me?
+<0520> \{古河}Will you leave school with me?
 <0521> \{\m{B}}Yep.
 <0522> I've started to feel the comfort...
 <0523> ...in being together with Furukawa.
@@ -586,10 +586,10 @@
 <0573> My relationship with Nagisa is going to be quickly found out by a scumbag like Sunohara. Wonderful.
 <0574> Sunohara knowing is like him having me on a leash.
 <0575> \{渚}Yes...
-<0576> \{春原}Why's that?
+<0576> \{春原}Why's that? 
 <0577> 's okay?
 <0578> \{渚}Umm, well, you see...
-<0579> \{渚}Starting today, I'm, well,
+<0579> \{渚}Starting today, I'm, well, 
 <0580> -kun's...
 <0581> \{\m{B}}Hey, Nagisa!
 <0582> \{渚}Excuse me?
@@ -604,7 +604,7 @@
 <0591> After he sees her off, Sunohara looks my way.
 <0592> \{春原}..."
 <0593> -kun?"
-<0594> \{\m{B}}Yep. My name's
+<0594> \{\m{B}}Yep. My name's 
 <0595> , Youhei-kun.
 <0596> \{春原}...
 <0597> He stares at me coldly.
@@ -625,12 +625,12 @@
 <0612> I have a formidable foe to deal with first.
 <0613> \{\m{B}}(He'll notice if I'm clearly trying to run away, so I guess I'll be natural...)
 <0614> However...
-<0615> \{春原}Hey,
+<0615> \{春原}Hey, 
 <0616> -kun.
 <0617> He starts talking to me right as he shoves his textbooks into the back of his desk.
 <0618> \{春原}You're gonna practice with me, right?
 <0619> \{\m{B}}No, Youhei-kun, I'm not.
-<0620> \{春原}No,
+<0620> \{春原}No, 
 <0621> , I think you are...
 <0622> He grabs my arm.
 <0623> \{\m{B}}Could you let go of me, Youhei?
@@ -652,7 +652,7 @@
 <0639> \{\m{B}}(How can she be so easy going at a time like this...?)
 <0640> \{\m{B}}(Look over here!)
 <0641> Just as I pray that she does, my eyes meet Nagisa's.
-<0642> She laughs an "Ehehe," as if she's embarrassed.
+<0642> She laughs an "Ehehe," as if she's embarrassed. 
 <0643> \{\m{B}}(This is no time for "Ehehe's.")
 <0644> Sunohara's going to catch me if we don't hurry.
 <0645> I frantically beckon her over, hoping to make her go faster.
@@ -687,7 +687,7 @@
 <0674> \{\m{B}}...
 <0675> \{\m{B}}You know.
 <0676> \{\m{B}}You're an idiot, aren't you?
-<0677> \{春原}Yo,
+<0677> \{春原}Yo, 
 <0678> .
 <0679> \{\m{B}}Yo, Sunoopy.
 <0680> \{春原}Who you calling "Sunoopy"?
@@ -723,19 +723,19 @@
 <0710> \{\m{B}}(Do you not think that spending time with me would be fun...?)
 <0711> \{渚}But I have one condition.
 <0712> \{春原}Sure, what is it?
-<0713> \{渚}Let
+<0713> \{渚}Let 
 <0714> -kun join too.
 <0715> \{渚}I can't be alone with you, Sunohara-san.
 <0716> \{春原}Huh? Why not?
 <0717> \{渚}Umm, because...
-<0718> \{渚}I'm
+<0718> \{渚}I'm 
 <0719> -kun's gir...
 <0720> \{\m{B}}Hey, Nagisa!
 <0721> \{渚}Excuse me?
 <0722> \{\m{B}}Didn't you have something to do in the teachers' room?
 <0723> \{渚}No, I don't.
 <0724> \{渚}I went during lunch too, but there wasn't anything to do.
-<0725> \{春原}Are you intentionally cutting her off,
+<0725> \{春原}Are you intentionally cutting her off, 
 <0726> ?
 <0727> \{\m{B}}What? Me, cut her off?
 <0728> \{\m{B}}And wait, I thought you were the one who was supposed to be helping Nagisa.
@@ -744,7 +744,7 @@
 <0731> \{渚}Bread?
 <0732> \{\m{B}}Oh, it's nothing.
 <0733> \{春原}Anyway, c'mon.
-<0734> \{渚}Let's go,
+<0734> \{渚}Let's go, 
 <0735> -kun.
 <0736> \{渚}I think... this is the only time we can do this kind of thing at school.
 <0737> ...The kind of thing that we were never able to do until now.
@@ -763,7 +763,7 @@
 <0750> \{\m{B}}I can't play basketball after all.
 <0751> \{\m{B}}I wasn't able to do anything for the team, just passing the ball.
 <0752> \{渚}That's not true.
-<0753> \{渚}You looked really cool,
+<0753> \{渚}You looked really cool, 
 <0754> -kun.
 <0755> \{\m{B}}Is that so...
 <0756> \{渚}Your passes look so professional. You looked like one of those foreign players you see on TV.

@@ -3,291 +3,291 @@
 #character '＊Ｂ'
 #character '生徒'
 #character '声'
-#character '古Í'
+#character '古河'
 #character '担任'
 #character '美佐枝'
 #character '春原'
 #character 'ラグビー部員'
 
-<0000> 18 เมษายน (ศุกร์)
+<0000> April 18 (Fri.)
 <0001> ......
-<0002> แสงแดดยามเช้าสาดส่องเข้ามาในห้องของผม รังสีอัลตราไวโอเลตแยงตาจนต้องหยีตาตื่น
-<0003> อืม... ทำไมวันนี้ผมถึงตื่นเช้าขนาดนี้นะ?
-<0004> เวลายังเหลือเฟือพอที่จะไปโรงเรียนได้อย่างสบายๆ
-<0005> \{\m{B}}(ก็นะ ใช่ว่าฉันอยากจะไปโรงเรียนสายเพราะความชอบสักหน่อย...)
-<0006> ผมลุกออกจากเตียงแล้วหยิบเสื้อผ้ามาสวมใส่ เริ่มต้นวันใหม่เร็วกว่าปกติเล็กน้อย
-<0007> ผมก้าวข้ามร่างของพ่อที่กำลังนอนกรนอยู่บนพื้นห้องนั่งเล่น แล้วเปิดประตูเดินออกจากบ้านไป
-<0008> นี่มันภาพที่ดูแปลกตาพิลึกแฮะ...
-<0009> มีกลุ่มนักเรียนโรงเรียนเดียวกับผมกำลังเดินกันขวักไขว่เต็มไปหมด
-<0010> \{\m{B}}(แต่ก็นะ ในเวลาปกติมันก็ควรจะเป็นแบบนี้อยู่แล้วนี่นา...)
-<0011> \{生徒}อรุณสวัสดิ์จ้า
-<0012> \{生徒}อรุณสวัสดิ์!
-<0013> เสียงเอ่ยทักทายลอยผ่านไปมาในอากาศขณะที่ผมยืนอยู่ตรงนั้น แต่ว่า...
-<0014> ไม่มีใครเอ่ยทักทาย "สวัสดี" กับผมเลยสักคนเดียว
-<0015> ทุกคนเพียงแค่เดินผ่านผมไปพร้อมกับรอยยิ้มบนใบหน้า
-<0016> ผมคงจะกลายเป็นคนที่มองไม่เห็นในสายตาของพวกเขาไปแล้วล่ะมั้ง
-<0017> ซึ่งนั่นก็หมายความว่า ถ้าผมจะหมุนตัวเดินเถลไถลไปที่อื่น ก็คงไม่มีใครมาคอยห้ามผมเหมือนกัน
-<0018> \{\m{B}}(แวะหนีไปเที่ยวที่ไหนสักแห่งดีมั้ยนะ...)
-<0019> \{声}คุณจะไปไหนเหรอคะ?
-<0020> มีใครบางคนเอื้อมมือมาดึงแขนเสื้อของผมไว้เบาๆ
-<0021> อ้าว... สรุปว่ามีคนมองเห็นผมอยู่ด้วยแฮะ
-<0022> ไม่ว่าคนคนนั้นจะเป็นใคร เธอก็คงเป็นเหมือนกับผม... ผู้อาศัยอีกคนหนึ่งในโลกที่ไร้ตัวตนใบนี้
-<0023> \{古河}คุณ 
-<0024>  โรงเรียนไปทางนี้นะคะ
-<0025> \{\m{B}}อ๊ะ จริงด้วยแฮะ ฉันจำทางผิดไปหน่อย
-<0026> \{古河}จะจำทางผิดได้ยังไงกันล่ะคะ? ทุกคนก็กำลังเดินไปในทิศทางเดียวกันหมดเลยแท้ๆ
-<0027> \{\m{B}}ใช่ และการที่เห็นทุกคนเดินไปทางเดียวกัน มันยิ่งทำให้ฉันอยากจะเดินย้อนกลับไปทางตรงกันข้ามต่างหากล่ะ
-<0028> \{古河}ไม่ได้นะคะ! อุตส่าห์มีโอกาสที่จะมาโรงเรียนตรงเวลากับเขาทั้งที... พวกเราเดินไปด้วยกันเถอะนะคะ
-<0029> การต้องเดินเคียงข้างไปโรงเรียนกับเด็กผู้หญิงท่ามกลางฝูงชนมากมายขนาดนี้...
-<0030> แค่คิดก็ทำให้ผมรู้สึกเสียวสันหลังวาบขึ้นมาแล้ว
-<0031> \{\m{B}}เธอเดินล่วงหน้าไปก่อนเถอะ
-<0032> \{古河}ไม่เอาหรอกค่ะ ถ้าคุณไม่ไป ฉันก็จะยืนรออยู่ตรงนี้เหมือนกัน
-<0033> \{\m{B}}เดี๋ยวเธอก็เข้าเรียนสายหรอก
-<0034> \{古河}สายก็ไม่เป็นไรค่ะ
+<0002> Rays from the morning sun spill into my room, my eyes singed by the ultraviolet glow.
+<0003> Ah... Why did I wake up this early?
+<0004> I can still make it to school with plenty of time to spare.
+<0005> \{\m{B}}(Well, it's not like I'm late to school because I want to be...)
+<0006> I get out of bed and throw some clothes on, getting my day started a little earlier than usual.
+<0007> Stepping over my snoring father's body, I make my way through the living room and out the door.
+<0008> This is a strange sight...
+<0009> Flocks of students from my school are walking about.
+<0010> \{\m{B}}(Then again, this is what it's supposed to be like...)
+<0011> \{生徒}Good morning.
+<0012> \{生徒}Morning!
+<0013> Greetings pass through the air as I stand there, but...
+<0014> Not a single person says "hello" to me.
+<0015> They all just walk by with smiles on their faces.
+<0016> I'm probably invisible to all of them.
+<0017> Which would also mean that if I were to just turn around and wander off, no one would stop me.
+<0018> \{\m{B}}(Maybe I'll just run off somewhere...)
+<0019> \{声}Where are you going?
+<0020> Someone tugs on my sleeve.
+<0021> So, someone can see me after all.
+<0022> Whoever it is, they must be like me. Another inhabitant of this invisible world.
+<0023> \{古河}
+<0024> -san, school is this way.
+<0025> \{\m{B}}Oh, you're right. I had it wrong.
+<0026> \{古河}How could you get that wrong? Everyone's walking in the same direction.
+<0027> \{\m{B}}Yeah, and seeing them do that makes me want to go the exact opposite way.
+<0028> \{古河}But you can't! You'll finally be on time for once... Let's just go together.
+<0029> Going to school side-by-side with a girl in this big of a crowd...
+<0030> Just the thought of it is enough to send a shiver down my spine.
+<0031> \{\m{B}}You go on ahead.
+<0032> \{古河}Nope, I won't do that. If you're not going, I'm waiting right here too.
+<0033> \{\m{B}}You'll be late for class.
+<0034> \{古河}That's fine with me.
 <0035> \{\m{B}}...
-<0036> พวกเรายืนรออยู่ตรงนั้นสักพัก... และจำนวนนักเรียนที่กำลังเดินไปโรงเรียนก็เริ่มลดน้อยลงอย่างเห็นได้ชัด
-<0037> \{\m{B}}...เวลาชักจะกระชั้นชิดแล้วนะ
-<0038> \{古河}ถ้าพวกเรารีบไปตอนนี้ ยังทันอยู่นะคะ
-<0039> \{\m{B}}งั้นเหรอ?
-<0040> \{古河}ค่ะ
+<0036> We stay there for a while... and the number of students walking to school begins to visibly shrink.
+<0037> \{\m{B}}...We're getting pretty tight on time.
+<0038> \{古河}We can still make it if we go now.
+<0039> \{\m{B}}Oh, yeah?
+<0040> \{古河}Yes.
 <0041> \{\m{B}}...
-<0042> ยังไงพวกเราก็เป็นคนที่ไม่มีใครมองเห็นอยู่แล้วไม่ใช่เหรอ?
-<0043> พวกเราไม่ได้ดูโดดเด่นหรือมีความสำคัญอะไรขนาดที่ใครจะต้องมาคอยสนใจตั้งแต่แรกอยู่แล้วนี่นา จริงมั้ย?
-<0044> \{\m{B}}...รีบไปกันเถอะ
-<0045> \{古河}ค่ะ
-<0046> ระหว่างทางขึ้นเนิน... \p
-<0047> ผมเห็นเด็กสาวคนหนึ่งกำลังยืนเหม่อมองท้องฟ้าอยู่ตรงนั้น
+<0042> Aren't we invisible, anyway?
+<0043> Aren't we so unattractive and unimportant that no one would bother to pay attention to us in the first place?
+<0044> \{\m{B}}...Let's hurry.
+<0045> \{古河}Yes.
+<0046> Midway up the hill... \p
+<0047> I see a girl standing there, staring into the sky.
 <0048> ......
-<0049> เป็นใบหน้าที่ผมคุ้นเคย ทำให้ผมเผลอหยุดชะงักฝีเท้าลงโดยสัญชาตญาณ
-<0050> \{古河}เป็นอะไรไปเหรอคะ คุณ 
-<0051> ?
-<0052> \{古河}คนนั้นคือ... เพื่อนของคุณเหรอคะ?
-<0053> \{\m{B}}เปล่า ไม่เชิงหรอก...
-<0054> \{\m{B}}ไปกันเถอะ
-<0055> และแล้ว วันนี้ผมก็เดินขึ้นเนินแห่งนี้อีกครั้ง
-<0056> ฟันเฟืองชีวิตที่กำลังหมุนเปลี่ยนไปของผมเริ่มขับเคลื่อนต่อไป
-<0057> แต่ก็นะ...
-<0058> ถ้าสิ่งที่ผมต้องการคือการนำความเปลี่ยนแปลงมาสู่ชีวิตอันซ้ำซากจำเจนี้...
-<0059> บางที การลองก้าวเดินตรงไปข้างหน้าอาจจะเป็นทางเลือกที่ดีกว่าก็ได้
-<0060> \{\m{B}}(อย่างน้อยก็ลองดูสักวันละกัน...)
-<0061> หลังจากทบทวนความคิดใหม่ ผมก็เริ่มก้าวเดินต่อไป
-<0062> ระหว่างทางขึ้นเนิน... \p
-<0063> ผมเห็นเด็กสาวคนหนึ่งกำลังยืนเหม่อมองท้องฟ้าอยู่ตรงนั้น
+<0049> It's a face I recognize, making me stop instinctively.
+<0050> \{古河}What's the matter, 
+<0051> -san?
+<0052> \{古河}Is that... a friend of yours?
+<0053> \{\m{B}}No, not really...
+<0054> \{\m{B}}Let's go.
+<0055> And so I climb the hill today as well.
+<0056> Further turning the cogs of my now-shifting life.
+<0057> Well, but...
+<0058> If what I want is to bring change to my stagnant life...
+<0059> Maybe it would be better to try walking straight ahead.
+<0060> \{\m{B}}(I can at least try it for a day...)
+<0061> After reconsidering, I go back to walking.
+<0062> Midway up the hill... \p
+<0063> I see a girl standing there, staring into the sky.
 <0064> ......
-<0065> เป็นใบหน้าที่ผมคุ้นเคย ทำให้ผมเผลอหยุดชะงักฝีเท้าลงโดยสัญชาตญาณ
+<0065> It's a face I recognize, making me stop instinctively.
 <0066> \{\m{B}}...
-<0067> ผมยืนจ้องมองเธออยู่ครู่หนึ่ง เส้นผมยาวสลวยของเธอพลิ้วไหวไปตามสายลม
-<0068> ในที่สุด ก็มีเด็กสาวอีกคนเอ่ยทักเธอ เธอจึงดูเหมือนจะได้สติกลับมาแล้วคลี่ยิ้มออกมา
-<0069> เธอก้าวเดินขึ้นเนินไป
+<0067> I stare at her for a while, her long hair floating in the wind.
+<0068> Eventually, another girl calls out to her. She seems to return to her senses and begins to smile.
+<0069> She begins climbing the hill.
 <0070> ......
-<0071> ผมได้ยินเสียงกริ่งเตือนว่าคาบเรียนกำลังจะเริ่มขึ้นในไม่ช้า
-<0072> \{\m{B}}(อุตส่าห์มาถึงขนาดนี้แล้ว จะมาสายตอนนี้ไม่ได้เด็ดขาด...)
-<0073> ผมจึงรีบมุ่งหน้าไปยังประตูรั้วโรงเรียนด้วยเช่นกัน
+<0071> I can hear the bells signaling that class will start soon.
+<0072> \{\m{B}}(I can't be late now, not after coming this far...)
+<0073> I head toward the school gates too.
 <0074> ......
 <0075> ......
-<0076> เสียงกริ่งบอกเวลาเริ่มคาบเรียนช่วงบ่ายดังขึ้น ผมนั่งลงที่โต๊ะอย่างเซ็งๆ ที่ต้องมานั่งแช่อยู่ตรงนี้ไปอีกพักใหญ่
-<0077> เมื่อได้ยินเสียงกริ่ง เคียวก็รีบวิ่งพรวดพราดออกจากห้องเรียนไปทันที
+<0076> A bell rings to signal the start of afternoon classes. I take my seat, annoyed that I'm stuck at this desk for the next however long.
+<0077> Hearing the same sound, Kyou dashes out of the classroom.
 <0078> ......
-<0079> \{声}เฮ้ 
-<0080> 
-<0081> มีเสียงเรียกผมทันทีที่หมดคาบเรียน แต่ผมรู้ทันทีว่าเป็นเสียงครูประจำชั้น ในฐานะนักเรียนดีเด่น ผมจึงเลือกที่จะเมินเฉยใส่
-<0082> \{担任}ไม่ได้ยินที่ครูเรียกเหรอ 
+<0079> \{声}Hey, 
+<0080> .
+<0081> A voice calls out to me right as the period ends, but I quickly realize it's just my teacher's. Like a good student, I decide to ignore it.
+<0082> \{担任}Can you not hear me, 
 <0083> ?
-<0084> เฮ้อ ตื๊อจริงเว้ย
-<0085> \{\m{B}}มีอะไรเหรอครับ?
-<0086> ผมเงยหน้าขึ้นตอบเขาด้วยน้ำเสียงที่ไม่ค่อยไว้ใจและเจือความรำคาญ
-<0087> ครูประจำชั้นเดินตรงเข้ามาหยุดอยู่ข้างโต๊ะของผม
-<0088> \{担任}สุโนะฮาระไปไหน?
-<0089> \{\m{B}}สุโนะฮาระเหรอครับ?
-<0090> ผมหันไปมองโต๊ะข้างๆ
-<0091> จริงด้วย สุโนะฮาระไม่ได้นั่งอยู่ตรงนั้น
-<0092> \{\m{B}}ใครจะไปรู้ล่ะครับ?
-<0093> \{担任}เธอช่วยไปตามตัวหมอนั่นมาหาครูหน่อยได้มั้ย?
-<0094> \{\m{B}}หา? ผมเนี่ยนะ?
-<0095> \{担任}ใช่ 
-<0096>  เธอนั่นแหละ
-<0097> \{\m{B}}ทำไมล่ะครับ?
-<0098> \{担任}เพราะครูคิดว่าเธอน่าจะรู้ดีที่สุดว่าหมอนั่นน่าจะไปหลบอยู่ที่ไหน
-<0099> \{\m{B}}ไม่เลยครับ ในหัวผมไม่มีไอเดียสักนิด
-<0100> \{担任}งั้นเหรอ...
-<0101> \{担任}ถ้าอย่างนั้น เธอก็ต้องไปกับครูแทนหมอนั่นแล้วล่ะ
-<0102> \{\m{B}}ไปไหนครับ?
-<0103> \{担任}ห้องพักครูไงล่ะ ถามได้
-<0104> \{\m{B}}ทำไมล่ะครับ?
-<0105> \{担任}เธอรู้มั้ยว่าตัวเองมาโรงเรียนสายไปกี่ครั้งแล้ว 
+<0084> Ugh, he's so persistent.
+<0085> \{\m{B}}What is it?
+<0086> I raise my head while answering him, a tone of distrust and annoyance heard in my voice.
+<0087> My homeroom teacher walks right up to me.
+<0088> \{担任}Where's Sunohara?
+<0089> \{\m{B}}Sunohara?
+<0090> I look at the desk next to mine.
+<0091> He's right. Sunohara's not there.
+<0092> \{\m{B}}Who knows?
+<0093> \{担任}Could you find him and bring him to me?
+<0094> \{\m{B}}What? Me?
+<0095> \{担任}Yes, 
+<0096> . You.
+<0097> \{\m{B}}Why?
+<0098> \{担任}Because I think you'd have a good idea where he might be.
+<0099> \{\m{B}}Nope, nothing coming to mind.
+<0100> \{担任}I see...
+<0101> \{担任}In that case, you'll be coming with me in his place.
+<0102> \{\m{B}}Where to?
+<0103> \{担任}The teachers' room, of course.
+<0104> \{\m{B}}Why?
+<0105> \{担任}Do you know how many times you've been late to school, 
 <0106> ?
-<0107> \{\m{B}}แต่ผมก็ยังไม่หนักเท่าสุโนะฮาระนะครับ อย่างน้อยผมก็ยังโผล่มาเช็กชื่อก่อนพักเที่ยง
-<0108> \{担任}นั่นมันเรื่องของเธอ แต่สำหรับครูแล้ว มันก็ไม่ได้มีความแตกต่างกันสักเท่าไหร่หรอกนะ
-<0109> \{担任}ยังไงก็ตาม ในเมื่อสุโนะฮาระไม่อยู่ เธอก็คิวต่อไปนั่นแหละ
-<0110> \{\m{B}}*เฮ้อ*
-<0111> ช่างเป็นสถานการณ์ที่น่าหดหู่ใจสิ้นดี
-<0112> แต่ถ้ามันหมายความว่าผมสามารถโดดเรียนคาบหลังจากนี้ได้ การยอมทำตามที่เขาบอกแล้วออกไปตามหาสุโนะฮาระคงเป็นทางเลือกที่ฉลาดที่สุด
-<0113> \{\m{B}}โอเค เข้าใจแล้วครับ เดี๋ยวผมไปตามตัวหมอนั่นมาให้
-<0114> ผมหมุนตัวแล้วเริ่มก้าวเดิน
-<0115> \{担任}เฮ้ 
-<0116> ! ไม่ใช่ไปตอนนี้ หลังเลิกเรียนโน่น!
-<0117> ผมแกล้งทำเป็นไม่ได้ยินประโยคสุดท้ายนั้น
-<0118> ทีนี้ผมก็มีข้ออ้างอันชอบธรรมแล้ว ถ้าโดนดุเรื่องโดดเรียนคาบที่เหลือ ก็โยนความผิดให้อาจารย์ได้เต็มๆ
-<0119> ผมมั่นใจว่าตอนพักเที่ยงสุโนะฮาระยังอยู่แถวนี้แน่ๆ
-<0120> แต่ผมไม่แน่ใจว่าหมอนั่นอยู่เรียนคาบที่ห้ามั้ย เพราะผมหลับยาวตลอดทั้งคาบเลย
-<0121> บางทีอาจจะโดนพวกชมรมรักบี้ลากตัวไปที่ไหนสักแห่งแล้วมั้ง
-<0122> \{\m{B}}(ถ้าเป็นแบบนั้น ป่านนี้คงไปมุดหัวอยู่ในมุมมืดสักแห่งของโรงเรียนจนไม่มีใครเห็นอีกแน่ๆ...)
-<0123> พอคิดแบบนั้นแล้ว ความอยากออกตามหาหมอนั่นก็หายวับไปทันที
-<0124> \{\m{B}}(นั่นหมายความว่าหมอนั่นชิ่งหนีไปหลังจากประกาศว่าจะสร้างชื่อเสียงให้ยิ่งใหญ่...)
-<0125> \{\m{B}}(ฉันนึกไม่ออกเลยสักนิดว่าหมอนั่นจะไปมุดหัวอยู่ที่ไหน...)
-<0126> ฉันควรจะไปหาที่ไหนดีล่ะ?
-<0127> การเดินเตร็ดเตร่ไปเรื่อยอย่างไร้จุดหมายมันเริ่มน่าเบื่อขึ้นมาแล้วสิ
-<0128> ผมเริ่มคิดทบทวนว่าหมอนั่นน่าจะอยู่ที่ไหนได้บ้าง
+<0107> \{\m{B}}I'm not as bad as Sunohara, though. At least I show up before lunch.
+<0108> \{担任}That might matter to you, but teachers don't really make that kind of distinction.
+<0109> \{担任}In any case, if Sunohara's not here, you're next on the list.
+<0110> \{\m{B}}*Sigh*
+<0111> What a depressing situation this is.
+<0112> But if it means that I can skip class after this, it seems wisest to just do as he says and look for Sunohara.
+<0113> \{\m{B}}Okay, I understand. I'll go find him.
+<0114> I turn around and start walking.
+<0115> \{担任}Hey, 
+<0116> ! Not right now, after classes are over!
+<0117> I pretend to not hear that last bit.
+<0118> Now I've got plausible deniability, and can blame him if I get scolded for skipping out on the rest of the day.
+<0119> I'm certain that Sunohara was around during lunch.
+<0120> But I'm not sure if he was around to take fifth period. I slept through the whole thing.
+<0121> Maybe the rugby team dragged him off somewhere.
+<0122> \{\m{B}}(If that's the case, he's probably in some dark corner of the school now, never to be seen again...)
+<0123> The thought makes me lose my will to find him.
+<0124> \{\m{B}}(That would mean he ran off after telling us he was going to make it big...)
+<0125> \{\m{B}}(I don't have a clue where he could've gone off to...)
+<0126> I start losing interest in finding him.
+<0127> Wandering around at random is just getting boring.
+<0128> I begin to think about where he could be.
 <0129> \{\m{B}}...
-<0130> มีห้องชมรมการแสดง... \p
-<0131> ไม่สิ ฟุรุคาวะอาจจะอยู่ที่นั่น ตัดทิ้งไปได้เลย
-<0132> ผมไม่อยากให้เจ้าโง่นั่นไปรบกวนเธอ
-<0133> ต่อไป... ห้องน้ำ
-<0134> เมื่อกี้ฉันเพิ่งไปดูมาแล้วไม่มีใครอยู่ เพราะงั้นก็ไม่ใช่
-<0135> ผมลองคิดถึงความเป็นไปได้ทั้งหมด... \p
-<0136> และก็นึกออกอยู่สามที่
-<0137> ห้องเก็บเอกสารอ้างอิง
-<0138> ห้องสมุด
-<0139> ห้องเรียนว่างบนชั้นสาม
-<0140> กลับไปที่ห้องเรียน
-<0141> กลับไปที่ห้องเรียนดีกว่าแฮะ...
-<0142> ไปทำอย่างอื่นก็มีแต่จะเหนื่อยเปล่าๆ
-<0143> ฉันจะกลับไปนอนต่อในห้องเรียน...
-<0144> กลับดีกว่า...
-<0145> ...ชั่วขณะที่ผมกำลังจะหมุนตัวกลับ ผมก็นึกอะไรบางอย่างขึ้นมาได้
-<0146> ในอาคารเรียนเก่า เคยมีสถานที่ที่เหมาะกับการแอบงีบหลับเป็นที่สุดอยู่แห่งหนึ่ง
-<0147> นั่นก็คือ... ห้องเก็บเอกสารอ้างอิงบนชั้นหนึ่ง
-<0148> ผมเดินมุ่งหน้าไปยังห้องเก็บเอกสารอ้างอิง
-<0149> เปิดประตูเข้าไปข้างใน
-<0150> ไม่มีใครอยู่เลยแฮะ
-<0151> \{\m{B}}(ปล่อยให้หมอนั่นไปสนุกคนเดียวละกัน...)
-<0152> ผมเดินไปตามโถงทางเดิน
-<0153> การกลับไปอยู่ในห้องเรียน อย่างน้อยก็นับว่ามาเข้าเรียน ถึงแม้จะเอาแต่นอนหลับก็เถอะ
-<0154> ผมเดินกลับมาที่ห้องเรียน แต่สุโนะฮาระก็ยังคงหายสาบสูญอยู่ดี
-<0155> \{\m{B}}(ปล่อยให้หมอนั่นไปสนุกคนเดียวละกัน...)
-<0156> การได้อยู่ในห้องเรียน อย่างน้อยก็นับว่ามาเข้าเรียน ถึงแม้จะเอาแต่นอนหลับก็เถอะ
+<0130> Nothing comes to mind.
+<0131> Honestly, I don't really care where he is at this point.
+<0132> I can always get back to class right before it ends.
+<0133> I'll just go where I feel like going.
+<0134> The library
+<0135> Return to the classroom
+<0136> An empty classroom
+<0137> Return to the classroom
+<0138> The library
+<0139> An empty classroom
+<0140> Return to the classroom
+<0141> I guess I'll go back...
+<0142> Doing anything else would be annoying.
+<0143> I'll just return and go back to sleep...
+<0144> I'll go back...
+<0145> ...Just as I turn around, I remember something.
+<0146> There used to be a perfect place to nap in the old school building.
+<0147> It was... the reference room on the first floor.
+<0148> Go sleep
+<0149> Return to the classroom after all
+<0150> I return to the classroom, but Sunohara is still MIA.
+<0151> \{\m{B}}(He can go have fun on his own...)
+<0152> ......
+<0153> Even after classes are over, Sunohara doesn't show.
+<0154> I return to the classroom, but Sunohara is still MIA.
+<0155> \{\m{B}}(He can go have fun on his own...)
+<0156> It's probably best if I'm actually in class, even if I just sleep through it.
 <0157> ......
-<0158> แม้กระทั่งตอนเลิกเรียน เจ้าโง่นั่นก็ยังไม่โผล่หน้ามาเลยสักนิด
-<0159> แต่มันก็เป็นเรื่องปกติธรรมดาสำหรับหมอนั่นอยู่แล้ว ผมเลยไม่ได้เก็บมาคิดมาก
-<0160> ผมมุ่งหน้าไปยังห้องชมรมการแสดงเพียงลำพัง
-<0161> ผมเดินออกจากห้องเรียนคนเดียว
-<0162> เวลาค่ำคืนมาถึง
-<0163> ผมเดินตรงไปยังหอพักชายเหมือนเช่นเคย
-<0164> ทันทีที่ก้าวเท้าขึ้นมาจากโถงทางเข้า...
-<0165> *ตึงตัง ตึงตัง*\shake{1}\shake{1}\shake{1}
-<0166>  \p
-<0167> พื้นทางเดินเริ่มสั่นสะเทือนขึ้นมาอีกครั้ง
-<0168> \{声}หลบไปโว้ยยย!
-<0169> พวกเด็กชมรมรักบี้พากันวิ่งกรูกลับเข้าไปในห้องของตัวเอง
-<0170> \{美佐枝}เฮ้!! หยุดเดี๋ยวนี้นะ!!
-<0171> คุณมิซาเอะวิ่งไล่กวดตามหลังพวกนั้นมาอีกครั้ง
-<0172> \{美佐枝}เฮ้อ ไม่อยากจะเชื่อเลยจริงๆ เด็กพวกนี้...
-<0173> \{美佐枝}แม้แต่หอพักที่ตัวเองอยู่แท้ๆ ยังทำความสะอาดกันดีๆ ไม่ได้เลย...!
-<0174> \{美佐枝}ขนาดเด็กประถมยังรู้จักเก็บกวาดของตัวเองเรียบร้อยกว่านี้เลยนะ...
-<0175> คุยกับเธอ
-<0176> ยืนดูเธอเดินจากไป
-<0177> \{\m{B}}ก็อย่างที่ผมเคยบอกไปนั่นแหละครับ คุณมิซาเอะใจดีกับพวกนั้นเกินไป
-<0178> \{美佐枝}แล้วคราวนี้จะให้ฉันทำยังไงล่ะ?
-<0179> \{\m{B}}จู่ๆ ก็พุ่งเข้าไปจับขาทั้งสองข้างของพวกนั้นให้ล้มตึงไปเลยครับ
-<0180> \{美佐枝}ฉันคิดว่าตัวเองคงไม่ว่องไวหรือแข็งแรงพอที่จะทำแบบนั้นได้หรอกจ้ะ
-<0181> \{\m{B}}ถ้างั้นก็ใช้แรงกระแทกจากร่างกายเข้าปะทะเลยครับ
-<0182> \{\m{B}}จับเหวี่ยงลงพื้นแล้วลากไปตามทางเดิน ให้ร่างพวกนั้นกลายเป็นผ้าขี้ริ้วมนุษย์ไปเลยครับ จะได้สอนให้รู้ซึ้งถึงความสกปรกของหอพักด้วยตัวเอง
-<0183> \{美佐枝}นั่นมันเหมือนในการ์ตูนแล้ว ฉันทำแบบนั้นไม่ได้หรอกนะ
-<0184> *แอ๊ด*
-<0185> \{春原}อ้าว คุณมิซาเอะ มาได้จังหวะพอดีเลยครับ
-<0186> \{春原}มีแมลงประหลาดเริ่มคลานออกมาจากกระป๋องเปล่าในห้องผมแล้วล่ะครับ มีสเปรย์ฉีดแมลงบ้างมั้ยครับ?
-<0187> *โครมมม* *แอ้กกก*\shake{1}\shake{1}\shake{1}
-<0188> ร่างของสุโนะฮาระกลิ้งหลุนๆ ไปตามโถงทางเดินให้ทุกคนได้เห็นเป็นบุญตา
-<0189> \{美佐枝}เอ๊ะ... มันได้ผลจริงๆ ด้วยแฮะ สงสัยถ้าพยายามจริงๆ ฉันก็ทำได้เหมือนกันนะเนี่ย...
-<0190> \{美佐枝}เฮ้ พวกนายน่ะ! ทำความสะอาดห้องของตัวเองเดี๋ยวนี้เล้ยยย!!
-<0191> เธอเดินจากไปพลางตบมือเรียกเสียงดัง
-<0192> \{春原}ชิบหายแล้ว ขืนนอนอยู่ตรงนี้โดนเหยียบตายแน่!
-<0193> สุโนะฮาระรีบลุกขึ้นวิ่งหน้าตาตื่นกลับเข้ามาในห้อง หน้าตาเปรอะเปื้อนไปด้วยฝุ่นผง ทันทีที่คุณมิซาเอะเดินพ้นไป
-<0194> \{\m{B}}อ้าว เกิดอะไรขึ้นเหรอ?
-<0195> ผมเดินตามเขาเข้าไปในห้อง
-<0196> เธอเดินจากไปพลางตบมือเรียกเสียงดัง
-<0197> ทันใดนั้นเอง...
-<0198> \{声}อ๊ากกกกกก!!
-<0199> มีเสียงกรีดร้องดังขึ้นมาอีกครั้ง
-<0200> ต่อให้ผมให้คำแนะนำคุณมิซาเอะมากแค่ไหน เธอก็คงใจดีกับพวกนั้นเกินไปอยู่ดี ผมเลยไม่ได้สนใจจะคุยกับเธอต่อ
-<0201> \{美佐枝}*เฮ้อ*
-<0202> คุณมิซาเอะทิ้งไหล่เดินคอตกกลับไป
-<0203> ผมยืนมองเธอนจนเดินลับตาไป ก่อนจะเดินเข้าไปในห้องของสุโนะฮาระ
-<0204> เหมือนเช่นเคย หมอนั่นอยู่ในห้อง
-<0205> \{春原}นี่ วันนี้แกต้องเงียบๆ หน่อยนะเว้ย เข้าใจมั้ย...?
-<0206> \{\m{B}}ทำไมล่ะ?
-<0207> \{春原}ก็แบบว่า...
-<0208> \{春原}...เพราะวันนี้เป็นวันแห่งความสงบยังไงล่ะ
-<0209> \{\m{B}}หอพักนี้มีกฎพิลึกแบบนั้นด้วยเหรอวะ?
-<0210> \{春原}แกยังพูดเสียงดังอยู่อีกนะ...!
-<0211> ผมเดาว่าหมอนั่นคงแกล้งทำเป็นไม่อยู่ห้อง เพื่อไม่ให้พวกชมรมรักบี้มาตามรังควานมากกว่า
-<0212> \{\m{B}}ช่างหัวกฎพรรค์นั้นเถอะ มาส่งเสียงดังกันดีกว่า! ได้เวลาปาร์ตี้จนสว่างคาตาแล้วโว้ย!
-<0213> \{春原}อย่านะ ขอร้องล่ะ!
-<0214> \{\m{B}}เอาน่า มาเล่นเกมที่พวกเราเล่นกันประจำดีกว่า! ผลัดกันเหยียบหมุดปักกระดาษแล้วร้องเจ็บปวด!
-<0215> \{春原}พวกเราเคยไปเล่นเกมบ้าๆ แบบนั้นตั้งแต่เมื่อไหร่วะฮะ?!
-<0216> \{\m{B}}เอาล่ะ ถึงเวลาเป่ายิ้งฉุบแล้ว ถ้าแกแพ้ แกต้องเหยียบหมุดปักกระดาษนะ
-<0217> \{春原}ถ้าฉันแพ้...? แล้วถ้าแกแพ้ล่ะวะ?!
-<0218> \{\m{B}}เอาล่ะ เริ่มเลยนะ!
-<0219> \{春原}หา?
-<0220> \{\m{B}}ยัง ยิง ยาว ปั๊กกะเป่ายิ้งฉุบ!
-<0221> \{春原}เย้! ฉันชนะโว้ย!
-<0222> \{\m{B}}บ้าเอ๊ย
-<0223> \{\m{B}}เอาใหม่! ยัง ยิง ยาว ปั๊กกะเป่ายิ้งฉุบ!
-<0224> \{春原}ฮ่าๆ! ชนะสองตาติดแล้วเว้ย!
-<0225> \{\m{B}}รีบๆ แพ้สักทีสิวะ ฉันอยากเห็นแกเหยียบหมุดจะแย่แล้ว! ยัง ยิง ยาว ปั๊กกะเป่ายิ้งฉุบ!
-<0226> \{春原}ดูนั่นสิ! ชนะสามตาติดเลยเว้ย!
-<0227> \{春原}─เดี๋ยวนะ! ไอ้เกมบ้านี่มันจะเล่นไปเรื่อยๆ จนกว่าฉันจะแพ้เลยใช่มั้ยเนี่ย?!
-<0228> \{\m{B}}ใช่แล้ว
-<0229> \{春原}นี่มันไม่ใช่เกมแล้ว นี่มันกลั่นแกล้งกันชัดๆ!
-<0230> *ปัง*
-<0231> ประตูห้องถูกกระแทกเปิดออกอย่างแรง
-<0232> \{春原}จ๊ากกกก!
-<0233> \{ラグビー部員}ว่าแล้วเชียว... แกแอบซ่อนหัวอยู่ในนี้จริงๆ ด้วย...
-<0234> สมาชิกชมรมรักบี้ยืนเท้าสะเอวอยู่ตรงหน้าประตู
-<0235> \{\m{B}}พี่ชายครับ เสียงดังเกินไปแล้วนะครับ รู้ตัวมั้ย?
-<0236> \{ラグビー部員}เอาล่ะ แกต้องไปที่ห้องฉัน พวกเรามีเรื่องต้องคุยกันยาว
-<0237> \{春原}อ๊ากกก...
-<0238> สุโนะฮาระโดนคว้าหมับเข้าที่คอเสื้อด้านหลัง และแล้ว...
-<0239> อ๊ากกกกกกกกกกกกกก...
-<0240> ร่างของเขาก็โดนลากออกไปแบบนั้นจริงๆ
-<0241> \{\m{B}}วันนี้นายแอบโดดเรียนใช่มั้ยล่ะ?
-<0242> หลังจากสุโนะฮาระเดินโซเซกลับเข้ามาในสภาพหน้าตาเปรอะเปื้อนไปด้วยฝุ่น ผมก็เริ่มสอบปากคำเขาทันที
-<0243> \{春原}หา? แกพูดเรื่องอะไรของแกวะ...?
-<0244> \{\m{B}}ไม่ต้องมาแกล้งทำเป็นไขสือเลย นายน่าจะรู้ดีที่สุด ครูประจำชั้นกำลังตามล่านายอยู่นะ
-<0245> \{\m{B}}เขาเกือบจะลากฉันไปเข้าห้องพักครูแทนแกอยู่แล้วเพราะหาตัวแกไม่เจอน่ะ
-<0246> \{春原}โห ฟังดูสาหัสสากรรจ์น่าดูเลยแฮะ
-<0247> \{\m{B}}แล้วแกคิดว่าเป็นความผิดของใครกันแน่ล่ะฮะ...?
-<0248> \{春原}เอาน่า พวกเราก็ต้องช่วยเหลือเกื้อกูลกันสิวะ... ในฐานะคู่หูนักมาสายไงล่ะ
-<0249> \{\m{B}}แกก็น่าจะรู้ตัวนะว่าแกกำลังจะโดนไล่ออกก่อนฉันแน่ๆ และขอบอกไว้ก่อนเลยนะว่า ถ้าถึงตอนนั้นเมื่อไหร่ ฉันจะเริ่มมาโรงเรียนตรงเวลาทันที
-<0250> \{春原}หา?
-<0251> \{\m{B}}แกคือนกขมิ้นในเหมืองถ่านหินของฉันเพื่อนยาก (สัญญาณเตือนภัยล่วงหน้า)
-<0252> \{\m{B}}ใครจะไปรู้ แกอาจจะขาดเรียนอีกแค่วันเดียวก็โดนไล่ออกแล้วก็ได้นะ
-<0253> \{春原}หึหึ... แกพูดซะน่าตื่นเต้นเชียวนะเว้ย!
-<0254> \{\m{B}}แต่คงจะฮาน่าดูเลยนะ ถ้าบทสนทนานี้ทำให้แกยอมไปโรงเรียนตรงเวลาในวันพรุ่งนี้น่ะ
-<0255> \{春原}ฝันไปเถอะน่า
-<0256> \{春原}แต่ง่วงนอนชะมัด วันนี้ฉันนอนเร็วดีกว่า
-<0257> \{\m{B}}แกนี่มันคนขี้ขลาดตาขาวจริงๆ
-<0258> \{春原}หา? เมื่อกี้แกพูดว่าอะไรนะ...? แน่จริงลองพูดใหม่อีกทีซิ
-<0259> \{\m{B}}หา? โอเค แกนี่มันคนลามกจกเปรตจริงๆ
-<0260> \{春原}เมื่อกี้แกไม่ได้พูดแบบนี้นี่หว่า!
-<0261> \{春原}แกด่าฉันว่าขี้ขลาดตาขาวต่างหากล่ะ!
-<0262> \{\m{B}}อ๋อ เออใช่ คำนั้นแหละ
-<0263> \{春原}ได้เลย คอยดูละกัน! พรุ่งนี้ฉันจะมาโรงเรียนสายโด่งให้แกดู!
-<0264> \{\m{B}}อย่างน้อยแกก็ควรจะหยุดเรียนไปเลยสักวันนะ
-<0265> \{\m{B}}ใช่ หยุดสักสัปดาห์... ไม่สิ หยุดไปเลยทั้งเดือน...!
-<0266> \{\m{B}}จริงๆ แล้ว แกไม่ต้องกลับมาเหยียบโรงเรียนอีกเลยก็ดีนะ
-<0267> \{春原}นั่นมันลาออกจากโรงเรียนแล้วโว้ย!
-<0268> \{\m{B}}ก็นะ จะมองแบบนั้นก็ได้เหมือนกัน
-<0269> \{春原}หึหึ... ฉันจะแสดงให้แกเห็นเองว่าฉันเป็นคนที่คิดนอกกรอบขนาดไหน!
-<0270> \{\m{B}}ข้อแรก ใครเขาพูดแบบนั้นกันวะ? ข้อสอง ฉันไม่เคยนับแกเป็นคนตั้งแต่แรกอยู่แล้ว เพราะงั้น...
-<0271> \{春原}แกหมายความว่ายังไงวะฮะ?!
-<0272> \{\m{B}}เอาล่ะ ได้เวลากลับแล้ว
-<0273> \{春原}อ้าว ได้เวลานอนของเจ้าหนู 
-<0274> จัง แล้วเหรอจ๊ะ?
-<0275> \{\m{B}}แกจะยังไม่นอนเหรอ?
-<0276> \{春原}แน่นอน ฉันจะนั่งอ่านหนังสือนิยายเกมผจญภัยจนถึงเช้าเลย ได้เวลาออกเดินทางสู่การผจญภัยอันน่าตื่นเต้นแล้วโว้ย!
-<0277> \{\m{B}}ฟังดูแล้ว คนที่เป็นเด็กคงเป็นแกมากกว่านะ
-<0278> \{\m{B}}*หาว* ฉันง่วงนอนจริงๆ แล้วล่ะ
-<0279> \{\m{B}}ไปล่ะนะ แกเองก็ควรจะรีบนอนได้แล้วเหมือนกัน
-<0280> \{春原}หึ... ฉันไม่ใช่เด็กๆ แล้วนะเว้ย ฉันจะไม่ยอมนอนหลับอีกต่อไปแล้ว!
-<0281> \{\m{B}}เอ่อ... แกก็รู้ใช่มั้ยว่าทำแบบนั้นมันทำให้คนเราตายได้น่ะ...?
+<0158> Even after classes are over, that idiot still doesn't show his face.
+<0159> It's nothing out of the ordinary for him though, so I won't dwell on it much.
+<0160> I head to the drama club room by myself.
+<0161> I leave the classroom alone.
+<0162> Nighttime comes.
+<0163> I head to the dorms, as I always do.
+<0164> As soon as I step up from the entryway...
+<0165> *THUDUDUD*\shake{1}\shake{1}\shake{1}
+<0166> \ \p
+<0167> The ground begins to rumble again.
+<0168> \{声}Move it!
+<0169> The idiots on the rugby team run into their rooms.
+<0170> \{美佐枝}Heeeey!!
+<0171> Once more, Misae-san comes charging after them.
+<0172> \{美佐枝}Ugh, I can't believe them...
+<0173> \{美佐枝}They can't even properly clean the very dorm they're living in...!
+<0174> \{美佐枝}Even elementary school boys are able to tidy up after themselves...
+<0175> Talk to her
+<0176> Watch as she leaves
+<0177> \{\m{B}}Like I've been saying, you're too easy on them.
+<0178> \{美佐枝}What should I do this time, then?
+<0179> \{\m{B}}Grab both their legs out of nowhere.
+<0180> \{美佐枝}I don't think I'm nimble enough, or even strong enough, to do that.
+<0181> \{\m{B}}Then use your body to take them down.
+<0182> \{\m{B}}Just throw 'em onto the floor and drag them across it; they'll be like human dust cloths. That way, you can teach them first-hand just how dirty the dorms really are.
+<0183> \{美佐枝}That's like something out of a cartoon. I can't pull that off.
+<0184> *Click*
+<0185> \{春原}Oh, Misae-san. Perfect timing.
+<0186> \{春原}These weird insects've started coming out of empty cans in my room. Do you have any bug spray?
+<0187> *THWUDUDUD* *SPLAAAAT*\shake{1}\shake{1}\shake{1}
+<0188> Sunohara's body rolls down the hallway for all to see.
+<0189> \{美佐枝}Huh... that actually worked. I guess I really can do it if I try...
+<0190> \{美佐枝}Hey, you boys! Clean up your rooooms!!
+<0191> She walks off, clapping her hands.
+<0192> \{春原}Crap, I'll be found if I stay down here!
+<0193> Sunohara comes running back, filth-covered face and all, right as Misae-san leaves.
+<0194> \{\m{B}}What, did something happen?
+<0195> I follow him into his room.
+<0196> She walks off, clapping her hands.
+<0197> Just after that...
+<0198> \{声}AAAAAAGH!!
+<0199> Another scream.
+<0200> No matter how much advice I give Misae-san, she'll still be too easy on those guys. I don't bother talking to her.
+<0201> \{美佐枝}*Sigh*
+<0202> Misae-san slumps her shoulders and turns back.
+<0203> I watch her walk off before entering Sunohara's room.
+<0204> As always, he's inside.
+<0205> \{春原}Listen, you need to be quiet today, okay...?
+<0206> \{\m{B}}Why?
+<0207> \{春原}Well...
+<0208> \{春原}...Because today is quiet day.
+<0209> \{\m{B}}You have rules like that in this dorm?
+<0210> \{春原}You're still being too loud...!
+<0211> I assume he's pretending to be out so that the rugby team doesn't bother him.
+<0212> \{\m{B}}Forget about the rules, let's make some noise! It's time to party until the break of dawn!
+<0213> \{春原}No, please!
+<0214> \{\m{B}}C'mon, let's play that game we always do! We'll take turns stepping on thumbtacks and screaming in pain!
+<0215> \{春原}When have we ever played a game like that?!
+<0216> \{\m{B}}Okay, time for rock-paper-scissors. If you lose, you have to step on a thumbtack.
+<0217> \{春原}If I lose...? What about if you lose?!
+<0218> \{\m{B}}All right, here goes!
+<0219> \{春原}Wha?
+<0220> \{\m{B}}Rock, paper, scissors, shoot!
+<0221> \{春原}All right, I win!
+<0222> \{\m{B}}Dammit.
+<0223> \{\m{B}}Okay, once more! Rock, paper, scissors, shoot!
+<0224> \{春原}Yeah! Two in a row!
+<0225> \{\m{B}}Hurry up and lose, I want you stepping on a tack! Rock, paper, scissors, shoot!
+<0226> \{春原}Look at that! Three in a row!
+<0227> \{春原}─Hey, wait! Does this game just keep going until I lose?
+<0228> \{\m{B}}That's right.
+<0229> \{春原}That's not a game, that's bullying!
+<0230> *Bam*
+<0231> The door slams open.
+<0232> \{春原}Gaaah!
+<0233> \{ラグビー部員}So... you were here all along...
+<0234> A member of the rugby team is standing there, hands on his hips.
+<0235> \{\m{B}}You're way too loud, you know that?
+<0236> \{ラグビー部員}Okay, you're coming to my room where we're gonna have a little talk.
+<0237> \{春原}Agh...
+<0238> Sunohara gets grabbed by the nape of his neck, and...
+<0239> AAAAAAAHHHHhhhhgh...
+<0240> Is dragged off, just like that.
+<0241> \{\m{B}}You ran away today, didn't you?
+<0242> After Sunohara returns, filth-covered face and all, I start asking him questions.
+<0243> \{春原}Huh? What're you talking about...?
+<0244> \{\m{B}}Stop playing dumb; you know what I mean. Our teacher was looking for you.
+<0245> \{\m{B}}He nearly dragged me off in your place because you were nowhere to be found.
+<0246> \{春原}Wow, sounds rough.
+<0247> \{\m{B}}Whose fault do you think that was, exactly...?
+<0248> \{春原}Well, we gotta help each other out... you know, as partners-in-tardiness.
+<0249> \{\m{B}}You do realize that you're on your way to getting expelled before I am, right? And I'll have you know that, once that happens, I'm going to start actually showing up to school on time.
+<0250> \{春原}Wha?
+<0251> \{\m{B}}You're the canary in the coal mine, my friend.
+<0252> \{\m{B}}Who knows, you might already be one absence away from getting expelled.
+<0253> \{春原}Heh... You're making this sound exciting!
+<0254> \{\m{B}}It'd make me laugh if this chat makes you go to class on time tomorrow, though.
+<0255> \{春原}Yeah, right.
+<0256> \{春原}But I am getting sleepy today. I think I'll head to bed.
+<0257> \{\m{B}}You're such a coward.
+<0258> \{春原}Huh? What was that...? Try saying that again.
+<0259> \{\m{B}}Wha? Okay, you're such a pervert.
+<0260> \{春原}That's not what you said the first time!
+<0261> \{春原}You called me a coward, didn't you!
+<0262> \{\m{B}}Oh yeah, that's what it was.
+<0263> \{春原}Okay, I'll show you! I'll be nice and late for school tomorrow!
+<0264> \{\m{B}}You should at least take the day off.
+<0265> \{\m{B}}Yeah, maybe a week off... No, a month off...!
+<0266> \{\m{B}}Actually, just don't come back to school.
+<0267> \{春原}That'd just be dropping out of school!
+<0268> \{\m{B}}Well, yes, you could put it that way too.
+<0269> \{春原}Hah... I'll show you just how outside-the-box I am as a person!
+<0270> \{\m{B}}Firstly, who says that? Secondly, I already don't count you as a person to begin with. So...
+<0271> \{春原}What's that supposed to mean?!
+<0272> \{\m{B}}Okay, time for me to head back.
+<0273> \{春原}Aww, bedtime for widdle 
+<0274> -chan?
+<0275> \{\m{B}}You're staying up?
+<0276> \{春原}Of course. I'm reading choose-your-own-adventure books 'til morning. Time for a heart-pounding journey!
+<0277> \{\m{B}}Sounds like you're the child here.
+<0278> \{\m{B}}*Yawn* I really am sleepy.
+<0279> \{\m{B}}See ya. You ought to get to bed too.
+<0280> \{春原}Hah... I'm no child. I'll never sleep again!
+<0281> \{\m{B}}Uh... you do know that would kill you... right?

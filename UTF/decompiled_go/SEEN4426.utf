@@ -1,6 +1,6 @@
 // Resources for SEEN4426.TXT
 
-#character '古Í'
+#character '古河'
 #character '＊Ｂ'
 #character '杏'
 #character 'ことみ'
@@ -13,31 +13,31 @@
 <0004> I jump down the stairs and turn a corner into the hallway.
 <0005> Because I got a late start, there's already a crowd.
 <0006> I notice Furukawa wandering back and forth carrying her wallet, blocked off by the crowd.
-<0007> \{古Í}Oh,
+<0007> \{古河}Oh, 
 <0008> -san.
 <0009> \{\m{B}}You're buying bread too?
-<0010> \{古Í}Yes. As usual.
+<0010> \{古河}Yes. As usual.
 <0011> \{\m{B}}It's really crowded, huh?
-<0012> \{古Í}I've been trying to get closer to the front for a while now...
+<0012> \{古河}I've been trying to get closer to the front for a while now...
 <0013> \{\m{B}}All right. I'll back you up while you go in to buy something.
 <0014> I hand her my wallet and Furukawa nods in agreement with a serious face.
-<0015> \{古Í}All right. I'll try.
-<0016> \{古Í}What kind of bread would you like,
+<0015> \{古河}All right. I'll try.
+<0016> \{古河}What kind of bread would you like, 
 <0017> -san?
 <0018> \{\m{B}}Surprise me.
 <0019> As I say that, I remember Kotomi.
 <0020> \{\m{B}}If possible, could you get one that's sweet and interesting?
-<0021> \{古Í}An... interesting bread?
+<0021> \{古河}An... interesting bread?
 <0022> \{\m{B}}Like, the whole thing is a roll, or the kind that's divided up into multiple sections, or one that has a really complicated structure.
-<0023> \{古Í}Um... I'll try to find something like that.
+<0023> \{古河}Um... I'll try to find something like that.
 <0024> \{\m{B}}All right! Now! Go!
-<0025> \{古Í}Right!
+<0025> \{古河}Right!
 <0026> .........
 <0027> ......
 <0028> ...
 <0029> The two of us walk upstairs with a full bag.
 <0030> In the bag is oolong tea for each person and a mountain of dessert bread.
-<0031> \{古Í}Haha. Looks like we bought too much.
+<0031> \{古河}Haha. Looks like we bought too much.
 <0032> Furukawa has done well.
 <0033> \{\m{B}}We have lots of people, so it should be fine.
 <0034> It's been a while since I've walked with Furukawa like this.
@@ -77,12 +77,12 @@
 <0068> \{椋}You just messed up the amount a little, right?
 <0069> \{ことみ}Um... that's right. Just a bit.
 <0070> \{\m{B}}It's also the wrong season, like by about four months.
-<0071> \{古Í}It feels like New Year's, and it's so fun.
+<0071> \{古河}It feels like New Year's, and it's so fun.
 <0072> \{椋}And it looks delicious...
 <0073> \{ことみ}Um... I put a lot of effort into making it.
 <0074> \{ことみ}So... Happy New Year, everyone.
 <0075> \{椋}Yeah. Happy New Year, Kotomi.
-<0076> \{古Í}Happy New Year from me, too.
+<0076> \{古河}Happy New Year from me, too.
 <0077> They're getting lively, but this one section is celebrating the New Year.
 <0078> *Plop*
 <0079> I place the bag full of oolong tea and bread on top of the table.
@@ -92,14 +92,14 @@
 <0083> \{杏}I started five minutes ago.
 <0084> \{\m{B}}Traitor...
 <0085> \{杏}Come on, Club President. Sit down over here.
-<0086> \{古Í}Okay. Thank you very much.
+<0086> \{古河}Okay. Thank you very much.
 <0087> Furukawa sits down after being brought over by Kyou.
 <0088> They seem to have their roles reversed, but it doesn't feel unnatural. There's something wrong with this picture.
 <0089> \{ことみ}Here are the chopsticks.
 <0090> Kotomi stands up straight and passes out festive chopsticks in paper wrappers.
 <0091> \{ことみ}Put your palms together.
 <0092> \{ことみ}Let us eat.
-<0093> \{古Í}Let's eat.
+<0093> \{古河}Let's eat.
 <0094> \{椋}Let's eat.
 <0095> \{杏}Yeah, yeah. Happy New Year, everyone.
 <0096> \{\m{B}}I hope this year will be great for everyone. In more ways than one.
@@ -110,7 +110,7 @@
 <0101> In the end, only Kyou's and Fujibayashi's lunch boxes are empty.
 <0102> A lot of the New Year's feast and bread still remain.
 <0103> \{\m{B}}Keep at it, Furukawa.
-<0104> \{古Í}I feel so heavy... I think I'm gonna sink into the chair.
+<0104> \{古河}I feel so heavy... I think I'm gonna sink into the chair.
 <0105> \{\m{B}}You have to fight, Fujibayashi.
 <0106> \{椋}I-I'm sorry... I'm totally full...
 <0107> \{\m{B}}Kotomi...
@@ -124,13 +124,13 @@
 <0115> The liquid gives off steam and fragrance as it's poured into paper cups.
 <0116> The five of us sip the tea.
 <0117> \{杏}Say, Club President. Don't you have any games we can play to help settle our stomachs?
-<0118> \{古Í}Um... what kind would you like?
+<0118> \{古河}Um... what kind would you like?
 <0119> \{杏}Some kind of game we can play on the table.
-<0120> \{古Í}Um...
+<0120> \{古河}Um...
 <0121> She looks around the room.
-<0122> \{古Í}There's the magic wand. It's a club prop, though.
+<0122> \{古河}There's the magic wand. It's a club prop, though.
 <0123> \{杏}How is that a table game?
-<0124> \{古Í}I'm sorry.
+<0124> \{古河}I'm sorry.
 <0125> \{\m{B}}Fujibayashi, don't you have playing cards?
 <0126> \{椋}Oh, uh... Y-Yes, I do have some.
 <0127> She takes them out of her uniform pocket.
@@ -139,13 +139,13 @@
 <0130> \{\m{B}}We're not doing that. Can we borrow them to play games with?
 <0131> \{杏}What do you want to play?
 <0132> Kyou suddenly joins in.
-<0133> \{古Í}I've never really played cards before...
+<0133> \{古河}I've never really played cards before...
 <0134> \{\m{B}}Just tell me what you do know how to play.
-<0135> \{古Í}Um... Concentration?
+<0135> \{古河}Um... Concentration?
 <0136> \{\m{B}}Let's not play stuff that relies on memory.
 <0137> I suspect someone here has a huge unfair advantage in that department, so I suggest against that.
 <0138> \{\m{B}}Let's just play poker. Everyone here knows the rules, right?
-<0139> \{古Í}Yes, I think I know.
+<0139> \{古河}Yes, I think I know.
 <0140> \{ことみ}Three main styles of poker are hold 'em, stud poker, and draw poker...
 <0141> \{杏}Forget the rules. Hand them over, Ryou.
 <0142> She snatches the cards away, divides them into two stacks, and deftly shuffles them.
@@ -155,24 +155,24 @@
 <0146> \{杏}So... what do you want to bet?
 <0147> \{\m{B}}That's way too sudden...
 <0148> \{杏}We have a New Year's feast and playing cards on the table.
-<0149> \{杏}The only things missing are a
+<0149> \{杏}The only things missing are a 
 <0150> .
 <0151> She grabs some of the remaining sweet potatoes with chestnuts and tosses them in her mouth.
 <0152> \{\m{B}}You're amazing...
 <0153> \{杏}I always have room for sweets.
 <0154> \{\m{B}}Oh, I'll change one.
 <0155> \{椋}Um... I'll draw two...
-<0156> \{古Í}I'll take one, please.
+<0156> \{古河}I'll take one, please.
 <0157> \{杏}Here, here, and here.
 <0158> Kyou deals the cards like a professional.
 <0159> \{杏}And I'll change one.
 <0160> *Flip*
 <0161> \{杏}Hehe. Looks like I might have won this.
 <0162> \{椋}Um... I fold.
-<0163> \{古Í}Me too...
+<0163> \{古河}Me too...
 <0164> Kotomi has already folded.
 <0165> \{\m{B}}Why do you three give up so fast?!
-<0166> \{椋}It's fun just watching Onee-chan and you,
+<0166> \{椋}It's fun just watching Onee-chan and you, 
 <0167> -kun.
 <0168> Furukawa is nodding in agreement.
 <0169> \{杏}And what about you? You might regret it.
@@ -189,7 +189,7 @@
 <0180> \{杏}I got nothing.
 <0181> \{\m{B}}What the hell? Nothing?
 <0182> \{椋}Onee-chan, you had nothing?
-<0183> \{古Í}You raised the stakes so high with nothing? That's amazing.
+<0183> \{古河}You raised the stakes so high with nothing? That's amazing.
 <0184> \{ことみ}Kyou-chan, you really had nothing?
 <0185> \{\m{B}}That's right. She's the only one who can bluff her way through without a real hand.
 <0186> While the audience is showering her with praise, Kyou reaches for the sweet potatoes with chestnuts.
@@ -198,7 +198,7 @@
 <0189> \{杏}Wh-What?! If you've got something to say, just say it!
 <0190> \{椋}O-Onee-chan... calm down.
 <0191> \{ことみ}...
-<0192> \{古Í}Um... Kotomi-chan seems to be feeling down.
+<0192> \{古河}Um... Kotomi-chan seems to be feeling down.
 <0193> \{\m{B}}Hm?
 <0194> She's right. Kotomi has been withdrawn for a while.
 <0195> \{杏}Does your stomach hurt or something?
@@ -214,7 +214,7 @@
 <0205> Fujibayashi and Kyou try to convince her, but Kotomi continues to shake her head in disagreement.
 <0206> \{ことみ}The next person might be waiting for it.
 <0207> \{ことみ}It's really sad when you can't read the book you want.
-<0208> \{古Í}I... think I understand.
+<0208> \{古河}I... think I understand.
 <0209> \{椋}Yeah...
 <0210> \{杏}You should have told us earlier...
 <0211> Kotomi just hangs her head.
@@ -243,8 +243,8 @@
 <0234> \{\m{B}}What are you, some pushy aunt?
 <0235> \{椋}Um... I'll take Kotomi-chan's lunch boxes and wash them out.
 <0236> \{\m{B}}You can leave them in here so she can pick them up whenever.
-<0237> \{古Í}Yes. I'll keep the drama club room open...
-<0238> \{古Í}Besides, I'm usually in here after school.
+<0237> \{古河}Yes. I'll keep the drama club room open...
+<0238> \{古河}Besides, I'm usually in here after school.
 <0239> She smiles at Kotomi, further encouraging her.
 <0240> Kotomi seems to have made up her mind.
 <0241> \{ことみ}Then I'll be going...
@@ -255,7 +255,7 @@
 <0246> \{杏}We're not going anywhere.
 <0247> \{\m{B}}You sound threatening.
 <0248> \{椋}Bye, Kotomi-chan. Let's eat lunch together again.
-<0249> \{古Í}I'll make lunch next time.
+<0249> \{古河}I'll make lunch next time.
 <0250> \{ことみ}Um...
 <0251> She takes her bag stuffed with books and dessert buns.
 <0252> \{ことみ}I'm so sorry, everyone.
@@ -280,7 +280,7 @@
 <0271> It makes me feel happy, but lonely at the same time. It's a weird feeling.
 <0272> \{ことみ}
 <0273> -kun, see you tomorrow.
-<0274> \{ことみ}I mean,
+<0274> \{ことみ}I mean, 
 <0275> -kun, see you next week.
 <0276> \{\m{B}}Yeah. See you next week.
 <0277> She turns around while carrying her heavy bag and starts running.
