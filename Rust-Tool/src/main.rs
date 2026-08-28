@@ -33,8 +33,11 @@ struct Cli {
     /// as a read-only template; the tool never writes to it.
     #[arg(long)]
     game_dir: Option<PathBuf>,
+    /// Run automated GitHub Actions CI/CD build (verifies local assets, builds font & Seen.txt non-interactively).
+    #[arg(long)]
+    github: bool,
     #[command(subcommand)]
-    command: Commands,
+    command: Option<Commands>,
 }
 
 #[derive(Subcommand)]
@@ -165,7 +168,7 @@ enum Commands {
     UpdateFont {
         #[arg(long)]
         font_in: Option<PathBuf>,
-        #[arg(long, default_value = "DFRule71-Patch.ttf")]
+        #[arg(long, default_value = "DFRule71.ttf")]
         font_out: PathBuf,
         #[arg(long, default_value = "DFRuLei-W7")]
         font_name: String,
@@ -181,6 +184,8 @@ enum Commands {
     /// Print the file-handling rules the tool enforces (what it will/won't
     /// touch in the game folder, and where generated files go).
     Rules,
+    /// Run automated GitHub Actions CI/CD build (verifies local assets, builds font & Seen.txt non-interactively).
+    Github,
 }
 
 #[derive(Deserialize)]
@@ -261,7 +266,20 @@ fn print_workspace_summary(opt: &CompileOptions) {
 fn execute(cli: Cli) -> Result<()> {
     let root = absolute(&cli.root)?;
     let cli_game_dir = cli.game_dir.clone();
-    match cli.command {
+
+    if cli.github {
+        return run_github_ci_build(&root);
+    }
+
+    let command = match cli.command {
+        Some(cmd) => cmd,
+        None => return interactive::run_menu(),
+    };
+
+    match command {
+        Commands::Github => {
+            return run_github_ci_build(&root);
+        }
         Commands::Compile {
             scene,
             seen,
@@ -735,10 +753,10 @@ fn execute(cli: Cli) -> Result<()> {
                     let _ = fs::create_dir_all(&font_dir);
                     font_dir.join("DFRule71.ttf")
                 } else {
-                    root.join("DFRule71-Patch.ttf")
+                    root.join("DFRule71.ttf")
                 }
             } else {
-                root.join("DFRule71-Patch.ttf")
+                root.join("DFRule71.ttf")
             };
             
             // RULE 3/8: never let the patched font land directly in the game root
@@ -775,7 +793,8 @@ fn resolve_seen_path(
     // console the user is watching (CLI) or the interactive menu.
     let game_dir = game_rules::discover_game_dir(root, game_dir_override, true);
 
-    if seen.is_file() {
+    // If the user explicitly passed a custom path (not the default "Seen.txt")
+    if seen != PathBuf::from("Seen.txt") && seen.is_file() {
         let abs = absolute(&seen)?;
         if !game_rules::is_game_master_seen(&abs, game_dir.as_deref()) {
             return Ok((abs, game_dir));
@@ -2039,3 +2058,133 @@ mod tests {
     }
 }
 
+
+/// Automated CI/CD build routine for GitHub Actions workflows.
+/// Validates assets in the local workspace, builds font and Seen.txt non-interactively,
+/// and exits with a clean status code without opening prompts or touching external Steam paths.
+pub fn run_github_ci_build(root: &Path) -> Result<()> {
+    ui::say_header("============================================================");
+    ui::say_header("  CLANNAD Thai Patch — Automated GitHub Actions CI/CD Build");
+    ui::say_header("============================================================");
+
+    let seen_template = root.join("Seen.txt");
+    let base_font = if root.join("Rust-Tool").join("migmix-1m-regular.ttf").is_file() {
+        root.join("Rust-Tool").join("migmix-1m-regular.ttf")
+    } else if root.join("migmix-1m-regular.ttf").is_file() {
+        root.join("migmix-1m-regular.ttf")
+    } else {
+        root.join("Build-Font").join("migmix-1m-regular.ttf")
+    };
+    let mapping_file = root.join("Rust-Tool").join("thai_pua_mapping.json");
+    let decompiled_dir = root.join("UTF").join("decompiled_go");
+
+    ui::say_info(&format!("Checking repository root: {}", root.display()));
+
+    if !seen_template.is_file() {
+        ui::say_warn("Seen.txt not found in repository root. Checking backup/...");
+        let backup_seen = root.join("UTF").join("backup").join("Seen.txt");
+        if backup_seen.is_file() {
+            fs::copy(&backup_seen, &seen_template)?;
+            ui::say_ok(&format!("Restored baseline Seen.txt from {}", backup_seen.display()));
+        } else {
+            return Err("Seen.txt required for CI build is missing from repository root and backup/.".into());
+        }
+    } else {
+        ui::say_ok(&format!("Found base Seen.txt: {} ({} bytes)", seen_template.display(), fs::metadata(&seen_template)?.len()));
+    }
+
+    if !base_font.is_file() {
+        return Err(format!("Base font not found at: {}", base_font.display()).into());
+    } else {
+        ui::say_ok(&format!("Found base game font: {}", base_font.display()));
+    }
+
+    if !mapping_file.is_file() {
+        return Err(format!("Mapping table not found at: {}", mapping_file.display()).into());
+    } else {
+        ui::say_ok(&format!("Found PUA mapping table: {}", mapping_file.display()));
+    }
+
+    if !decompiled_dir.is_dir() {
+        return Err(format!("Decompiled scenes directory not found at: {}", decompiled_dir.display()).into());
+    } else {
+        ui::say_ok(&format!("Found decompiled scenes directory: {}", decompiled_dir.display()));
+    }
+
+    // Step 1: Update/Build Font
+    ui::say_header("\n[CI Step 1/3] Generating Thai Vector Font (DFRule71.ttf)...");
+    let output_font = root.join("DFRule71.ttf");
+    let thai_font = PathBuf::from(r"C:\Windows\Fonts\tahoma.ttf");
+    font_patcher::update_font(
+        root,
+        Some(base_font),
+        output_font.clone(),
+        "DFRuLei-W7",
+        if thai_font.is_file() { Some(thai_font) } else { None },
+        1.25,
+        1.25,
+        0.60,
+    )?;
+    ui::say_ok(&format!("Generated CI font artifact: {}", output_font.display()));
+
+    // Step 2: Compile Scenes
+    ui::say_header("\n[CI Step 2/3] Compiling All Translated Scenes into Seen.txt...");
+    let compiler = tool_path(None, root, &["rlc2026.exe", "rlc.exe"])?;
+    let kprl = tool_path(None, root, &["kprl16.exe", "kprl.exe"])?;
+    let kfn = tool_path(None, root, &["reallive.kfn"])?;
+
+    let opt = CompileOptions {
+        root: root.to_path_buf(),
+        decompiled: decompiled_dir.clone(),
+        compiler,
+        kprl,
+        kfn,
+        seen: seen_template.clone(),
+        mapping: load_mapping(&mapping_file)?,
+        mapping_path: mapping_file,
+        game_dir: None,
+    };
+
+    let mut scenes = Vec::new();
+    let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+    for entry in fs::read_dir(&opt.decompiled)? {
+        let path = entry?.path();
+        let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
+        let stem_upper = stem.to_ascii_uppercase();
+        if matches!(
+            path.extension().and_then(OsStr::to_str),
+            Some("sjs") | Some("utf")
+        ) && !stem.contains('_')
+            && !system_subroutines.contains(&stem_upper.as_str())
+            && contains_thai(&read_utf8_lossy(&path)?)
+        {
+            scenes.push(stem.to_string());
+        }
+    }
+    scenes.sort();
+    scenes.dedup();
+
+    let total = scenes.len();
+    let mut ok = 0;
+    let mut failed = Vec::new();
+    for scene in scenes {
+        match compile_scene(&opt, &scene) {
+            Ok(()) => ok += 1,
+            Err(e) => {
+                ui::say_err(&format!("{scene}: {e}"));
+                failed.push((scene, e.to_string()));
+            }
+        }
+    }
+
+    // Step 3: Verification
+    ui::say_header("\n[CI Step 3/3] Verification & Artifact Validation...");
+    println!("  Compiled: {ok}/{total} translated scenes.");
+    if ok != total || !failed.is_empty() {
+        return Err(format!("{}/{} scenes failed CI build", failed.len(), total).into());
+    }
+
+    ui::say_ok("CI/CD Build Finished Successfully with 0 errors!");
+    println!("============================================================\n");
+    Ok(())
+}

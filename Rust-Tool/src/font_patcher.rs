@@ -26,12 +26,10 @@ pub fn scan_base_fonts(root: &Path) -> Vec<DiscoveredBaseFont> {
 
     // 1. Local Project Candidates (優先)
     let local_candidates = [
-        ("MigMix 1M (Local Project)", root.join("migmix-1m-regular.ttf")),
         ("MigMix 1M (Rust-Tool)", root.join("Rust-Tool").join("migmix-1m-regular.ttf")),
+        ("MigMix 1M (Local Project)", root.join("migmix-1m-regular.ttf")),
         ("MigMix 1M (Build-Font)", root.join("Build-Font").join("migmix-1m-regular.ttf")),
         ("MigMix 1M (Game Files Dat)", root.join("v2.8_final_resolved_all_align_and_tofu").join("game_files").join("dat").join("migmix-1m-regular.ttf")),
-        ("DFRule71 OG (Local Project)", root.join("DFRule71-OG.ttf")),
-        ("DFRule71 OG (Build-Font)", root.join("Build-Font").join("DFRule71-OG.ttf")),
     ];
 
     if let Ok(exe_p) = std::env::current_exe() {

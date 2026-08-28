@@ -1,15 +1,7 @@
-//! Menu-driven mode used when the binary is launched with no arguments
-//! (i.e. double-clicked from Explorer instead of run from a terminal).
-//! Every option here just builds a normal `Cli`/`Commands` value and hands
-//! it to the same `execute()` the command-line parser uses, so behavior is
-//! identical either way.
-
-use std::io::{self, Write};
+use std::io::{self, BufRead, Write};
 use std::path::PathBuf;
 
-use crate::{Cli, Commands};
-
-type Result<T> = std::result::Result<T, Box<dyn std::error::Error>>;
+use crate::{Cli, Commands, Result};
 
 fn prompt(msg: &str, default: &str) -> String {
     if default.is_empty() {
@@ -18,11 +10,11 @@ fn prompt(msg: &str, default: &str) -> String {
         print!("{msg} [{default}]: ");
     }
     let _ = io::stdout().flush();
-    let mut input = String::new();
-    if io::stdin().read_line(&mut input).is_err() {
+    let mut line = String::new();
+    if io::stdin().lock().read_line(&mut line).is_err() {
         return default.to_string();
     }
-    let trimmed = input.trim();
+    let trimmed = line.trim();
     if trimmed.is_empty() {
         default.to_string()
     } else {
@@ -39,7 +31,8 @@ fn base_cli(command: Commands) -> Cli {
     Cli {
         root: PathBuf::from("."),
         game_dir: None,
-        command,
+        github: false,
+        command: Some(command),
     }
 }
 
@@ -57,12 +50,12 @@ pub fn run_menu() -> Result<()> {
         println!("  3) Update / patch the Thai font");
         println!("  4) Full Rebuild (Update Font + Compile All)");
         println!("  5) Check mapping coverage (stats)");
-        println!("  5) Fix missing mapping entries (stats --fix)");
-        println!("  6) Encode a text file (Thai -> PUA)");
-        println!("  7) Decode a text file (PUA -> Thai)");
-        println!("  8) Show file-handling rules");
-        println!("  9) Exit");
-        let choice = prompt("Choose an option", "9");
+        println!("  6) Fix missing mapping entries (stats --fix)");
+        println!("  7) Encode a text file (Thai -> PUA)");
+        println!("  8) Decode a text file (PUA -> Thai)");
+        println!("  9) Show file-handling rules");
+        println!("  10) Exit");
+        let choice = prompt("Choose an option", "10");
 
         let outcome: Result<()> = match choice.as_str() {
             "1" => crate::execute(base_cli(Commands::CompileAll {
@@ -92,7 +85,7 @@ pub fn run_menu() -> Result<()> {
             }
             "3" => crate::execute(base_cli(Commands::UpdateFont {
                 font_in: None,
-                font_out: PathBuf::from("DFRule71-Patch.ttf"),
+                font_out: PathBuf::from("DFRule71.ttf"),
                 font_name: "DFRuLei-W7".to_string(),
                 thai_font: None,
                 render_scale_x: 1.25,
@@ -100,6 +93,27 @@ pub fn run_menu() -> Result<()> {
                 adv_scale: 0.60,
             })),
             "4" => {
+                crate::ui::say_header("\n[Step 1/2] Updating Thai Font...");
+                crate::execute(base_cli(Commands::UpdateFont {
+                    font_in: None,
+                    font_out: PathBuf::from("DFRule71.ttf"),
+                    font_name: "DFRuLei-W7".to_string(),
+                    thai_font: None,
+                    render_scale_x: 1.25,
+                    render_scale_y: 1.25,
+                    adv_scale: 0.60,
+                }))?;
+                crate::ui::say_header("\n[Step 2/2] Compiling All Thai Scenes...");
+                crate::execute(base_cli(Commands::CompileAll {
+                    seen: PathBuf::from("Seen.txt"),
+                    decompiled_dir: None,
+                    compiler: None,
+                    kprl: None,
+                    kfn: None,
+                    mapping: None,
+                }))
+            }
+            "5" => {
                 let input = prompt("File or folder to scan", "UTF/decompiled_go");
                 crate::execute(base_cli(Commands::Stats {
                     input: PathBuf::from(input),
@@ -107,7 +121,7 @@ pub fn run_menu() -> Result<()> {
                     fix: false,
                 }))
             }
-            "5" => {
+            "6" => {
                 let input = prompt("File or folder to scan", "UTF/decompiled_go");
                 if confirm("This will add new entries to thai_pua_mapping.json. Continue?") {
                     crate::execute(base_cli(Commands::Stats {
@@ -120,7 +134,7 @@ pub fn run_menu() -> Result<()> {
                     Ok(())
                 }
             }
-            "6" => {
+            "7" => {
                 let input = prompt("Input file (UTF-8 Thai text)", "");
                 let output = prompt("Output file", "");
                 if input.is_empty() || output.is_empty() {
@@ -134,7 +148,7 @@ pub fn run_menu() -> Result<()> {
                     }))
                 }
             }
-            "7" => {
+            "8" => {
                 let input = prompt("Input file (PUA-encoded text)", "");
                 if input.is_empty() {
                     crate::ui::say_warn("No input path entered; skipping.");
@@ -146,11 +160,11 @@ pub fn run_menu() -> Result<()> {
                     }))
                 }
             }
-            "8" => {
+            "9" => {
                 crate::game_rules::print_rules();
                 Ok(())
             }
-            "9" | "" | "q" | "quit" | "exit" => {
+            "10" | "" | "q" | "quit" | "exit" => {
                 println!("Goodbye!");
                 return Ok(());
             }
@@ -172,6 +186,6 @@ pub fn pause_before_exit() {
     println!();
     print!("Press Enter to close this window...");
     let _ = io::stdout().flush();
-    let mut discard = String::new();
-    let _ = io::stdin().read_line(&mut discard);
+    let mut line = String::new();
+    let _ = io::stdin().lock().read_line(&mut line);
 }
