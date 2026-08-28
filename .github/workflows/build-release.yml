@@ -86,39 +86,11 @@ jobs:
           cp target/release/clannad-thai-tool-rs.exe ../
           echo "Built clannad-thai-tool-rs binary successfully."
 
-      - name: 🔤 Patch & Build Thai TTF Font (DFRule71.ttf)
+      - name: 🌸 Build CLANNAD Thai Patch (Font & Seen.txt) via --github
         shell: bash
         run: |
-          ./clannad-thai-tool-rs.exe update-font \
-            --font-in "Rust-Tool/migmix-1m-regular.ttf" \
-            --font-out "DFRule71.ttf" \
-            --font-name "DFRuLei-W7"
-          echo "Generated DFRule71.ttf successfully."
-
-      - name: 📦 Prepare Base Seen.txt
-        shell: bash
-        run: |
-          if [ ! -f "Seen.txt" ]; then
-            if [ -f "UTF/backup/Seen.txt" ]; then
-              cp UTF/backup/Seen.txt Seen.txt
-            else
-              echo "Creating blank Seen.txt archive..."
-              ./rldev-tools/bin/kprl16.exe -c Seen.txt
-            fi
-          fi
-          echo "Seen.txt ready."
-
-      - name: 📝 Compile All Thai Scenes into Seen.txt
-        shell: bash
-        run: |
-          ./clannad-thai-tool-rs.exe compile-all \
-            --seen Seen.txt \
-            --decompiled-dir UTF/decompiled_go \
-            --compiler rldev-tools/bin/rlc2026.exe \
-            --kprl rldev-tools/bin/kprl16.exe \
-            --kfn rldev-tools/KFN/reallive.kfn \
-            --mapping thai_pua_mapping.json
-          echo "All scenes compiled and packed into Seen.txt successfully."
+          ./clannad-thai-tool-rs.exe --github
+          echo "Built Seen.txt and DFRule71.ttf via --github successfully."
 
       - name: 📦 Create Release Zip Package
         shell: bash
@@ -129,6 +101,7 @@ jobs:
           cp Seen.txt "${PKG_NAME}/"
           cp DFRule71.ttf "${PKG_NAME}/"
           cp clannad-thai-tool-rs.exe "${PKG_NAME}/"
+          cp thai_pua_mapping.json "${PKG_NAME}/" || cp Rust-Tool/thai_pua_mapping.json "${PKG_NAME}/" || true
           cp INSTALL_THAI.txt "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt" || true
           cp README.md "${PKG_NAME}/" || true
           cp LICENSE "${PKG_NAME}/" || true
