@@ -1178,6 +1178,32 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
         source
     };
 
+    // Player/character-name interpolation (`farcall (9820, 4X)`, usually
+    // sitting right after a `#res<NNNN>`) concatenates the name into the
+    // text stream with zero automatic whitespace on EITHER side (see
+    // resource_audit's module doc comment for the full mechanism). A Thai
+    // slot butting right up against one of these sites -- on the trailing
+    // side before the name, or the leading side right after it -- needs its
+    // own space typed in, exactly like the English original does it
+    // naturally; auto-add whichever side is missing (an honorific-suffix
+    // pattern like `-คุง` right after the name is deliberately left alone,
+    // same as English `-kun`). Same "never leave the slot as the compiler
+    // found it broken" spirit as the \p-stripping step above. Never touches
+    // a slot that's still showing English (nothing to fix there) or already
+    // has the needed whitespace.
+    let name_insertion_sites = resource_audit::find_name_insertion_sites(&org_raw);
+    let (source, name_spacing_fixed) =
+        resource_audit::fix_name_insertion_spacing(&source, &name_insertion_sites);
+    if !name_spacing_fixed.is_empty() {
+        ui::say_warn(&format!(
+            "{scene}: added spacing to {} slot(s) glued directly to a name interpolation \
+             ({}) -- re-run the pipeline for this list to shrink as translations pick up \
+             the convention themselves",
+            name_spacing_fixed.len(),
+            summarize_ranges(&name_spacing_fixed),
+        ));
+    }
+
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
     if is_utf {
         fs::write(&temp_resource, updated.as_bytes())?;

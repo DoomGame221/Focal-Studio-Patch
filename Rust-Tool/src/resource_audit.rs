@@ -79,6 +79,141 @@ pub fn parse_slot(line: &str) -> Option<(u32, &str)> {
     Some((index, text))
 }
 
+/// The two resource slots adjacent to one `farcall (9820, 4X)` name
+/// interpolation: the slot immediately before it (needs a *trailing* space
+/// if the translation ends right at the insertion point) and the slot
+/// immediately after (needs a *leading* space if the translation starts
+/// right at it). Either side can be `None` if the farcall sits at the very
+/// start/end of the resource's `#res<>` run.
+#[derive(Debug, Clone, Copy, Default)]
+pub struct NameInsertionSite {
+    pub before: Option<u32>,
+    pub after: Option<u32>,
+}
+
+/// Scans a `.org` script for every `farcall (9820, 4X)` name-insertion call
+/// (see the module doc comment) and returns the `#res<NNNN>` slots
+/// immediately before and after each one, in file order.
+///
+/// The engine concatenates the interpolated player/character name directly
+/// into the text stream with **zero automatic whitespace** on either side --
+/// a translated slot butting right up against one of these sites needs its
+/// own space typed into the resource text, exactly the way the English
+/// original does it naturally (e.g. `"...you, "` before the name, or the
+/// name followed directly by `"-kun"` with no space when it's meant to
+/// attach as a suffix -- so only the SIDE that's actually touching prose
+/// needs fixing, never both unconditionally).
+///
+/// A short look-ahead/look-behind (skipping nothing else meaningful, matching
+/// how kidoku comments sit between `#res<>` and the opcode that consumes it)
+/// mirrors the one-line gap seen in practice.
+pub fn find_name_insertion_sites(org_text: &str) -> Vec<NameInsertionSite> {
+    let lines: Vec<&str> = org_text.lines().collect();
+
+    fn nearest_res_id(lines: &[&str], start: usize, step: isize) -> Option<u32> {
+        let mut i = start as isize;
+        for _ in 0..3 {
+            i += step;
+            if i < 0 || i as usize >= lines.len() {
+                return None;
+            }
+            let trimmed = lines[i as usize].trim();
+            if let Some(rest) = trimmed.strip_prefix("#res<") {
+                let close = rest.find('>')?;
+                return rest[..close].parse::<u32>().ok();
+            }
+            if trimmed.starts_with("{- kidoku") {
+                continue;
+            }
+            return None;
+        }
+        None
+    }
+
+    let mut sites = Vec::new();
+    for (i, line) in lines.iter().enumerate() {
+        if !line.trim().starts_with("farcall (9820, 4") {
+            continue;
+        }
+        let before = nearest_res_id(&lines, i, -1);
+        let after = nearest_res_id(&lines, i, 1);
+        if before.is_some() || after.is_some() {
+            sites.push(NameInsertionSite { before, after });
+        }
+    }
+    sites
+}
+
+/// Applies the whitespace fix described on [`find_name_insertion_sites`]:
+/// appends a trailing space to each `before` slot and prepends a leading
+/// space to each `after` slot, but only where the touching end (a) contains
+/// at least one Thai script codepoint and (b) isn't already whitespace, and
+/// -- for the `after`/leading side specifically -- doesn't start with `-`
+/// (an honorific suffix like `-คุง`/`-ซัง` is meant to attach directly, the
+/// same way the English `-kun`/`-san` does). Non-Thai (still-English
+/// fallback) slots are left untouched. Returns the rewritten resource text
+/// and the list of slot indices that were actually changed.
+pub fn fix_name_insertion_spacing(
+    resource_text: &str,
+    sites: &[NameInsertionSite],
+) -> (String, Vec<u32>) {
+    let mut before_set: BTreeSet<u32> = BTreeSet::new();
+    let mut after_set: BTreeSet<u32> = BTreeSet::new();
+    for site in sites {
+        if let Some(id) = site.before {
+            before_set.insert(id);
+        }
+        if let Some(id) = site.after {
+            after_set.insert(id);
+        }
+    }
+    if before_set.is_empty() && after_set.is_empty() {
+        return (resource_text.to_string(), Vec::new());
+    }
+
+    let is_thai = |c: char| ('\u{0E00}'..='\u{0E7F}').contains(&c);
+    let mut fixed = Vec::new();
+    let out: Vec<String> = resource_text
+        .split('\n')
+        .map(|raw| {
+            let had_cr = raw.ends_with('\r');
+            let line = raw.strip_suffix('\r').unwrap_or(raw);
+            let Some((index, text)) = parse_slot(line) else {
+                return raw.to_string();
+            };
+
+            let needs_trailing = before_set.contains(&index)
+                && !text.ends_with(' ')
+                && !text.ends_with('\t')
+                && text.chars().any(is_thai);
+            let needs_leading = after_set.contains(&index)
+                && !text.starts_with(' ')
+                && !text.starts_with('\t')
+                && !text.starts_with('-')
+                && text.chars().next().is_some_and(is_thai);
+
+            if !needs_trailing && !needs_leading {
+                return raw.to_string();
+            }
+            fixed.push(index);
+            let mut rebuilt = String::new();
+            rebuilt.push_str(&format!("<{index:04}> "));
+            if needs_leading {
+                rebuilt.push(' ');
+            }
+            rebuilt.push_str(text);
+            if needs_trailing {
+                rebuilt.push(' ');
+            }
+            if had_cr {
+                rebuilt.push('\r');
+            }
+            rebuilt
+        })
+        .collect();
+    (out.join("\n"), fixed)
+}
+
 /// Extracts the leading speaker tag of a dialogue line, i.e. the `X` in
 /// `\{X}...`. Brace-aware so that `\{\m{B}}` yields `\m{B}`.
 pub fn speaker_tag(text: &str) -> Option<String> {
