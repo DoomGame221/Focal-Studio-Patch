@@ -8,6 +8,14 @@ UTF/decompiled_go/*_test.org
 UTF/decompiled_go/*_temp.sjs
 UTF/decompiled_go/*_temp.utf
 UTF/decompiled_go/*_temp.org
+
+# Build caches - always regenerable, never worth tracking
 Rust-Tool/target
-Rust-Tool/clannad-thai-tool-rs.exe
-clannad-thai-tool-rs.exe
+rldev-source-code/.gocache
+rldev-source-code/.gotmp
+__pycache__/
+
+# Backup files from in-place edits - once under git, history replaces these
+*.bak
+*.bak-*
+*.pre-audit.bak

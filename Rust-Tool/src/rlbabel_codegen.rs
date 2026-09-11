@@ -691,6 +691,9 @@ pub struct RlBabelCompileOptions {
     pub kprl: PathBuf,
     pub kfn: PathBuf,
     pub seen: PathBuf,
+    /// `Gameexe.ini` for `rlc -i` (its `#NAMAE` table makes `\{Name}` speaker
+    /// tags encode as bare CP932 keys instead of the `"`-injecting fallback).
+    pub gameexe: Option<PathBuf>,
     pub codegen: RlBabelCodeGen,
 }
 
@@ -798,9 +801,16 @@ impl RlBabelSceneCompiler {
         let _ = fs::remove_file(self.options.decompiled.join(format!("{scene}_temp.TXT.rl")));
 
         let mut compiler_cmd = Command::new(&self.options.compiler);
+        compiler_cmd.arg("-K").arg(&self.options.kfn);
+        if let Some(gx) = &self.options.gameexe {
+            compiler_cmd.arg("-i").arg(gx);
+        }
         compiler_cmd
-            .arg("-K")
-            .arg(&self.options.kfn)
+            .arg("-metadata=false")
+            // Quote standalone #res dialogue text so SJIS gaiji (lead
+            // 0xF0-0xFC) trail bytes are not read as opcode-stream control
+            // codes -- an unquoted 0x40 ('@') desyncs the scene thread.
+            .arg("-quote-res-text")
             .arg("-d")
             .arg(&self.options.decompiled)
             .arg(&temp_org)

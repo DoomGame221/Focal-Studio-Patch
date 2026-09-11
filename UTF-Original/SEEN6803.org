@@ -1,0 +1,3379 @@
+{-# cp utf8 #- Disassembled with rldev-go -}
+
+#file 'SEEN6803.TXT'
+#resource 'SEEN6803.utf'
+
+#val_0x2c 9
+#entrypoint 000
+bgmLoop ('BGM02B')
+intZ[305] = 1
+strS[1000] = 'SIRO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @1
+strclear (strS[1000])
+
+  @1
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 001 line 15 -}
+#res<0000>
+pause
+{- kidoku 002 line 16 -}
+#res<0001>
+pause
+{- kidoku 003 line 17 -}
+#res<0002>
+pause
+{- kidoku 004 line 18 -}
+#res<0003>
+pause
+strS[1000] = 'FGNG16'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @2
+strclear (strS[1000])
+
+  @2
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 005 line 23 -}
+#res<0004>
+pause
+{- kidoku 006 line 24 -}
+#res<0005>
+pause
+{- kidoku 007 line 25 -}
+#res<0006>
+pause
+{- kidoku 008 line 26 -}
+#res<0007>
+pause
+{- kidoku 009 line 27 -}
+#res<0008>
+pause
+{- kidoku 010 line 28 -}
+#res<0009>
+pause
+{- kidoku 011 line 29 -}
+#res<0010>
+pause
+{- kidoku 012 line 30 -}
+#res<0011>
+pause
+strS[1000] = 'SIRO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @3
+strclear (strS[1000])
+
+  @3
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 013 line 35 -}
+#res<0012>
+pause
+{- kidoku 014 line 36 -}
+#res<0013>
+pause
+{- kidoku 015 line 37 -}
+#res<0014>
+pause
+{- kidoku 016 line 38 -}
+#res<0015>
+pause
+{- kidoku 017 line 39 -}
+#res<0016>
+pause
+{- kidoku 018 line 40 -}
+#res<0017>
+pause
+{- kidoku 019 line 41 -}
+#res<0018>
+pause
+{- kidoku 020 line 42 -}
+#res<0019>
+pause
+{- kidoku 021 line 43 -}
+#res<0020>
+pause
+{- kidoku 022 line 44 -}
+#res<0021>
+pause
+goto_unless (intG[43] == 1) @6
+{- kidoku 023 line 48 -}
+select(#res<0022>, #res<0023>)
+intF[1089] = store
+goto_unless (!intF[1089]) @4
+goto @6
+
+  @4
+goto_unless (intF[1089] == 1) @6
+bgmFadeOut (6000)
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @5
+strclear (strS[1000])
+
+  @5
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 5
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+jump (6802)
+
+  @6
+{- kidoku 024 line 69 -}
+#res<0024>
+pause
+{- kidoku 025 line 70 -}
+#res<0025>
+pause
+{- kidoku 026 line 72 -}
+#res<0026>
+pause
+farcall_with (9600, 0, special<0>(680300040), special<0>(0))
+{- kidoku 027 line 74 -}
+#res<0027>
+pause
+{- kidoku 028 line 75 -}
+#res<0028>
+pause
+{- kidoku 029 line 76 -}
+#res<0029>
+pause
+strS[1000] = 'FGNG17B'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @7
+strclear (strS[1000])
+
+  @7
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680300060), special<0>(0))
+{- kidoku 030 line 82 -}
+#res<0030>
+pause
+farcall_with (9600, 0, special<0>(680300080), special<0>(0))
+{- kidoku 031 line 84 -}
+#res<0031>
+pause
+{- kidoku 032 line 86 -}
+#res<0032>
+pause
+farcall_with (9600, 0, special<0>(680300120), special<0>(0))
+{- kidoku 033 line 88 -}
+#res<0033>
+pause
+farcall_with (9600, 0, special<0>(680300140), special<0>(0))
+{- kidoku 034 line 90 -}
+#res<0034>
+pause
+farcall_with (9600, 0, special<0>(680300160), special<0>(0))
+{- kidoku 035 line 92 -}
+#res<0035>
+pause
+{- kidoku 036 line 94 -}
+#res<0036>
+pause
+farcall_with (9600, 0, special<0>(680300200), special<0>(0))
+{- kidoku 037 line 96 -}
+#res<0037>
+pause
+farcall_with (9600, 0, special<0>(680300220), special<0>(0))
+{- kidoku 038 line 98 -}
+#res<0038>
+pause
+{- kidoku 039 line 100 -}
+#res<0039>
+pause
+farcall_with (9600, 0, special<0>(680300260), special<0>(0))
+{- kidoku 040 line 102 -}
+#res<0040>
+pause
+strS[1000] = 'FGNG17A'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @8
+strclear (strS[1000])
+
+  @8
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680300280), special<0>(0))
+{- kidoku 041 line 109 -}
+#res<0041>
+pause
+farcall_with (9600, 0, special<0>(680300300), special<0>(0))
+{- kidoku 042 line 111 -}
+#res<0042>
+pause
+farcall_with (9600, 0, special<0>(680300320), special<0>(0))
+{- kidoku 043 line 113 -}
+#res<0043>
+pause
+{- kidoku 044 line 115 -}
+#res<0044>
+pause
+strS[1000] = 'FGNG17D'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @9
+strclear (strS[1000])
+
+  @9
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680300360), special<0>(0))
+{- kidoku 045 line 122 -}
+#res<0045>
+pause
+{- kidoku 046 line 124 -}
+#res<0046>
+pause
+{- kidoku 047 line 126 -}
+#res<0047>
+pause
+{- kidoku 048 line 128 -}
+#res<0048>
+pause
+{- kidoku 049 line 130 -}
+#res<0049>
+pause
+strS[1000] = 'FGNG17A'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @10
+strclear (strS[1000])
+
+  @10
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680300460), special<0>(0))
+{- kidoku 050 line 137 -}
+#res<0050>
+pause
+farcall_with (9600, 0, special<0>(680300480), special<0>(0))
+{- kidoku 051 line 139 -}
+#res<0051>
+pause
+{- kidoku 052 line 140 -}
+#res<0052>
+pause
+{- kidoku 053 line 142 -}
+#res<0053>
+pause
+farcall_with (9600, 0, special<0>(680300520), special<0>(0))
+{- kidoku 054 line 144 -}
+#res<0054>
+pause
+{- kidoku 055 line 145 -}
+#res<0055>
+pause
+farcall_with (9600, 0, special<0>(680300540), special<0>(0))
+{- kidoku 056 line 147 -}
+#res<0056>
+farcall_with (9820, 3, special<1>('Dango'))
+{- kidoku 057 line 147 -}
+#res<0057>
+farcall (9820, 42)
+{- kidoku 058 line 147 -}
+#res<0058>
+farcall_with (9820, 4, special<0>(18))
+pause
+{- kidoku 059 line 148 -}
+#res<0059>
+pause
+farcall_with (9600, 0, special<0>(680300560), special<0>(0))
+{- kidoku 060 line 150 -}
+#res<0060>
+pause
+{- kidoku 061 line 151 -}
+#res<0061>
+pause
+farcall_with (9600, 0, special<0>(680300580), special<0>(0))
+{- kidoku 062 line 153 -}
+#res<0062>
+pause
+{- kidoku 063 line 154 -}
+#res<0063>
+pause
+strS[1000] = 'SIRO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @11
+strclear (strS[1000])
+
+  @11
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 064 line 159 -}
+#res<0064>
+pause
+{- kidoku 065 line 160 -}
+#res<0065>
+pause
+{- kidoku 066 line 161 -}
+#res<0066>
+pause
+{- kidoku 067 line 162 -}
+#res<0067>
+pause
+{- kidoku 068 line 163 -}
+#res<0068>
+pause
+{- kidoku 069 line 164 -}
+#res<0069>
+bgmFadeOut (1200)
+{- kidoku 070 line 164 -}
+#res<0070>
+pause
+{- kidoku 071 line 165 -}
+#res<0071>
+pause
+{- kidoku 072 line 166 -}
+#res<0072>
+pause
+{- kidoku 073 line 167 -}
+#res<0073>
+pause
+{- kidoku 074 line 169 -}
+#res<0074>
+{- kidoku 075 line 169 -}
+#res<0075>
+intF[1214] = GetOpenAnmMod (0)
+intF[1214] = GetCloseAnmMod (0)
+SetOpenAnmMod (0, 1)
+SetCloseAnmMod (0, 1)
+intF[1215] = GetOpenAnmTime (0)
+intF[1215] = GetCloseAnmTime (0)
+SetOpenAnmTime (0, 1000)
+SetCloseAnmTime (0, 1000)
+msgHide
+SetOpenAnmMod (0, intF[1214])
+SetCloseAnmMod (0, intF[1214])
+SetOpenAnmTime (0, intF[1215])
+SetCloseAnmTime (0, intF[1215])
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @12
+strclear (strS[1000])
+
+  @12
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 5
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+#entrypoint 001
+title (#res<0076>)
+\wait{2000}
+bgmLoop ('BGM26A')
+intZ[301] = 1
+msgHide
+HideCursor
+TextWindow (2)
+MouseCursor (1)
+PauseCursor (1)
+SET_P_CURSORNO (1)
+\wait{3000}
+farcall (9081, 3)
+intG[43] = 1
+\wait{1000}
+ShowCursor
+bgmFadeOut (1500)
+TextWindow
+MouseCursor (0)
+PauseCursor (0)
+SET_P_CURSORNO (0)
+title (#res<0077>)
+strS[1000] = 'BG244BM'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @13
+strclear (strS[1000])
+
+  @13
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 077 line 445 -}
+#res<0078>
+pause
+{- kidoku 078 line 446 -}
+#res<0079>
+pause
+{- kidoku 079 line 447 -}
+#res<0080>
+pause
+{- kidoku 080 line 448 -}
+#res<0081>
+pause
+{- kidoku 081 line 449 -}
+#res<0082>
+pause
+strS[1000] = 'FGNG15A'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @14
+strclear (strS[1000])
+
+  @14
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+bgmLoop ('BGM02B')
+intZ[305] = 1
+farcall_with (9600, 0, special<0>(680300600), special<0>(0))
+{- kidoku 082 line 457 -}
+#res<0083>
+farcall (9820, 42)
+{- kidoku 083 line 457 -}
+#res<0084>
+pause
+{- kidoku 084 line 458 -}
+#res<0085>
+pause
+{- kidoku 085 line 459 -}
+#res<0086>
+pause
+{- kidoku 086 line 460 -}
+#res<0087>
+pause
+{- kidoku 087 line 461 -}
+#res<0088>
+pause
+farcall_with (9600, 0, special<0>(680300620), special<0>(0))
+{- kidoku 088 line 463 -}
+#res<0089>
+farcall (9820, 42)
+{- kidoku 089 line 463 -}
+#res<0090>
+pause
+{- kidoku 090 line 464 -}
+#res<0091>
+pause
+{- kidoku 091 line 465 -}
+#res<0092>
+pause
+{- kidoku 092 line 466 -}
+#res<0093>
+pause
+farcall_with (9600, 0, special<0>(680300640), special<0>(0))
+{- kidoku 093 line 468 -}
+#res<0094>
+farcall (9820, 42)
+{- kidoku 094 line 468 -}
+#res<0095>
+pause
+{- kidoku 095 line 469 -}
+#res<0096>
+pause
+farcall_with (9600, 0, special<0>(680300660), special<0>(0))
+{- kidoku 096 line 471 -}
+#res<0097>
+pause
+{- kidoku 097 line 472 -}
+#res<0098>
+pause
+farcall_with (9600, 0, special<0>(680300680), special<0>(0))
+{- kidoku 098 line 474 -}
+#res<0099>
+pause
+{- kidoku 099 line 475 -}
+#res<0100>
+pause
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @15
+strclear (strS[1000])
+
+  @15
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+strS[1000] = 'BG244BM'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @16
+strclear (strS[1000])
+
+  @16
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680300700), special<0>(25))
+{- kidoku 100 line 484 -}
+#res<0101>
+pause
+{- kidoku 101 line 485 -}
+#res<0102>
+pause
+{- kidoku 102 line 486 -}
+#res<0103>
+pause
+farcall_with (9600, 0, special<0>(680300720), special<0>(10))
+{- kidoku 103 line 488 -}
+#res<0104>
+farcall (9820, 42)
+{- kidoku 104 line 488 -}
+#res<0105>
+pause
+{- kidoku 105 line 489 -}
+#res<0106>
+pause
+{- kidoku 106 line 490 -}
+#res<0107>
+pause
+{- kidoku 107 line 491 -}
+#res<0108>
+pause
+farcall_with (9600, 0, special<0>(680300740), special<0>(0))
+{- kidoku 108 line 493 -}
+#res<0109>
+farcall (9820, 42)
+{- kidoku 109 line 493 -}
+#res<0110>
+pause
+{- kidoku 110 line 494 -}
+#res<0111>
+pause
+{- kidoku 111 line 495 -}
+#res<0112>
+pause
+{- kidoku 112 line 496 -}
+#res<0113>
+pause
+farcall_with (9600, 0, special<0>(680300760), special<0>(10))
+{- kidoku 113 line 498 -}
+#res<0114>
+pause
+farcall_with (9600, 0, special<0>(680300780), special<0>(10))
+{- kidoku 114 line 500 -}
+#res<0115>
+pause
+{- kidoku 115 line 501 -}
+#res<0116>
+pause
+{- kidoku 116 line 502 -}
+#res<0117>
+pause
+farcall_with (9600, 0, special<0>(680300800), special<0>(10))
+{- kidoku 117 line 504 -}
+#res<0118>
+pause
+farcall_with (9600, 0, special<0>(680300820), special<0>(10))
+{- kidoku 118 line 506 -}
+#res<0119>
+pause
+{- kidoku 119 line 507 -}
+#res<0120>
+pause
+{- kidoku 120 line 508 -}
+#res<0121>
+pause
+{- kidoku 121 line 509 -}
+#res<0122>
+pause
+{- kidoku 122 line 510 -}
+#res<0123>
+pause
+{- kidoku 123 line 511 -}
+#res<0124>
+pause
+{- kidoku 124 line 512 -}
+#res<0125>
+pause
+{- kidoku 125 line 513 -}
+#res<0126>
+pause
+{- kidoku 126 line 514 -}
+#res<0127>
+pause
+{- kidoku 127 line 515 -}
+#res<0128>
+pause
+{- kidoku 128 line 516 -}
+#res<0129>
+pause
+{- kidoku 129 line 517 -}
+#res<0130>
+pause
+{- kidoku 130 line 518 -}
+#res<0131>
+pause
+{- kidoku 131 line 519 -}
+#res<0132>
+pause
+{- kidoku 132 line 520 -}
+#res<0133>
+pause
+{- kidoku 133 line 521 -}
+#res<0134>
+pause
+farcall_with (9600, 0, special<0>(680300840), special<0>(0))
+{- kidoku 134 line 523 -}
+#res<0135>
+farcall (9820, 42)
+{- kidoku 135 line 523 -}
+#res<0136>
+pause
+{- kidoku 136 line 524 -}
+#res<0137>
+pause
+farcall_with (9600, 0, special<0>(680300860), special<0>(0))
+{- kidoku 137 line 526 -}
+#res<0138>
+farcall (9820, 42)
+{- kidoku 138 line 526 -}
+#res<0139>
+pause
+{- kidoku 139 line 527 -}
+#res<0140>
+pause
+{- kidoku 140 line 528 -}
+#res<0141>
+pause
+farcall_with (9600, 0, special<0>(680300880), special<0>(0))
+{- kidoku 141 line 530 -}
+#res<0142>
+pause
+farcall_with (9600, 0, special<0>(680300900), special<0>(0))
+{- kidoku 142 line 532 -}
+#res<0143>
+pause
+{- kidoku 143 line 533 -}
+#res<0144>
+pause
+{- kidoku 144 line 534 -}
+#res<0145>
+pause
+strS[1000] = 'FGNG19'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @17
+strclear (strS[1000])
+
+  @17
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 145 line 541 -}
+#res<0146>
+pause
+{- kidoku 146 line 542 -}
+#res<0147>
+pause
+{- kidoku 147 line 543 -}
+#res<0148>
+pause
+{- kidoku 148 line 544 -}
+#res<0149>
+pause
+{- kidoku 149 line 545 -}
+#res<0150>
+pause
+farcall_with (9600, 0, special<0>(680300920), special<0>(0))
+{- kidoku 150 line 548 -}
+#res<0151>
+pause
+farcall_with (9600, 0, special<0>(680300940), special<0>(0))
+{- kidoku 151 line 550 -}
+#res<0152>
+pause
+farcall_with (9600, 0, special<0>(680300960), special<0>(0))
+{- kidoku 152 line 552 -}
+#res<0153>
+pause
+farcall_with (9600, 0, special<0>(680300980), special<0>(0))
+{- kidoku 153 line 554 -}
+#res<0154>
+pause
+farcall_with (9600, 0, special<0>(680301000), special<0>(0))
+{- kidoku 154 line 556 -}
+#res<0155>
+pause
+{- kidoku 155 line 558 -}
+#res<0156>
+pause
+{- kidoku 156 line 559 -}
+#res<0157>
+pause
+farcall_with (9600, 0, special<0>(680301020), special<0>(0))
+{- kidoku 157 line 562 -}
+#res<0158>
+pause
+farcall_with (9600, 0, special<0>(680301040), special<0>(0))
+{- kidoku 158 line 564 -}
+#res<0159>
+pause
+farcall_with (9600, 0, special<0>(680301060), special<0>(0))
+{- kidoku 159 line 566 -}
+#res<0160>
+pause
+farcall_with (9600, 0, special<0>(680301080), special<0>(0))
+{- kidoku 160 line 568 -}
+#res<0161>
+pause
+farcall_with (9600, 0, special<0>(680301100), special<0>(0))
+{- kidoku 161 line 570 -}
+#res<0162>
+pause
+farcall_with (9600, 0, special<0>(680301120), special<0>(0))
+{- kidoku 162 line 572 -}
+#res<0163>
+pause
+farcall_with (9600, 0, special<0>(680301140), special<0>(0))
+{- kidoku 163 line 574 -}
+#res<0164>
+pause
+farcall_with (9600, 0, special<0>(680301160), special<0>(0))
+{- kidoku 164 line 576 -}
+#res<0165>
+pause
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @18
+strclear (strS[1000])
+
+  @18
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+#entrypoint 002
+strS[1000] = 'BG244BM'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @19
+strclear (strS[1000])
+
+  @19
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 166 line 588 -}
+#res<0166>
+pause
+{- kidoku 167 line 589 -}
+#res<0167>
+pause
+farcall_with (9600, 0, special<0>(680301180), special<0>(0))
+{- kidoku 168 line 592 -}
+#res<0168>
+pause
+{- kidoku 169 line 593 -}
+#res<0169>
+pause
+farcall_with (9600, 0, special<0>(680301200), special<0>(0))
+{- kidoku 170 line 595 -}
+#res<0170>
+farcall_with (9820, 3, special<1>('Dango'))
+{- kidoku 171 line 595 -}
+#res<0171>
+farcall_with (9820, 4, special<0>(18))
+pause
+{- kidoku 172 line 597 -}
+#res<0172>
+pause
+{- kidoku 173 line 598 -}
+#res<0173>
+pause
+{- kidoku 174 line 600 -}
+#res<0174>
+pause
+{- kidoku 175 line 601 -}
+#res<0175>
+pause
+{- kidoku 176 line 603 -}
+#res<0176>
+pause
+{- kidoku 177 line 604 -}
+#res<0177>
+pause
+{- kidoku 178 line 605 -}
+#res<0178>
+pause
+farcall_with (9600, 0, special<0>(680301220), special<0>(0))
+{- kidoku 179 line 608 -}
+#res<0179>
+farcall (9820, 42)
+{- kidoku 180 line 608 -}
+#res<0180>
+farcall_with (9820, 3, special<1>('Dango'))
+{- kidoku 181 line 608 -}
+#res<0181>
+farcall_with (9820, 4, special<0>(18))
+pause
+{- kidoku 182 line 609 -}
+#res<0182>
+pause
+farcall_with (9600, 0, special<0>(680301240), special<0>(0))
+{- kidoku 183 line 611 -}
+#res<0183>
+pause
+{- kidoku 184 line 612 -}
+#res<0184>
+pause
+farcall_with (9600, 0, special<0>(680301260), special<0>(0))
+{- kidoku 185 line 614 -}
+#res<0185>
+pause
+{- kidoku 186 line 615 -}
+#res<0186>
+pause
+farcall_with (9600, 0, special<0>(680301280), special<0>(0))
+{- kidoku 187 line 617 -}
+#res<0187>
+pause
+farcall_with (9600, 0, special<0>(680301300), special<0>(0))
+{- kidoku 188 line 619 -}
+#res<0188>
+farcall_with (9820, 3, special<1>('Dango'))
+{- kidoku 189 line 619 -}
+#res<0189>
+farcall_with (9820, 3, special<1>('Dango'))
+{- kidoku 190 line 619 -}
+#res<0190>
+farcall_with (9820, 4, special<0>(18))
+pause
+{- kidoku 191 line 620 -}
+#res<0191>
+pause
+{- kidoku 192 line 621 -}
+#res<0192>
+pause
+{- kidoku 193 line 622 -}
+#res<0193>
+pause
+#entrypoint 003
+{- kidoku 195 line 626 -}
+#res<0194>
+pause
+{- kidoku 196 line 627 -}
+#res<0195>
+pause
+{- kidoku 197 line 628 -}
+#res<0196>
+pause
+{- kidoku 198 line 629 -}
+#res<0197>
+intF[1214] = GetOpenAnmMod (0)
+intF[1214] = GetCloseAnmMod (0)
+SetOpenAnmMod (0, 1)
+SetCloseAnmMod (0, 1)
+intF[1215] = GetOpenAnmTime (0)
+intF[1215] = GetCloseAnmTime (0)
+SetOpenAnmTime (0, 1000)
+SetCloseAnmTime (0, 1000)
+msgHide
+SetOpenAnmMod (0, intF[1214])
+SetCloseAnmMod (0, intF[1214])
+SetOpenAnmTime (0, intF[1215])
+SetCloseAnmTime (0, intF[1215])
+HideCursor
+strS[1000] = 'FGNG20'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @20
+strclear (strS[1000])
+
+  @20
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strclear (strS[1001])
+intF[1104] = 0
+strclear (strS[1002])
+intF[1105] = 0
+strclear (strS[1003])
+intF[1106] = 0
+intF[1113] = 0
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+\wait{3000}
+bgmFadeOut (8000)
+\wait{8000}
+farcall (9999, 1)
+intG[44] = 1
+goto_unless (!intG[34]) @21
+\wait{2000}
+intG[1004] = 1
+intG[1005] = 1
+intG[1006] = 2
+ReturnMenu
+
+  @21
+#entrypoint 004
+title (#res<0198>)
+farcall_with (9600, 0, special<0>(680301320), special<0>(11))
+{- kidoku 200 line 671 -}
+#res<0199>
+pause
+farcall_with (9600, 0, special<0>(680301340), special<0>(4))
+{- kidoku 201 line 673 -}
+#res<0200>
+pause
+strS[1000] = 'BG033'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @22
+strclear (strS[1000])
+
+  @22
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+bgmLoop ('BGM14')
+intZ[316] = 1
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU33C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301360), special<0>(4))
+{- kidoku 202 line 683 -}
+#res<0201>
+pause
+farcall_with (9600, 0, special<0>(680301380), special<0>(4))
+{- kidoku 203 line 685 -}
+#res<0202>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO11'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301400), special<0>(11))
+{- kidoku 204 line 690 -}
+#res<0203>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU33C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301420), special<0>(4))
+{- kidoku 205 line 695 -}
+#res<0204>
+pause
+farcall_with (9600, 0, special<0>(680301440), special<0>(11))
+{- kidoku 206 line 697 -}
+#res<0205>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU17C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301460), special<0>(4))
+{- kidoku 207 line 702 -}
+#res<0206>
+pause
+farcall_with (9600, 0, special<0>(680301480), special<0>(4))
+{- kidoku 208 line 704 -}
+#res<0207>
+pause
+farcall_with (9600, 0, special<0>(680301500), special<0>(4))
+{- kidoku 209 line 706 -}
+#res<0208>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301520), special<0>(11))
+{- kidoku 210 line 711 -}
+#res<0209>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301540), special<0>(4))
+{- kidoku 211 line 716 -}
+#res<0210>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO10'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301560), special<0>(11))
+{- kidoku 212 line 721 -}
+#res<0211>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU10C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301580), special<0>(4))
+{- kidoku 213 line 726 -}
+#res<0212>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU19C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301600), special<0>(4))
+{- kidoku 214 line 731 -}
+#res<0213>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301620), special<0>(4))
+{- kidoku 215 line 736 -}
+#res<0214>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU31C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301640), special<0>(4))
+{- kidoku 216 line 741 -}
+#res<0215>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301660), special<0>(11))
+{- kidoku 217 line 746 -}
+#res<0216>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301680), special<0>(11))
+{- kidoku 218 line 751 -}
+#res<0217>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU19C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301700), special<0>(4))
+{- kidoku 219 line 756 -}
+#res<0218>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301720), special<0>(4))
+{- kidoku 220 line 761 -}
+#res<0219>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU31C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301740), special<0>(4))
+{- kidoku 221 line 766 -}
+#res<0220>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301760), special<0>(11))
+{- kidoku 222 line 771 -}
+#res<0221>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU17C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301780), special<0>(4))
+{- kidoku 223 line 776 -}
+#res<0222>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301800), special<0>(11))
+{- kidoku 224 line 781 -}
+#res<0223>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301820), special<0>(4))
+{- kidoku 225 line 786 -}
+#res<0224>
+pause
+farcall_with (9600, 0, special<0>(680301840), special<0>(11))
+{- kidoku 226 line 788 -}
+#res<0225>
+pause
+farcall_with (9600, 0, special<0>(680301860), special<0>(4))
+{- kidoku 227 line 790 -}
+#res<0226>
+pause
+farcall_with (9600, 0, special<0>(680301880), special<0>(4))
+{- kidoku 228 line 792 -}
+#res<0227>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301900), special<0>(11))
+{- kidoku 229 line 797 -}
+#res<0228>
+pause
+farcall_with (9600, 0, special<0>(680301920), special<0>(4))
+{- kidoku 230 line 799 -}
+#res<0229>
+pause
+farcall_with (9600, 0, special<0>(680301940), special<0>(11))
+{- kidoku 231 line 801 -}
+#res<0230>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680301960), special<0>(4))
+{- kidoku 232 line 806 -}
+#res<0231>
+pause
+farcall_with (9600, 0, special<0>(680301980), special<0>(11))
+{- kidoku 233 line 808 -}
+#res<0232>
+pause
+farcall_with (9600, 0, special<0>(680302000), special<0>(4))
+{- kidoku 234 line 810 -}
+#res<0233>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302020), special<0>(11))
+{- kidoku 235 line 815 -}
+#res<0234>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302040), special<0>(4))
+{- kidoku 236 line 820 -}
+#res<0235>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302060), special<0>(11))
+{- kidoku 237 line 825 -}
+#res<0236>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU17C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302080), special<0>(4))
+{- kidoku 238 line 830 -}
+#res<0237>
+pause
+farcall_with (9600, 0, special<0>(680302100), special<0>(4))
+{- kidoku 239 line 832 -}
+#res<0238>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302120), special<0>(11))
+{- kidoku 240 line 837 -}
+#res<0239>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302140), special<0>(4))
+{- kidoku 241 line 842 -}
+#res<0240>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302160), special<0>(11))
+{- kidoku 242 line 847 -}
+#res<0241>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302180), special<0>(11))
+{- kidoku 243 line 852 -}
+#res<0242>
+pause
+farcall_with (9600, 0, special<0>(680302200), special<0>(11))
+{- kidoku 244 line 854 -}
+#res<0243>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302220), special<0>(4))
+{- kidoku 245 line 859 -}
+#res<0244>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302240), special<0>(11))
+{- kidoku 246 line 864 -}
+#res<0245>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302260), special<0>(4))
+{- kidoku 247 line 869 -}
+#res<0246>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO10'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302280), special<0>(11))
+{- kidoku 248 line 874 -}
+#res<0247>
+pause
+farcall_with (9600, 0, special<0>(680302300), special<0>(11))
+{- kidoku 249 line 876 -}
+#res<0248>
+pause
+farcall_with (9600, 0, special<0>(680302320), special<0>(11))
+{- kidoku 250 line 878 -}
+#res<0249>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO11'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302340), special<0>(11))
+{- kidoku 251 line 883 -}
+#res<0250>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU32C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 252 line 888 -}
+#res<0251>
+pause
+farcall_with (9600, 0, special<0>(680302380), special<0>(4))
+{- kidoku 253 line 890 -}
+#res<0252>
+pause
+farcall_with (9600, 0, special<0>(680302400), special<0>(11))
+{- kidoku 254 line 892 -}
+#res<0253>
+pause
+intF[1101] = 0
+intF[1102] = 20
+intF[1103] = 0
+strS[1001] = 'CGFU16C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302420), special<0>(4))
+{- kidoku 255 line 897 -}
+#res<0254>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302440), special<0>(11))
+{- kidoku 256 line 902 -}
+#res<0255>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO10'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302460), special<0>(11))
+{- kidoku 257 line 907 -}
+#res<0256>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302480), special<0>(4))
+{- kidoku 258 line 912 -}
+#res<0257>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302500), special<0>(4))
+{- kidoku 259 line 917 -}
+#res<0258>
+pause
+farcall_with (9600, 0, special<0>(680302520), special<0>(4))
+{- kidoku 260 line 919 -}
+#res<0259>
+pause
+farcall_with (9600, 0, special<0>(680302540), special<0>(4))
+{- kidoku 261 line 921 -}
+#res<0260>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302560), special<0>(11))
+{- kidoku 262 line 928 -}
+#res<0261>
+pause
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @23
+strclear (strS[1000])
+
+  @23
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 2
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+strS[1000] = 'BG040'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @24
+strclear (strS[1000])
+
+  @24
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 2
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 263 line 938 -}
+#res<0262>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO15'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302580), special<0>(11))
+{- kidoku 264 line 943 -}
+#res<0263>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 265 line 948 -}
+#res<0264>
+pause
+farcall_with (9600, 0, special<0>(680302620), special<0>(11))
+{- kidoku 266 line 950 -}
+#res<0265>
+pause
+farcall_with (9600, 0, special<0>(680302640), special<0>(4))
+{- kidoku 267 line 952 -}
+#res<0266>
+pause
+farcall_with (9600, 0, special<0>(680302660), special<0>(11))
+{- kidoku 268 line 954 -}
+#res<0267>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU17C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302680), special<0>(4))
+{- kidoku 269 line 959 -}
+#res<0268>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302700), special<0>(11))
+{- kidoku 270 line 964 -}
+#res<0269>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU33C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302720), special<0>(4))
+{- kidoku 271 line 969 -}
+#res<0270>
+pause
+farcall_with (9600, 0, special<0>(680302740), special<0>(11))
+{- kidoku 272 line 971 -}
+#res<0271>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302760), special<0>(4))
+{- kidoku 273 line 976 -}
+#res<0272>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302780), special<0>(11))
+{- kidoku 274 line 981 -}
+#res<0273>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302800), special<0>(4))
+{- kidoku 275 line 986 -}
+#res<0274>
+pause
+farcall_with (9600, 0, special<0>(680302820), special<0>(4))
+{- kidoku 276 line 988 -}
+#res<0275>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302840), special<0>(11))
+{- kidoku 277 line 993 -}
+#res<0276>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302860), special<0>(4))
+{- kidoku 278 line 998 -}
+#res<0277>
+pause
+farcall_with (9600, 0, special<0>(680302880), special<0>(11))
+{- kidoku 279 line 1000 -}
+#res<0278>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302900), special<0>(4))
+{- kidoku 280 line 1005 -}
+#res<0279>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302920), special<0>(11))
+{- kidoku 281 line 1010 -}
+#res<0280>
+pause
+farcall_with (9600, 0, special<0>(680302940), special<0>(4))
+{- kidoku 282 line 1012 -}
+#res<0281>
+pause
+farcall_with (9600, 0, special<0>(680302960), special<0>(11))
+{- kidoku 283 line 1014 -}
+#res<0282>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU18C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680302980), special<0>(4))
+{- kidoku 284 line 1019 -}
+#res<0283>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303000), special<0>(11))
+{- kidoku 285 line 1024 -}
+#res<0284>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303020), special<0>(4))
+{- kidoku 286 line 1029 -}
+#res<0285>
+pause
+farcall_with (9600, 0, special<0>(680303040), special<0>(4))
+{- kidoku 287 line 1031 -}
+#res<0286>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303060), special<0>(11))
+{- kidoku 288 line 1036 -}
+#res<0287>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303080), special<0>(4))
+{- kidoku 289 line 1041 -}
+#res<0288>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU12C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303100), special<0>(4))
+{- kidoku 290 line 1046 -}
+#res<0289>
+pause
+farcall_with (9600, 0, special<0>(680303120), special<0>(11))
+{- kidoku 291 line 1048 -}
+#res<0290>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303140), special<0>(4))
+{- kidoku 292 line 1053 -}
+#res<0291>
+pause
+farcall_with (9600, 0, special<0>(680303160), special<0>(11))
+{- kidoku 293 line 1055 -}
+#res<0292>
+pause
+farcall_with (9600, 0, special<0>(680303180), special<0>(4))
+{- kidoku 294 line 1057 -}
+#res<0293>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303200), special<0>(11))
+{- kidoku 295 line 1062 -}
+#res<0294>
+pause
+farcall_with (9600, 0, special<0>(680303220), special<0>(4))
+{- kidoku 296 line 1064 -}
+#res<0295>
+pause
+farcall_with (9600, 0, special<0>(680303240), special<0>(11))
+{- kidoku 297 line 1066 -}
+#res<0296>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303260), special<0>(4))
+{- kidoku 298 line 1071 -}
+#res<0297>
+pause
+farcall_with (9600, 0, special<0>(680303280), special<0>(4))
+{- kidoku 299 line 1073 -}
+#res<0298>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303300), special<0>(11))
+{- kidoku 300 line 1078 -}
+#res<0299>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303320), special<0>(4))
+{- kidoku 301 line 1083 -}
+#res<0300>
+pause
+farcall_with (9600, 0, special<0>(680303340), special<0>(11))
+{- kidoku 302 line 1085 -}
+#res<0301>
+pause
+farcall_with (9600, 0, special<0>(680303360), special<0>(4))
+{- kidoku 303 line 1087 -}
+#res<0302>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303380), special<0>(11))
+{- kidoku 304 line 1092 -}
+#res<0303>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU17C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303400), special<0>(4))
+{- kidoku 305 line 1097 -}
+#res<0304>
+pause
+farcall_with (9600, 0, special<0>(680303420), special<0>(4))
+{- kidoku 306 line 1099 -}
+#res<0305>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303440), special<0>(11))
+{- kidoku 307 line 1104 -}
+#res<0306>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303460), special<0>(4))
+{- kidoku 308 line 1109 -}
+#res<0307>
+pause
+farcall_with (9600, 0, special<0>(680303480), special<0>(11))
+{- kidoku 309 line 1111 -}
+#res<0308>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303500), special<0>(4))
+{- kidoku 310 line 1116 -}
+#res<0309>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303520), special<0>(11))
+{- kidoku 311 line 1121 -}
+#res<0310>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303540), special<0>(4))
+{- kidoku 312 line 1126 -}
+#res<0311>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303560), special<0>(11))
+{- kidoku 313 line 1131 -}
+#res<0312>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU20C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303580), special<0>(4))
+{- kidoku 314 line 1136 -}
+#res<0313>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303600), special<0>(11))
+{- kidoku 315 line 1141 -}
+#res<0314>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU12C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303620), special<0>(4))
+{- kidoku 316 line 1146 -}
+#res<0315>
+pause
+farcall_with (9600, 0, special<0>(680303640), special<0>(4))
+{- kidoku 317 line 1148 -}
+#res<0316>
+pause
+farcall_with (9600, 0, special<0>(680303660), special<0>(4))
+{- kidoku 318 line 1150 -}
+#res<0317>
+pause
+intF[1101] = 0
+intF[1102] = 20
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303680), special<0>(4))
+{- kidoku 319 line 1155 -}
+#res<0318>
+pause
+farcall_with (9600, 0, special<0>(680303700), special<0>(11))
+{- kidoku 320 line 1158 -}
+#res<0319>
+pause
+farcall_with (9600, 0, special<0>(680303720), special<0>(4))
+{- kidoku 321 line 1162 -}
+#res<0320>
+pause
+farcall_with (9600, 0, special<0>(680303740), special<0>(11))
+{- kidoku 322 line 1164 -}
+#res<0321>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU30C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303760), special<0>(4))
+{- kidoku 323 line 1169 -}
+#res<0322>
+pause
+farcall_with (9600, 0, special<0>(680303780), special<0>(4))
+{- kidoku 324 line 1171 -}
+#res<0323>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGFU21C'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303800), special<0>(4))
+{- kidoku 325 line 1176 -}
+#res<0324>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303820), special<0>(11))
+{- kidoku 326 line 1181 -}
+#res<0325>
+pause
+farcall_with (9600, 0, special<0>(680303840), special<0>(11))
+{- kidoku 327 line 1183 -}
+#res<0326>
+pause
+intF[1101] = 0
+intF[1102] = 0
+intF[1103] = 0
+strS[1001] = 'CGKO13'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 0, special<0>(680303860), special<0>(11))
+{- kidoku 328 line 1188 -}
+#res<0327>
+pause
+bgmFadeOut (4000)
+HideCursor
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @25
+strclear (strS[1000])
+
+  @25
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 4
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+\wait{1000}
+wavLoop ('SIZEN', 0)
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @26
+intF[1217] = 1
+goto @27
+
+  @26
+goto_unless (intA[1000] == 1) @27
+intF[1217] = 0
+
+  @27
+goto_unless (1 == 1) @28
+SetSkipAnimations (0)
+goto @29
+
+  @28
+goto_unless (!1) @29
+SetSkipAnimations (1)
+
+  @29
+farcall_with (9600, 1, special<0>(800000720), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS35'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @30
+SetSkipAnimations (0)
+goto @31
+
+  @30
+goto_unless (!intF[1217]) @31
+SetSkipAnimations (1)
+
+  @31
+EnableSyscom
+\wait{2000}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @32
+intF[1217] = 1
+goto @33
+
+  @32
+goto_unless (intA[1000] == 1) @33
+intF[1217] = 0
+
+  @33
+goto_unless (1 == 1) @34
+SetSkipAnimations (0)
+goto @35
+
+  @34
+goto_unless (!1) @35
+SetSkipAnimations (1)
+
+  @35
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000740), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS36'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @36
+SetSkipAnimations (0)
+goto @37
+
+  @36
+goto_unless (!intF[1217]) @37
+SetSkipAnimations (1)
+
+  @37
+EnableSyscom
+\wait{2000}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @38
+intF[1217] = 1
+goto @39
+
+  @38
+goto_unless (intA[1000] == 1) @39
+intF[1217] = 0
+
+  @39
+goto_unless (1 == 1) @40
+SetSkipAnimations (0)
+goto @41
+
+  @40
+goto_unless (!1) @41
+SetSkipAnimations (1)
+
+  @41
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000760), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS37'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @42
+SetSkipAnimations (0)
+goto @43
+
+  @42
+goto_unless (!intF[1217]) @43
+SetSkipAnimations (1)
+
+  @43
+EnableSyscom
+\wait{3700}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @44
+intF[1217] = 1
+goto @45
+
+  @44
+goto_unless (intA[1000] == 1) @45
+intF[1217] = 0
+
+  @45
+goto_unless (1 == 1) @46
+SetSkipAnimations (0)
+goto @47
+
+  @46
+goto_unless (!1) @47
+SetSkipAnimations (1)
+
+  @47
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000780), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS38'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @48
+SetSkipAnimations (0)
+goto @49
+
+  @48
+goto_unless (!intF[1217]) @49
+SetSkipAnimations (1)
+
+  @49
+EnableSyscom
+\wait{2600}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @50
+intF[1217] = 1
+goto @51
+
+  @50
+goto_unless (intA[1000] == 1) @51
+intF[1217] = 0
+
+  @51
+goto_unless (1 == 1) @52
+SetSkipAnimations (0)
+goto @53
+
+  @52
+goto_unless (!1) @53
+SetSkipAnimations (1)
+
+  @53
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000800), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS39'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @54
+SetSkipAnimations (0)
+goto @55
+
+  @54
+goto_unless (!intF[1217]) @55
+SetSkipAnimations (1)
+
+  @55
+EnableSyscom
+\wait{4000}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @56
+intF[1217] = 1
+goto @57
+
+  @56
+goto_unless (intA[1000] == 1) @57
+intF[1217] = 0
+
+  @57
+goto_unless (1 == 1) @58
+SetSkipAnimations (0)
+goto @59
+
+  @58
+goto_unless (!1) @59
+SetSkipAnimations (1)
+
+  @59
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000820), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS40'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @60
+SetSkipAnimations (0)
+goto @61
+
+  @60
+goto_unless (!intF[1217]) @61
+SetSkipAnimations (1)
+
+  @61
+EnableSyscom
+wavFadeOut (0, 4000)
+\wait{2100}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @62
+intF[1217] = 1
+goto @63
+
+  @62
+goto_unless (intA[1000] == 1) @63
+intF[1217] = 0
+
+  @63
+goto_unless (1 == 1) @64
+SetSkipAnimations (0)
+goto @65
+
+  @64
+goto_unless (!1) @65
+SetSkipAnimations (1)
+
+  @65
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+farcall_with (9600, 1, special<0>(800000840), special<0>(4))
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'FGMS41'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @66
+SetSkipAnimations (0)
+goto @67
+
+  @66
+goto_unless (!intF[1217]) @67
+SetSkipAnimations (1)
+
+  @67
+EnableSyscom
+\wait{3500}
+\wait{600}
+HideSyscom
+intA[1000] = SkipAnimations
+goto_unless (!intA[1000]) @68
+intF[1217] = 1
+goto @69
+
+  @68
+goto_unless (intA[1000] == 1) @69
+intF[1217] = 0
+
+  @69
+goto_unless (1 == 1) @70
+SetSkipAnimations (0)
+goto @71
+
+  @70
+goto_unless (!1) @71
+SetSkipAnimations (1)
+
+  @71
+strS[1000] = 'SIRO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @72
+strclear (strS[1000])
+
+  @72
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+goto_unless (intF[1217] == 1) @73
+SetSkipAnimations (0)
+goto @74
+
+  @73
+goto_unless (!intF[1217]) @74
+SetSkipAnimations (1)
+
+  @74
+EnableSyscom
+\wait{500}
+intG[45] = 1
+farcall_with (9820, 1, special<1>('ACH_TRUE_END'), special<0>(16))
+farcall (9820, 10)
+\wait{2000}
+intG[1004] = 2
+intG[1005] = 1
+intG[1006] = 2
+ReturnMenu
+eof
+halt

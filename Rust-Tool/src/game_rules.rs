@@ -161,6 +161,22 @@ fn prompt_for_game_dir() -> Option<PathBuf> {
     }
 }
 
+/// Locate a `Gameexe.ini` to feed `rlc -i`. rlc reads `#NAMAE` from it to
+/// decide that `\{Name}` speaker tags must be encoded as raw CP932 name
+/// keys (`【古河】`) rather than the quoted-string fallback (`""【"古河"】`),
+/// which injects stray `"` bytes into the bytecode and soft-locks the VM.
+/// Search order: the running game's overlay (`vn\data`), the game root,
+/// then the tool's own folder.
+pub fn gameexe_ini_path(root: &Path, game_dir: Option<&Path>) -> Option<PathBuf> {
+    let mut candidates: Vec<PathBuf> = Vec::new();
+    if let Some(gd) = game_dir {
+        candidates.push(gd.join("vn").join("data").join("Gameexe.ini"));
+        candidates.push(gd.join("Gameexe.ini"));
+    }
+    candidates.push(root.join("Gameexe.ini"));
+    candidates.into_iter().find(|p| p.is_file())
+}
+
 /// `game_dir/vn`, if it already exists.
 pub fn vn_dir_of(game_dir: &Path) -> Option<PathBuf> {
     let vn = game_dir.join("vn");

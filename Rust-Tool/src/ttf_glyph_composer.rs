@@ -187,30 +187,11 @@ pub fn encode_simple_glyph(contours: &[Vec<GlyphPoint>]) -> (Vec<u8>, i16, i16, 
         prev_y = pt.y;
     }
 
-    // Compress flags using REPEAT_FLAG (0x08)
-    let mut packed_flags = Vec::new();
-    let mut i = 0;
-    while i < flags.len() {
-        let current_flag = flags[i];
-        let mut repeat_count = 0u8;
-        while i + 1 + (repeat_count as usize) < flags.len()
-            && flags[i + 1 + (repeat_count as usize)] == current_flag
-            && repeat_count < 255
-        {
-            repeat_count += 1;
-        }
-
-        if repeat_count > 0 {
-            packed_flags.push(current_flag | 0x08);
-            packed_flags.push(repeat_count);
-            i += 1 + (repeat_count as usize);
-        } else {
-            packed_flags.push(current_flag);
-            i += 1;
-        }
-    }
-
-    data.extend_from_slice(&packed_flags);
+    // REPEAT_FLAG (0x08) compression intentionally removed - see 2026-09-11
+    // investigation notes at the relaunder_through_fonttools call site in
+    // font_patcher.rs. Flags written uncompressed (1 byte/point); larger
+    // glyf table, no behavior difference otherwise.
+    data.extend_from_slice(&flags);
     data.extend_from_slice(&x_bytes);
     data.extend_from_slice(&y_bytes);
 
@@ -313,13 +294,6 @@ pub fn compose_cluster_glyph(
         base_scale * 1.25
     };
 
-    let target_xmin = if is_wide_consonant {
-        15.0
-    } else if is_leading_vowel {
-        15.0
-    } else {
-        25.0
-    };
     let adv_w = 667u16;
 
     // Measure base consonant bounds strictly (ignoring floating zero-advance upper marks)
@@ -360,7 +334,42 @@ pub fn compose_cluster_glyph(
             rcx += pos.x_advance as f64 * sx;
         }
         590.0 - raw_xmax
+    } else if infos.len() == 1 {
+        // 2026-09-11: for a SIMPLE cluster (a single shaped glyph - the
+        // common case: plain consonants, standalone vowels with no
+        // attached tone mark) center the ink within the fixed 667-unit
+        // advance cell instead of aiming at a fixed left margin (15/25
+        // units) regardless of ink width. advance_width is deliberately
+        // uniform across every cluster (the engine steps the cursor by a
+        // fixed cell width - see dsound.cpp's GetTextMetricsA findings),
+        // but a narrow letter and a wide one both got the same left
+        // margin, leaving the narrow one with a big gap on the right -
+        // this read as "uneven spacing" even though the cell width itself
+        // never varied. Centering keeps every simple glyph optically
+        // balanced in its cell regardless of its own natural width.
+        //
+        // Deliberately NOT applied to multi-glyph (marked) clusters below -
+        // see that branch's comment for why.
+        let ink_width = (consonant_xmax - consonant_xmin).max(0.0);
+        let centered_xmin = ((adv_w as f64) - ink_width) / 2.0;
+        centered_xmin - consonant_xmin
     } else {
+        // Multi-glyph cluster (consonant + vowel/tone mark(s) shaped as 2+
+        // glyphs, e.g. "ครั้ง", "เห็น"): keep the ORIGINAL fixed-margin
+        // placement. Tried centering here too on 2026-09-11 and it broke
+        // these specific clusters (Windows GDI's GetGlyphOutlineW started
+        // failing outright on them - "Font Error: Failed to get Glyph
+        // Outline Size", and the characters vanished from rendered text).
+        // consonant_xmin/xmax only measures the BASE consonant, excluding
+        // marks entirely (see the is_mark filter above) - so centering
+        // based on that measurement understates a marked cluster's true
+        // visual width, and the mismatch between that shift and the
+        // separate mark-overhang clamp below (which reasons in the SAME
+        // shifted coordinate space) is the likely cause, though not fully
+        // root-caused. Revisit only with a way to visually inspect
+        // rendered glyphs before deploying - not safe to guess-and-check
+        // blind against a font this heavily hand-tuned.
+        let target_xmin = if is_wide_consonant { 15.0 } else { 25.0 };
         target_xmin - consonant_xmin
     };
 

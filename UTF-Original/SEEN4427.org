@@ -1,0 +1,97 @@
+{-# cp utf8 #- Disassembled with rldev-go -}
+
+#file 'SEEN4427.TXT'
+#resource 'SEEN4427.utf'
+
+#entrypoint 000
+intF[1108] = 0
+intF[1109] = 4
+intF[1110] = 27
+intF[1111] = 0
+intF[1112] = 1
+strS[1004] = 'SDTA0427'
+intA[1000] = strcmp (strS[1004], 'NONE')
+goto_unless (!intA[1000]) @1
+strclear (strS[1004])
+
+  @1
+title (#res<0000>)
+Savepoint
+farcall (9053, 0)
+strS[1000] = 'BG009'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @2
+strclear (strS[1000])
+
+  @2
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+bgmLoop ('BGM15')
+intZ[320] = 1
+{- kidoku 001 line 35 -}
+#res<0001>
+pause
+{- kidoku 002 line 38 -}
+#res<0002>
+pause
+{- kidoku 003 line 39 -}
+#res<0003>
+pause
+{- kidoku 004 line 40 -}
+#res<0004>
+pause
+{- kidoku 005 line 41 -}
+#res<0005>
+pause
+{- kidoku 006 line 42 -}
+#res<0006>
+pause
+strS[1000] = 'KURO'
+intA[1000] = strcmp (strS[1000], 'NONE')
+goto_unless (!intA[1000]) @3
+strclear (strS[1000])
+
+  @3
+intF[1107] = 1
+SET_WAIP_WINDOWCLOSE_ON
+SET_GRPCOM_WINDOWCLOSE_ON
+intF[1101] = 0
+intF[1102] = 3
+intF[1103] = 0
+strS[1001] = 'NONE'
+intF[1104] = 0
+strS[1002] = 'NONE'
+intF[1105] = 0
+strS[1003] = 'NONE'
+intF[1106] = 0
+intF[1113] = intF[1112]
+farcall (9050, 0)
+intF[1107] = 0
+SET_WAIP_WINDOWCLOSE_OFF
+SET_GRPCOM_WINDOWCLOSE_OFF
+{- kidoku 007 line 49 -}
+#res<0007>
+pause
+{- kidoku 008 line 50 -}
+#res<0008>
+pause
+msgHide
+bgmFadeOut (3000)
+jump (4428)
+eof
+halt

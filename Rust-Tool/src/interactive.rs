@@ -54,8 +54,10 @@ pub fn run_menu() -> Result<()> {
         println!("  7) Encode a text file (Thai -> PUA)");
         println!("  8) Decode a text file (PUA -> Thai)");
         println!("  9) Show file-handling rules");
-        println!("  10) Exit");
-        let choice = prompt("Choose an option", "10");
+        println!("  10) Audit translated scenes (find empty dialogue slots)");
+        println!("  11) Repair translated scenes (audit --fix)");
+        println!("  12) Exit");
+        let choice = prompt("Choose an option", "12");
 
         let outcome: Result<()> = match choice.as_str() {
             "1" => crate::execute(base_cli(Commands::CompileAll {
@@ -65,6 +67,8 @@ pub fn run_menu() -> Result<()> {
                 kprl: None,
                 kfn: None,
                 mapping: None,
+                reference_dir: None,
+                skip_audit: false,
             })),
             "2" => {
                 let scene = prompt("Scene name (e.g. SEEN0415)", "");
@@ -80,6 +84,8 @@ pub fn run_menu() -> Result<()> {
                         kprl: None,
                         kfn: None,
                         mapping: None,
+                        reference_dir: None,
+                        skip_audit: false,
                     }))
                 }
             }
@@ -111,6 +117,8 @@ pub fn run_menu() -> Result<()> {
                     kprl: None,
                     kfn: None,
                     mapping: None,
+                    reference_dir: None,
+                    skip_audit: false,
                 }))
             }
             "5" => {
@@ -164,7 +172,33 @@ pub fn run_menu() -> Result<()> {
                 crate::game_rules::print_rules();
                 Ok(())
             }
-            "10" | "" | "q" | "quit" | "exit" => {
+            "10" => {
+                let scene = prompt("Scene to audit (blank = every scene)", "");
+                crate::execute(base_cli(Commands::Audit {
+                    scene: (!scene.is_empty()).then_some(scene),
+                    decompiled_dir: None,
+                    reference_dir: None,
+                    fix: false,
+                }))
+            }
+            "11" => {
+                let scene = prompt("Scene to repair (blank = every scene)", "");
+                if confirm(
+                    "This rewrites the .utf resource(s) in place (a .pre-audit.bak is kept). \
+Continue?",
+                ) {
+                    crate::execute(base_cli(Commands::Audit {
+                        scene: (!scene.is_empty()).then_some(scene),
+                        decompiled_dir: None,
+                        reference_dir: None,
+                        fix: true,
+                    }))
+                } else {
+                    println!("Cancelled.");
+                    Ok(())
+                }
+            }
+            "12" | "" | "q" | "quit" | "exit" => {
                 println!("Goodbye!");
                 return Ok(());
             }

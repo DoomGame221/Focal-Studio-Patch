@@ -1,0 +1,611 @@
+// Resources for SEEN6419.TXT
+
+#character '＊Ｂ'
+#character '古河'
+#character '声'
+#character '智代'
+#character '春原'
+#character '秋生'
+#character '早苗'
+#character '子供'
+#character 'ボタン'
+#character '女生徒'
+
+<0000> The sky is overcast.
+<0001> My mood drops like an anvil out of a third-floor window.
+<0002> \{\m{B}}(Maybe it's the weather's fault...)
+<0003> I hear the sound of approaching footsteps.
+<0004> \{古河}
+<0005> -san!
+<0006> \{古河}Good morning.
+<0007> Furukawa naturally walks up by my side.
+<0008> \{\m{B}}Yeah, 'morning...
+<0009> Those are the only words I say to her before falling silent.
+<0010> \{古河}I have a proposal, 
+<0011> -san.
+<0012> When we get to the bottom of the hill, Furukawa starts to talk.
+<0013> \{\m{B}}What is it?
+<0014> \{古河}We should play basketball after school today.
+<0015> \{\m{B}}What? Who's this "we"?
+<0016> \{古河}You and I, 
+<0017> -san.
+<0018> \{\m{B}}Huh?
+<0019> \{古河}I'll be waiting for you by the athletic grounds after school.
+<0020> \{古河}I'll be there waiting with basketball in-hand.
+<0021> What a foolish idea.
+<0022> \{\m{B}}What are you, stupid?
+<0023> \{古河}I may not seem like it, but I'm actually quite athletic.
+<0024> \{\m{B}}That's not what I meant...
+<0025> \{古河}I can even shoot the ball, as long as I throw it underhanded.
+<0026> \{古河}And if I'm standing still, I can dribble too.
+<0027> \{\m{B}}...
+<0028> \{\m{B}}...That would make you unathletic.
+<0029> \{古河}What? Really?
+<0030> \{\m{B}}Yeah...
+<0031> \{\m{B}}So don't bother. You're not cut out for it.
+<0032> \{\m{B}}Just focus on the drama club.
+<0033> \{古河}But I want you to know too.
+<0034> \{\m{B}}Know what?
+<0035> \{古河}That you can put your all into something.
+<0036> A concept that's further removed from my life than just about anything else I can think of.
+<0037> The idea of working hard toward something seems unimaginable to me after what I've gone through.
+<0038> Which one of us here ended up with a whole lot of nothing to show for all their efforts?
+<0039> The thought makes me sick.
+<0040> \{\m{B}}If you want to play, go play on your own.
+<0041> \{古河}No, I'd rather play together.
+<0042> \{\m{B}}I'm going straight home today, all right?
+<0043> After telling her that, I head to my class.
+<0044> Through the window, I look up at the clouds in the sky.
+<0045> I wonder if Furukawa is waiting on the grounds somewhere, a basketball held to her chest.
+<0046> I don't see anything like that from here.
+<0047> So I just keep staring into the gray abyss above.
+<0048> ...Hoping that it doesn't rain.
+<0049> It's the least I could pray for.
+<0050> \{声}
+<0051> !
+<0052> Just then, someone calls my name.
+<0053> I look around, and... it's Tomoyo.
+<0054> \{智代}So you really made him stop.
+<0055> \{智代}Nothing happened today.
+<0056> \{\m{B}}Yeah, things'll be all right from now on.
+<0057> \{\m{B}}(Because it's already been proven that you're the stronger one...)
+<0058> ...I wonder how she would respond if I said something like that.
+<0059> \{智代}Mhm. Thanks a lot.
+<0060> \{智代}Then again, it was so lively, I feel like I'm going to be a bit lonely without you two around.
+<0061> \{\m{B}}Why's that? I mean, you have friends of your own, right?
+<0062> \{智代}Of course I do. And they're all good people.
+<0063> \{智代}And I don't mean to say anything bad about them.
+<0064> \{智代}However, they're a bit refined.
+<0065> \{智代}And you guys are nice and stupid.
+<0066> ...Is that supposed to be a compliment?
+<0067> \{\m{B}}Didn't you come to this school in order to become "refined" like the rest of 'em?
+<0068> \{\m{B}}You probably should just ignore people like us.
+<0069> \{智代}Aren't I already involved with people like you?
+<0070> \{\m{B}}Despite us being bad people?
+<0071> \{智代}Despite you being bad people. I'll still give you the time of day, at least.
+<0072> \{智代}Oh, by the way, it's not like there's any ill will or anything, you know.
+<0073> \{\m{B}}You mean toward Sunohara?
+<0074> \{智代}No, well... Him too.
+<0075> \{\m{B}}You sure are big-hearted.
+<0076> \{智代}That's right. Very big-hearted.
+<0077> \{智代}I'm brimming with motherly love.
+<0078> \{智代}Don't you think that is truly girlish of me?
+<0079> \{\m{B}}Girl? ...No, it's more like old woman-ish.
+<0080> \{智代}That's pretty rude. I'm younger than you.
+<0081> \{\m{B}}Ah, you're right. I'd forgotten.
+<0082> \{智代}You seem somehow disappointed.
+<0083> \{\m{B}}No...
+<0084> \{智代}Ah, I'll have to leave things here.
+<0085> \{智代}I'm walking home with some classmates today.
+<0086> \{智代}It'd be bad to make 'em wait.
+<0087> \{\m{B}}Yeah, you should get going.
+<0088> \{智代}It almost sounds like you want to get rid of me. Why don't you try sounding sadder about me leaving?
+<0089> \{\m{B}}In that case, please don't go!
+<0090> \{智代}Yeah, I feel a little better hearing that. But I'm afraid I can't.
+<0091> \{智代}I keep my promises.
+<0092> \{智代}See you later.
+<0093> She turns and walks away gallantly.
+<0094> I head in the opposite direction, toward the school's entrance.
+<0095> I see Furukawa there.
+<0096> She's standing motionless, waiting as she holds a ball to her chest.
+<0097> I don't want to tell her the reason why I quit playing basketball.
+<0098> But she'll probably keep trying to get me to play until she hears it.
+<0099> Ugh, what a bad situation to be in.
+<0100> \{\m{B}}She'll probably go home once it gets dark, though...
+<0101> I hide inside the crowd of other students who don't participate in after-school activities before leaving school.
+<0102> The door opens with a click.
+<0103> \{春原}Phew...
+<0104> \{春原}Whoa! Someone's in my room!
+<0105> \{\m{B}}Welcome back.
+<0106> \{春原}Hey. You shouldn't go into someone's room without their permission.
+<0107> \{春原}You'll surprise them...
+<0108> \{\m{B}}Next time I wait for you, I'll do my best corpse impression.
+<0109> \{春原}That's creepy, man!
+<0110> Sunohara closes the door and takes off his jacket.
+<0111> \{春原}Ugh, I really got chewed out this time...
+<0112> \{春原}And you're next, you know.
+<0113> \{春原}You basically live here, so they'll find you if they come by.
+<0114> \{\m{B}}Are you serious...?
+<0115> \{春原}I wonder if university is even a possibility...
+<0116> \{\m{B}}You think they'll let you go to university? Hah, no way!
+<0117> \{春原}I'm talking about you too!
+<0118> \{春原}Aah... I guess it really is raining now.
+<0119> Sunohara looks up at the sky through his window.
+<0120> \{春原}Now we can't go anywhere.
+<0121> \{春原}Great, alone with another guy in my room all day.
+<0122> \{\m{B}}If you don't like it, then leave.
+<0123> \{春原}This is my room!
+<0124> \{\m{B}}Well, it's better than being alone, isn't it?
+<0125> \{春原}I guess that's true...
+<0126> \{\m{B}}Right? That's why the two of us should play a crazy game. We'll run totally naked through the rain!
+<0127> \{\m{B}}When you lose in rock-paper-scissors, you have to strip and run through the rain. You'll be infamous!
+<0128> \{春原}When I lose...? What about when you lose?!
+<0129> \{\m{B}}All right, here goes!
+<0130> \{春原}What?
+<0131> \{\m{B}}Rock, paper, scissors, shoot!
+<0132> \{春原}All right, I win!
+<0133> \{\m{B}}Dammit.
+<0134> \{\m{B}}Okay, once more! Rock, paper, scissors, shoot!
+<0135> \{春原}Yeah! Two in a row!
+<0136> \{\m{B}}Hurry up and lose, I want you out there running! Rock, paper, scissors, shoot!
+<0137> \{春原}Look at that! Three in a row!
+<0138> \{春原}─Hey, wait! Does this game just keep going until I lose?
+<0139> \{\m{B}}Pretty much.
+<0140> \{春原}That's not a game, that's bullying!
+<0141> The two of us are sprawled out on Sunohara's floor, just reading magazines.
+<0142> I can tell by the sound of the rain that it's coming down harder now.
+<0143> \{春原}Any club that does stuff outside would have to be canceled today...
+<0144> \{春原}The rugby team might be heading back here...
+<0145> \{春原}I'm begging you, please don't cause any trouble.
+<0146> \{\m{B}}...
+<0147> \{\m{B}}(There's... no way she'd be waiting in this rain, right...?)
+<0148> \{\m{B}}(Standing out in rain this heavy would be awful, after all...)
+<0149> \{\m{B}}(...)
+<0150> Go check on her
+<0151> Stay
+<0152> \{\m{B}}I'm heading out.
+<0153> I stand up.
+<0154> \{春原}Huh? You're gonna run through the rain naked?
+<0155> \{\m{B}}Yeah, that's exactly what I'm gonna do.
+<0156> Minus the naked part.
+<0157> I borrow one of the dorm's umbrellas and take off running in the rain.
+<0158> ......
+<0159> Maybe I should at least go out and check...
+<0160> I could make sure that she's not out there waiting for me... That way, I wouldn't have to worry...
+<0161> It's just around the corner too...
+<0162> \{\m{B}}...
+<0163> If this rain would just let up...
+<0164> \{春原}What's wrong? Your eyes don't seem to be focused on anything.
+<0165> Sunohara waves his hand back and forth in front of my face.
+<0166> \{\m{B}}Huh?
+<0167> \{春原}Is the rain making you worried about something?
+<0168> \{\m{B}}No, not particularly...
+<0169> \{春原}Oh. Well, it seems like we've been in a drought lately, anyway. We might not be able to go outside right now, but all this rain is probably a good thing for the town.
+<0170> \{春原}Okay, let's start praying for a real torrential downpour!
+<0171> *WHACK*\shake{2}
+<0172> I unleash a body blow into his side.
+<0173> \{春原}Wh...What's your problem...?
+<0174> \{\m{B}}I'm heading out.
+<0175> \{春原}Huh? You're gonna run through the rain naked?
+<0176> \{\m{B}}Yeah, that's exactly what I'm gonna do.
+<0177> I can't bring myself to willingly ignore the fact that she might be out there waiting.
+<0178> That's not the kind of person I am.
+<0179> I borrow one of the dorm's umbrellas and take off running in the rain.
+<0180> ......
+<0181> \{\m{B}}*Pant* *Pant*
+<0182> \{\m{B}}Furukawa...
+<0183> Furukawa is waiting there, still clutching the ball to her chest.
+<0184> She's drenched, without so much as an umbrella...
+<0185> \{\m{B}}What are you, stupid?
+<0186> I rush over to her.
+<0187> \{古河}Oh, 
+<0188> -san...
+<0189> \{古河}I'm glad... you came.
+<0190> \{\m{B}}How long have you been waiting here...? You're soaked...
+<0191> \{古河}And I borrowed this too... I'll need to wipe it off before I return it.
+<0192> She looks down at the ball she's holding.
+<0193> \{\m{B}}The ball isn't gonna catch a cold. You need to be worried about yourself.
+<0194> \{\m{B}}Here, I'll let you borrow this umbrella. Just hurry up and get back home.
+<0195> I hold out the umbrella.
+<0196> Large raindrops start falling on my head.
+<0197> \{古河}No, let's play basketball.
+<0198> \{\m{B}}How can we play on a court that's this wet...?
+<0199> \{古河}Does that make it not possible...?
+<0200> \{\m{B}}That's right. Now be a good girl and go home.
+<0201> \{古河}Then could you please at least make a shot for me?
+<0202> \{古河}I want to see you do it.
+<0203> \{古河}I've never seen someone who was in the basketball club take a shot up close.
+<0204> \{古河}You don't throw it underhanded like I do, right?
+<0205> \{古河}I'll bet you look really cool when you do it.
+<0206> \{古河}Which is why I want to see you do it.
+<0207> \{古河}Please.
+<0208> She pushes the ball into my chest.
+<0209> \{\m{B}}...
+<0210> Am I really going to have to show her after all...?
+<0211> I throw the umbrella to the ground and take the ball.
+<0212> How many years has it been since I've held one of these...?
+<0213> I slowly turn around to face the basketball court, now covered in rain.
+<0214> Yeah... \p
+<0215> I just have to show her.
+<0216> Once I do, she'll be happy.
+<0217> \{\m{B}}...
+<0218> I try to hold the ball above my shoulders.
+<0219> But as I go to, it spills from my hands.
+<0220> It falls to the wet ground and splashes mud everywhere.
+<0221> I pick it up and try to lift it above my shoulders once more.
+<0222> But despite my efforts, my arms lower themselves again, powerless. I toss the ball to the ground.
+<0223> \{古河}...
+<0224> Furukawa is dumbfounded. She doesn't seem to understand what's going on at all.
+<0225> \{\m{B}}Hey, Furukawa.
+<0226> \{古河}Y-Yes?
+<0227> \{\m{B}}I can't do it.
+<0228> \{古河}Excuse me...?
+<0229> \{\m{B}}As you can see, I can't shoot a basketball.
+<0230> \{\m{B}}I can't lift my shoulders up.
+<0231> \{\m{B}}I got hurt once, and ever since then...
+<0232> \{古河}...
+<0233> What must she be thinking right now...?
+<0234> She just gazes at the ball as it sits on the ground.
+<0235> She must be regretting her own conceited kindness right now.
+<0236> ──"You don't throw it underhanded like I do, right?"
+<0237> ──"I'll bet you look really cool when you do it."
+<0238> The remarks she made to me, someone who can't move his shoulders, must be spinning around in her mind right now.
+<0239> \{古河}I'm sorry... I didn't know.
+<0240> \{古河}I really am an idiot...
+<0241> \{古河}I'm so very sorry...
+<0242> Just before she turns around to leave, I notice that she's crying.
+<0243> I can see her trembling cheeks.
+<0244> Furukawa runs off holding the still-muddy ball.
+<0245> \{\m{B}}*Sigh*
+<0246> I assume she'll head home now, but...
+<0247> \{\m{B}}(She'll probably be feeling depressed...)
+<0248> I was too harsh when I confronted her with the truth.
+<0249> What should I say to her the next time we see each other?
+<0250> \{春原}Whoa, dude. You're seriously drenched!
+<0251> \{\m{B}}Yeah... 'Cause I went running out there...
+<0252> \{\m{B}}Phew...
+<0253> *Drip* *Drip* *Drip*
+<0254> \{春原}Don't come in here all wet like that.
+<0255> \{春原}Here, take a towel.
+<0256> \{\m{B}}Thanks... \wait{300}
+<0257> Ew, this reeks!
+<0258> \{春原}No it doesn't, liar. I washed it and everything.
+<0259> \{\m{B}}Oh... Well, I'll admit I let my biases get in the way there...
+<0260> \{春原}If you're gonna use a hair dryer, do it in the bathroom.
+<0261> \{\m{B}}Okay...
+<0262> Once evening comes...
+<0263> I find myself in the rain once again, this time in search of dinner.
+<0264> I'm actually under an umbrella, unlike before.
+<0265> \{\m{B}}(Bread...?)
+<0266> \{\m{B}}I doubt I'd be able to make dinner out of it...
+<0267> But...
+<0268> I just wanted to know... \p
+<0269> whether she's actually home or not.
+<0270> I can't tell from where I'm standing.
+<0271> \{\m{B}}(I guess I'll buy dinner somewhere else...)
+<0272> I go inside.
+<0273> \{秋生}Oh, if it isn't Big Bang Yamamoto.
+<0274> He seems to now call me by only a strange stage name.
+<0275> \{\m{B}}It's 
+<0276> \ 
+<0277> .
+<0278> \{\m{B}}It's 
+<0279> .
+<0280> \{秋生}Oh yeah, that's it. I forgot you had a grubby little name like that.
+<0281> \{秋生}Actually, it really is just Maggot, isn't it...
+<0282> \{秋生}When you really think about it, that's one amazing name...
+<0283> \{秋生}Oh yeah, that's right... What a majestic name...
+<0284> \{秋生}Oh, yeah...
+<0285> \{秋生}So, what do you want? You here as a customer? You're here to buy something today, right?
+<0286> \{秋生}You're going to buy some of Sanae's bread. All of the leftovers, in fact. Right?
+<0287> \{秋生}Now pay up. I know you're loaded. Parents these days spoil their kids so much. C'mon, jump up and down for me.
+<0288> He's like the schoolyard bully shaking down an elementary school student.
+<0289> \{\m{B}}I'm not a customer. Did Furukawa come home?
+<0290> \{秋生}Furukawa's my name. But you ought to call me Akio-sama.
+<0291> \{\m{B}}No, I'm talking about your daughter.
+<0292> \{秋生}Oh, Nagisa? What do you want with her? You'd better not lay your hands on her. Don't make me go ape on you.
+<0293> \{\m{B}}Is she back yet or not?
+<0294> \{秋生}Hmph. I don't think I can reveal that information to you.
+<0295> \{秋生}You want to buy some bread? If you do, I'll tell you.
+<0296> \{早苗}Oh, Grand Cross 
+<0297> -san.
+<0298> ...Close. She got the 
+<0299> \ part right.
+<0300> \{\m{B}}It's just 
+<0301> .
+<0302> \{早苗}Oh, I'm sorry, 
+<0303> -san.
+<0304> \{\m{B}}Is Nagisa home?
+<0305> \{早苗}No, she hasn't returned today yet.
+<0306> \{秋生}Gah, Sanae! You can't go and spill the beans to him like that!
+<0307> \{早苗}Why not?
+<0308> \{秋生}Er, well... Because, uh...
+<0309> \{\m{B}}Pops here was trying to make me buy your bread in exchange for that information.
+<0310> \{\m{B}}Seems like he can't sell any unless he does something shady like that.
+<0311> \{秋生}Ack...
+<0312> \{早苗}Is that true, Akio-san?
+<0313> \{秋生}N-No, Sanae!
+<0314> \{早苗}My bread... My bread...
+<0315> She starts to sniffle.
+<0316> \{早苗}Is just a big burden on Furukawa Bread, isn't it...!
+<0317> She darts off.
+<0318> \{秋生}Sanae...!
+<0319> \{秋生}D-Dammit...
+<0320> Furukawa's dad starts stuffing leftover bread into his mouth, and then...
+<0321> \{秋生}I love yooooou!!
+<0322> He follows after her, screaming all the way.
+<0323> \{\m{B}}...
+<0324> I just stare at the scene like an idiot.
+<0325> \{\m{B}}Er... I have something else I need to be doing.
+<0326> Furukawa isn't back yet. This is a serious situation.
+<0327> I go back outside.
+<0328> \{声}Ah!
+<0329> I hear a voice from behind me.
+<0330> \{早苗}Please wait, 
+<0331> -san.
+<0332> \{\m{B}}Yes, what is it?
+<0333> \{早苗}Please wait, Universe-pronounced-
+<0334> -san.
+<0335> \{\m{B}}My name is both written and pronounced "
+<0336> ," you realize.
+<0337> \{早苗}Is she not at school, either?
+<0338> \{\m{B}}I saw her leave for here, but... I don't know where she went after that.
+<0339> \{早苗}Is this unlike her?
+<0340> \{\m{B}}I have a feeling it is...
+<0341> \{早苗}Then I'll go look for her too.
+<0342> \{\m{B}}What about the store?
+<0343> \{早苗}It's okay, Akio-san will be there.
+<0344> I have a feeling the store would be better off unattended if he's your alternative...
+<0345> \{\m{B}}Then I'll search the road to school, and, uhh...
+<0346> \{早苗}My name's Sanae.
+<0347> \{\m{B}}Right... Then Sanae-san, you check anywhere you think she might go.
+<0348> \{早苗}Okay.
+<0349> Sanae-san puts up her own umbrella and rushes into the rain.
+<0350> After I see her run off, I start retracing the path I took to get here.
+<0351> I see a small umbrella flapping about around the edge of the road.
+<0352> I head toward the same side of the road and realize that it's a child, about elementary school age.
+<0353> Could he be looking for something?
+<0354> I pass by and head to school.
+<0355> ......
+<0356> The place is deserted.
+<0357> I've searched all around the club rooms and the courtyard, but... Furukawa is nowhere to be found.
+<0358> I trudge along.
+<0359> I'm out of places to search. All I can do now is hope that Sanae-san comes up with something.
+<0360> I see the small umbrella again, still in the same place.
+<0361> I stop and stare for a while.
+<0362> Suddenly, I hear the whimper of an animal close to my ears.
+<0363> Caught by surprise, I look beside me to find a puppy on top of the wall.
+<0364> It's soaked and shaking. It probably can't get down.
+<0365> I reach out and hold it up.
+<0366> It has a collar on. I see, I think.
+<0367> As the child approaches me, I hold out the puppy.
+<0368> \{\m{B}}Is this what you were looking for?
+<0369> The child glances up and quickly breaks into a smile.
+<0370> \{子供}Oh, that's great! Where was he?
+<0371> \{\m{B}}Over there.
+<0372> I apathetically point toward the wall, then start to leave.
+<0373> \{子供}Oh, wait.
+<0374> He calls out for me to stop. To thank me? I don't even care about that, it's a pain. I decide to ignore the words.
+<0375> \{子供}Do you know where that big sis is?
+<0376> But his wording makes me turn around.
+<0377> \{\m{B}}Who are you talking about?
+<0378> \{子供}Big sis. She's helping me find him.
+<0379> \{\m{B}}Are you talking about your own sister?
+<0380> \{子供}No, I don't know who she is. But she said she'd help me look.
+<0381> \{\m{B}}Was she wearing a school uniform?
+<0382> \{子供}Um... I think.
+<0383> \{\m{B}}Which way did she go?
+<0384> \{子供}Umm... I don't know.
+<0385> \{子供}But she said she'd come back here once she found him.
+<0386> \{\m{B}}I see...
+<0387> \{子供}What should I do...?
+<0388> He sounds worried as he pats the puppy's head.
+<0389> \{\m{B}}You oughta go home.
+<0390> \{子供}Huh?
+<0391> \{\m{B}}It's late, your parents are probably worried.
+<0392> \{\m{B}}You'll catch a cold if you stay in the rain any longer. The same goes for that dog.
+<0393> \{子供}Umm... but...
+<0394> \{\m{B}}I'll thank her for you, so get going.
+<0395> \{子供}Really?
+<0396> \{\m{B}}Yup.
+<0397> \{子供}Thanks. Promise me you will, okay?
+<0398> \{\m{B}}Yeah, leave it to me.
+<0399> \{子供}See ya.
+<0400> \{\m{B}}Yeah. Be careful not to slip.
+<0401> I can hear the splish-splash of the child's footsteps as he runs off.
+<0402> What an innocent kid.
+<0403> \{\m{B}}All right, then...
+<0404> When is she going to give up and come back?
+<0405> My only option is to wait.
+<0406> .........
+<0407> ......
+<0408> ...
+<0409> How long has it been by now?
+<0410> Just as my wet hands start to feel numb and achy...
+<0411> I see the silhouette of someone hurrying toward me, no umbrella in hand.
+<0412> \{古河}I finally found him. He's all right.
+<0413> \{古河}Ahh... it's cold.
+<0414> Furukawa comes back holding an animal to her chest.
+<0415> \{古河}Is this who you were looking for?
+<0416> Looking at what she's holding...
+<0417> \{\m{B}}That's...
+<0418> \{\m{B}}Not it...
+<0419> \{古河}Wha...?
+<0420> \{古河}Oh, 
+<0421> -san!
+<0422> She seems to have finally realized that it's me, not the kid, who's waiting for her.
+<0423> \{古河}Was there a small child here?
+<0424> \{\m{B}}There was. I made him go ahead and head home because it was getting late.
+<0425> \{古河}Then I need to give him this. He's worried.
+<0426> \{\m{B}}He found his dog. He went home resting easy.
+<0427> \{古河}What? Then whose is this?
+<0428> \{\m{B}}You took the words out of my mouth.
+<0429> \{古河}But he was shivering under a guard rail.
+<0430> \{\m{B}}Well, that's definitely not a dog...
+<0431> \{古河}...
+<0432> \{古河}I-Is that so...
+<0433> She stoops forward, her hands on her knees. She grasps the wild piglet in her arms even harder.
+<0434> \{古河}...I'm such a dummy.
+<0435> She lets out a cough.
+<0436> \{\m{B}}Are you okay?
+<0437> \{古河}Yes... I'm... fine...
+<0438> She kneels next.
+<0439> \{\m{B}}...
+<0440> \{\m{B}}You really are an idiot...
+<0441> \{\m{B}}Let's go.
+<0442> I pull her up by her shoulders.
+<0443> \{\m{B}}Hey, anyone home?
+<0444> ......
+<0445> Furukawa's home is abandoned.
+<0446> \{\m{B}}(What is that dad of hers doing? He's even abandoned his store duty...)
+<0447> I decide to enter so that I can get Furukawa to a place where she can sleep.
+<0448> \{\m{B}}(Actually, if she went straight to sleep, she'd definitely catch a cold...)
+<0449> Her entire body is drenched. Her clothes must be wet down to her underwear.
+<0450> But it's not like I could change her clothes for her.
+<0451> \{早苗}We're back!
+<0452> That's when I hear Sanae-san's voice. I'm saved.
+<0453> \{早苗}
+<0454> -san!
+<0455> \{\m{B}}I found her. She's soaked, so please have her change clothes.
+<0456> \{早苗}Okay, I understand.
+<0457> I leave the rest in her hands and start to leave.
+<0458> It'd be improper for me to stay any longer.
+<0459> I step down from the hallway to the entryway.
+<0460> \{秋生}Welcome! Oh, it's just you.
+<0461> Furukawa's dad is there.
+<0462> \{秋生}And wait, you're coming down from the hallway, of course you're not a customer... God, I'm a moron.
+<0463> \{秋生}Make yourself scarce. I don't feel like keeping the store open any longer today.
+<0464> Beads of water are still dripping from his bangs as he yells at me.
+<0465> The cigarette in his mouth has been put out too.
+<0466> \{秋生}Gaaah! Look at how many stupid leftovers we have again.
+<0467> \{秋生}You want to take these home, kid?
+<0468> \{\m{B}}I don't want 'em, old man.
+<0469> I make sure to stress the "old man" to get back at him for calling me "kid."
+<0470> \{秋生}Hmph. You really are anti-social, you know that? Okay, get lost!
+<0471> \{\m{B}}Yup.
+<0472> I take the umbrella up to the entrance and step outside under the overhang.
+<0473> \{秋生}Hey, kid.
+<0474> He's probably going to make another weird parting threat. I ignore him.
+<0475> \{秋生}...
+<0476> I feel like the last thing I hear through the sound of the rain are a few words of gratitude.
+<0477> ......
+<0478> And then...
+<0479> \{ボタン}Puhi...
+<0480> \{\m{B}}(Am I going to have to return this thing to its owner...?)
+<0481> I grab it and pick it up.
+<0482> I enter the drama club room.
+<0483> \{古河}Ah, 
+<0484> -san.
+<0485> Furukawa is alone inside.
+<0486> \{古河}You're late. I was getting worried.
+<0487> \{\m{B}}You were waiting for me?
+<0488> \{古河}Yes.
+<0489> \{\m{B}}Just start practicing on your own.
+<0490> \{古河}Oh, okay. I will.
+<0491> \{\m{B}}Good.
+<0492> \{\m{B}}So why don't you start?
+<0493> I sit on the chair spaced out, staring at Furukawa as she practices.
+<0494> Around the time her voice starts to dry out again, we stop.
+<0495> \{古河}It's going to start raining soon.
+<0496> \{\m{B}}Looks like it.
+<0497> \{古河}We should go home early.
+<0498> \{\m{B}}Yup.
+<0499> \{古河}Do you have an umbrella?
+<0500> \{\m{B}}Yup.
+<0501> Actually, I don't.
+<0502> \{古河}...
+<0503> \{古河}...
+<0504> \{古河}Goodbye!
+<0505> Furukawa walks off, leaving me still just standing there.
+<0506> Go home early because it's going to rain, eh...
+<0507> Tell it to someone normal.
+<0508> Cultural club activities...? That reminds me of her.
+<0509> That girl I met at the bottom of the hill... I think her name was Furukawa.
+<0510> She was standing in front of the drama club's old room that had been turned into a storage closet...
+<0511> I wonder what happened to her after that.
+<0512> I'm in front of that club room.
+<0513> I take a peek inside.
+<0514> Last time I looked in, there was a mountain of cardboard boxes. But now they're completely gone.
+<0515> In their place is Furukawa, standing in front of a chalkboard.
+<0516> Her eyes are closed, her hands are on her chest, and she's saying something.
+<0517> I don't see anyone who she could be talking to.
+<0518> Which means... she must be practicing her acting.
+<0519> I feel relieved. She reformed the drama club on her own.
+<0520> Furukawa lowers her hands and opens her eyes.
+<0521> They meet with mine through the door.
+<0522> \{古河}...
+<0523> She nods toward me.
+<0524> I reply by raising my hand.
+<0525> She might think that I'm here for something if I keep standing around. I start to leave, so not to bother her practice.
+<0526> She comes over to me, smiling.
+<0527> \{古河}
+<0528> -san!
+<0529> The door rattles open, revealing her face.
+<0530> \{\m{B}}Uh, yeah...
+<0531> \{古河}Hello. What is it today?
+<0532> \{\m{B}}Nothing, I was just wondering if you were doing well.
+<0533> \{古河}Yes, thank you for asking.
+<0534> \{\m{B}}Looks like you managed to put the drama club back together.
+<0535> \{古河}Hm? What do you mean by that?
+<0536> \{\m{B}}You found an advisor and rebuilt the club.
+<0537> \{古河}Ah, no... I'm... just... doing this without permission.
+<0538> \{\m{B}}Without permission? What you're doing isn't gonna be recognized as a club, then.
+<0539> \{\m{B}}Are you okay with that?
+<0540> \{古河}Well... I would like to be recognized as a club...
+<0541> \{古河}But I don't think there's anyone in school who still wants to act.
+<0542> \{古河}I think that's why the club disappeared.
+<0543> \{古河}And that's why I think I can't make a drama club just because I want to right now.
+<0544> \{\m{B}}That might be true, but...
+<0545> \{\m{B}}You won't know how it'll turn out until you try.
+<0546> \{\m{B}}Right?
+<0547> \{古河}...Yes, you may be right.
+<0548> \{古河}But I don't have any idea where to start.
+<0549> \{\m{B}}Hm...
+<0550> \{\m{B}}You should begin by finding the teacher who used to be the drama club's advisor.
+<0551> \{\m{B}}You can talk to them.
+<0552> \{古河}Oh, yes. I'll do that.
+<0553> \{\m{B}}After that, start looking for club members... If you spend the time on it, I'm sure you'll be able to rebuild it.
+<0554> \{古河}Thank you very much.
+<0555> \{古河}Um...
+<0556> \{\m{B}}Hm?
+<0557> \{古河}Theater is a lot of fun. Why don't you join me?
+<0558> She's already starting her recruitment pitch.
+<0559> \{\m{B}}I'll pass.
+<0560> \{古河}I see...
+<0561> \{\m{B}}That's the spirit, though. Go around and try that pitch on the other students.
+<0562> \{古河}I was only able to say that because I was talking to you, 
+<0563> -san...
+<0564> \{\m{B}}But you didn't know me until just last week, right?
+<0565> \{古河}Yes, but...
+<0566> \{古河}But you're the person who pushed me forward.
+<0567> \{\m{B}}Don't put any special importance on something like that. It was practically nothing.
+<0568> She cared so much about something that small?
+<0569> \{\m{B}}Give it your best. I'm sure you can do it.
+<0570> \{\m{B}}You cleaned this place up on your own, right?
+<0571> \{古河}Yes.
+<0572> \{\m{B}}Then use that same kind of motivation.
+<0573> I understand that cleaning a room and going up to talk to someone are two totally different things.
+<0574> I'm sure it'll require a lot of courage.
+<0575> \{古河}Yes.
+<0576> But even so, Furukawa seems positive as she nods.
+<0577> Seeing that puts me at ease, so I leave.
+<0578> \{\m{B}}See you later.
+<0579> \{古河}Okay. Please say "hello" if you see me again.
+<0580> \{\m{B}}Yup.
+<0581> Cultural club activities...? That reminds me of her.
+<0582> That girl I met at the bottom of the hill who wanted to join the drama club.
+<0583> I want to say that the drama club's room was on this floor...
+<0584> I look inside one of the club rooms.
+<0585> \{\m{B}}(Oh, there she is.)
+<0586> I see a familiar girl standing in front of a chalkboard.
+<0587> Her eyes are closed, her hands are on her chest, and she's saying something.
+<0588> I don't see anyone who she could be talking to.
+<0589> Which means... she must be practicing her acting.
+<0590> But she's alone. That's odd.
+<0591> \{\m{B}}(Maybe they're going to gather here after this...?)
+<0592> The girl lowers her hands and opens her eyes.
+<0593> They meet with mine through the door.
+<0594> \{女生徒}...
+<0595> She nods toward me.
+<0596> I reply by raising my hand.
+<0597> She might think that I'm here for something if I keep standing around. I start to leave, so not to bother her practice.

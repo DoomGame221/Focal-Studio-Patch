@@ -1,0 +1,794 @@
+// Resources for SEEN6417.TXT
+
+#character '＊Ｂ'
+#character '古河'
+#character '生徒'
+#character '春原'
+#character '親父'
+#character '秋生'
+#character '早苗'
+
+<0000> \{\m{B}}(I want to say... she was in class B...)
+<0001> I leave the classroom and look around the hallway.
+<0002> Furukawa is standing against the wall so that she won't get in the way of traffic.
+<0003> Our eyes meet.
+<0004> Her face breaks into a smile as she trots over.
+<0005> \{\m{B}}Sorry I'm late.
+<0006> \{古河}It's okay.
+<0007> \{古河}What about you, 
+<0008> -san? Are you okay?
+<0009> \{古河}
+<0010> -san.
+<0011> \{古河}Are you okay?
+<0012> \{\m{B}}About what?
+<0013> \{古河}Did you not have to go with that other person?
+<0014> \{\m{B}}Oh, yeah, he's fine.
+<0015> \{古河}I see. That's good, then.
+<0016> \{古河}Why don't we go.
+<0017> \{\m{B}}Sure.
+<0018> We start walking side-by-side.
+<0019> You know...
+<0020> Walking around school with a girl is seriously embarrassing...
+<0021> I casually look over at the profile of Furukawa as we stroll.
+<0022> \{\m{B}}(Then again, I guess people would be jealous of me more than anything...)
+<0023> \{古河}...
+<0024> \{古河}...Hm? What is it?
+<0025> \{\m{B}}Nothing...
+<0026> As always, the front of the bread line is so crowded it's difficult to even approach the display case.
+<0027> \{古河}It looks like there's even more people here than usual...
+<0028> \{\m{B}}Yeah...
+<0029> \{古河}Wah...
+<0030> A single male student rushes past Furukawa and dives straight into the billowing crowd.
+<0031> \{生徒}Ahh─
+<0032> \ AAAAAAAGH...
+<0033> He's quickly swallowed up and lost to the sea of bodies.
+<0034> \{古河}...
+<0035> \{古河}Why don't we go back.
+<0036> \{\m{B}}Nah, it's okay. I'll go buy something for you.
+<0037> \{\m{B}}Just tell me what you want and I'll get it.
+<0038> \{古河}I'll be fine with 
+<0039> .
+<0040> \{\m{B}}Pff... come on, go for something more exciting. I mean, you can buy one of those whenever you want.
+<0041> \{\m{B}}Pick something you can only get right now.
+<0042> \{古河}Okay... if you really want to spoil me.
+<0043> \{\m{B}}Bring it on.
+<0044> \{古河}Um, well...
+<0045> She balls both of her hands into fists.
+<0046> \{古河}I'd like a piece of dual-colored bread!
+<0047> \{\m{B}}What's that?
+<0048> \{古河}It's a single piece of bread that has both cream and chocolate in it.
+<0049> \{古河}It's a very special, magical piece of bread.
+<0050> She's really emphasizing the point.
+<0051> \{\m{B}}Huh. Never knew they sold anything like that.
+<0052> Then again, I've never really been interested in sweet bread, so I guess I wouldn't know.
+<0053> \{\m{B}}Well, nevertheless, I'm heading out. Pray for my safe return.
+<0054> I give her a big thumbs up.
+<0055> \{古河}May the gods watch over you.
+<0056> Furukawa puts both of her hands together by her chest theatrically.
+<0057> \{\m{B}}Okay.
+<0058> I wedge my body into a small space in the crowd.
+<0059> I then push forward by using my arms to shove any students blocking my path out of the way.
+<0060> As I'm doing this... I recognize the back of another student's head.
+<0061> I grab his shoulder.
+<0062> \{\m{B}}Hey!
+<0063> \{春原}What is it?!
+<0064> \{春原}Oh, 
+<0065> . What's up.
+<0066> \{\m{B}}What're you doing here, man?
+<0067> \{春原}What else? I'm here to buy bread.
+<0068> \{\m{B}}Is there something going on today? It's not usually this crazy.
+<0069> \{春原}Wait, you came in here totally oblivious? Unbelievable...
+<0070> \{春原}Just look.
+<0071> \{\m{B}}(Sunohara? ...When did he...?!)
+<0072> I grab his shoulder.
+<0073> \{\m{B}}Hey!
+<0074> \{春原}What is it?!
+<0075> \{春原}Oh, 
+<0076> . What's up.
+<0077> \{\m{B}}Weren't you sleeping in the classroom until just now?
+<0078> \{春原}Hah. Don't you think you're being just a little too carefree?
+<0079> \{\m{B}}I plucked out hair from your sideburns and you STILL didn't wake up.
+<0080> \{春原}Well actually, the pain from that was what woke me.
+<0081> \{春原}Thank you, my friend from New York.
+<0082> \{\m{B}}What do they have here that's so valuable you'd thank me for tearing out your sideburns...?
+<0083> \{\m{B}}Also, neither of us are in or from New York.
+<0084> \{春原}You know, they're selling that thing. You didn't hear about it?
+<0085> I look to where Sunohara points... and see an advertisement hanging from the ceiling.
+<0086> It says, "New Product ─ Fillit of Fish sandwich: 150 yen."
+<0087> \{\m{B}}I see...
+<0088> Now I get it. This is why it's so crowded.
+<0089> \{春原}Everyone's been spreading all sorts of rumors about that thing since it was announced last week.
+<0090> \{\m{B}}Do you really need to spread rumors about a sandwich...?
+<0091> \{春原}What? Anyway, so can you explain to me what a "Fillit of Fish" sandwich is?
+<0092> \{\m{B}}Excuse me?
+<0093> \{春原}Take a closer look. It's not "Fillet." It's "Fillit."
+<0094> Huh, he's right...
+<0095> \{春原}The current prevailing theory is that you get to fill it to the brim with whatever fish you want, but I don't know...
+<0096> \{春原}There's no telling how deep this rabbit hole goes.
+<0097> Actually, I'm almost certain that it's just a misspelling.
+<0098> \{春原}Okay, let's team up to cut through this crowd.
+<0099> I'm fine with opening up a path, but the problem is what we do after that.
+<0100> There's a girl waiting for me.
+<0101> \{\m{B}}(He's the last person I want knowing about this...)
+<0102> I catch Sunohara's leg with my own.
+<0103> \{春原}Gwuh?!
+<0104> Sunohara's shoulders are jerked down.
+<0105> \{\m{B}}Oh, sorry.
+<0106> \{春原}Ah...
+<0107> AAAAAAAAAaaaahhhhh...
+<0108> He's swallowed up and lost to the sea.
+<0109> \{\m{B}}Phew. Operation: Eliminate Sunohara is a success.
+<0110> \{\m{B}}(Sunohara...)
+<0111> \{\m{B}}(He didn't even come to class. Why's he here...?)
+<0112> I grab his shoulder.
+<0113> \{\m{B}}Hey!
+<0114> \{春原}What is it?!
+<0115> \{春原}Oh, 
+<0116> . What's up.
+<0117> \{\m{B}}What're you doing here, man?
+<0118> \{春原}What else? I'm here to buy bread.
+<0119> \{\m{B}}Is there something going on today? It's not usually this crowded.
+<0120> \{春原}Wait, you came in here totally oblivious? Unbelievable...
+<0121> \{春原}Just look.
+<0122> I look to where Sunohara points... and see an advertisement hanging from the ceiling.
+<0123> It says, "New Product ─ Fillit of Fish sandwich: 150 yen."
+<0124> \{\m{B}}I see...
+<0125> Now I get it.
+<0126> \{春原}Everyone's been spreading all sorts of rumors about that thing since it was announced last week.
+<0127> \{\m{B}}Do you really need to spread rumors about a sandwich...?
+<0128> \{春原}What? Anyway, so can you explain to me what a "Fillit of Fish" sandwich is?
+<0129> \{\m{B}}Excuse me?
+<0130> \{春原}Take a closer look. It's not "Fillet." It's "Fillit."
+<0131> Huh, he's right...
+<0132> \{春原}The current prevailing theory is that you get to fill it to the brim with whatever fish you want, but I don't know...
+<0133> \{春原}There's no telling how deep this rabbit hole goes.
+<0134> Actually, I'm almost certain that it's just a misspelling.
+<0135> \{春原}Gwuh?!
+<0136> Sunohara's shoulders are jerked down.
+<0137> \{春原}My foot's stuck in the crowd!
+<0138> \{春原}Save me, 
+<0139> !
+<0140> He reaches out his hand, but I pull back to avoid it.
+<0141> \{春原}Wh-Wha...? 
+<0142> , I thought we were friends!
+<0143> \{\m{B}}Sorry, Sunohara... That was never how I saw it...
+<0144> \{春原}Ah...
+<0145> AAAAAAAaaaaahhhhh...
+<0146> He's swallowed up and lost to the sea.
+<0147> \{\m{B}}I can't be standing around, either...
+<0148> It's only getting more crowded as time passes. The mass of people feels like it's about to burst.
+<0149> \{\m{B}}(Are you all that desperate to get a piece of misspelled bread?)
+<0150> I blindly charge forward.
+<0151> And then...
+<0152> \{\m{B}}I got it...
+<0153> In my hands are a piece of dual-colored bread and a sandwich for myself.
+<0154> \{\m{B}}...Thanks for waiting.
+<0155> \{古河}Thank you very much. Were you okay?
+<0156> \{\m{B}}Yeah, I managed somehow.
+<0157> \{古河}The school co-op is such a scary place.
+<0158> \{\m{B}}Yeah...
+<0159> Everyone must be so sick of studying that they're getting themselves worked up over a new piece of bread.
+<0160> We head to the courtyard for lunch.
+<0161> Our time there is quiet and peaceful. Almost like my days at school up until now.
+<0162> I wonder if we feel so at peace around each other because we're both outsiders.
+<0163> \{\m{B}}(It'd be mean to call her an outsider, though...)
+<0164> I look to my side.
+<0165> She's intently eating her bread.
+<0166> She's so into it that it's funny.
+<0167> I assume this is how she always is ─ putting everything into whatever it is she's doing, even if that thing is simply eating lunch.
+<0168> She only ended up this way because of bad luck.
+<0169> Unlike me.
+<0170> Furukawa doesn't even notice me staring at her as she continues to eat her bread, seemingly unaware to the world around her.
+<0171> After a bit...
+<0172> \{古河}All done.
+<0173> She folds up the bread's wrapping paper and puts it in her pocket.
+<0174> \{古河}That was really delicious.
+<0175> Even as she talks I keep looking at her face, sort of lost in thought.
+<0176> \{古河}...
+<0177> Our eyes meet.
+<0178> \{古河}Umm...
+<0179> \{\m{B}}Yeah?
+<0180> \{古河}Could there be something on my mouth?
+<0181> \{\m{B}}No, you're good.
+<0182> \{古河}So... what could you be looking at, then?
+<0183> \{\m{B}}Hey, Furukawa?
+<0184> \{古河}Yes?
+<0185> \{\m{B}}I think you're cute.
+<0186> \{古河}Excuse me...?
+<0187> \{\m{B}}Partly because of just who you are at your core, you know? How you carry yourself, your demeanor... That kind of thing. I think that once people get to know you, they'll all like you.
+<0188> \{\m{B}}I have zero doubt that you'll be able to make plenty of friends.
+<0189> \{古河}It makes me feel sad if someone tries to cheer me up when I wasn't even sad to begin with.
+<0190> \{\m{B}}No... this isn't me trying to cheer you up. I'm just sharing my thoughts, I guess. A first impression, let's say.
+<0191> \{\m{B}}Like, we've practically just met, right? So... you can take those words at face value.
+<0192> \{古河}Hm...
+<0193> \{\m{B}}Take 'em at face value.
+<0194> I grab her shoulders and tell her as if I'm giving instructions.
+<0195> \{古河}Th-That's a strange thing to say.
+<0196> \{古河}Even if you ask that I believe you...
+<0197> \{\m{B}}...Y'know, you're right.
+<0198> I quickly realize just how strange what I said actually is.
+<0199> \{\m{B}}Ah...
+<0200> I sit back down.
+<0201> As I do, I meet eyes with a female student in the third-floor windows of the school building directly in front of me.
+<0202> \{\m{B}}Hey, try waving again. Smile while you do it, though.
+<0203> \{古河}I'm not doing that again.
+<0204> \{古河}You do it, 
+<0205> -san.
+<0206> \{\m{B}}Like I told you, I'm a guy. If I just spontaneously waved by myself, they'd think I'm a creeper.
+<0207> \{古河}That's not true, 
+<0208> -san. You're tall and cool, so...
+<0209> \{古河}So if YOU waved, I'm sure a lot of girls would flock to you...
+<0210> \{古河}And then they'd push someone like me aside...
+<0211> \{古河}...
+<0212> \{\m{B}}Oh. You're right. If I did that, I wouldn't be able to hang out with you anymore.
+<0213> \{\m{B}}Nevermind, then.
+<0214> \{古河}You shouldn't take what I said at face value.
+<0215> \{\m{B}}...Listen, you.
+<0216> \{\m{B}}You little...!
+<0217> I poke her on the head.
+<0218> \{古河}Hah...
+<0219> Furukawa laughs...
+<0220> Actually, no, it's not quite a laugh.
+<0221> She went as far as smiling, but...
+<0222> I look in the same direction as her.
+<0223> I find myself looking at the third floor window of the school building again.
+<0224> The shadow's disappeared.
+<0225> \{\m{B}}Hey, Furukawa...
+<0226> \{古河}Yes?
+<0227> \{\m{B}}Want to go to the club room?
+<0228> \{古河}Yes, why don't we.
+<0229> Furukawa stands up and brushes the dirt off her skirt.
+<0230> \{\m{B}}How much time do we have?
+<0231> \{古河}We have about twenty minutes until the first bell.
+<0232> \{\m{B}}Okay. Let's use that time to make a flier that says the club's looking for members.
+<0233> \{古河}Okay!
+<0234> Furukawa nods vigorously, excitement building with each bob of her head.
+<0235> The two of us start writing things down with magic markers on a piece of office paper.
+<0236> \{\m{B}}We need to start by choosing a date for an open house, and we can tell people more about the club then.
+<0237> \{古河}When should we make it?
+<0238> \{\m{B}}We won't be able to get anyone in the doors if it's too soon... so how about two weeks from now?
+<0239> \{古河}Okay. If we say club activities start at the beginning of May, that would sound nice and clean.
+<0240> I can only hope things go that well.
+<0241> *Squeak* *Squeak*
+<0242> \{古河}It's done.
+<0243> \{\m{B}}Um... don't you think it could use a little more... something?
+<0244> \{古河}Like what...?
+<0245> Hmm, I think that what's missing is...
+<0246> Sex appeal
+<0247> A drawing
+<0248> Collaboration
+<0249> \{\m{B}}Sex appeal.
+<0250> \{古河}Sex appeal?
+<0251> \{\m{B}}Yeah, we need to use the fact that the club president is a girl.
+<0252> \{古河}Really...? I don't think that has much to do with anything.
+<0253> \{\m{B}}No, I'm sure you can use it to your advantage. Like I said before, you are pretty cute.
+<0254> \{古河}Oh, stop it, that's not true at all.
+<0255> \{\m{B}}C'mon, you gotta have a little more confidence. That's what you're lacking.
+<0256> \{古河}That's not exactly the sort of thing I can acquire merely because someone tells me to...
+<0257> \{\m{B}}All right, look at it this way then: you want a lot of club members to show up, don't you?
+<0258> \{古河}Of course I do.
+<0259> \{\m{B}}Then push yourself a little bit. Okay?
+<0260> \{古河}But how do I actually do that...?
+<0261> \{\m{B}}Add this sentence.
+<0262> \{古河}...What is it?
+<0263> She picks the marker back up and heads to the flier.
+<0264> \{\m{B}}"The prettiest club president in school awaits you!"
+<0265> \{古河}"The prettiest..."
+<0266> *Squeak* *Squeak*
+<0267> \{古河}"...club president in school..."
+<0268> \{古河}"...won't be found here."
+<0269> She jerks her head up and sends her retort my way.
+<0270> \{\m{B}}Okay, well if you won't agree that you're the prettiest, then how 'bout this: you'd make it in the top five in school.
+<0271> \{古河}No, I wouldn't.
+<0272> \{\m{B}}You don't know that, do you?
+<0273> \{古河}I shouldn't write something that I don't know. That would be deceptive advertising.
+<0274> \{\m{B}}Ugh, you're killing me here. I think it'd be fine...
+<0275> \{古河}And we don't need sex appeal to begin with.
+<0276> \{古河}Even if we did manage to get club members that way, that would be its own problem.
+<0277> \{\m{B}}I just thought we should focus on getting numbers first, then we could worry about the rest later.
+<0278> \{古河}That's not a good idea.
+<0279> \{\m{B}}Apparently not...
+<0280> \{\m{B}}But something really is missing, y'know...
+<0281> Wait, that's it...
+<0282> \{\m{B}}Collaboration.
+<0283> \{古河}Collabo-what? What does that English word mean?
+<0284> I don't really know actually. I just said it because it sounded cool.
+<0285> \{\m{B}}You know how on songs, the artist is sometimes listed as "with" or "featuring" someone else?
+<0286> \{\m{B}}I think it's like that.
+<0287> \{古河}That explanation doesn't help me understand what you mean at all.
+<0288> \{\m{B}}I'm pretty sure I'm right.
+<0289> \{古河}Even if you are, what do you want me to do then?
+<0290> \{\m{B}}It's simple. The drama club just needs to do some kind of a collaboration.
+<0291> \{\m{B}}You know, like...
+<0292> \{\m{B}}The Drama Club "with" the Professional Wrestling Research Society or something.
+<0293> \{古河}Wha...?
+<0294> It looks like she really doesn't like the idea.
+<0295> \{\m{B}}Then how about the Drama Club "featuring" Saito from Modern Japanese Class?
+<0296> \{古河}I... don't know about using a teacher's name without getting permission first...
+<0297> \{\m{B}}So you'll do it if I can get permission?
+<0298> \{古河}Sorry... no.
+<0299> I'm glad she's honest about it.
+<0300> \{\m{B}}Then the Drama Club "in the" Principal's Office.
+<0301> \{古河}I don't understand what you're talking about at all.
+<0302> I was convinced that'd get a big laugh from her.
+<0303> \{\m{B}}Well, all jokes aside...
+<0304> \{古河}That was a joke...?
+<0305> \{\m{B}}Something really is missing...
+<0306> Wait, that's it...
+<0307> \{\m{B}}A drawing.
+<0308> \{古河}You're right. I think the poster would be cuter with one.
+<0309> \{\m{B}}So in that case, get drawing, Furukawa.
+<0310> \{古河}Me?
+<0311> \{\m{B}}Who else is gonna do it?
+<0312> \{古河}You.
+<0313> \{\m{B}}Had I not gotten an "F" in art, that may be a possibility. But I did, so it's not.
+<0314> \{古河}It's not one of my strong subjects either.
+<0315> \{古河}Did you ever have to draw a self-portrait in middle school?
+<0316> \{\m{B}}Yeah, I did.
+<0317> \{古河}I tried really hard to draw mine... but the teacher came up to me and told me the curry I was drawing looked delicious.
+<0318> \{\m{B}}Hey, mine told me that the catcher's mitt I was drawing looked really sturdy.
+<0319> \{古河}Curry and a catcher's mitt.
+<0320> \{\m{B}}I wonder which one of those is worse.
+<0321> \{古河}My teacher even complimented me for being sure to draw the pickles on the side.
+<0322> \{\m{B}}Mine went out of his way to call it a catcher's mitt. Why that and not a regular baseball glove, that's what I wanna know.
+<0323> \{古河}...
+<0324> \{\m{B}}...
+<0325> \{\m{B}}...Should I go get someone who's good at drawing?
+<0326> I stand up, tired of the unproductive dispute we're having.
+<0327> \{古河}Ah... please wait a moment.
+<0328> \{\m{B}}Huh?
+<0329> \{古河}I'll just draw it.
+<0330> \{古河}I'm the club president, after all.
+<0331> \{\m{B}}Yeah, that would be best.
+<0332> I sit back down.
+<0333> \{古河}What should I draw?
+<0334> Furukawa asks me with markers in her hands.
+<0335> \{\m{B}}Think of something yourself.
+<0336> \{古河}Hm...
+<0337> \{\m{B}}What're you good at drawing?
+<0338> \{古河}I wonder...
+<0339> \{\m{B}}Curry?
+<0340> \{古河}No!
+<0341> She totally shot me down there. It must really be an awful memory for her.
+<0342> \{古河}Could I draw something simple? If that's okay, then there's one thing I'm good at drawing.
+<0343> \{\m{B}}Sure, as long as it's cute.
+<0344> \{古河}It's super cute!
+<0345> As soon as she finishes speaking, her hand begins moving as she hums a song.
+<0346> It's a melody I've heard somewhere before. I can't remember what it is, though.
+<0347> Curious, I take a look at what she's putting down. I see a small circle with a face on it.
+<0348> Just as she finishes drawing one, she draws more and more of the same thing.
+<0349> The club recruitment notice quickly finds itself occupied by strange creatures...
+<0350> \{古河}It's done.
+<0351> She proudly shows me the flier.
+<0352> \{\m{B}}Gah...
+<0353> ...The whole poster is practically covered in mysterious creatures.
+<0354> \{\m{B}}What are you, some kind of idiot?!
+<0355> \{古河}Sorry?
+<0356> \{\m{B}}Look, you can't even read the text!
+<0357> \{古河}You're right... it's become very hard to read.
+<0358> \{\m{B}}Why'd you draw all these bizarre creatures on here...?
+<0359> \{古河}They're not bizarre. They're very famous.
+<0360> \{\m{B}}What are they?
+<0361> \{古河}The Big 
+<0362> \ Family.
+<0363> \{\m{B}}Th-The Big 
+<0364> \ Family...
+<0365> It's the title of a song that became a huge hit a while back.
+<0366> I think it was used in a kid's show.
+<0367> \{\m{B}}(Oh, so that's what the melody she was humming just now was...)
+<0368> Anyone in Japan would know the song.
+<0369> \{古河}The Big 
+<0370> \ Family is a big family. That's why there's so many of them.
+<0371> \{\m{B}}Lemme be straight-up with you, Furukawa.
+<0372> \{古河}Yes?
+<0373> \{\m{B}}You're really not cut out for this.
+<0374> \{古河}Wha...
+<0375> \{\m{B}}The Big 
+<0376> \ Family? How long ago was that?
+<0377> \{\m{B}}It's already dead and forgotten.
+<0378> \{古河}What...? It doesn't matter whether it's old or not. Something that's cute is always cute, regardless of when you look at it.
+<0379> \{\m{B}}I'll admit that this might be cute, but it's out of fashion.
+<0380> \{\m{B}}You're really out of touch with what's popular, aren't you...?
+<0381> \{古河}Am I...?
+<0382> \{古河}They're still cute to me...
+<0383> \{\m{B}}Really? Well, I'm glad to hear it...
+<0384> I start to rub my temples.
+<0385> Looking at what she's come up with, we might be better off if I just drew my catcher's mitt.
+<0386> \{\m{B}}Any regular person who sees this is going to be repelled by it... It'd be one thing if she drew this as a joke, but she's serious about it...
+<0387> \{古河}So, no Big 
+<0388> \ Family...?
+<0389> Furukawa's spirits begin to plummet as she watches my reaction.
+<0390> \{\m{B}}(This isn't good...)
+<0391> I can't let her sink into an utter pit of despair... I have to do something.
+<0392> \{\m{B}}Well... I guess it's not bad...
+<0393> \{古河}But you said it yourself. I'm not cut out for this...
+<0394> \{\m{B}}Yes, but that doesn't mean that the Big 
+<0395> \ Family isn't cut out for the drama club.
+<0396> This is starting to require some mental gymnastics.
+<0397> \{古河}Really? I don't know how to feel now.
+<0398> She doesn't seem particularly sold on the idea, but I do seem to have salvaged the situation.
+<0399> \{\m{B}}(Hmmm...)
+<0400> As I stare at the flier, I start to think that it actually shows what kind of person Furukawa, the club president, is. In that sense, maybe it's a lot better than a flier adorned with lies.
+<0401> \{\m{B}}In any case, we're done making our notice. It's got some, uh, spice to it.
+<0402> \{\m{B}}All's well that ends well.
+<0403> After my strained attempt to wrap things up, I grab the piece of paper and stand.
+<0404> \{古河}Where are you going?
+<0405> \{\m{B}}To the copier. Should make a bunch and go around putting them up after school.
+<0406> \{\m{B}}I think that's the most we could do today.
+<0407> \{古河}Oh, okay.
+<0408> After that, we use the copier in the teachers' room then head back.
+<0409> \{\m{B}}Gah... what's she doing...? Does she think it's lunch or something?
+<0410> \{\m{B}}I wouldn't put it past her... Sheesh.
+<0411> I climb down the stairs and head to the courtyard.
+<0412> She's sitting in our usual lunch spot.
+<0413> I approach her.
+<0414> \{\m{B}}Hey, you know it's not lunch break. What're you doing here?
+<0415> \{古河}...
+<0416> Furukawa is holding a bamboo broom.
+<0417> Spinning its handle around in her hand, she sits without a word.
+<0418> From the looks of it, she's down again.
+<0419> \{\m{B}}What's wrong? Did something happen?
+<0420> I sit next to her.
+<0421> *Twirl* *Twirl*
+<0422> Sand gets caught in the bamboo broom's tips as she continues spinning it in front of her feet.
+<0423> \{\m{B}}So it's your turn on class cleaning duty, eh?
+<0424> \{古河}...Yes.
+<0425> She finally answers.
+<0426> \{\m{B}}So, what's wrong? Why aren't you cleaning?
+<0427> \{古河}I was.
+<0428> \{\m{B}}You were, were you? So why'd you stop?
+<0429> \{古河}Um, well...
+<0430> \{古河}It's because...
+<0431> She thinks for a bit.
+<0432> Then she quickly stands up.
+<0433> \{古河}It's nothing I'd need to talk to you about, 
+<0434> -san.
+<0435> After saying that, she starts to walk off.
+<0436> \{\m{B}}Hey, hold on a second!
+<0437> I get up too and follow after her.
+<0438> \{\m{B}}I don't get you, you know that?
+<0439> \{\m{B}}You're now gonna treat me like a bad guy?
+<0440> \{古河}No, 
+<0441> -san... you're a good person.
+<0442> \{\m{B}}You don't have to go so far as to call me a "good person"... but I'm not the kind of person who'd harm you, right?
+<0443> \{古河}That's right.
+<0444> \{\m{B}}Then you can just tell me what's wrong. Like you always do.
+<0445> \{古河}I'm... dragging you into something, 
+<0446> -san... and it's not very fun.
+<0447> \{古河}I'm wasting your time, and I don't want that to happen.
+<0448> \{\m{B}}That's not true. It's plenty fun.
+<0449> \{\m{B}}Er, maybe I shouldn't say that...
+<0450> \{古河}...
+<0451> Furukawa stops, then starts spinning the broom handle again where she stands.
+<0452> I just gaze at her.
+<0453> All of a sudden... I feel uncomfortable.
+<0454> I feel another me, one that's less attached to the situation, watching us as this takes place.
+<0455> \{\m{B}}(What am I doing...?)
+<0456> I lose track of time for just a moment.
+<0457> As this happens, Furukawa just looks down at the ground, ever silent.
+<0458> \{\m{B}}(For now, I need to focus on cheering her up...)
+<0459> \{\m{B}}(Food. That's right, food...)
+<0460> I start thinking of different kinds of food.
+<0461> What is it... \p
+<0462> What is that she likes?
+<0463> \{\m{B}}(The Big 
+<0464> \ Family...?)
+<0465> Back when the song was popular, every supermarket you walked in to had huge packs of 
+<0466> \ made to look like those characters.
+<0467> \{\m{B}}Furukawa... you like 
+<0468> , don't you?
+<0469> \{古河}Yes?
+<0470> \{\m{B}}Then say the words "Big 
+<0471> \ Family" for me.
+<0472> \{\m{B}}Use that to cheer yourself up.
+<0473> \{古河}Do you think some stores still sell the Big 
+<0474> \ Family?
+<0475> \{\m{B}}Probably, but don't worry about that right now.
+<0476> \{\m{B}}So just say the words and use them as your mantra.
+<0477> \{古河}...
+<0478> Furukawa closes her eyes, and then...
+<0479> \{古河}Big 
+<0480> \ Family!
+<0481> She says the words with conviction.
+<0482> \{\m{B}}So, do you feel more calm?
+<0483> \{古河}Yes...
+<0484> After she opens her eyes, she seems a little bit more positive, relaxed. Like whatever was bothering her loosened its grip a bit.
+<0485> \{\m{B}}You can tell me what happened later.
+<0486> \{\m{B}}For now, just go do what you need to do.
+<0487> \{古河}Okay!
+<0488> She grabs the broom in her hands and walks off.
+<0489> The Big 
+<0490> \ Family seems to have had a miraculous effect on her.
+<0491> I watch her as she fades out of view.
+<0492> Later on... Furukawa and I go around posting fliers on billboards around school.
+<0493> Club recruitment, a full month late.
+<0494> Since the cutoff period for most clubs has already come and gone though, our announcement stands out on its own.
+<0495> Finally, we place a flier on the last remaining billboard. I stand there and stare at it for a moment, moved.
+<0496> Furukawa's next to me, still a little lethargic.
+<0497> \{\m{B}}Well...
+<0498> \{\m{B}}Want to go buy a Big 
+<0499> \ Family and head home?
+<0500> I move away from the billboard and try to cheer her up.
+<0501> \{\m{B}}Mind if I ask you something?
+<0502> \{古河}Yes?
+<0503> \{\m{B}}Just theoretically...
+<0504> \{古河}Yes?
+<0505> \{\m{B}}Theoretically... if the store didn't have a Big 
+<0506> \ Family, what would you do?
+<0507> \{古河}What...?
+<0508> She looks at me, her eyes ready to gush like a near broken dam.
+<0509> \{\m{B}}Sorry, just messing around.
+<0510> On the way home, we go by two supermarkets. Neither of them have a Big 
+<0511> \ Family.
+<0512> \{古河}...
+<0513> Furukawa looks like she's on the verge of tears again.
+<0514> I don't know what happened while she was on cleaning duty.
+<0515> But she used the idea of the Big 
+<0516> \ Family as encouragement to get past whatever was distressing her.
+<0517> \{\m{B}}(So if she can't get one, she'll be back to acting like she was earlier...)
+<0518> I have to get one, by any means necessary...
+<0519> \{古河}It's an old reference... of course they wouldn't have any...
+<0520> \{古河}I doubt anyone would want a Big 
+<0521> \ Family these days...
+<0522> Furukawa's Give Up-O-Meter is hitting critical mass, I can tell.
+<0523> \{\m{B}}Hold on a second...
+<0524> I turn my back to her and dig through my bag.
+<0525> \{\m{B}}(I guess I don't have a choice...)
+<0526> \{\m{B}}Furukawa.
+<0527> I turn back around to her and say her name.
+<0528> \{古河}Yes?
+<0529> She looks utterly heartbroken.
+<0530> \{\m{B}}You go home. I'll manage to do something about that Big 
+<0531> \ Family.
+<0532> \{古河}...Really?
+<0533> \{\m{B}}If I promise, will that make you happy?
+<0534> \{古河}Yes, it would.
+<0535> \{\m{B}}Okay, then go home and stick it out for now.
+<0536> \{古河}But...
+<0537> \{\m{B}}Don't ask another question.
+<0538> \{古河}I feel like I'm putting you through a lot of trouble...
+<0539> \{\m{B}}It's fine. Just close that trap and head home.
+<0540> \{古河}...
+<0541> \{古河}Yes...
+<0542> She nods, a little uncertain I can tell, but turns on her heel nonetheless and begins to walk off sluggishly.
+<0543> \{\m{B}}Don't cry on the way home either.
+<0544> With those as my parting words, I do a one-eighty as well.
+<0545> I go back to the supermarket in order to buy them out of 
+<0546> .
+<0547> \{\m{B}}Phew... God, that was heavy.
+<0548> I place the distended supermarket bag on the floor, then sit down on it myself.
+<0549> I take the 
+<0550> -filled packs out of the bag and break open their seals.
+<0551> \{\m{B}}(What kind of faces did they have again...?)
+<0552> I hold up one of the 
+<0553> \ as I ponder.
+<0554> \{\m{B}}(I want to say it was like this...)
+<0555> I use the red food coloring and strips of bamboo I also bought to draw faces on the 
+<0556> .
+<0557> \{\m{B}}Hmm... came out pretty good.
+<0558> \{\m{B}}Doing this really does make me feel a bit silly though, that's for sure...
+<0559> I want to say that the Big 
+<0560> \ Family had about a hundred members.
+<0561> ...And now I'm supposed to make all of them. Ugh.
+<0562> \{\m{B}}But I have to do it... or else she'll get depressed again...
+<0563> *Dot* *Dot* \p
+<0564> *Dot* *Dot*
+<0565> I draw on each one with the food coloring.
+<0566> Before I know it, an hour has passed.
+<0567> I'm nearly finished, however.
+<0568> \{\m{B}}Phew...
+<0569> Just as I let out an exhale, I notice how dry my throat is.
+<0570> It's so bad I can barely swallow.
+<0571> \{\m{B}}(Talk about focus...)
+<0572> \{\m{B}}(Maybe I'm cut out for this kind of simple labor...)
+<0573> I stand up to get a drink of water.
+<0574> As I come back to my room...
+<0575> I find my father there.
+<0576> The moment I see him, a feeling of uneasiness and panic begins to well up.
+<0577> I have a bad feeling about this...
+<0578> \{\m{B}}What're you doing...?
+<0579> I manage to start by saying that much.
+<0580> \{親父}Isn't this that, uh, you know...
+<0581> He grabs one of the 
+<0582> \ with a face on it and grins.
+<0583> \{親父}That's it. The Big 
+<0584> \ Family.
+<0585> \{親父}That's a name I haven't heard in a while...
+<0586> \{\m{B}}...
+<0587> I hold my tongue as I keep still in the entrance.
+<0588> \{親父}So... what're you going to do with these?
+<0589> \{\m{B}}...
+<0590> \{親父}Hey, 
+<0591> -kun.
+<0592> \{\m{B}}...I'm giving them to someone.
+<0593> \{親父}I see... To a friend?
+<0594> \{\m{B}}Sure.
+<0595> \{親父}Will you let me help, in that case?
+<0596> \{\m{B}}Why?
+<0597> \{親父}If it's for one of your friends, 
+<0598> -kun, then I want to help out.
+<0599> \{親父}It might even... turn into a chance for us to talk.
+<0600> I wish he'd just stop.
+<0601> Is this some sort of highly-planned way of irritating me?
+<0602> Why would... my father need to talk to a friend I brought over?
+<0603> Aren't you my father?
+<0604> Are you just a conversation partner? Is that all you are?
+<0605> Or are you trying to take the friend I'm bringing over and involve them in this too?
+<0606> I want to ask him these questions.
+<0607> And I want him to have answers.
+<0608> \{親父}I'm good at these kinds of things.
+<0609> My father grabs one of the bamboo sticks.
+<0610> \{\m{B}}Stop it!
+<0611> I rush over and pull his arm away.
+<0612> \{親父}...
+<0613> My father looks up at my face, equal parts confused and shocked.
+<0614> \{\m{B}}Just stop it...
+<0615> \{\m{B}}This doesn't have anything to do with you.
+<0616> I use the best words I can for the situation.
+<0617> \{親父}...
+<0618> He hangs his head, just as I expect him to.
+<0619> But even so, he still looks like he's trying to spite me.
+<0620> He looks like someone who's just hurt a friend... not his own child.
+<0621> I begin to frantically gather the 
+<0622> \ that are spread out across the table.
+<0623> I stuff them into the supermarket bag and leave the room without so much as another glance at my father.
+<0624> I can't stand it anymore.
+<0625> There isn't a place for me here.
+<0626> Not for the real me.
+<0627> If I stayed, I'd have to be a shadow of my true self.
+<0628> I don't want to do that.
+<0629> I'm done.
+<0630> Done, dammit!
+<0631> \{\m{B}}*Pant* *Pant*
+<0632> My breath is getting heavy. My lungs burn, starved for oxygen.
+<0633> My entire body is assaulted by an intense feeling of fatigue.
+<0634> I don't even know what it must look like to see me running.
+<0635> I'd come all the way here before even realizing that I'd practically sprinted down the street.
+<0636> \{\m{B}}Ah...
+<0637> Furukawa is standing directly in front of me.
+<0638> \{\m{B}}Furukawa...
+<0639> I direct myself toward her with shaky footsteps.
+<0640> \{\m{B}}Furukawa.
+<0641> I repeat her name as I call out to her.
+<0642> \{古河}Yes?
+<0643> She replies.
+<0644> But... I'm not able to say anything.
+<0645> What is it that I wanted to do...?
+<0646> \{古河}...?
+<0647> She tilts her head to the side.
+<0648> I stand there, breathless.
+<0649> \{古河}Are you tired?
+<0650> \{\m{B}}No, not really...
+<0651> \{古河}Um, what's that?
+<0652> The question finally causes me to remember it.
+<0653> The supermarket bag that I'm carrying in my hand, that is.
+<0654> \{\m{B}}Oh... this? You can have it.
+<0655> Furukawa takes it and peeks inside.
+<0656> It should be packed full of 
+<0657> \ with little faces on them.
+<0658> \{古河}Wow...! The Big 
+<0659> \ Family.
+<0660> \{\m{B}}Yep, that's right.
+<0661> \{古河}It really is a big family.
+<0662> \{\m{B}}Yep, one big family.
+<0663> \{古河}I wish I could be a part of it too.
+<0664> \{\m{B}}Yeah, well why don't you ask them to join?
+<0665> \{古河}Ehehe...
+<0666> Furukawa has a big smile plastered across her face as she continues to look keenly inside the bag.
+<0667> When I see her do this...
+<0668> I start to regain my composure before I know it.
+<0669> After that, the two of us stay in the park for a while.
+<0670> We sit down on a bench and stare out at the empty swings.
+<0671> \{古河}Everyone called me "Curry-casso" for a while after that.
+<0672> \{\m{B}}Huh?
+<0673> I'm surprised by her sudden remark.
+<0674> \{古河}My self-portrait, I mean.
+<0675> \{\m{B}}Oh, what you were talking about this afternoon.
+<0676> \{\m{B}}They made me play catcher more often after that.
+<0677> \{古河}It sounds like self-portraits were a disaster for both of us.
+<0678> \{\m{B}}You got that right. Drawing's never been something I could do. Not well anyway, obviously.
+<0679> \{古河}Yeah, same here.
+<0680> \{古河}I've always been so clumsy and awkward...
+<0681> \{古河}I used to be teased for that a lot.
+<0682> \{古河}And... I still am.
+<0683> I peer at Furukawa's face. She's pressing against her chest with both of her hands, as if she's trying to tolerate some sort of pain.
+<0684> \{古河}By the time I noticed, I was all alone.
+<0685> I quickly realize that she's talking about what happened after school.
+<0686> \{古河}Even though we weren't done cleaning yet...
+<0687> \{古河}I was all alone in the courtyard...
+<0688> \{\m{B}}Oh...
+<0689> She pulls me back up.
+<0690> No, that's not the right way to put it.
+<0691> All she did was smile, after all.
+<0692> But seeing her just do that was enough to bring me back to my senses.
+<0693> \{\m{B}}You know...
+<0694> In that case, is there something I can do for her to show my gratitude?
+<0695> If there's even a single thing...
+<0696> Then...
+<0697> ...Maybe it wouldn't be so bad for us to be together.
+<0698> \{\m{B}}If you're just gonna be crying all alone otherwise...
+<0699> \{\m{B}}Call me over.
+<0700> \{\m{B}}That way you won't have to be alone.
+<0701> \{古河}I wouldn't do that because...
+<0702> \{古河}...well, that would cause trouble for you, 
+<0703> -san.
+<0704> \{\m{B}}That's not it, Furukawa.
+<0705> ...I want to be there.
+<0706> \{\m{B}}You wouldn't be causing me any trouble at all.
+<0707> \{\m{B}}There's no reason for you to act that considerate when it comes to me.
+<0708> \{\m{B}}It's not a problem. I'm bored myself, anyway.
+<0709> \{古河}...
+<0710> \{古河}Okay.
+<0711> \{古河}If I'm ever about to cry, I'll call for you.
+<0712> \{\m{B}}All right, you do that.
+<0713> \{古河}But I'll try hard so that I won't have to.
+<0714> \{\m{B}}Yeah. That's important too.
+<0715> \{古河}Yes?
+<0716> \{\m{B}}But if you didn't...
+<0717> ...it'd feel kind of sad and lonely.
+<0718> No, but I guess that'd be best.
+<0719> That would mean she's trying her hardest...
+<0720> \{\m{B}}...
+<0721> I'm starting to confuse myself...
+<0722> \{古河}If I didn't call for you... then what?
+<0723> \{\m{B}}...Huh?
+<0724> \{古河}Would it be boring?
+<0725> \{\m{B}}Er... yeah, it'd be boring.
+<0726> \{古河}In that case, even if I do manage to try hard, I still might call for you.
+<0727> \{古河}Would that be okay?
+<0728> \{\m{B}}Sure, that'd be fine.
+<0729> \{\m{B}}...I'd get bored otherwise.
+<0730> \{古河}Yes.
+<0731> Just about the time my stomach starts to growl, I see two shadowy figures approach from the direction of Furukawa's home.
+<0732> I don't have to see their faces to know they're her parents.
+<0733> \{秋生}Nagisa, isn't it about time to come home?
+<0734> \{\m{B}}'Sup.
+<0735> I greet them.
+<0736> \{秋生}Oh, if it isn't Cosmo Saito.
+<0737> \{早苗}Oh, Universe Taro-san!
+<0738> Neither one of them get a single part of either of my names right.
+<0739> Half right.
+<0740> Nope.
+<0741> \{古河}It's 
+<0742> -san, Mom.
+<0743> \{早苗}I'm sorry, 
+<0744> -san.
+<0745> \{古河}It's 
+<0746> -san, Dad.
+<0747> \{秋生}Oh, that's right... Yeah, that.
+<0748> \{古河}It's 
+<0749> -san, Mom and Dad.
+<0750> \{秋生}That's right, you're the guy with that lame name.
+<0751> \{秋生}Oh yeah... you're the guy with that majestic name...
+<0752> \{早苗}So you came over to play again?
+<0753> \{\m{B}}Um, well...
+<0754> \{秋生}If you're a man, you gotta take her by force!
+<0755> \{秋生}But even if you tried, I wouldn't let ya.
+<0756> \{早苗}Akio-san, that's not what any of us are talking about.
+<0757> \{秋生}Oops, I must have jumped to conclusions. Sorry.
+<0758> With a leap like that, you could compete in the Olympics.
+<0759> I get the feeling that no matter how long I know this man, the two of us are never going to have a proper conversation.
+<0760> \{早苗}
+<0761> -san, please come over to our house.
+<0762> \{秋生}That's right. Don't come out here and meet your lover in secret like this.
+<0763> \{早苗}Would you like to? Or would your parents be worried if you're out any later?
+<0764> \{\m{B}}That's not a problem, but...
+<0765> Furukawa saved me today, so...
+<0766> \{\m{B}}I'm gonna head home.
+<0767> I make my decision.
+<0768> \{秋生}Oh, okay. Then get outta here.
+<0769> \{早苗}...I see. Well that's too bad.
+<0770> \{早苗}Please come by again tomorrow.
+<0771> \{\m{B}}Huh.
+<0772> \{\m{B}}See you, Furukawa.
+<0773> All three of them answer.
+<0774> \{秋生}Tch, you weren't talking to me?
+<0775> \{秋生}And what the hell am I doing replying normally to a kid who's being that casual to me, huh?!
+<0776> \{秋生}Starting tomorrow, you call me Akio-sama, punk!
+<0777> \{早苗}Now, now, Akio-san.
+<0778> \{秋生}That's Akio-sama!
+<0779> \{早苗}Okay, Akio-sama.
+<0780> This family really is something.
+<0781> \{古河}Good night, 
+<0782> -san.
+<0783> I look at Furukawa's smile until it embeds itself into my mind's eye, then head back home for the night.

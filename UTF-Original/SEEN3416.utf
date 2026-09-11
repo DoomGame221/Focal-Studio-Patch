@@ -1,0 +1,306 @@
+// Resources for SEEN3416.TXT
+
+#character '＊Ｂ'
+#character '婆さん'
+#character '女生徒'
+#character '男子生徒'
+#character '声'
+#character '椋'
+#character '杏'
+
+<0000> The warm spring sunlight shines down on me.
+<0001> A refreshing breeze blows past.
+<0002> I have plenty of leeway to make it to school on time.
+<0003> \{\m{B}}If I keep walking at this pace, there's no way I'll be late.
+<0004> It's not that I believe Fujibayashi's fortune from yesterday.
+<0005> However, just to be safe, I am walking to school earlier than usual.
+<0006> But then again, to other students this might already count as being a bit late.
+<0007> There aren't that many people wearing school uniforms along this road anymore.
+<0008> In any case, it's still early enough for me to get to school on time.
+<0009> Now according to Fujibayashi's fortune, there should be an old lady having trouble crossing the street.
+<0010> And I'll be late if I were to help her...
+<0011> \{\m{B}}To begin with, there isn't an old lady at the crosswal─
+<0012> I glance just beyond the white lines, painted like a ladder on the asphalt.
+<0013> \{\m{B}}...I don't like this...
+<0014> Where I am looking, there's an old lady holding onto a utility pole with her hip stooped.
+<0015> She keeps glancing left and right.
+<0016> No matter how I look at it, something is wrong.
+<0017> All the other students feign ignorance and simply walk past her.
+<0018> And... our eyes meet.
+<0019> \{\m{B}}...
+<0020> \{婆さん}...
+<0021> Perhaps it's just me, but it feels like she's staring at me.
+<0022> It almost feels like she's silently saying, "You can't even lend a helping hand when others are in trouble?"
+<0023> If I give in to those eyes, will Fujibayashi's fortune come true?
+<0024> Talk to the old lady
+<0025> Just keep walking
+<0026> \{\m{B}}*Sigh*
+<0027> I would really love to pretend I didn't see her, but I can't just leave her be when she's looking at me like that.
+<0028> I guess I am more of a busybody than I thought.
+<0029> I let out a sigh and walk to the crosswalk.
+<0030> \{\m{B}}Hey, ma'a─
+<0031> \{婆さん}Yaaaahh!
+<0032> She suddenly screams at me.
+<0033> \{\m{B}}You're trying to cross the street, aren't...
+<0034> \{婆さん}Yaaaahh!
+<0035> She keeps yelling at me as she steps backward.
+<0036> \{\m{B}}Like I was saying, are you...
+<0037> \{婆さん}Yaaaahh!
+<0038> \{\m{B}}...
+<0039> \{婆さん}Yaaaahh!
+<0040> \{\m{B}}Say something that makes sense!
+<0041> \{婆さん}Eek! What a scary kid... picking on the elderly.
+<0042> Fine, you old hag...
+<0043> \{女生徒}Hey, look! That guy's mugging that old lady!
+<0044> \{女生徒}Oh, it's that third-year delinquent.
+<0045> \{男子生徒}Yeah, you're right. He does look like a bad person.
+<0046> \{男子生徒}Somebody call for help! He's going to beat the old lady to death!
+<0047> \{\m{B}}...
+<0048> Well, that's strange. For once I am trying to do something nice, and everyone here is vilifying me for it.
+<0049> As my attention shifts to the rubberneckers, the old lady suddenly moves.
+<0050> She takes a step back, straightens her bent back, and quickly reaches for the ground.
+<0051> Right where her foot was...
+<0052> There's something shining... a 500 yen coin?
+<0053> In the blink of an eye she snatches it off the ground and runs off at a speed that would put younger people to shame.
+<0054> \{\m{B}}...Hey...?
+<0055> Don't tell me... She was looking around because she was waiting to pick up the 500 yen coin?
+<0056> And did she yell at me so that I wouldn't take her 500 yen...?
+<0057> \{女生徒}Oh thank goodness. She managed to get away.
+<0058> \{女生徒}I really thought she was going to be beaten to death!
+<0059> \{男子生徒}Hah, that guy's surprisingly slow.
+<0060> \{男子生徒}I guess he's not that tough after all.
+<0061> \{\m{B}}What the hell are you staring at, huh?!
+<0062> \{女生徒}Aahh! He's coming this way!
+<0063> \{男子生徒}Crap! Run!
+<0064> The onlookers scramble away like baby spiders.
+<0065> Geez... what's with this morning?
+<0066> I'll be thanked and get some money for my trouble?
+<0067> Fujibayashi's fortune was a sham!
+<0068> Hell, I'm an idiot for believing it for even a second!
+<0069> \{\m{B}}...
+<0070> Nah... I'll just walk past her.
+<0071> I'd rather not be late like Fujibayashi said, all for some old hag that I don't know.
+<0072> To make it sound cool, I'm standing up against fate.
+<0073> I'll defy the future that her fortune foretold.
+<0074> I look away as I walk past the lady.
+<0075> I can feel her eyesight pricking my skin.
+<0076> Well granny, if you want to blame someone, blame my class president.
+<0077> You have lived for a long time and so you should know the transience of life very well.
+<0078> In any case, I walk past her without incident.
+<0079> \{女生徒}Excuse me ma'am, are you trying to cross the street?
+<0080> \{\m{B}}...
+<0081> Right after I walk past the old lady, a female student talks to her.
+<0082> It makes me feel a little guilty.
+<0083> \{婆さん}Yaaaahh!
+<0084> \{女生徒}Aah?! What's going on? Was I mistaken?!
+<0085> \{婆さん}Yaaaahh!
+<0086> For some reason the lady starts threatening the girl.
+<0087> \{\m{B}}...Thank goodness I didn't talk to her.
+<0088> At any rate, Fujibayashi's fortune turned out to be wrong... I guess.
+<0089> It's been a while since I've attended homeroom.
+<0090> I say "attended," but all I really did was sit there in the classroom. I don't remember a thing the teacher said.
+<0091> The bell rings and ends homeroom. The homeroom teacher walks out of the room.
+<0092> It's now the short recess before first period.
+<0093> Rather than preparing for the lesson, I space out.
+<0094> \{声}Um... umm...
+<0095> \{\m{B}}Hm?
+<0096> \{椋}...Ah...
+<0097> Fujibayashi looks at me with her timid-looking eyes.
+<0098> \{椋}Um... You're not late today.
+<0099> \{\m{B}}...Yeah... Your fortune was off.
+<0100> \{椋}Y-Yes... Thank goodness.
+<0101> \{\m{B}}Thank goodness? Shouldn't you be disappointed?
+<0102> \{椋}Th-That's not true.
+<0103> \{\m{B}}But your fortune was off.
+<0104> \{椋}I think... it's good if certain fortunes don't come true.
+<0105> \{\m{B}}Huh, is that so...?
+<0106> \{椋}Th-That's because I think it's a good thing you came to school on time.
+<0107> Having said so, Fujibayashi pulls her deck of cards out of her pocket again.
+<0108> *Shuffle* *Shuffle* *Shuffle* *Shuffle*
+<0109> \{\m{B}}...
+<0110> Looks like she's telling my fortune once again.
+<0111> *Shuffle* *Shuffle* *Shuffle* *Shuff─*
+<0112> \{椋}Ah...
+<0113> *Clatter*
+<0114> And they fall all over the floor again.
+<0115> However, unlike yesterday she does not immediately pick up the cards. She stares at them on the floor.
+<0116> \{椋}...
+<0117> \{\m{B}}...
+<0118> \{椋}
+<0119> -kun... something good will happen to you tomorrow.
+<0120> \{\m{B}}...What?
+<0121> \{椋}You'll also... have a lovely encounter.
+<0122> \{\m{B}}Hold on, you're telling me that just by looking at the cards on the floor?
+<0123> \{椋}Um... Yes.
+<0124> \{\m{B}}I didn't even get to pick any cards this time.
+<0125> \{椋}That's how this fortune works, I think.
+<0126> \{\m{B}}What do you mean, "you think"?
+<0127> \{\m{B}}Besides, didn't you go, "Ah," when you dropped the cards?
+<0128> \{椋}That was... um... a secret chant.
+<0129> Yeah right. Some secret chant that was.
+<0130> \{\m{B}}Well fine. So? What is my fortune?
+<0131> \{椋}...Um, you'll have an intense impact.
+<0132> \{\m{B}}...The hell is that...?
+<0133> \{椋}It'll refresh both your body and spirit, and get you through the day safely.
+<0134> \{\m{B}}...I don't get it...
+<0135> \{椋}I-It's fortune telling after all...
+<0136> \{\m{B}}...A maiden's intuition again...?
+<0137> \{椋}Um, that's right.
+<0138> \{\m{B}}So what's that lovely encounter about?
+<0139> \{椋}Um... Yes... Er... that card there...
+<0140> Fujibayashi points at a single card.
+<0141> It's the queen of spades.
+<0142> \{椋}You'll meet a really gentle girl.
+<0143> \{\m{B}}...Gentle?
+<0144> \{椋}Um... Yes, she's gentle.
+<0145> \{\m{B}}...
+<0146> \{椋}Ah... Um, spade represents a sword. In other words, she's someone who'll protect you, like a knight.
+<0147> \{椋}That's why... I'm sure she'll be a gentle person.
+<0148> ...A sword... If I had to choose, I'd say that means aggressive. Wouldn't that make her a dangerous person instead?
+<0149> \{\m{B}}Will today's fortune come true?
+<0150> \{椋}I-It's fortune telling after all...
+<0151> That sure is a vague response.
+<0152> \{\m{B}}...I'm tired...
+<0153> It's been a long time since I've attended first period.
+<0154> And just like homeroom, I don't remember a single thing that was said.
+<0155> On top of that, I feel terrible as everything is putting me to sleep.
+<0156> Should I sleep through second period... or should I just leave the classroom and ditch...?
+<0157> \{女生徒}Whoa! Why are you here?!
+<0158> Just as I was zoning out, I hear a familiar voice from above my head.
+<0159> This voice is...
+<0160> \{女生徒}This sure doesn't happen often. It's still morning!
+<0161> \{\m{B}}...Kyou...?
+<0162> I see a familiar face.
+<0163> It's Ryou Fujibayashi's twin sister... Kyou Fujibayashi.
+<0164> Even though I'm branded as a delinquent, she's one of the few students who doesn't mind talking to me.
+<0165> She's part of another class...
+<0166> \{\m{B}}Why are you here?
+<0167> \{杏}Hm? Because of this.
+<0168> She shows me what seems to be a lunch box, wrapped in a napkin with a floral pattern.
+<0169> \{\m{B}}...You giving me that?
+<0170> \{杏}You're really an idiot, aren't you? Why would I give you a lunch box?
+<0171> That's true.
+<0172> I would find it perplexing if she suddenly gave me one for no reason.
+<0173> Rather, it would make me wonder if she had poisoned it.
+<0174> \{杏}You're thinking something rude, aren't you?
+<0175> \{\m{B}}It's just your imagination.
+<0176> \{椋}O-Onee-chan...? What's the matter?
+<0177> \{杏}Hey, Ryou. Here!
+<0178> As Fujibayashi walks toward us, Kyou swings the lunch box she's holding in her hand..
+<0179> \{椋}Ah... my lunch...
+<0180> \{杏}Yep. You left it on the table.
+<0181> \{椋}Thanks for bringing it.
+<0182> \{杏}Don't mention it.
+<0183> \{\m{B}}...Why are you handing it to her now of all times?
+<0184> \{杏}Hm? What of it?
+<0185> \{\m{B}}Like, the two of you live together. Why are you handing her the lunch box now?
+<0186> \{\m{B}}Don't you two come to school together?
+<0187> \{椋}O-Onee-chan... slept in a little today.
+<0188> \{\m{B}}Wake her up.
+<0189> \{椋}Ah, um, well... I-I kept trying until I had to go...
+<0190> \{杏}Ahahaha! I'm not bragging, but I'm terrible at waking up on time!
+<0191> \{\m{B}}Does she throw a fit?
+<0192> \{椋}She's quiet, doesn't move, and keeps her eyes half closed...
+<0193> That's creepy...
+<0194> \{\m{B}}...Huh? But you weren't late now, were you?
+<0195> \{椋}Eh? Oh, yes, when I run short of time, I take the bus.
+<0196> \{\m{B}}Oh, so you two took different buses?
+<0197> \{杏}I hate buses.
+<0198> \{\m{B}}So only you were late, huh?
+<0199> \{杏}No way. I made it on time!
+<0200> \{\m{B}}...
+<0201> Try pressing for details
+<0202> Don't worry about it
+<0203> \{\m{B}}Did you run?
+<0204> \{杏}Mm... Well, something like that.
+<0205> \{杏}I was going pretty fast for just a little bit.
+<0206> Fast...?
+<0207> \{椋}Onee-chan, were you using that again?
+<0208> \{杏}Wa... Ryou! That's a secret!
+<0209> \{椋}Eh? Ah, okay.
+<0210> \{椋}I think you shouldn't do that so often, though.
+<0211> \{椋}You just hit someone yesterday...
+<0212> Hit... someone...?
+<0213> \{杏}Th-That's even more of a secret!
+<0214> ...It kind of feels like she just inadvertently said something pretty scary...
+<0215> \{\m{B}}...Are you... hiding something?
+<0216> \{杏}N-Not really... it's bad taste to pry into a girl's secrets.
+<0217> \{\m{B}}I bet you changed your attendance record.
+<0218> \{杏}Oh yeah, that reminds me. You did that during our second year, didn't you?
+<0219> \{\m{B}}I am surprised nobody ever found out.
+<0220> \{杏}Well, that's because I changed it back after you did it.
+<0221> \{\m{B}}Eh? Really?
+<0222> \{杏}Of course!
+<0223> \{\m{B}}It's your fault that my attendance was in such bad shape, then!
+<0224> \{杏}Ahahaha, what're you saying? You think you could move on to your third year by cheating like that?
+<0225> \{\m{B}}Thanks to you, Sunohara had to take tutoring classes.
+<0226> \{杏}Oh yeah, there were a couple times I marked him absent even though he was there.
+<0227> \{\m{B}}...
+<0228> This girl sure does some crazy things.
+<0229> \{杏}In any case, what about you?
+<0230> \{\m{B}}What do you mean?
+<0231> \{杏}Why are you here?
+<0232> That's awfully rude...
+<0233> \{杏}Oh, was that too ambiguous?
+<0234> \{杏}Why are you here in this classroom so early?
+<0235> \{\m{B}}I got here on time. What else?
+<0236> \{杏}...
+<0237> ...She froze...
+<0238> \{杏}...
+<0239> \{杏}...You're kidding?
+<0240> \{\m{B}}Is it that rare for me to be here on time?
+<0241> \{杏}It's not rare, it's just I would say I have a better chance of seeing a UFO.
+<0242> \{\m{B}}Oh...?
+<0243> Guess my presence transcends even supernatural phenomena.
+<0244> \{杏}Oh, could it be that you stayed here after class yesterday?
+<0245> \{椋}D-Did you really...?
+<0246> \{\m{B}}Like the hell I did!
+<0247> \{杏}Then you must be an imposter.
+<0248> \{椋}Eh...? You aren't 
+<0249> -kun...?
+<0250> Where's the real one, then?
+<0251> \{\m{B}}*Sigh*
+<0252> I let out a sigh, and glance at the sky.
+<0253> \{\m{B}}I fought my fate today.
+<0254> \{杏}...
+<0255> Kyou looks a little worried, and places her hand on my forehead.
+<0256> \{\m{B}}I don't have a fever.
+<0257> \{杏}...
+<0258> \{\m{B}}Don't give me that pitying look...
+<0259> \{杏}...
+<0260> \{\m{B}}Don't mock me!
+<0261> \{杏}What should I do, then?
+<0262> \{\m{B}}Wouldn't you normally ask, "What fate?"
+<0263> \{椋}Um... could it be... the fortune I told you?
+<0264> \{\m{B}}Yeah, that's right.
+<0265> \{杏}...Did Ryou tell your fortune?
+<0266> \{\m{B}}Yeah.
+<0267> After my response, Kyou looks at me with a weird expression on her face.
+<0268> \{\m{B}}What's with that look?
+<0269> \{杏}Nothing...
+<0270> \{椋}Oh, I told him another one this morning...
+<0271> \{杏}What was it?
+<0272> \{椋}Um...
+<0273> \{椋}...
+<0274> \{椋}...
+<0275> \{椋}...
+<0276> \{椋}...Huh?
+<0277> \{\m{B}}Geez, Kyou... your sister is such a birdbrain...
+<0278> *Wham*\shake{1}
+<0279> \{\m{B}}Ouch!
+<0280> \{杏}Come again?
+<0281> \{\m{B}}Didn't you hit me because you heard me?!
+<0282> \{椋}Oh, I remember now.
+<0283> \{椋}A gentle girl will have an intense impact on him.
+<0284> \{椋}And both his body and mind will be refreshed.
+<0285> \{\m{B}}Yup, that's it.
+<0286> \{杏}...
+<0287> \{\m{B}}Again, why are you looking at me like that?
+<0288> As she takes a breath, Kyou shakes her head, and lays her hand on my shoulder.
+<0289> She then nods.
+<0290> Her eyes conceal a hint of pity.
+<0291> \{杏}Well, hang in there.
+<0292> She says, and then leaves the classroom.
+<0293> \{\m{B}}...What's that supposed to mean?
+<0294> \{椋}...I wonder.
+<0295> Fujibayashi and I were left to puzzle over this mystery during the short time before the next bell.

@@ -2,6 +2,7 @@ pub mod font_patcher;
 pub mod game_rules;
 pub mod interactive;
 pub mod rlbabel_codegen;
+pub mod resource_audit;
 pub mod ttf_builder;
 pub mod ttf_glyph_composer;
 pub mod ui;
@@ -57,6 +58,15 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
+        /// Folder with the pristine .utf/.sjs resources disassembled from the
+        /// game (default: auto-detect UTF-Original/). Used to refuse a build
+        /// whose dialogue slots no longer line up with the script.
+        #[arg(long)]
+        reference_dir: Option<PathBuf>,
+        /// Compile even when the resource audit finds structural damage.
+        /// Only for debugging -- the resulting scene can soft-lock the game.
+        #[arg(long)]
+        skip_audit: bool,
     },
     /// Compile every .sjs/.utf file which contains Thai dialogue.
     CompileAll {
@@ -72,6 +82,29 @@ enum Commands {
         kfn: Option<PathBuf>,
         #[arg(long)]
         mapping: Option<PathBuf>,
+        /// Folder with the pristine .utf/.sjs resources (default: auto-detect
+        /// UTF-Original/).
+        #[arg(long)]
+        reference_dir: Option<PathBuf>,
+        /// Compile even when the resource audit finds structural damage.
+        #[arg(long)]
+        skip_audit: bool,
+    },
+    /// Check translated .utf resources against the pristine ones and report
+    /// (or repair) anything that would corrupt the compiled bytecode.
+    Audit {
+        /// Scene to check, e.g. SEEN6416. Omit to check every scene.
+        scene: Option<String>,
+        #[arg(long)]
+        decompiled_dir: Option<PathBuf>,
+        /// Folder with the pristine resources (default: auto-detect UTF-Original/).
+        #[arg(long)]
+        reference_dir: Option<PathBuf>,
+        /// Rewrite the files in place: refill empty dialogue slots with `\ `,
+        /// restore lost `\p` page breaks, repair #character names that cannot
+        /// round-trip through CP932, and normalise `\r\r\n` endings.
+        #[arg(long)]
+        fix: bool,
     },
     /// Compile a Thai scene using rlbabel VWF bytecode macros/subroutines.
     RlbabelCompile {
@@ -206,6 +239,13 @@ struct Mapping {
 #[derive(Clone)]
 struct CompileOptions {
     root: PathBuf,
+    /// Directory holding the pristine resources disassembled from the game
+    /// (`UTF-Original/`). Used to catch translated files whose structure no
+    /// longer matches the script -- see `resource_audit`.
+    reference_dir: Option<PathBuf>,
+    /// Escape hatch for `--skip-audit`. Off by default: the audit is what
+    /// stops a SEEN6416-style soft-lock from being shipped.
+    skip_audit: bool,
     decompiled: PathBuf,
     compiler: PathBuf,
     kprl: PathBuf,
@@ -214,6 +254,10 @@ struct CompileOptions {
     mapping: Mapping,
     mapping_path: PathBuf,
     game_dir: Option<PathBuf>,
+    /// `Gameexe.ini` passed to `rlc -i` so it recognises the `#NAMAE` table
+    /// and encodes `\{Name}` speaker tags as bare CP932 keys instead of the
+    /// quoted fallback that leaks `"` bytes and soft-locks the VM.
+    gameexe: Option<PathBuf>,
 }
 
 fn main() {
@@ -288,8 +332,10 @@ fn execute(cli: Cli) -> Result<()> {
             kprl,
             kfn,
             mapping,
+            reference_dir,
+            skip_audit,
         } => {
-            let options = compile_options(root, cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping)?;
+            let options = compile_options(root, cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping, reference_dir, skip_audit)?;
             print_workspace_summary(&options);
             let reference = ensure_reference_baseline(&options.seen, options.game_dir.as_deref())?;
             let pre_run_backup = backup_seen_pre_run(&options.seen)?;
@@ -327,9 +373,11 @@ fn execute(cli: Cli) -> Result<()> {
             kprl,
             kfn,
             mapping,
+            reference_dir,
+            skip_audit,
         } => {
             let options =
-                compile_options(root.clone(), cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping.clone())?;
+                compile_options(root.clone(), cli_game_dir.clone(), seen, decompiled_dir, compiler, kprl, kfn, mapping.clone(), reference_dir, skip_audit)?;
             print_workspace_summary(&options);
 
             // RULE 10: Reset base Seen.txt from clean master template to eliminate any cumulative errors
@@ -393,6 +441,14 @@ fn execute(cli: Cli) -> Result<()> {
                 )
                 .into());
             }
+        }
+        Commands::Audit {
+            scene,
+            decompiled_dir,
+            reference_dir,
+            fix,
+        } => {
+            return run_resource_audit(&root, scene, decompiled_dir, reference_dir, fix);
         }
         Commands::RlbabelCompile {
             scene,
@@ -824,7 +880,8 @@ fn rlbabel_compile_options(
     let compiler = tool_path(compiler, &root, &["rlc2026.exe", "rlc.exe"])?;
     let kprl = tool_path(kprl, &root, &["kprl16.exe", "kprl.exe"])?;
     let kfn = tool_path(kfn, &root, &["reallive.kfn"])?;
-    let (seen_path, _game_dir) = resolve_seen_path(&root, game_dir_override, seen)?;
+    let (seen_path, game_dir) = resolve_seen_path(&root, game_dir_override, seen)?;
+    let gameexe = game_rules::gameexe_ini_path(&root, game_dir.as_deref());
     let mut dictionary = rlbabel_codegen::ThaiDictionary::new_with_builtin_words();
     if let Some(dp) = dict {
         let p = absolute_from(&root, &dp)?;
@@ -840,6 +897,7 @@ fn rlbabel_compile_options(
         kprl,
         kfn,
         seen: seen_path,
+        gameexe,
         codegen,
     })
 }
@@ -1003,6 +1061,8 @@ fn compile_options(
     kprl: Option<PathBuf>,
     kfn: Option<PathBuf>,
     mapping: Option<PathBuf>,
+    reference_dir: Option<PathBuf>,
+    skip_audit: bool,
 ) -> Result<CompileOptions> {
     let decompiled = resolve_decompiled_dir(&root, decompiled)?;
     let compiler = tool_path(compiler, &root, &["rlc2026.exe", "rlc.exe"])?;
@@ -1012,9 +1072,13 @@ fn compile_options(
     let (seen_path, game_dir) = resolve_seen_path(&root, game_dir_override, seen)?;
     let resolved_mapping_path = mapping_path(&root, mapping);
 
+    let reference_dir = resource_audit::find_reference_dir(&root, reference_dir.as_deref());
+    let gameexe = game_rules::gameexe_ini_path(&root, game_dir.as_deref());
     Ok(CompileOptions {
         seen: seen_path,
         mapping: load_mapping(&resolved_mapping_path)?,
+        reference_dir,
+        skip_audit,
         root,
         decompiled,
         compiler,
@@ -1022,6 +1086,7 @@ fn compile_options(
         kfn,
         mapping_path: resolved_mapping_path,
         game_dir,
+        gameexe,
     })
 }
 
@@ -1064,6 +1129,55 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let temp_resource = opt.decompiled.join(&temp_resource_name);
     let temp_org = opt.decompiled.join(format!("{scene}_temp.org"));
     let source = read_utf8_lossy(&resource)?;
+
+    // GUARD (SEEN6416 stray-`i` + soft-lock): a `<NNNN>` slot that is empty
+    // makes rlc delete the whole text statement from the compiled bytecode,
+    // silently. At a `farcall (9820, 41)` name insertion that leaves the
+    // engine with no text to close the line, and the scene locks up. Compare
+    // against the pristine resource and refuse to compile if the structure
+    // drifted. See `resource_audit` for the full write-up.
+    if !opt.skip_audit {
+        let report = audit_resource(opt, &scene, ext, &source);
+        report.print_warnings();
+        if report.is_fatal() {
+            return Err(report.fatal_message().into());
+        }
+    }
+
+    // Auto-revert wrong-slot translations (SEEN6416 <0125>+ etc.) to English so
+    // the scene stays playable; the wrong Thai would otherwise show as the
+    // wrong line/speaker. Operates on `source` in memory only.
+    let (source, reverted) = revert_mismatched_resource(opt, &scene, ext, &source);
+    if !reverted.is_empty() {
+        ui::say_warn(&format!(
+            "{scene}: reverted {} mismatched line(s) to English (re-translate against \
+             UTF/{scene}_DESYNC_REPORT.md or the EN column): {}",
+            reverted.len(),
+            summarize_ranges(&reverted),
+        ));
+    }
+
+    // A `-g`-regenerated `.org` (it carries `#line` directives) hoists the
+    // trailing `\p` page-break out of each resource string and into the
+    // bytecode as an explicit `op<0:003:00205>`. Our `.utf` still keeps the
+    // `\p` inline, so without this the page-wait is emitted twice and the
+    // scene stalls for a second click at every page break. Drop the trailing
+    // `\p` from the resource text; the `.org` opcode already provides it.
+    let org_raw = read_utf8_lossy(&org).unwrap_or_default();
+    let source = if org_raw.contains("\n#line ") {
+        let (stripped, n) = strip_trailing_page_breaks(&source);
+        let org_pbreaks = org_raw.matches("op<0:003:00205, 0>").count();
+        if n != org_pbreaks {
+            ui::say_warn(&format!(
+                "{scene}: stripped {n} trailing \\p from the resource but the -g .org has \
+                 {org_pbreaks} hoisted page-break opcode(s) -- page breaks may be off",
+            ));
+        }
+        stripped
+    } else {
+        source
+    };
+
     let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
     if is_utf {
         fs::write(&temp_resource, updated.as_bytes())?;
@@ -1085,11 +1199,50 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     );
     let _ = fs::remove_file(opt.decompiled.join(format!("{scene}_temp.TXT")));
     let _ = fs::remove_file(opt.decompiled.join(format!("{scene}_temp.TXT.rl")));
+    let mut cmd = Command::new(&opt.compiler);
+    cmd.arg("-K").arg(&opt.kfn);
+    // Feed rlc the game's Gameexe.ini so its `#NAMAE` table is seen: without
+    // it every `\{Name}` speaker tag is emitted through the quoted fallback
+    // (`""【"古河"】`), injecting stray `"`/empty-string bytes that desync the
+    // RealLive VM and soft-lock the scene at entry (the SEEN6416 "i" freeze).
+    if let Some(gx) = &opt.gameexe {
+        cmd.arg("-i").arg(gx);
+    }
+    // Genuine game scenes carry no RLdev metadata blob before the bytecode;
+    // suppress it so the compiled scene matches the original byte layout.
+    cmd.arg("-metadata=false");
+    // Frame standalone `#res` dialogue text in quotes. Thai clusters encode
+    // to SJIS gaiji (lead 0xF0-0xFC); an unquoted gaiji trail byte such as
+    // 0x40 ('@') is read by the RealLive VM's opcode-stream scanner as a
+    // kidoku marker and desyncs the scene thread. Quoted text is read to the
+    // closing `"` and is safe -- this is how genuine English HD bytecode is
+    // framed too.
+    cmd.arg("-quote-res-text");
+    // Line-marker handling. The `.org` sources that carry proper `#line`
+    // directives (regenerated with `kprl -d -g`) compile with the full,
+    // correctly-valued `0a <u16>` marker stream and need markers ON. A source
+    // still lacking `#line` makes rlc auto-number markers from the physical
+    // `.org` line -- far fewer than genuine, wrong values -- which desyncs the
+    // VM line counter and soft-locks SEEN6416 at entry (the "i" freeze). List
+    // any not-yet-regenerated scene that can't take the wrong markers in
+    // CLANNAD_TH_NO_LINE_INFO; CLANNAD_TH_LINE_INFO=1 force-keeps markers
+    // everywhere. (SEEN6416.org was regenerated with -g on 2026-09-10, so it is
+    // no longer in the default list.)
+    let no_line_info_scenes: Vec<String> = std::env::var("CLANNAD_TH_NO_LINE_INFO")
+        .ok()
+        .map(|s| {
+            s.split(',')
+                .map(|x| x.trim().to_ascii_uppercase())
+                .filter(|x| !x.is_empty())
+                .collect()
+        })
+        .unwrap_or_default();
+    let force_line_info = std::env::var("CLANNAD_TH_LINE_INFO").ok().as_deref() == Some("1");
+    if !force_line_info && no_line_info_scenes.iter().any(|s| s == &scene.to_ascii_uppercase()) {
+        cmd.arg("-line-info=false");
+    }
     let output = run_process(
-        Command::new(&opt.compiler)
-            .arg("-K")
-            .arg(&opt.kfn)
-            .arg("-d")
+        cmd.arg("-d")
             .arg(&opt.decompiled)
             .arg(&temp_org)
             .current_dir(&opt.root),
@@ -1178,6 +1331,113 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     Ok(())
 }
 
+/// Runs the structural audit for one scene, using the pristine resource when
+/// one can be located and falling back to the standalone (warning-only) check
+/// otherwise.
+fn audit_resource(
+    opt: &CompileOptions,
+    scene: &str,
+    ext: &str,
+    source: &str,
+) -> resource_audit::AuditReport {
+    let reference = opt
+        .reference_dir
+        .as_deref()
+        .and_then(|dir| resource_audit::reference_file(dir, scene, ext))
+        .and_then(|path| resource_audit::read_resource(&path).ok());
+    match reference {
+        Some(reference) => resource_audit::audit(scene, source, &reference),
+        None => resource_audit::audit_standalone(scene, source),
+    }
+}
+
+/// Collapses a sorted list of slot indices into `<a>-<b>` / `<a>` runs.
+/// Removes a trailing `\p` (optionally followed by spaces) from every
+/// `<NNNN> ...` resource slot. Returns the rewritten text and the count
+/// stripped. A `\p` anywhere but the very end of the slot is left alone.
+fn strip_trailing_page_breaks(src: &str) -> (String, usize) {
+    let mut n = 0;
+    let out: Vec<String> = src
+        .split('\n')
+        .map(|raw| {
+            let line = raw.strip_suffix('\r').unwrap_or(raw);
+            if resource_audit::parse_slot(line).is_none() {
+                return raw.to_string();
+            }
+            let trimmed = line.trim_end();
+            if let Some(head) = trimmed.strip_suffix("\\p") {
+                // keep an escaped `\\p` (even number of backslashes before `p`)
+                let bs = head.len() - head.trim_end_matches('\\').len();
+                if bs % 2 == 0 {
+                    n += 1;
+                    let head = head.trim_end();
+                    return if raw.ends_with('\r') {
+                        format!("{head}\r")
+                    } else {
+                        head.to_string()
+                    };
+                }
+            }
+            raw.to_string()
+        })
+        .collect();
+    (out.join("\n"), n)
+}
+
+fn summarize_ranges(indices: &[u32]) -> String {
+    let mut parts: Vec<String> = Vec::new();
+    let mut iter = indices.iter().copied();
+    if let Some(mut start) = iter.next() {
+        let mut prev = start;
+        for n in iter {
+            if n == prev + 1 {
+                prev = n;
+                continue;
+            }
+            parts.push(if start == prev {
+                format!("<{start:04}>")
+            } else {
+                format!("<{start:04}>-<{prev:04}>")
+            });
+            start = n;
+            prev = n;
+        }
+        parts.push(if start == prev {
+            format!("<{start:04}>")
+        } else {
+            format!("<{start:04}>-<{prev:04}>")
+        });
+    }
+    parts.join(", ")
+}
+
+/// Replaces `#res` slots whose `\{speaker}` / marker structure no longer
+/// matches the pristine English (translator pasted text from a different
+/// scene version -- SEEN6416 `<0125>`-`<0319>` etc.) with the pristine text,
+/// so the bakery/dinner scenes stay playable instead of showing the wrong
+/// line. Operates on the in-memory source only; the checked-in
+/// `decompiled_go/*.utf` is never touched. Opt out with
+/// `CLANNAD_TH_NO_AUTO_REVERT=1`.
+fn revert_mismatched_resource(
+    opt: &CompileOptions,
+    scene: &str,
+    ext: &str,
+    source: &str,
+) -> (String, Vec<u32>) {
+    if std::env::var("CLANNAD_TH_NO_AUTO_REVERT").ok().as_deref() == Some("1") {
+        return (source.to_string(), Vec::new());
+    }
+    let reference = opt
+        .reference_dir
+        .as_deref()
+        .and_then(|dir| resource_audit::reference_file(dir, scene, ext))
+        .and_then(|path| resource_audit::read_resource(&path).ok());
+    match reference {
+        Some(reference) => resource_audit::revert_mismatched_lines(source, &reference),
+        None => (source.to_string(), Vec::new()),
+    }
+}
+
 fn replace_thai_dialogue(
     input: &str,
     map: &Mapping,
@@ -1190,7 +1450,9 @@ fn replace_thai_dialogue(
         if let Some((prefix, text)) = dialog_line(raw) {
             if contains_thai(text) {
                 let mut line = String::new();
-                let processed = decompose_sara_am(&normalize_punctuation(&collapse_thai_spaces(text)));
+                let processed = decompose_sara_am(&normalize_punctuation(&pair_ascii_quotes(
+                    &collapse_thai_spaces(text),
+                )));
                 for part in split_tags(&processed) {
                     if part.starts_with('\\') || !contains_thai(&part) {
                         line.push_str(&part);
@@ -1477,12 +1739,69 @@ fn normalize_punctuation(s: &str) -> String {
             '(' => '（',
             ')' => '）',
             '—' | '–' | '―' => '―',
-            '“' | '”' => '"',
+            // NEVER fold the fullwidth quotes down to ASCII 0x22: a raw 0x22
+            // inside a Thai run is byte-patched straight into the compiled
+            // string, where the VM reads it as that string's CLOSING quote.
+            // `pair_ascii_quotes` converts ASCII quotes to these instead.
             '‘' | '’' => '\'',
             _ => c,
         })
         .collect()
 }
+/// Turns ASCII double quotes into the fullwidth pair `“ ”`, alternating open
+/// and close across the line, and drops a backslash written in front of one.
+///
+/// # Why (the "stray glyph then soft-lock" bug)
+///
+/// A `"` inside a Thai run never reaches rlc: the run is replaced by a kanji
+/// placeholder, compiled, and then byte-patched with the real gaiji. So rlc
+/// cannot escape it, and the raw `0x22` lands *inside* the quoted string it
+/// emitted. The RealLive VM reads that byte as the closing quote, and every
+/// byte after it -- the rest of the Thai text -- is executed as bytecode.
+///
+/// Confirmed on SEEN0416 <0071> (the "cutlet sandwich" line, April 16
+/// classroom) and in 9 other scenes, 28 occurrences in total:
+///
+/// ```text
+///  ... f0 c6  20  22     f1 54 f0 59 ...   <- 0x22 closes the string early
+///  ... f0 c6  20  81 68  f1 54 f0 59 ...   <- fullwidth ” : safe
+/// ```
+///
+/// `\"` is handled too: the Rust side passes a lone `\` through untouched and
+/// rlc then drops it, so the quote still ends up raw.
+fn pair_ascii_quotes(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    let mut open = true;
+    let mut chars = s.chars().peekable();
+    while let Some(ch) = chars.next() {
+        if ch == '\\' && chars.peek() == Some(&'"') {
+            // Drop the backslash: `\"` is not an escape rlc understands, it
+            // just leaves the quote raw.
+            continue;
+        }
+        if ch == '"' {
+            out.push(if open { '\u{201C}' } else { '\u{201D}' });
+            open = !open;
+        } else {
+            out.push(ch);
+        }
+    }
+    out
+}
+
+/// Bytes that must never appear raw inside a byte-patched Thai run, mapped to
+/// a visually equivalent CP932 double-byte character.
+///
+/// `0x22` would close the string the VM is reading; `0x5C` would escape the
+/// next byte (usually the string's real closing quote). Both desync the VM.
+fn sanitise_gaiji_byte(b: u8) -> Option<[u8; 2]> {
+    match b {
+        0x22 => Some([0x81, 0x68]), // ” FULLWIDTH RIGHT DOUBLE QUOTATION MARK
+        0x5C => Some([0x81, 0x5F]), // ＼ FULLWIDTH REVERSE SOLIDUS
+        _ => None,
+    }
+}
+
 fn collapse_thai_spaces(s: &str) -> String {
     let chars: Vec<char> = s.chars().collect();
     let mut out = String::new();
@@ -1518,8 +1837,19 @@ fn pua_to_gaiji(s: &str) -> Result<Vec<u8>> {
             out.extend_from_slice(&[lead as u8, trail as u8]);
         } else {
             // Non-Thai punctuation in a dialogue (for example U+2014 em dash)
-            // is normalized to valid Shift-JIS or fallback without leaking HTML entities.
-            out.extend_from_slice(&encode_sjis_lossy(&ch.to_string()));
+            // is normalized to valid Shift-JIS or fallback without leaking HTML
+            // entities.
+            //
+            // GUARD: these bytes are patched into the compiled scene *after*
+            // rlc ran, so rlc never gets the chance to escape them. A raw 0x22
+            // or 0x5C here silently ends (or escapes past) the bytecode string
+            // and hangs the VM -- see `pair_ascii_quotes`.
+            for byte in encode_sjis_lossy(&ch.to_string()) {
+                match sanitise_gaiji_byte(byte) {
+                    Some(safe) => out.extend_from_slice(&safe),
+                    None => out.push(byte),
+                }
+            }
         }
     }
     Ok(out)
@@ -1940,6 +2270,39 @@ mod tests {
         assert_eq!(dialog_line("<abc> not dialogue"), None);
     }
 
+    /// Regression test for the "stray glyph then soft-lock" bug: an ASCII `"`
+    /// inside a Thai run is byte-patched into the compiled string after rlc has
+    /// already closed it, so the VM reads the 0x22 as the closing quote and
+    /// executes the rest of the line as bytecode. SEEN0416 <0071> was the live
+    /// repro; 28 slots across 10 scenes carried the same hazard.
+    #[test]
+    fn ascii_quotes_never_reach_the_gaiji_stream() {
+        assert_eq!(pair_ascii_quotes("say \"hi\""), "say \u{201C}hi\u{201D}");
+        assert_eq!(pair_ascii_quotes("say \\\"hi\\\""), "say \u{201C}hi\u{201D}");
+        assert_eq!(pair_ascii_quotes("no quotes"), "no quotes");
+
+        // The fullwidth pair encodes as two safe CP932 bytes, never 0x22.
+        let map = Mapping {
+            cluster_to_pua: HashMap::new(),
+            pua_to_cluster: HashMap::new(),
+        };
+        let (pua, _, _) = encode_text(&pair_ascii_quotes("\"x\""), &map);
+        let gaiji = pua_to_gaiji(&pua).unwrap();
+        assert!(!gaiji.contains(&0x22), "raw quote leaked: {gaiji:02X?}");
+        assert!(!gaiji.contains(&0x5C), "raw backslash leaked: {gaiji:02X?}");
+    }
+
+    /// Belt and braces: even if a raw quote or backslash somehow reaches
+    /// `pua_to_gaiji`, it must be widened rather than written through.
+    #[test]
+    fn gaiji_guard_widens_string_breaking_bytes() {
+        assert_eq!(sanitise_gaiji_byte(0x22), Some([0x81, 0x68]));
+        assert_eq!(sanitise_gaiji_byte(0x5C), Some([0x81, 0x5F]));
+        assert_eq!(sanitise_gaiji_byte(0x20), None);
+        let gaiji = pua_to_gaiji("\"\\").unwrap();
+        assert_eq!(gaiji, vec![0x81, 0x68, 0x81, 0x5F]);
+    }
+
     #[test]
     fn converts_pua_to_expected_gaiji_bytes() {
         assert_eq!(pua_to_gaiji("\u{E000}").unwrap(), vec![0xF0, 0x40]);
@@ -2062,6 +2425,163 @@ mod tests {
 /// Automated CI/CD build routine for GitHub Actions workflows.
 /// Validates assets in the local workspace, builds font and Seen.txt non-interactively,
 /// and exits with a clean status code without opening prompts or touching external Steam paths.
+/// `audit [SCENE] [--fix]` -- structural check of the translated resources.
+///
+/// Without `--fix` it only reports. With `--fix` it rewrites each damaged file
+/// in place after saving a `.pre-audit.bak` next to it.
+fn run_resource_audit(
+    root: &Path,
+    scene: Option<String>,
+    decompiled_dir: Option<PathBuf>,
+    reference_dir: Option<PathBuf>,
+    fix: bool,
+) -> Result<()> {
+    let decompiled = resolve_decompiled_dir(root, decompiled_dir)?;
+    let reference_dir = resource_audit::find_reference_dir(root, reference_dir.as_deref())
+        .ok_or_else(|| {
+            format!(
+                "no pristine resource folder found (looked for UTF-Original/ under {}). \
+                 Pass --reference-dir.",
+                root.display()
+            )
+        })?;
+    println!("Resources : {}", decompiled.display());
+    println!("Reference : {}", reference_dir.display());
+
+    let mut targets: Vec<(String, PathBuf, String)> = Vec::new();
+    match scene {
+        Some(name) => {
+            let scene = name
+                .trim()
+                .to_ascii_uppercase()
+                .replace(".TXT", "")
+                .replace(".UTF", "")
+                .replace(".SJS", "");
+            let (path, ext) = {
+                let sjs = decompiled.join(format!("{scene}.sjs"));
+                if sjs.exists() {
+                    (sjs, "sjs")
+                } else {
+                    (decompiled.join(format!("{scene}.utf")), "utf")
+                }
+            };
+            if !path.exists() {
+                return Err(format!("{}: not found", path.display()).into());
+            }
+            targets.push((scene, path, ext.to_string()));
+        }
+        None => {
+            for entry in fs::read_dir(&decompiled)? {
+                let path = entry?.path();
+                let stem = path
+                    .file_stem()
+                    .and_then(OsStr::to_str)
+                    .unwrap_or_default()
+                    .to_string();
+                let ext = path
+                    .extension()
+                    .and_then(OsStr::to_str)
+                    .unwrap_or_default()
+                    .to_string();
+                if matches!(ext.as_str(), "utf" | "sjs") && !stem.contains('_') {
+                    targets.push((stem.to_ascii_uppercase(), path, ext));
+                }
+            }
+            targets.sort_by(|a, b| a.0.cmp(&b.0));
+        }
+    }
+
+    let mut fatal = 0usize;
+    let mut warned = 0usize;
+    let mut repaired = 0usize;
+    let mut skipped = 0usize;
+
+    for (scene, path, ext) in targets {
+        let Some(reference_path) = resource_audit::reference_file(&reference_dir, &scene, &ext)
+        else {
+            skipped += 1;
+            continue;
+        };
+        let current = resource_audit::read_resource(&path)?;
+        let reference = resource_audit::read_resource(&reference_path)?;
+        let report = resource_audit::audit(&scene, &current, &reference);
+
+        if report.is_fatal() {
+            fatal += 1;
+            if !report.dropped_statements.is_empty() {
+                ui::say_err(&format!(
+                    "{scene}: {} empty dialogue slot(s) {:?} -- rlc would delete those text \
+statements",
+                    report.dropped_statements.len(),
+                    report
+                        .dropped_statements
+                        .iter()
+                        .map(|(i, _)| *i)
+                        .collect::<Vec<_>>()
+                ));
+            }
+            if !report.trailing_backslash.is_empty() {
+                ui::say_err(&format!(
+                    "{scene}: {} slot(s) {:?} end with a dangling `\\` -- rlc emits a raw 0x5C \
+that escapes the string's closing quote and desyncs the VM",
+                    report.trailing_backslash.len(),
+                    report
+                        .trailing_backslash
+                        .iter()
+                        .map(|(i, _)| *i)
+                        .collect::<Vec<_>>()
+                ));
+            }
+        }
+        let has_warnings = !report.lost_page_breaks.is_empty()
+            || !report.speaker_mismatches.is_empty()
+            || !report.corrupt_character_decls.is_empty()
+            || !report.missing_character_decls.is_empty()
+            || !report.undeclared_speakers.is_empty()
+            || report.double_cr > 0;
+        if has_warnings {
+            warned += 1;
+            report.print_warnings();
+        }
+
+        if fix && (report.is_fatal() || has_warnings) {
+            let (fixed, summary) = resource_audit::autofix(&current, &reference);
+            if !summary.is_empty() {
+                let backup = path.with_extension(format!("{ext}.pre-audit.bak"));
+                if !backup.exists() {
+                    fs::copy(&path, &backup)?;
+                }
+                fs::write(&path, fixed.as_bytes())?;
+                repaired += 1;
+                ui::say_ok(&format!(
+                    "{scene}: filled {:?}, fixed dangling backslash {:?}, restored \\p {:?}, \
+#character {:?}, repaired {} speaker tag(s), collapsed {} doubled CR (backup: {})",
+                    summary.filled,
+                    summary.dangling_backslash,
+                    summary.page_breaks,
+                    summary.characters,
+                    summary.speaker_tags,
+                    summary.double_cr,
+                    backup.display()
+                ));
+            }
+        }
+    }
+
+    println!(
+        "\nAudit finished: {fatal} scene(s) with fatal structural damage, {warned} with \
+warnings, {repaired} repaired, {skipped} skipped (no pristine resource)."
+    );
+    if fatal > 0 && !fix {
+        return Err(
+            "resource audit failed -- run the same command with --fix, or repair the listed \
+slots by hand (put `\\ ` in them)"
+                .into(),
+        );
+    }
+    Ok(())
+}
+
 pub fn run_github_ci_build(root: &Path) -> Result<()> {
     ui::say_header("============================================================");
     ui::say_header("  CLANNAD Thai Patch — Automated GitHub Actions CI/CD Build");
@@ -2143,6 +2663,11 @@ pub fn run_github_ci_build(root: &Path) -> Result<()> {
         mapping: load_mapping(&mapping_file)?,
         mapping_path: mapping_file,
         game_dir: None,
+        // CI has the pristine resources checked out next to the project, so the
+        // structural audit runs there too -- a broken slot must fail the build.
+        reference_dir: resource_audit::find_reference_dir(root, None),
+        skip_audit: false,
+        gameexe: game_rules::gameexe_ini_path(root, None),
     };
 
     let mut scenes = Vec::new();

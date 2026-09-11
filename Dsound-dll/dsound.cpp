@@ -47,7 +47,17 @@ std::wstring g_WindowCaptionOverride = L"";
 // of the click issue (as opposed to being a separate, unrelated cosmetic bug)
 // is still unconfirmed. Set EnableCaptionEnforcer=0 in PatchConfig.ini to
 // disable this thread entirely and isolate that variable in testing.
-bool g_EnableCaptionEnforcer = true;
+// Default changed 2026-09-11 from true to false: confirmed against the
+// decompiled 2026-08-05 known-good dsound.dll (dsound-decompile.c) that the
+// original default is "0" (off). CaptionEnforcerThread's SetWindowTextW
+// readback check was already documented above as failing on effectively
+// every attempt (~2x/sec) - it was stomping the correct title that
+// SetInitialCaptionThread had already set once at startup, which is what
+// broke the window title after this default was flipped to true at some
+// point after 2026-08-05. Re-enable via PatchConfig.ini
+// (EnableCaptionEnforcer=1) only if a specific title-desync symptom needs
+// it and the readback bug above has actually been fixed first.
+bool g_EnableCaptionEnforcer = false;
 
 // Diagnostic-only: when true, log EVERY CreateFileA/FindFirstFileA call, not
 // just Gameexe.ini, plus extra window/message tracing added for the
@@ -467,6 +477,115 @@ std::wstring ConvertAndTranslate(const char* src) {
     if (wstr == L"再生しない") return L"Cancel";
     
     return wstr;
+}
+
+// --- PUA -> real Thai Unicode decode, for text bound for native Win32 UI
+// chrome (window title, MessageBox) rather than the game's own dialogue
+// rendering path. ---
+//
+// ConvertAndTranslate() above correctly produces PUA (Private Use Area)
+// codepoints for our compiled Thai text - that's exactly what the game's own
+// custom-patched font (loaded via LoadFonts()) has real glyphs for, and it's
+// the right output for anything drawn through the game's own text renderer.
+// But native OS-drawn UI (the window title bar, MessageBoxW) never touches
+// that custom font - it uses whatever font the current Windows theme
+// provides for its own chrome, which has no glyphs at our PUA codepoints,
+// so PUA text shows as tofu boxes there specifically (this is why in-game
+// dialogue renders fine but the window title's engine-appended date suffix
+// doesn't - see 2026-09-11 dsound.dll investigation notes).
+//
+// The known-good 2026-08-05 build (see dsound-decompile.c,
+// DecodePuaForCaption) had exactly this: a second decode pass, applied only
+// to text handed to native Win32 UI, that maps each PUA codepoint back to
+// its real Thai Unicode cluster so the OS's own Thai-capable font (e.g.
+// Leelawadee UI, bundled since Windows 10) can render it. This is a
+// from-scratch reimplementation of that idea against our own pipeline's data
+// - not a port of the decompiled machine code - using the SAME
+// thai_pua_mapping.json "pua_to_cluster" table the Rust build pipeline
+// already syncs to the game root (see compile-all's "[OK] Synced
+// thai_pua_mapping.json" step), so there's exactly one source of truth for
+// the PUA<->Thai relationship.
+std::map<wchar_t, std::wstring> g_PuaToThaiMap;
+
+std::wstring Utf8ToWide(const std::string& s) {
+    if (s.empty()) return L"";
+    int len = MultiByteToWideChar(CP_UTF8, 0, s.c_str(), (int)s.size(), nullptr, 0);
+    if (len <= 0) return L"";
+    std::wstring w(len, L'\0');
+    MultiByteToWideChar(CP_UTF8, 0, s.c_str(), (int)s.size(), &w[0], len);
+    return w;
+}
+
+// Minimal ad-hoc parser for the flat {"0xXXXX": "cluster", ...} shape of
+// thai_pua_mapping.json's "pua_to_cluster" object - not a general JSON
+// parser, deliberately: this project's build pipeline controls the exact
+// shape of this file (see Rust-Tool's own writer), so a full JSON library
+// dependency isn't worth it for one flat string->string table.
+void LoadPuaToThaiMap() {
+    std::wstring path = L".\\thai_pua_mapping.json";
+    FILE* f = nullptr;
+    if (_wfopen_s(&f, path.c_str(), L"rb") != 0 || !f) {
+        Log(L"LoadPuaToThaiMap: FAILED to open " + path + L" - caption text with Thai will show as tofu");
+        return;
+    }
+    std::string content;
+    char buf[4096];
+    size_t n;
+    while ((n = fread(buf, 1, sizeof(buf), f)) > 0) {
+        content.append(buf, n);
+    }
+    fclose(f);
+
+    size_t sectionPos = content.find("\"pua_to_cluster\"");
+    if (sectionPos == std::string::npos) {
+        Log(L"LoadPuaToThaiMap: \"pua_to_cluster\" key not found in thai_pua_mapping.json");
+        return;
+    }
+    size_t braceStart = content.find('{', sectionPos);
+    size_t braceEnd = (braceStart == std::string::npos) ? std::string::npos : content.find('}', braceStart);
+    if (braceStart == std::string::npos || braceEnd == std::string::npos) {
+        Log(L"LoadPuaToThaiMap: malformed \"pua_to_cluster\" object");
+        return;
+    }
+
+    size_t pos = braceStart + 1;
+    int count = 0;
+    while (pos < braceEnd) {
+        size_t keyStart = content.find('"', pos);
+        if (keyStart == std::string::npos || keyStart > braceEnd) break;
+        size_t keyEnd = content.find('"', keyStart + 1);
+        if (keyEnd == std::string::npos || keyEnd > braceEnd) break;
+        std::string key = content.substr(keyStart + 1, keyEnd - keyStart - 1);
+
+        size_t valStart = content.find('"', keyEnd + 1);
+        if (valStart == std::string::npos || valStart > braceEnd) break;
+        size_t valEnd = content.find('"', valStart + 1);
+        if (valEnd == std::string::npos || valEnd > braceEnd) break;
+        std::string val = content.substr(valStart + 1, valEnd - valStart - 1);
+
+        wchar_t codepoint = (wchar_t)strtoul(key.c_str(), nullptr, 16);
+        if (codepoint != 0) {
+            g_PuaToThaiMap[codepoint] = Utf8ToWide(val);
+            count++;
+        }
+
+        pos = valEnd + 1;
+    }
+    Log(L"LoadPuaToThaiMap: loaded " + std::to_wstring(count) + L" PUA->Thai entries");
+}
+
+// Decode PUA codepoints back to real Unicode Thai text. Characters not in
+// the map (ASCII, punctuation, kanji, etc.) pass through unchanged, so this
+// is always safe to call even on text with no Thai in it at all.
+std::wstring DecodePuaForCaption(const std::wstring& input) {
+    if (g_PuaToThaiMap.empty()) return input;
+    std::wstring out;
+    out.reserve(input.size());
+    for (wchar_t c : input) {
+        auto it = g_PuaToThaiMap.find(c);
+        out += (it != g_PuaToThaiMap.end()) ? it->second : std::wstring(1, c);
+    }
+    return out;
 }
 
 // --- Detoured Hook Definitions ---
@@ -985,7 +1104,14 @@ BOOL WINAPI DetourSetWindowTextA(HWND hWnd, LPCSTR lpString) {
     // this function) is force-set now; every later SetWindowTextA call from
     // the engine passes through with Thai translation only, exactly like the
     // real dsound.dll would have let it through.
-    return SetWindowTextW(hWnd, translated.c_str());
+    //
+    // 2026-09-11: this is also the confirmed path for the engine's own
+    // date-suffix append to the title bar (same "Main menu" mechanism above,
+    // just with a date string instead) - translated is PUA-encoded at this
+    // point (see ConvertAndTranslate), which the OS titlebar can't render.
+    // Decode it back to real Thai Unicode before it reaches the native UI.
+    std::wstring forTitle = DecodePuaForCaption(translated);
+    return SetWindowTextW(hWnd, forTitle.c_str());
 }
 
 // 8. SetDlgItemTextA detour (FUN_10020770)
@@ -1604,7 +1730,7 @@ bool LoadProxyDLL(HMODULE hModule) {
     // Isolation-test flag for the Dangopedia/Achievements investigation - "0"
     // disables CaptionEnforcerThread entirely. See comment above
     // g_EnableCaptionEnforcer's declaration.
-    GetPrivateProfileStringW(L"Initial", L"EnableCaptionEnforcer", L"1", buffer, MAX_PATH, configPath.c_str());
+    GetPrivateProfileStringW(L"Initial", L"EnableCaptionEnforcer", L"0", buffer, MAX_PATH, configPath.c_str());
     g_EnableCaptionEnforcer = (buffer[0] == L'1');
 
     // Fixes the "Thai text too spaced out" issue - default confirmed from
@@ -1639,6 +1765,7 @@ bool LoadProxyDLL(HMODULE hModule) {
     LoadTranslationTable();
     LoadFonts();
     LoadGameExeIni();
+    LoadPuaToThaiMap();
 
     std::wstring dllName = modulePath;
     std::transform(dllName.begin(), dllName.end(), dllName.begin(), ::tolower);

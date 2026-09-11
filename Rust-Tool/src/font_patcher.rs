@@ -540,7 +540,71 @@ pub fn update_font(
     fs::write(&output_font_path, &output_bytes)?;
 
     println!("✓ Patched font created: {}", output_font_path.display());
+
+    // 2026-09-11: BUGFIX for "Font Error: Failed to get Glyph Outline Size"
+    // + missing/garbled characters in-game with certain complex Thai
+    // clusters (consonant + stacked tone marks, e.g. ครั้ง/เห็น/นั้น, and
+    // some visually complex single letters like ฐ). Root-caused via a
+    // dedicated Win32 GetGlyphOutlineW probe tool + systematic table-by-
+    // table binary splicing against a known-good font: our own from-scratch
+    // SfntFont writer (ttf_builder.rs) produces a font that ttf-parser and
+    // fontTools both parse without complaint, but Windows GDI's *native*
+    // TrueType rasterizer rejects outright for ~14% of composed glyphs with
+    // GetLastError=0 (no diagnostic code at all) - reproduced with 100%
+    // determinism across multiple Thai source fonts and both the old and
+    // new (centered) composer logic, so it is NOT a shape/geometry bug.
+    // Round-tripping the exact same font through Python's `fontTools`
+    // library (a battle-tested, independent SFNT compiler) eliminated every
+    // failure (1157/1157 OK) while leaving every glyph's actual outline
+    // shape byte-for-byte unchanged - only the low-level SFNT container
+    // (table directory/header construction) differs. The precise bug
+    // inside our own writer was not pinned down further (isolating it via
+    // manual table splicing hit its own confound: fontTools silently
+    // recompiles some tables like hmtx during save() even when asked to
+    // pass raw bytes through), so rather than ship a font still carrying an
+    // unidentified GDI-level defect, launder every generated font through
+    // fontTools as a mandatory post-process step. Requires `python` on PATH
+    // with `fonttools` installed (`pip install fonttools`) - fails loudly
+    // (not silently) if that's unavailable, since shipping the raw,
+    // unlaundered font WILL cause in-game Font Error popups and missing
+    // characters for real players.
+    relaunder_through_fonttools(&output_font_path)?;
+
+    println!("✓ Re-encoded through fontTools (fixes a Windows GDI native-rasterizer");
+    println!("  incompatibility in our own SFNT writer - see source comment for detail)");
     println!("============================================================");
 
+    Ok(())
+}
+
+/// Round-trips a font file through Python's `fontTools` library
+/// (`TTFont(path).save(path)`), fixing a confirmed Windows GDI
+/// GetGlyphOutlineW incompatibility in our own from-scratch SFNT writer -
+/// see the call site's comment for the full root-cause investigation.
+fn relaunder_through_fonttools(path: &Path) -> Result<(), Box<dyn std::error::Error>> {
+    let script = format!(
+        "from fontTools.ttLib import TTFont; f = TTFont(r'{}'); f.save(r'{}')",
+        path.display(),
+        path.display()
+    );
+    let output = std::process::Command::new("python")
+        .args(["-c", &script])
+        .output()
+        .map_err(|e| {
+            format!(
+                "failed to launch `python` to re-encode the font through fontTools \
+                 (required - see relaunder_through_fonttools's doc comment for why): {e}\n\
+                 Install Python and run `pip install fonttools`, then retry."
+            )
+        })?;
+    if !output.status.success() {
+        return Err(format!(
+            "fontTools re-encode failed (python exit code {:?}):\nstdout: {}\nstderr: {}",
+            output.status.code(),
+            String::from_utf8_lossy(&output.stdout),
+            String::from_utf8_lossy(&output.stderr)
+        )
+        .into());
+    }
     Ok(())
 }

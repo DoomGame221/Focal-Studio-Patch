@@ -1,0 +1,1787 @@
+// Resources for SEEN7100.TXT
+
+#character '男'
+#character '＊Ｂ'
+#character '作業員'
+#character '春原'
+#character '芳野'
+#character '渚'
+#character '早苗'
+#character '伊吹'
+#character '秋生'
+
+<0000> Just ahead is a car, and right beside it a man in overalls, wearing a helmet.
+<0001> There's also a light pickup truck parked at the side of the road.
+<0002> Was there an accident?
+<0003> \{男}Over here. Just take a look at this.
+<0004> The young man pointed at the hood of the car.
+<0005> When I come up closer and take a look, I see there's a round dent right in the center of the hood.
+<0006> \{\m{B}}And?
+<0007> \{男}And so, when I looked up after seeing this, I found this construction worker guy on his ladder.
+<0008> I look up. There's a ladder placed up against a street light.
+<0009> Maybe he was repairing the street light when it happened?
+<0010> \{作業員}I said it before and I'll say it again...
+<0011> \{作業員}I would never make such a blunder as to drop one of my tools.
+<0012> \{作業員}Even if I were to do so, I wouldn't then engage in such ungraceful conduct as to try and hide it.
+<0013> \{男}Don't you think you coulda just made a mistake without knowing?
+<0014> \{男}Right? You think so too, right?
+<0015> The man looks over to me.
+<0016> \{男}This person was doing construction work RIGHT above my car.
+<0017> \{男}He keeps insisting he didn't drop anything, but how the hell else did this dent get here?
+<0018> \{男}You tell me which of us sounds more rational.
+<0019> \{\m{B}}I dunno...
+<0020> \{男}You dunno...? What, so you don't have any common sense, either...? Man...
+<0021> To be honest, I really don't care either way.
+<0022> I'd never have come along with this guy if I'd known he was going to drag me into this.
+<0023> \{男}Lemme call your company, then. I'll just explain to them the situation.
+<0024> Looks like he's got no need for me anymore.
+<0025> Leave
+<0026> See what happens for a bit longer
+<0027> I take my leave without saying a word.
+<0028> The two men probably didn't notice. At the very least, they didn't call out to me.
+<0029> \{作業員}I don't mind paying for your repair bill, if that is what you want.
+<0030> \{作業員}However... In due time, I do hope you'll look back on this, and give it a another good thought.
+<0031> \{作業員}On whether what that electrician said back then was truly a lie or not...
+<0032> \{作業員}Do this in the place you feel most comfortable.
+<0033> \{作業員}That's right. Do it with your loved one right there by your side.
+<0034> \{男}Huh...? Just what're you talking about...?
+<0035> \{作業員}People hurt each other constantly in their day-to-day life.
+<0036> \{作業員}So it's understandable that you would be suspicious of others.
+<0037> \{作業員}However, there's nothing sadder... than coming to a point where you can't believe in anything at all.
+<0038> \{作業員}To no longer be able to believe anyone... That would be the same as losing the ability to feel other people's love.
+<0039> \{作業員}It would be the same as becoming completely alone.
+<0040> \{作業員}Tell me... how much can any of us do on our own?
+<0041> The man in overalls slowly walks up to the car's owner, continuing to speak rhetorically.
+<0042> \{作業員}Just how far could people walk, all on their own?
+<0043> \{作業員}How about you...? Haven't you been going through hardships because you're all alone, too?
+<0044> \{作業員}Haven't you lived an utterly menial life up until now?
+<0045> \{作業員}Are you able to laugh sincerely?!
+<0046> \{男}...Ha, haha... probably, yeah...
+<0047> The man responds with a dry laugh.
+<0048> \{作業員}Hmph... I see...
+<0049> \{作業員}So someone does love you.
+<0050> \{作業員}Well, then...
+<0051> \{作業員}Please continue living a strong life, so that love will never fade.
+<0052> \{男}O-Okay...
+<0053> What a guy, to be able to spit out all these corny lines so grandly like that...
+<0054> Even while wearing a helmet...
+<0055> \{作業員}So that love may continue shining down on you... I will work.
+<0056> He tries to climb the ladder again.
+<0057> \{男}No, wait! The phone number!
+<0058> \{作業員}Hm, that's right. You wanted my office's phone number, didn't you...
+<0059> \{男}Yeah, that's right!
+<0060> \{作業員}Will a business card do?
+<0061> \{男}Yeah.
+<0062> \{\m{B}}Hey.
+<0063> I was holding my hand over the dent on the car's hood, looking at it closely.
+<0064> \{\m{B}}It looks like it was actually a cat.
+<0065> \{男}...
+<0066> \{作業員}...What was?
+<0067> The guy in work clothes is the one that responds.
+<0068> \{\m{B}}You see this dented part? If you look at it from this angle, you can see footprints.
+<0069> \{\m{B}}Don't you think it could have just jumped down from this wall over here?
+<0070> \{男}...
+<0071> The two exchange glances.
+<0072> The construction worker walks up next to me and takes a close look.
+<0073> \{作業員}...It's true.
+<0074> \{男}Eeh...?!
+<0075> The young man comes up beside us, too, squinting.
+<0076> \{男}...Ah, it really is...
+<0077> The construction worker pats the man on the shoulder tenderly.
+<0078> \{作業員}Well, these kinds of things happen, too.
+<0079> \{男}Haha... Yeah, sorry for the false accusation...
+<0080> The young man gets into the driver's seat and drives away quickly, as if trying to escape.
+<0081> \{\m{B}}...
+<0082> \{作業員}*Sigh*
+<0083> The construction worker takes a deep breath, and takes a look at his watch.
+<0084> \{作業員}Hm... This isn't good...
+<0085> \{作業員}You, are you free?
+<0086> He looks at me and asks.
+<0087> \{\m{B}}Huh? Well, yeah...
+<0088> \{作業員}Good. Please assist me.
+<0089> \{\m{B}}With what?
+<0090> \{作業員}With installing one more street light on the opposite side.
+<0091> \{\m{B}}What? Why're you asking ME?
+<0092> \{作業員}I don't have much time left. Not to mention you're quite young, so you should be more than strong enough.
+<0093> \{作業員}You'll get paid for it, too. That's reason enough, right?
+<0094> Help
+<0095> Refuse
+<0096> \{\m{B}}That's not what I mean. What I mean is that you shouldn't be suddenly asking some random novice to help you.
+<0097> \{\m{B}}As if I could help you just like that.
+<0098> \{作業員}I will take care of the difficult parts.
+<0099> \{\m{B}}Even if so... I just think it's kind of senseless.
+<0100> \{作業員}I see... Well, I won't force you to help me.
+<0101> It looks like he's reasonable.
+<0102> \{\m{B}}Well, I'll be going now.
+<0103> \{作業員}Yeah. Thank you for earlier.
+<0104> After hearing those words of gratitude, I take my leave.
+<0105> \{\m{B}}Well, if it's not for free, then... all right.
+<0106> I decide to help him.
+<0107> \{\m{B}}But it looks like you've been installing them rather than repairing them, huh?
+<0108> \{作業員}Yeah.
+<0109> It's a country road I'm rather familiar with.
+<0110> And that road is now going to change. I kind of feel resistant to it.
+<0111> \{\m{B}}Do we even need street lights here...?
+<0112> When I say this, the construction worker looks at me, puzzled.
+<0113> \{作業員}It would obviously be far safer to have them.
+<0114> \{作業員}It's pitch black in this area after dark.
+<0115> \{\m{B}}That may be true, but still.
+<0116> \{作業員}A town is a place where people live, after all. It should be changing in ways that will make people's lives better.
+<0117> \{\m{B}}Ain't that just oppressive?
+<0118> \{作業員}That's another odd thing to say.
+<0119> \{作業員}Doesn't the street itself exist primarily for people to begin with?
+<0120> \{\m{B}}Well, yeah... I just kinda...
+<0121> \{作業員}Have you decided against helping me, then?
+<0122> \{\m{B}}Nah, I'll help.
+<0123> I really shouldn't care about this sort of thing, anyway.
+<0124> \{作業員}All right. Let's get right to it, then.
+<0125> .........
+<0126> ......
+<0127> ...
+<0128> \{作業員}Well done. You helped me a great deal.
+<0129> ...I can't move my arms.
+<0130> It's because I was holding up the street light the entire time.
+<0131> And not only that, but even just standing on top of the ladder in an unstable position has all but whittled down my stamina.
+<0132> My thighs are all swollen, and even my calves are aching.
+<0133> It was all I could do to plunge to the ground and try to calm my breathing.
+<0134> I used to have confidence in my stamina, but right now I felt so horrible, keeping up appearances is the last thing on my mind.
+<0135> \{\m{B}}Is this actually even a job you're supposed to do with just two people?!
+<0136> I spit out these words while still gasping for breath.
+<0137> \{作業員}This was your first time working? In that case, I suppose it's only natural.
+<0138> \{作業員}No matter what job you perform, this amount of work isn't out of the ordinary.
+<0139> He'd probably been working far harder than me, yet he manages to say this with a cool expression on his face.
+<0140> And with that, I'm finally made to realize.
+<0141> How comfortably I'd truly been living up until now.
+<0142> I am so fatigued right now, all the petty anxieties that I'd been fretting over in my life just look absurd to me.
+<0143> So becoming part of society means throwing yourself into this kind of lifestyle?
+<0144> I had imagined it before... but this went even further than all of my imaginings.
+<0145> Not to mention the man standing before is a young man, not far from my own age.
+<0146> For a man like that to be able to easily exclaim "This amount of work isn't out of the ordinary" was also quite a shock to me.
+<0147> \{作業員}What's wrong? You seem depressed.
+<0148> \{\m{B}}N-Nothing...
+<0149> \{作業員}Still, you were quite useful back there.
+<0150> He pats me on the shoulder, maybe trying to be considerate, telling me not to worry about it.
+<0151> \{作業員}It would have taken more time if I'd worked with any other new employee. I'd say your stamina is actually quite good.
+<0152> \{\m{B}}That so...
+<0153> I don't feel better at all.
+<0154> \{作業員}*Sigh* ...So there's still two more left for today...
+<0155> The man twists his neck, making an audible sound.
+<0156> I can't believe it. This man is going to do this two more times?
+<0157> Not to mention he may well have been working all morning, too.
+<0158> \{作業員}I'll come back when I'm done. I'll pay you then.
+<0159> \{\m{B}}Okay...
+<0160> \{作業員}Sorry to keep you waiting.
+<0161> \{\m{B}}No, I only just got here myself.
+<0162> \{作業員}Here, payment for your job. And sorry, I was only able to get you half.
+<0163> \{作業員}I was told there was no way you'd get full pay when you haven't even worked a single day.
+<0164> The man presented me with a gray envelope.
+<0165> On the bottom is written the company's name or something.
+<0166> I open the envelope, my arm still burning with pain. One, two, three, f...
+<0167> \{\m{B}}Wait, is this really right?
+<0168> \{作業員}Hm? I think it is.
+<0169> I give the man the envelope to look at.
+<0170> \{作業員}That's the right amount. Is it not enough?
+<0171> No, just the opposite. No matter how I look at it, it seems like far too much.
+<0172> And apparently this is only half the normal amount.
+<0173> Imagine if I'd actually gotten the full amount.
+<0174> With this sum of money, I could actually put food on the table all by myself.
+<0175> Though, that kind of thinking may be naive.
+<0176> Given how quickly I get bored with things, I'm not cut out for a job like this.
+<0177> I'm sure I'd just get tired of it and end up quitting.
+<0178> Though I wonder what kind of place I WOULD fit in, then...
+<0179> I shake my head.
+<0180> I really don't want to start thinking about that.
+<0181> I'll probably just let myself end up where the wind takes me.
+<0182> For now, let's just enjoy the present...
+<0183> \{作業員}Come to think of it, I don't think I've properly introduced myself.
+<0184> \{作業員}I'll give you my business card.
+<0185> \{作業員}I'm Yoshino.
+<0186> \{\m{B}}I'm 
+<0187> .
+<0188> I take his business card. On it is written the name of the electric company, along with his name, "Yusuke Yoshino."
+<0189> \{作業員}Hey, I've gotta get going.
+<0190> The construction worker takes his tools, and starts walking to his truck that's parked on the other side.
+<0191> He gets in, looks my way, and raises his hand in farewell before finally leaving, accompanied by the low roar of the engine.
+<0192> \{\m{B}}...
+<0193> I drop my gaze once more to the business card in my hand.
+<0194> \{\m{B}}(...Yusuke Yoshino.)
+<0195> \{\m{B}}(I think I've seen this name somewhere before...)
+<0196> But where?
+<0197> I can't quite remember.
+<0198> \{\m{B}}(I guess I'll go ask Sunohara or something...)
+<0199> \{\m{B}}I seriously feel I've heard that guy's name somewhere before.
+<0200> Once I'm settled down in my usual spot, I immediately start talking about the construction worker.
+<0201> \{春原}Well, it's a pretty small town, after all. It's not that unlikely that you've met him before.
+<0202> \{\m{B}}No, what I mean is that I didn't recognize his face, just his name...
+<0203> \{春原}Huh. What was his name, then?
+<0204> \{\m{B}}Hmm... Crap, I forgot.
+<0205> \{春原}Try and remember. Didn't you get a business card or something?
+<0206> \{\m{B}}I did.
+<0207> \{春原}Go grab it.
+<0208> \{\m{B}}Why don't you go grab it?
+<0209> \{春原}Where is it, then?
+<0210> \{\m{B}}In my pants' pocket.
+<0211> \{春原}Just how lazy can you be?!
+<0212> \{\m{B}}All right, fine...
+<0213> I grab my wallet, and take out the business card that I'd put in there along with the paycheck.
+<0214> \{\m{B}}Yeah... here it is. Yoshino... Yusuke.
+<0215> \{春原}Yoshino... Yusuke?
+<0216> \{\m{B}}Yeah. See here?
+<0217> Sunohara violently snatches the business card from my hands and looks at it intensely.
+<0218> \{春原}How'd he look?
+<0219> \{\m{B}}Huh? How he looked...? I only really remember he had a stern look to him... Well, I guess he was also kind of handsome.
+<0220> \{春原}Anything else?
+<0221> \{\m{B}}And... he kept saying these corny lines all grandly.
+<0222> \{\m{B}}Stuff like, "Haven't you lived an utterly menial life up until now?!" or "Are you able to laugh sincerely?!"
+<0223> \{春原}Gaaaaah!
+<0224> \{春原}That's the legendary MC. In the flesh...
+<0225> \{春原}What, so these days he's working as an electrician in a shoddy town like this...?
+<0226> \{\m{B}}These days? Did he used to do something else?
+<0227> \{春原}This guy used to be a professional musician. He's even released CDs!
+<0228> \{\m{B}}Seriously...?
+<0229> \{春原}Yeah. He really had a cult following. He was never on TV, but his albums still sold like crazy.
+<0230> \{春原}You probably heard about him on the radio.
+<0231> \{\m{B}}Maybe I did...
+<0232> \{春原}I bet I've got a tape of his somewhere. You wanna hear?
+<0233> \{\m{B}}Sure...
+<0234> Sunohara digs out a 
+<0235> \ out from the bottom of a cardboard box.
+<0236> \{春原}My little sister really loved him.
+<0237> \{\m{B}}Little sister?!
+<0238> \{春原}Yeah, my little sister. Didn't I tell you I had one of those?
+<0239> \{\m{B}}No you didn't... So c'mon, why don't you tell me all about her?
+<0240> \{春原}Wait, somehow I feel the topic's changed here...
+<0241> \{\m{B}}Oh, yeah... that's right.
+<0242> It's SUNOHARA'S little sister, anyway. So she's probably some kind of monster.
+<0243> When I think of it that way, my interest fades instantly.
+<0244> \{春原}Here, just listen to this.
+<0245> \{\m{B}}Yeah.
+<0246> I put the cassette into the portable tape recorder, plug in the earphones, and press the play button.
+<0247> \{\m{B}}...
+<0248> It's not what I expected from something Sunohara's monster-like little sister likes. It's just a normal rock song.
+<0249> No, I actually wouldn't call it normal. It's actually rather good.
+<0250> No, I actually wouldn't even call it rather good. It's actually pretty damn good.
+<0251> When I try also listening to the lyrics, I almost find myself bursting into tears, despite the music itself being quite intense.
+<0252> I wonder what it is...
+<0253> Maybe "empathy" is the word I'm looking for.
+<0254> I take out the earphones.
+<0255> \{春原}Pretty good, right?
+<0256> \{\m{B}}I see... So listening to this, she was finally able to gain an affinity for humans...
+<0257> \{春原}Who?
+<0258> \{\m{B}}Your little sister.
+<0259> \{春原}She's a human herself to begin with!
+<0260> \{\m{B}}Sorry 'bout that. My imagination went kind of crazy, and your little sister ended up a monster.
+<0261> \{春原}Just how crazy can your imagination go...
+<0262> \{春原}But anyway, what do you think about his music?
+<0263> \{\m{B}}Yeah, it was good.
+<0264> \{春原}Yeah. It's pretty bangin', right?
+<0265> \{春原}My little sister really loved him, but when I tried listening to him, I found it wasn't all that bad, either.
+<0266> \{春原}It still ain't got nothing on 
+<0267> , though.
+<0268> \{春原}And this is actually a favorite mixtape of mine that my little sister made especially for me.
+<0269> *Squeak* *Squeak*
+<0270> \{\m{B}}Hm? Why's the tape making a strange sound?
+<0271> \{\m{B}}Oh, looks like it's stuck.
+<0272> \{春原}Huh?
+<0273> \{\m{B}}Guess I'll pull it back out.
+<0274> \{春原}NO, DOOOOOOOON'T!!
+<0275> I open the recorder, grab the tape, and give it a good pull.
+<0276> *Fwish fwish frisssssssssssh*
+<0277> The ribbon flutters around like seaweed, covering the entire floor.
+<0278> \{春原}AAAAAAAAAAAaaaaaaahh──! The mixtape my little sister made for me!!
+<0279> \{春原}Just what the hell do you think you're doing─?!
+<0280> \{\m{B}}Calm down, now. Isn't the guy himself right here in this town?
+<0281> \{春原}How's that supposed to help?!
+<0282> \{\m{B}}Doesn't that give you some peace of mind?
+<0283> \{春原}No, it doesn't!
+<0284> \{春原}Damn it all! I'm gonna destroy one of your treasures, too, then!
+<0285> \{春原}How about one of your mixtapes?! I'll take a mixtape that has the opening interviews of your favorite porn movies, and smash it into pieces!
+<0286> \{\m{B}}Now, now, just calm down. At the very least, pointless sections like that aren't going in any mixtapes I'd make.
+<0287> \{\m{B}}But seriously, I mean, we've got the person himself right in this town, so why don't you just borrow his CDs? You can just make another mixtape just like your old one.
+<0288> \{春原}Borrow CDs from the artist himself...?
+<0289> \{\m{B}}Yeah. He should have them, right?
+<0290> \{春原}Well, it'd be crazy if he didn't have them, but...
+<0291> \{春原}But borrowing them from the artist himself just sounds like such an amazingly out-of-the-box idea... It's almost crazy... 
+<0292> \{\m{B}}Yeah, but with the actual guy himself here... we could probably do even more than that.
+<0293> \{春原}Yeah, I bet that little sister of mine'd love it if I got his autograph, too.
+<0294> \{\m{B}}Yeah, I bet. So let's go with that.
+<0295> \{春原}...You just totally changed the topic there, didn't you?
+<0296> \{\m{B}}Nah, of course not! I totally want to hear your little sister as she expresses her delight.
+<0297> \{\m{B}}Like, "Keh keh keeeeeeeeeeeeeh!!"
+<0298> \{春原}Who the hell laughs like that?!
+<0299> \{\m{B}}So hey, let's go see him right now. He might still be around.
+<0300> \{春原}Man... all right. Seriously, I'm counting on you for this.
+<0301> We get up, and immediately move into action.
+<0302> \{春原}I actually just remembered something...
+<0303> As we leave the dorm, Sunohara stops walking.
+<0304> \{\m{B}}Hm? What's up?
+<0305> \{春原}It might be bad if we start talking to him about music right now...
+<0306> \{\m{B}}Why?
+<0307> \{春原}Well, as you saw yourself, he's no longer doing music these days...
+<0308> \{春原}I heard that by the end of his career, he'd pretty well run himself to ruin.
+<0309> \{春原}It was so bad, any fans of his that know about it wouldn't dare bring it up.
+<0310> \{\m{B}}But we aren't fans.
+<0311> \{春原}You really don't fear anything, do you...
+<0312> \{\m{B}}In other words, I don't care, no matter how badly he takes it.
+<0313> \{春原}Well, you might not care, but I actually do...
+<0314> \{\m{B}}Why?
+<0315> \{春原}Well, I need to get his autograph...
+<0316> \{\m{B}}Oh, yeah, you've got a thing for your sister.
+<0317> \{春原}No I don't! I just want to make her grateful to me!
+<0318> \{春原}It'd be useful for later, don'tcha think?
+<0319> \{\m{B}}Yeah, let's go with that.
+<0320> \{春原}So yeah. Let's not ask him directly.
+<0321> \{\m{B}}Then what are you saying we should do?
+<0322> \{春原}We'll cleverly test the waters.
+<0323> \{\m{B}}And how are we going to do that?
+<0324> \{春原}Let's see... We could tell him we're in a band, and see how he reacts or something.
+<0325> \{春原}After we've started up the conversation, we'll casually mention Yusuke Yoshino is one of our favorite artists.
+<0326> \{春原}And if he doesn't still feel bad about it, he'll tell us who he is.
+<0327> \{春原}"Actually... I am that very Yusuke Yoshino!"
+<0328> \{春原}If that happens, I'm sure he'll give us his autograph.
+<0329> \{\m{B}}True... it would be nice if things went that well.
+<0330> \{春原}You'd better do your part in this.
+<0331> \{春原}We're only doing this because you went and destroyed my mixtape.
+<0332> \{\m{B}}Just what am I supposed to do, then?
+<0333> \{春原}Just match my story, and say you're in a band with me.
+<0334> \{\m{B}}Is it okay if I just say I play the triangle?
+<0335> \{春原}That doesn't seem like it'd fit a band...
+<0336> \{\m{B}}I guess I'll just be our maestro, then.
+<0337> \{春原}A band's not gonna have one of those. We're not a chorus...
+<0338> \{\m{B}}Then what do you want me to do?
+<0339> \{春原}The drums.
+<0340> \{\m{B}}I dunno how to play the drums.
+<0341> \{春原}That doesn't matter, just pretend. All you need to do is ask leading questions and it'll work out.
+<0342> \{\m{B}}We'll be talking to a former pro, you know? He'll find out the moment he asks me.
+<0343> \{春原}Well, we're just amateurs, so it shouldn't matter if we don't know that much.
+<0344> \{春原}If he asks you something, you can just answer him with, "Playing the drums is quite like playing whack-a-mole, don'tcha think?"
+<0345> \{\m{B}}Would things really work out that way...?
+<0346> \{春原}Yeah. And I'll be on the guitar!
+<0347> \{\m{B}}Isn't he on the guitar, too? Won't it be bad if you choose the same instrument as him?
+<0348> \{春原}Quite the opposite. The conversation wouldn't get rolling if I didn't play the same instrument.
+<0349> \{\m{B}}How are you going to have a conversation about playing the guitar when you can't even play it...
+<0350> \{春原}It'll work out, one way or another. Just you watch.
+<0351> With regained enthusiasm, he starts walking.
+<0352> \{\m{B}}This is where I met him earlier.
+<0353> \{春原}Hm, he's not here.
+<0354> \{\m{B}}Yeah, because he drove away in his truck.
+<0355> \{春原}There's no way he'd be here, then.
+<0356> \{\m{B}}Yeah...
+<0357> \{\m{B}}Not here either, huh...
+<0358> \{春原}Isn't it kind of thoughtless to try and catch up with a car?
+<0359> \{\m{B}}But he said he still had some work to do, so he should still be somewhere in town.
+<0360> \{春原}Somewhere in town... just how vague can you be...?
+<0361> \{春原}Finding him's gonna be harder than finding 
+<0362> .
+<0363> We walk around more and more.
+<0364> This is the third time we've come around to the station.
+<0365> \{春原}Guess he's really not here...
+<0366> \{\m{B}}No...
+<0367> There's a truck parked here that wasn't there before.
+<0368> I can see a hint of someone working on the other side of it.
+<0369> \{\m{B}}He's here.
+<0370> \{春原}Eh?! Where?!
+<0371> \{\m{B}}Let's go!
+<0372> We approach the truck.
+<0373> \{春原}Ah, is he the man in overalls?
+<0374> \{\m{B}}Yeah.
+<0375> \{春原}Crap, I'm so nervous... I'm about to piss my pants.
+<0376> \{\m{B}}Wassup.
+<0377> I call out to the construction worker, who'd just finished putting a package onto the truck's carrying tray.
+<0378> \{芳野}...Hm?
+<0379> \{芳野}Oh, hey, thanks for before.
+<0380> That's how he responds after seeing my face.
+<0381> \{春原}Hi.
+<0382> Sunohara peeks out from behind me.
+<0383> \{芳野}Hm? Who's this?
+<0384> \{春原}I'm 
+<0385> -kun's friend, Sunohara.
+<0386> \{芳野}What is it? Have you come to help me, too?
+<0387> \{春原}No, my butt kind of hurts right now, so... Ow...!
+<0388> \{芳野}I see... Well, I hope you get well soon.
+<0389> \{春原}But I am kind of curious about your work here.
+<0390> \{芳野}Hmm...?
+<0391> \{春原}So there's a lot I'd like to ask you about. Can I?
+<0392> \{芳野}Well, I've just about finished my work here. We can talk, at least until it gets dark.
+<0393> \{春原}A'ight.
+<0394> Somehow, he's succeeded in getting on his good side.
+<0395> \{春原}We're actually going to a prep school, but we're always skipping classes, so we'll probably give up on college, anyway.
+<0396> They sit down next to each other on the bench and start talking.
+<0397> \{芳野}Hmm.
+<0398> \{春原}So I was looking for a job you can do with just a high school degree...
+<0399> \{芳野}Well, it's true the job I'm doing won't require any academic background...
+<0400> \{芳野}But you've still got a year left, don't you? Isn't it a bit too early to give up on going to university?
+<0401> As if aiming for that very question, Sunohara leans forward.
+<0402> \{春原}...Right now, it isn't studying that I want to do, but music.
+<0403> \{芳野}Music?
+<0404> \{春原}The two of us are in a band together!
+<0405> I really wonder how he's going to react to this...
+<0406> "I heard that by the end of his career, he'd pretty well run himself to ruin."
+<0407> If that's really true, then...
+<0408> \{芳野}Huh... A band...?
+<0409> ......
+<0410> \{芳野}That's pretty nice!
+<0411> He made a ridiculously good impression!
+<0412> \{芳野}What instrument do you play?
+<0413> \{春原}I'm on the guitar, and this guy's the drums.
+<0414> \{芳野}Huh, so you were playing the drums. It must be quite hard.
+<0415> \{\m{B}}Playing the drums is quite like playing whack-a-mole, don'tcha think?
+<0416> \{芳野}...
+<0417> He's looking at me with a ridiculously dubious expression...
+<0418> \{芳野}Well, the act of hitting may be the same... but I don't know about them being similar...
+<0419> \{芳野}So, you were on the guitar?
+<0420> \{春原}Yup. The guitar.
+<0421> \{芳野}Can you show me your fingers?
+<0422> \{春原}My fingers...?
+<0423> He grabs Sunohara's hand, and rubs his fingers with his own.
+<0424> \{芳野}...
+<0425> \{芳野}...Do you really play the guitar?
+<0426> \{春原}Huh...?
+<0427> ...See? He's found out.
+<0428> \{春原}I play it all the time! I'm practicing like crazy every day!
+<0429> \{芳野}I see...
+<0430> \{芳野}What kind of practice do you do?
+<0431> \{春原}Erm... I go, "kahkakah," like this...
+<0432> He moves his right hand up and down in a stroking motion.
+<0433> \{芳野}So you're still only doing 
+<0434> .
+<0435> \{春原}C-
+<0436> ? Meaning?
+<0437> \{芳野}Meaning 
+<0438> .
+<0439> \{春原}A-Ah, 
+<0440> ... Yeah, 
+<0441> \ are quite hard, aren't they?
+<0442> \{芳野}And the way you're holding it right now, I suppose you're doing 
+<0443> .
+<0444> \{芳野}Well, you can't do anything if you can't at least manage that.
+<0445> \{春原}Yeah, really. You gotta at least have your powered suit...! Haha!
+<0446> I think you changed the vocabulary there.
+<0447> \{春原}Erm!
+<0448> \{芳野}What is it?
+<0449> \{春原}You know quite a lot about guitars, huh, Yoshino-san? Could it be you play, too?
+<0450> He starts approaching the crux of the matter.
+<0451> \{芳野}Yeah, more or less.
+<0452> \{春原}Then why don't you show us? I'd love to hear you play!
+<0453> \{芳野}Why, you...
+<0454> \{芳野}Why don't you play something of your own before asking others to play for you?
+<0455> \{春原}Eh?!
+<0456> \{芳野}Bring your guitar tomorrow. I'll come listen.
+<0457> \{芳野}I think I can at least give you some advice.
+<0458> \{春原}...
+<0459> Sunohara stays petrified as he sees Yusuke Yoshino drive off into the distance.
+<0460> \{\m{B}}Man, this has to be the worst possible outcome.
+<0461> \{\m{B}}I mean, you don't even own a guitar to begin with.
+<0462> \{春原}Ahaha... It'll work out, one way or another...
+<0463> \{春原}Secret technique... Guitar Skiratch!!
+<0464> Sunohara presses his pick against the guitar's strings, then slides it up toward the neck.
+<0465> However, he puts too much strength into the pick, and he ends up grazing his finger on the string.
+<0466> \{春原}OOOOUCH!
+<0467> He drops the pick on the ground.
+<0468> \{春原}Uwah! There's a mark on my finger from the string! *Fwooo* *Fwooo*
+<0469> And just like he wanted me to, I speak.
+<0470> \{\m{B}}...Wow, Sunohara. You're as good as I expected. But you should stop now. Save the rest for your fans.
+<0471> \{芳野}...
+<0472> \{芳野}You two...
+<0473> \{芳野}So rather than a band, you were actually a comedy duo...
+<0474> \{芳野}Well, I'm sorry, but I don't see what's supposed to be funny here...
+<0475> He leaves.
+<0476> *Vroooom*
+<0477> \{春原}Ah!
+<0478> \{春原}He got the wrong idea and it's all your fault!
+<0479> \{春原}How am I supposed to get his autograph now?!
+<0480> \{\m{B}}Let's follow him!
+<0481> Sunohara runs after him and apologizes frantically.
+<0482> I've no idea how he cajoled him into coming back, but Yusuke Yoshino came back to the bench, wearing a complicated expression.
+<0483> \{芳野}Granted, I have seen musical instruments used in comedy routines...
+<0484> \{春原}Like I said, that's not it!
+<0485> \{春原}We are serious about this!
+<0486> \{芳野}...But you can't play the guitar at all.
+<0487> \{芳野}Also, it's pronounced "scratch," not "skiratch."
+<0488> \{\m{B}}Haha... actually, this guy only just started. But he insists on bluffing like this to the end.
+<0489> \{\m{B}}I can't really play any instruments, either...
+<0490> \{芳野}That's what I thought...
+<0491> \{芳野}Playing drums isn't anything like whack-a-mole at all.
+<0492> \{春原}Yeah, right?
+<0493> I only said it because you told me to!
+<0494> \{芳野}But still...
+<0495> \{芳野}I guess I promised, didn't I?
+<0496> \{春原}Huh?
+<0497> \{芳野}Didn't you say you wanted to listen to my guitar?
+<0498> \{芳野}Or is it all right now?
+<0499> \{春原}No no, please do!
+<0500> He takes Sunohara's guitar and passes the strap over his head.
+<0501> Maybe it's because of how he looks, or because I happen to know he used to be a former musician, but the guitar really seems to suit him.
+<0502> \{芳野}It doesn't really matter, but this is a guitar you can buy for 20,000 yen via mail order, isn't it...?
+<0503> \{春原}Is it not good enough?
+<0504> \{芳野}No... It's more than enough.
+<0505> He plucks the strings one at a time, checking the sounds they make.
+<0506> \{春原}Huh... Are you playing right now? That's a pretty quaint song...
+<0507> \{芳野}You idiot... I'm just tuning the guitar.
+<0508> \{芳野}All right.
+<0509> He takes the pick, and finally starts playing a song.
+<0510> It is a beautiful melody, completely different from Sunohara's random scratching.
+<0511> He plays the melody on the higher-pitched strings, supporting it with lower-pitched 
+<0512> .
+<0513> If I close my eyes, it almost sounds like there are two guitars playing at the same time.
+<0514> I can't help but feel perplexed.
+<0515> \{春原}Wow, you're so ridiculously good...
+<0516> \{春原}Does this song have any lyrics?
+<0517> Sunohara asks him.
+<0518> Seriously. If there are lyrics to this song, I'd love to hear them unedited.
+<0519> \{芳野}There are no lyrics. I'm just playing whatever comes to mind. I'm not really playing anything in particular.
+<0520> \{芳野}It's about time I bring this to an end.
+<0521> Finally, he coaxes a high note out of the guitar and finishes the song.
+<0522> \{春原}Um...
+<0523> \{春原}Couldn't you try going pro or something?
+<0524> Sunohara's still going at it, trying to get him to unveil himself.
+<0525> \{芳野}Pro, huh...?
+<0526> \{芳野}I don't care about that.
+<0527> \{芳野}I will sing when I want to sing.
+<0528> \{芳野}That's all I want.
+<0529> It seems he really has made a wall between his former self and who he is now.
+<0530> ...I wonder what Sunohara's gonna do now.
+<0531> Is he going to touch this untouchable subject?
+<0532> \{春原}So, like this...? Owowow... my finger's cramping like crazy.
+<0533> ...He's genuinely being taught the guitar!
+<0534> \{芳野}For a while, your fingers are going to hurt like they're on fire.
+<0535> \{芳野}However, if you can get past that, your calluses will get thicker, and it will become easier on you.
+<0536> \{春原}That so? Well, I'll do my best!
+<0537> \{春原}Ehehe!
+<0538> \{芳野}This'll be my last job here.
+<0539> \{芳野}Come ask me to listen to you again once you get better. I'll make sure to listen to you.
+<0540> He says, handing Sunohara his business card.
+<0541> \{春原}Will do!
+<0542> \{春原}Thank you very much!
+<0543> \{芳野}Well, see you.
+<0544> After giving me a smile, too, Yusuke Yoshino gets in his truck and drives away.
+<0545> \{春原}I'm... kind of moved...
+<0546> \{春原}Having someone so amazing teach an absolute amateur like me the guitar, it's just...
+<0547> \{春原}He's such a good person...!
+<0548> \{\m{B}}You never got his autograph, though.
+<0549> \{春原}Who cares about that?
+<0550> \{春原}I'm going to become a lot better starting today, and when I do, I'll have Yoshino-san hear the fruits of my hard work!
+<0551> \{\m{B}}Are you... really going to continue playing guitar?
+<0552> \{春原}Sure...
+<0553> \{春原}I'll do it...
+<0554> \{春原}Just you wait, Yoshino-san...
+<0555> Sunohara stares fixedly at the truck moving off into the distance.
+<0556> As always, I finish up work and get into the passenger's seat of Yoshino-san's truck.
+<0557> I look at the landscape flowing by, at the salarymen and at the students returning home, and stare into space, thinking about my value in society.
+<0558> As always, Yoshino-san is silent.
+<0559> Making up for that, the radio has been running, covering up the vacuum of our silence.
+<0560> That was our usual routine.
+<0561> An intense guitar intro comes forth from the speakers.
+<0562> Then come the drums, along with a shout.
+<0563> It's a voice I remember hearing somewhere.
+<0564> I wonder where...
+<0565> As I think about it, Yoshino-san turns the radio tuner.
+<0566> After some noise, the radio switches to live coverage of a professional baseball game.
+<0567> That's also where I let my thinking come to a halt.
+<0568> From the speakers comes forth an intro I remember hearing before.
+<0569> It's an intense guitar rhythm, as if the artist is just hacking away at the strings.
+<0570> Then come the drums, along with a shout.
+<0571> Aah, that's a coincidence if I ever saw one...
+<0572> I look at Yoshino-san's profile.
+<0573> \{\m{B}}...
+<0574> \{芳野}...That's right. You lied to me long ago, didn't you?
+<0575> \{\m{B}}Huh?
+<0576> \{芳野}You said you played the drums.
+<0577> \{\m{B}}O-Oh, yeah...
+<0578> \{芳野}And the other guy'd also never played a guitar before in his life, wasn't that right?
+<0579> \{\m{B}}That's right...
+<0580> \{芳野}What was that all about?
+<0581> \{\m{B}}...
+<0582> Answer honestly
+<0583> Try and deceive him somehow
+<0584> \{\m{B}}Well...
+<0585> What can I say to deceive him...?
+<0586> \{\m{B}}It's because it looked like we were going to have to do a band for to school festival.
+<0587> \{\m{B}}That's all.
+<0588> I say as I tamper with the radio tuner.
+<0589> After some noise, the radio switches to live coverage of a professional baseball game.
+<0590> \{芳野}...
+<0591> Yoshino-san doesn't say anything else.
+<0592> I wonder if he was just casually reminded of the past.
+<0593> \{\m{B}}It's probably just as you think.
+<0594> \{芳野}So he was the instigator?
+<0595> \{\m{B}}Yes. His little sister was a fan, apparently...
+<0596> \{芳野}Hm...
+<0597> \{\m{B}}But, I also started to like you, so much that I even bought your CD after that...
+<0598> Just why am I making excuses here...?
+<0599> What did I say that day?
+<0600> Something like me not being a fan, so I don't care how he takes my words?
+<0601> And look at me now... all flustered like this...
+<0602> It's so ironic...
+<0603> Right now, we are professional senpai and kouhai.
+<0604> To have him find out about what happened back then, after having gotten this close to each other...
+<0605> \{芳野}Why, thank you.
+<0606> \{芳野}...
+<0607> ...This is so damn awkward.
+<0608> Change the channel
+<0609> Sing
+<0610> I silently tamper with the radio tuner.
+<0611> After some noise, the radio switches to live coverage of a professional baseball game.
+<0612> \{芳野}...
+<0613> Yoshino-san doesn't say anything else.
+<0614> I wonder if he was just casually reminded of the past.
+<0615> \{\m{B}}Um, I can actually sing the entire song from memory.
+<0616> \{芳野}...
+<0617> I sing along to the melody coming from the radio.
+<0618> I really sing it, with no mistakes at all.
+<0619> Although I did say I could sing it, I was surprised I actually managed it.
+<0620> What started it all was me destroying Sunohara's mixtape...
+<0621> but after that, I got so interested in him that I even bought his CD myself.
+<0622> I think back on when I listened to it every day for a period of time.
+<0623> \{\m{B}}(I really listened to it a lot, huh...)
+<0624> The radio has already gone on to the next song.
+<0625> It's a hip-hip song that sounds like it might be popular.
+<0626> One that Sunohara might have liked.
+<0627> \{\m{B}}To be honest, I'd forgotten about it until now...
+<0628> \{\m{B}}But I kind of feel like listening to it again now.
+<0629> \{\m{B}}Though I don't actually have that many CDs, and I don't normally listen to music all that much, either...
+<0630> \{\m{B}}So I bought it, despite that.
+<0631> \{芳野}...
+<0632> Yoshino-san stops the vehicle.
+<0633> We're back at the station.
+<0634> \{芳野}...Shall I tell you an old story?
+<0635> \{\m{B}}Huh?
+<0636> \{芳野}It's a story about a certain young rocker.
+<0637> \{\m{B}}Ah, okay.
+<0638> I answer like that without thinking, but...
+<0639> I wonder if this really a story I am supposed to hear.
+<0640> I guess I ended up proving it to him.
+<0641> Just how much I like his song.
+<0642> This is my own responsibility.
+<0643> A responsibility I should have born last year to begin with.
+<0644> \{芳野}Let's go grab some coffee first, then.
+<0645> \{芳野}Since it's going to be a long story.
+<0646> Yoshino
+<0647> \{芳野}Long ago...
+<0648> \{芳野}There was an ill-mannered boy living in this town.
+<0649> \{芳野}He had no parents, so ever since he was little, he'd only learned bad things... and he only ever did whatever he wanted.
+<0650> \{芳野}Being reckless felt comfortable to him.
+<0651> \{芳野}He had his first encounter with music at the age of thirteen.
+<0652> \{芳野}That was the time of the Band Boom... and all the boy's friends had taken an interest in music.
+<0653> \{芳野}So the boy snatched a guitar from someone, and started playing.
+<0654> \{芳野}He copied various European styles.
+<0655> \{芳野}He even started to enjoy singing.
+<0656> \{芳野}He would barge into other people's performances and snatch away the microphone.
+<0657> \{芳野}At that time, too, he still felt comfortable being reckless.
+<0658> \{芳野}However, by then, that was no longer a bad thing.
+<0659> \{芳野}That's right... that was simply what rock was.
+<0660> \{芳野}Shouting, breaking things, jumping into a sea of people...
+<0661> \{芳野}No matter what he did, all of the boy's recklessnesses would be tolerated there.
+<0662> \{芳野}If he could just live his life holding onto that, he could start living without being talked about behind his back anymore.
+<0663> \{芳野}Of course, he'd occasionally let loose as well.
+<0664> \{芳野}However, the people around him would only laugh whenever he did.
+<0665> \{芳野}Even when he entered high school, the time where everyone thinks solely about entering university, the boy was immersed in music.
+<0666> \{芳野}I'll make my living off my music. That's what he thought.
+<0667> \{芳野}That was the only thing on his mind.
+<0668> \{芳野}Because if he did anything else other than music, he would lose his footing in life.
+<0669> \{芳野}Even if he himself would never consider himself as having lost his footing... society would still reproach him for having done so.
+<0670> \{芳野}They would think of what he did as wrong, and try to correct him.
+<0671> \{芳野}If he didn't do music, there wouldn't be anyone around him to laugh.
+<0672> \{芳野}That's why, at the end of his second year, the boy had made up his mind.
+<0673> \{芳野}At the start of his third year, he had an encounter.
+<0674> \{芳野}It was with a female teacher who had recently started working at the school.
+<0675> \{芳野}The boy was singing and playing guitar in an empty classroom, not caring what people thought about him, when she walked in like a stray child.
+<0676> \{芳野}She applauded for him, said he was really good.
+<0677> \{芳野}He'd been singing a love song.
+<0678> \{芳野}The lyrics were just embarrassing, but...
+<0679> \{芳野}The woman sincerely understood their meaning.
+<0680> \{芳野}Even after that, the two continued talking about the song.
+<0681> \{芳野}Then people started calling her via the PA, and she finally remembered she'd actually been on her way to her next class.
+<0682> \{芳野}She seemed wise, but she was actually quite clumsy.
+<0683> \{芳野}After that, the boy and the woman talked to each other many times.
+<0684> \{芳野}His female classmates had all laughed at him, saying that there's no way he could make a living off his music.
+<0685> \{芳野}However, she was different.
+<0686> "...Your dream will come true as long as you keep at it, so don't quit, okay?"
+<0687> \{芳野}She told him, as she held his hands.
+<0688> \{芳野}He'd fallen in love with her.
+<0689> \{芳野}He hadn't had all that much opportunity to talk with her, but once they started talking, their conversations would just keep on going...
+<0690> \{芳野}and even a poor speaker like him was able to talk about a lot of things...
+<0691> \{芳野}That woman brought out the best in him.
+<0692> \{芳野}On the day they parted, this is what he told the female teacher.
+<0693> \{芳野}"I'll definitely go pro and become famous."
+<0694> \{芳野}"So when I do... please go out with me."
+<0695> \{芳野}She agreed without hesitation.
+<0696> \{芳野}Maybe she thought it was impossible for him to become a professional...
+<0697> \{芳野}But even so, the boy would be fine with that.
+<0698> \{芳野}Because the music he had depended on turned into a goal.
+<0699> \{芳野}And so, believing he would definitely make his living off his music...
+<0700> \{芳野}The boy left this town after he graduated, and went to the capital.
+<0701> \{芳野}...
+<0702> \{芳野}...Am I boring you?
+<0703> \{\m{B}}No, I'd quite like to hear the rest as soon as possible.
+<0704> \{芳野}...
+<0705> \{芳野}...This isn't a story you can rush, unfortunately.
+<0706> He says, and continues the story.
+<0707> \{芳野}He went to an audition.
+<0708> \{芳野}And although he didn't make the cut... the judges awarded him a special prize, and just like that, he was heading off to his debut.
+<0709> \{芳野}It had been so easy, it was almost anti-climactic.
+<0710> \{芳野}However, it was that moment that his dream had come true.
+<0711> \{芳野}"Take that!" he thought at the people who had rebuked him.
+<0712> \{芳野}"Now I'll be able to live my life, unseparated from music..."
+<0713> \{芳野}Thinking that, the boy felt relieved.
+<0714> \{芳野}After that, his life became frantic.
+<0715> \{芳野}Everything became about his music.
+<0716> \{芳野}It had always been hard for him to relax and deal with things.
+<0717> \{芳野}That's why he sang what he wanted to sing, with everything he had.
+<0718> \{芳野}At times, he would sing like he was spitting out the lyrics.
+<0719> \{芳野}He would sing in weeping tones.
+<0720> \{芳野}He would even sing ugly things.
+<0721> \{芳野}But it's exactly because they were ugly, that he sang them with that much more vigor.
+<0722> \{芳野}And when he did, it looked beautiful.
+<0723> \{芳野}Living itself started looking vibrant.
+<0724> \{芳野}That's because living itself is the ugliest thing of all...
+<0725> \{芳野}It also gave birth to an incredible amount of strength.
+<0726> \{芳野}The first time he gave a live performance...
+<0727> \{芳野}Or perhaps the first time his records went on sale, and fans all over the country were listening to him all at once...
+<0728> \{芳野}Ever since that day, he gave birth to a strength that enabled people to live strongly...
+<0729> \{芳野}It's what they call "empathy."
+<0730> \{芳野}People empathized with his songs, deriving from them the strength to live.
+<0731> \{芳野}Of course it wouldn't be the sole thing in their lives, but it definitely helped people.
+<0732> \{芳野}He'd experienced that himself firsthand.
+<0733> \{芳野}Until the day he encountered music, he was a good-for-nothing person who would hurt others, and even himself...
+<0734> \{芳野}Someone who hadn't ever been considerate of others...
+<0735> \{芳野}So now, having found his meaning in life, the boy vowed in his heart that this was the role he wanted to fulfill.
+<0736> \{芳野}However... that was the last time everything would be going well.
+<0737> \{芳野}One day, he was approached with a proposal for a TV program.
+<0738> \{芳野}It was to be a documentary about him going around visiting his fans.
+<0739> \{芳野}They weren't just normal fans, either.
+<0740> \{芳野}They were those who were saved by his music... and were still facing adversity even then.
+<0741> \{芳野}Until then, he'd continued to obstinately refuse any request to be on television. However...
+<0742> \{芳野}...he could sense the director's sincere attitude about the whole thing...
+<0743> \{芳野}...and more than anything, he figured it would be best for his future if he interacted with his fans.
+<0744> \{芳野}And thus, filming started.
+<0745> \{芳野}He'd gotten an idea of what it would be like from letters...
+<0746> \{芳野}...but the scene in front of his eyes was just overwhelming.
+<0747> \{芳野}It was even greater than he had imagined.
+<0748> \{芳野}He met people who had crumbled ─ both their lives and their actual bodies...
+<0749> \{芳野}...people who were truly using his songs as a crutch, and he felt he was being relied upon.
+<0750> \{芳野}At that time, he realized.
+<0751> \{芳野}That his words... no longer belonged to just him.
+<0752> \{芳野}However...
+<0753> \{芳野}He truly didn't understand at all.
+<0754> \{芳野}He didn't understand why it was that his songs provided salvation in their hearts in the first place.
+<0755> \{芳野}After that, they would still be looking to him as a crutch.
+<0756> \{芳野}Just how was he supposed to respond to that...?
+<0757> \{芳野}The music he had composed up until then had always been solely for himself.
+<0758> \{芳野}A place where he wouldn't be reproved for doing what he himself wanted. That was all the music world had been for him.
+<0759> \{芳野}He had no memory of ever having sung for someone else.
+<0760> \{芳野}But because of that project, he could no longer remain unaware of it.
+<0761> \{芳野}Those with physical handicaps...
+<0762> \{芳野}Those who live while suffering tremendously because of their parents.
+<0763> \{芳野}Those whose minds were weak, and seemed even now like they were about to break down...
+<0764> \{芳野}And those were just a small part of them...
+<0765> \{芳野}There were thousands, tens of thousands, that he hadn't even met who were also looking to his music for aid...
+<0766> \{芳野}And he was made to realize... that he had to start making music for their sake now.
+<0767> \{芳野}When filming ended, he was asked to sing one of his songs with an acoustic guitar for the ending of the show.
+<0768> \{芳野}But his hands were shaking at that point, and he couldn't play properly.
+<0769> \{芳野}They had to change the program's ending to a scene of him walking, with his CD playing in the background.
+<0770> \{芳野}And then...
+<0771> \{芳野}After filming ended, he became unable to compose music anymore.
+<0772> \{芳野}He couldn't even sing the songs he'd been singing up until then with a straight face.
+<0773> \{芳野}Now that he knew the truth, he could only ridicule himself for the shallow songs he had written up until then.
+<0774> \{芳野}Reality is something far, far more overwhelming.
+<0775> \{芳野}All he knew was superficial nonsense. At best, he had just been trying to act cool.
+<0776> \{芳野}He continued distressing himself over this.
+<0777> \{芳野}He couldn't sing. And he couldn't write songs.
+<0778> \{芳野}The record company told him to take a break for a while.
+<0779> \{芳野}He'd been frantically recording songs and doing performances ever since he'd made his debut, after all...
+<0780> \{芳野}So it was only natural he was tired.
+<0781> \{芳野}He spent his time in idleness, not even enjoying the rare break from work...
+<0782> \{芳野}About half a year had passed.
+<0783> \{芳野}One of the people he'd met via the program...
+<0784> \{芳野}...committed a crime.
+<0785> \{芳野}A big crime. One that cannot ever be undone.
+<0786> \{芳野}A face he recognized... was displayed on TV.
+<0787> \{芳野}He thought it was all his fault.
+<0788> \{芳野}It was all because he let himself come to a stop.
+<0789> \{芳野}...He simply had to go on.
+<0790> \{芳野}He had to keep on going, for the sake of those that needed him.
+<0791> \{芳野}Thinking that, he grabbed his guitar...
+<0792> \{芳野}...and started singing again.
+<0793> \{芳野}It was probably from there... that he started running himself to ruin.
+<0794> \{芳野}He became unable to distinguish what he was singing from reality.
+<0795> \{芳野}It had reached the point that he started living a life of ideals.
+<0796> \{芳野}Fixated on the idea that that was what everyone needed...
+<0797> \{芳野}Even he didn't really understand why he was singing these things.
+<0798> \{芳野}But he shook off his doubts... and continued singing.
+<0799> \{芳野}It was a battle.
+<0800> \{芳野}But as he continued fighting, he continued making enemies.
+<0801> \{芳野}He continued bellowing; he continued verbally assaulting them.
+<0802> \{芳野}Toward the enemies he himself was continuing to create...
+<0803> \{芳野}In the end, his ideals and lip service simply didn't stand a chance to them anymore.
+<0804> \{芳野}In order to mow them down, he had no other choice but to strike out at reality itself.
+<0805> \{芳野}Because there was nothing more pitiful than the reality he was facing at that moment.
+<0806> \{芳野}As a result, his songs deviated from ideals, and instead became something degenerate.
+<0807> \{芳野}They no longer granted hope or courage, just the bitterness of reality.
+<0808> \{芳野}He even stopped singing his love songs.
+<0809> \{芳野}They were unsightly.
+<0810> \{芳野}Whenever he was about to sing, he'd get sick to his stomach.
+<0811> \{芳野}All of it was hypocrisy.
+<0812> \{芳野}He was projecting a false image.
+<0813> \{芳野}He couldn't even understand himself anymore.
+<0814> \{芳野}His lyrics became inconsistent.
+<0815> \{芳野}Once he got to his second line, he'd already contradicted his first.
+<0816> \{芳野}He even sang that if you want to live, then you should die.
+<0817> \{芳野}It was just abnormal.
+<0818> \{芳野}All that was left... was for his pretenses to come falling down.
+<0819> \{芳野}He was supposed to just sing whatever he wanted to sing.
+<0820> \{芳野}It had been hopeless to try to sing just to save other people.
+<0821> \{芳野}It could only end with him breaking down.
+<0822> \{芳野}Maybe he shouldn't have been so weak.
+<0823> \{芳野}No, that's wrong. If he was too strong, that itself would have been hypocrisy.
+<0824> \{芳野}He felt sick to his stomach...
+<0825> \{芳野}He was in constant contradiction with himself.
+<0826> \{芳野}But he also had to cover up those contradictions somehow.
+<0827> \{芳野}In the midst of his contradictions, he had to pretend as if he hadn't noticed them.
+<0828> \{芳野}Because he was scared of losing his music.
+<0829> \{芳野}Music was the only thing he had.
+<0830> \{芳野}And to protect that, he turned to drugs.
+<0831> \{芳野}He was already in complete contradiction now.
+<0832> \{芳野}The music he had depended on so people wouldn't hold him in contempt...
+<0833> \{芳野}In order to protect that, he started doing something so incredibly contemptable...
+<0834> \{芳野}But at the time, he didn't even realize that.
+<0835> \{芳野}Because he'd succeeded at masking all of his contradictions to the public.
+<0836> \{芳野}As long as he continued doing drugs, he continued wanting to sing.
+<0837> \{芳野}Even if he couldn't sing properly, he would still record his songs.
+<0838> \{芳野}He'd buy his drugs himself, late at night.
+<0839> \{芳野}Carefree from any suspicions.
+<0840> \{芳野}But he got tracked soon enough.
+<0841> \{芳野}He was tried for his crime, and locked up in prison.
+<0842> \{芳野}Before he knew it, he was lying on top of a white hospital bed, being treated for drug dependence.
+<0843> \{芳野}He had his mind and body completely rinsed...
+<0844> \{芳野}And when he finally left the hospital...
+<0845> \{芳野}He'd lost his place in the world.
+<0846> \{芳野}Just about everyone knew his face.
+<0847> \{芳野}As an insane rocker that failed in trying to found a cult.
+<0848> \{芳野}Everyone was pointing at him, whispering behind his back.
+<0849> \{芳野}It was the destruction of someone who had made a mistake.
+<0850> \{芳野}Just where was he supposed to go to now?
+<0851> \{芳野}With that tainted body of his.
+<0852> \{芳野}Even if he washed his body, his sin would be stuck on him for the rest of his life.
+<0853> \{芳野}Along with his face that everyone knew.
+<0854> \{芳野}He'd lost music, he didn't have any parents... there was nothing left for him to do.
+<0855> \{芳野}As is the nature of good-for-nothing people like him...
+<0856> \{芳野}...after losing his sole support in life...
+<0857> \{芳野}...all that was left was to keep on falling down, without restraint.
+<0858> \{芳野}He started living like a vagrant.
+<0859> \{芳野}He even continued perpetuating his crimes.
+<0860> \{芳野}It was his only choice.
+<0861> \{芳野}He started thinking that if living itself was really such an ugly thing, then he'd rather lose his life.
+<0862> \{芳野}He spent every day in the depths of the abyss.
+<0863> \{芳野}And amidst a life like that, this is what he wished, just once...
+<0864> \{芳野}"I want to go back to my hometown..."
+<0865> \{芳野}If he could go back to that time he enjoyed most in life, even if for just a second...
+<0866> \{芳野}That's all he wanted...
+<0867> \{芳野}So, solely for that reason...
+<0868> \{芳野}He returned to his old home where he was born and raised.
+<0869> \{芳野}And there...
+<0870> \{芳野}...he had a reunion.
+<0871> \{芳野}He stepped down from the bus...
+<0872> \{芳野}...and as he staggered onward like some sleepwalker, with no possessions of his own... there, at the end of his path...
+<0873> \{芳野}...was the female teacher from that day.
+<0874> \{芳野}It was a complete coincidence.
+<0875> \{芳野}And to him... it was the worst thing that could have happened.
+<0876> \{芳野}"How cruel is this world...?"
+<0877> \{芳野}"Do you have to go that far to torment me...?"
+<0878> \{芳野}"Right in front of the person I professed my dreams to..."
+<0879> \{芳野}"I committed these crimes, destroyed my dreams... Just why did she have to appear...?"
+<0880> \{芳野}"Does this town hate me...?"
+<0881> \{芳野}"Is that how heavy my crimes are...?"
+<0882> \{芳野}"That you have to smash my mind to bits like this...?"
+<0883> \{芳野}"Really, I just want to end it all..."
+<0884> \{芳野}That's what he thought.
+<0885> \{芳野}But...
+<0886> \{芳野}That person just continued smiling at him gently...
+<0887> \{芳野}And she asked him...
+<0888> Are you still continuing your music?
+<0889> ...Your dream will come true as long as you keep at it, so don't quit, okay?
+<0890> \{芳野}Hearing those words...
+<0891> \{芳野}He cried.
+<0892> \{芳野}The tears continued spilling out one after another... they wouldn't stop...
+<0893> \{芳野}He sobbed, and continued crying like a child.
+<0894> \{芳野}Even now... this town was the same as before...
+<0895> \{芳野}It was the same as when he was still following his dreams...
+<0896> \{芳野}It was the same as when he was a boy.
+<0897> \{芳野}It was gentle...
+<0898> \{芳野}Things should have just remained like this to begin with...
+<0899> \{芳野}He should have just remained here in this town...
+<0900> \{芳野}He should have just continued staying here, all the while loving her...
+<0901> \{芳野}And he... should have continued singing his love songs, if only just for her...
+<0902> \{芳野}Not for anyone else...
+<0903> \{芳野}But just for the person he loved...
+<0904> ......
+<0905> Yoshino-san lowers his head.
+<0906> His bangs fall over his face, hiding his expression from me.
+<0907> \{芳野}...
+<0908> \{芳野}...Hungry.
+<0909> \{\m{B}}Huh?
+<0910> \{芳野}I'm pretty hungry.
+<0911> He says, and looks up.
+<0912> He's the same Yoshino-san as always.
+<0913> Agree
+<0914> Ask if there's more
+<0915> \{\m{B}}I'm pretty hungry too.
+<0916> \{芳野}Let's hurry back, then.
+<0917> \{\m{B}}All right!
+<0918> This person is... probably still singing, even now.
+<0919> For the person... waiting for him at home.
+<0920> \{\m{B}}After that...
+<0921> \{\m{B}}What happened with the female teacher and the boy after he grew up?
+<0922> \{芳野}Ah...
+<0923> \{芳野}She's continued to stay by his side, even now.
+<0924> That's good, then.
+<0925> This person is... probably still singing, even now.
+<0926> That's what I thought.
+<0927> \{芳野}That reminds me, the high school you went to was the prep school at the top of the hill, wasn't it...?
+<0928> As I enter the truck, Yoshino-san asks me as if he just casually remembered.
+<0929> \{\m{B}}Yes.
+<0930> \{芳野}I believe that woman used to teach there, actually...
+<0931> \{\m{B}}Huh? Seriously? Then I've met her?
+<0932> \{芳野}No, probably not... you graduated in the spring of last year, didn't you?
+<0933> \{\m{B}}Yes.
+<0934> \{芳野}I suppose you just missed each other, then. She quit the moment you enrolled.
+<0935> \{\m{B}}Oh...
+<0936> \{\m{B}}Is it all right if I hear her name just in case, though?
+<0937> \{芳野}Hm? Sure...
+<0938> \{芳野}She's called Ibuki. You probably don't know it.
+<0939> \{\m{B}}Yeah... I don't.
+<0940> \{芳野}That's what I thought.
+<0941> \{芳野}Well, it would be different if you repeated a year or something.
+<0942> \{\m{B}}Huh?
+<0943> \{芳野}What? You actually repeated a year?
+<0944> \{\m{B}}No, not me...
+<0945> \{\m{B}}But my girlfriend did...
+<0946> \{芳野}Wha?
+<0947> \{芳野}But isn't she still in school right now? Even if she's in the third year, shouldn't she be around the same age as you?
+<0948> \{\m{B}}No, she's actually repeated twice now...
+<0949> Though she'd probably get pretty mad if she found out I've been blabbing away her secrets.
+<0950> \{芳野}Seriously...?
+<0951> \{\m{B}}Ibuki... san, was it?
+<0952> \{芳野}Whatever...
+<0953> It seems he regrets having told me everything, believing we wouldn't have any common ground anyway.
+<0954> I guess I'll ask Nagisa once I get back home.
+<0955> I'm just about to say I don't know her when I stop myself.
+<0956> Ibuki...
+<0957> Wasn't she that teacher I met at Furukawa Bread?
+<0958> The one that was supposed to be Nagisa's homeroom teacher...
+<0959> \{\m{B}}I know her.
+<0960> \{芳野}What? Don't tell me... you repeated a year?
+<0961> \{\m{B}}No, not me...
+<0962> \{\m{B}}But my girlfriend did...
+<0963> \{芳野}Wha?
+<0964> \{芳野}But isn't she still in school right now? Even if she's in the third year, shouldn't she be around the same age as you?
+<0965> \{\m{B}}No, she's actually repeated twice now...
+<0966> Though she'd probably get pretty mad if she found out I've been blabbing away her secrets.
+<0967> \{芳野}Seriously...?
+<0968> It seems he regrets having told me everything, believing we wouldn't have any common ground anyway.
+<0969> I'll tell Nagisa once I get back home.
+<0970> \{\m{B}}Hey, do you happen to know a teacher called Ibuki?
+<0971> I immediately ask her over dinner.
+<0972> \{渚}Ibuki-sensei? I know her quite well.
+<0973> \{\m{B}}Oh, so you do know her!
+<0974> That makes me happy.
+<0975> \{渚}But why do you know about Ibuki-sensei, 
+<0976> -kun?
+<0977> \{\m{B}}Listen up. This will blow your mind.
+<0978> \{渚}My mind's already blown.
+<0979> \{\m{B}}So hey, you know Ibuki-sensei, right? I've met her once myself too.
+<0980> I immediately ask her over dinner.
+<0981> \{渚}Yes. You've met her too, on the day you practiced for your basketball match.
+<0982> \{渚}What about Ibuki-sensei?
+<0983> \{\m{B}}Listen up. This will blow your mind.
+<0984> \{\m{B}}As a matter of fact, a senpai over at work is Ibuki-sensei's boyfriend.
+<0985> \{渚}Huh! That's a surprise.
+<0986> \{\m{B}}Not just that, but he's also... a former professional musician that used to sell ridiculously well.
+<0987> \{渚}That's amazing!
+<0988> \{\m{B}}Yeah, but that senpai... Yoshino-san has also gone through a lot.
+<0989> \{渚}Oh...
+<0990> \{\m{B}}He lost a lot of things, and in the end, lost his sole support in life.
+<0991> \{\m{B}}And so it was Ibuki-sensei that spoke to him kindly when he finally came back to this town...
+<0992> \{\m{B}}...and became Yoshino-san's new support.
+<0993> \{渚}Ibuki-sensei really is amazing...
+<0994> \{渚}She's truly an amazing teacher.
+<0995> \{\m{B}}You're the one who fulfills that role for me, by the way.
+<0996> \{渚}Huh...?
+<0997> \{\m{B}}So you can bet you're about amazing as she is.
+<0998> \{渚}Th-Thank you very much.
+<0999> \{\m{B}}No, I should be thanking you.
+<1000> After that, I dig up Yoshino-san's CD from my bag, and listen to it with Nagisa.
+<1001> \{渚}I've heard this voice before.
+<1002> \{\m{B}}So he really is famous, huh?
+<1003> \{渚}Yes. His voice is so lovely, so of course I wouldn't forget it.
+<1004> \{渚}The music is really good too.
+<1005> I'd thought Nagisa might think his music is a bit too noisy, but it appears she liked it.
+<1006> Yoshino-san's songs may be loud, but the melodies themselves are quite approachable and melancholy.
+<1007> That part of them must have struck Nagisa's heartstrings too.
+<1008> \{\m{B}}You know, though, Yoshino-san was even younger than I am now when he released this CD.
+<1009> \{渚}Really? That's amazing...
+<1010> \{\m{B}}Yeah...
+<1011> A pure, unhesitating voice.
+<1012> The Yoshino-san on this CD was singing his own song.
+<1013> His message came across exactly because it wasn't meant for others.
+<1014> I stare at the ceiling as I think back on what I heard today.
+<1015> On the successes and failures that someone like me has never experienced.
+<1016> I've no doubt that reality is even more fierce than I've been imagining.
+<1017> Because although I may have considered my life meaningless before... I've never once actually considered ending it.
+<1018> The next morning.
+<1019> \{渚}Um, is it all right if I borrow this CD today?
+<1020> She asks me as I prepare for work, holding Yoshino-san's CD in her hand.
+<1021> \{\m{B}}You're going to take it to school? That's pretty courageous coming from you.
+<1022> \{\m{B}}All right, then, you go listen to it during class until your head explodes.
+<1023> \{渚}I can't do something like that! I have to listen to the teacher's lesson.
+<1024> \{渚}The CD is for when I come back.
+<1025> \{渚}I was thinking I would take this and go visit Ibuki-sensei...
+<1026> \{渚}Well... to be honest, I didn't want to visit her until graduation...
+<1027> \{渚}But once I listened to this, I found myself wanting to tell her what I think of it.
+<1028> \{\m{B}}Her, and not the artist himself?
+<1029> \{渚}Yes... because you said it yourself... The artist, Yoshino-san...
+<1030> \{渚}He's gone through a lot of things...
+<1031> \{渚}It might be that he doesn't want people to pry too much.
+<1032> \{渚}And I think I'd be able to find out if I ask Ibuki-sensei...
+<1033> \{渚}Of course, I won't ask for all the details...
+<1034> He barely just got to the point with me where he could freely speak of his past.
+<1035> He probably won't take it favourably if some stranger he barely knows suddenly told him their impressions of his song.
+<1036> \{\m{B}}I see... I guess that makes sense.
+<1037> \{\m{B}}You go do that.
+<1038> That's why this is how I answer her.
+<1039> \{渚}All right. I'll borrow this for now, then.
+<1040> That reminds me, the day after tomorrow is a holiday.
+<1041> Wait until the day after tomorrow and go together
+<1042> Let Nagisa go alone
+<1043> I ask Nagisa about Yoshino-san's girlfriend over dinner.
+<1044> \{渚}I met Ibuki-sensei today.
+<1045> \{\m{B}}Oh, yeah, you went there today.
+<1046> \{\m{B}}So, what happened?
+<1047> \{渚}Yes. I told her my impressions.
+<1048> \{渚}And she was really surprised when I did.
+<1049> \{\m{B}}You're not telling me even Ibuki-sensei didn't know Yoshino-san was a former musician, are you...?
+<1050> \{渚}No, no, of course she knew that.
+<1051> \{渚}I'm sure she was just surprised that I was so moved by this... rock music, is what it's called?
+<1052> \{渚}And then she told me this.
+<1053> \{渚}"I really wish Yoshino-san would go back to his music."
+<1054> \{\m{B}}I'm pretty sure he still sings for Ibuki-sensei, though... or am I wrong?
+<1055> \{渚}Yes, that's right.
+<1056> \{渚}But Ibuki-sensei said she wanted far, far more people to hear him sing...
+<1057> \{渚}Because Yoshino-san's music is beautiful and passionate...
+<1058> \{渚}I agree with her.
+<1059> \{\m{B}}I see now...
+<1060> \{\m{B}}So even his actual girlfriend, Ibuki-sensei, agrees...
+<1061> \{\m{B}}I bet she's probably always wanted to do something about it...
+<1062> But it's exactly because she knew of his past, that she must have not been able to make the suggestion.
+<1063> So when faced with the reality that Nagisa, a girl that doesn't seem like she'd be interested in rock at all, was so moved by it, she must have re-evaluated the situation.
+<1064> Thinking that Yoshino-san really should continue moving people's hearts.
+<1065> \{\m{B}}Say, Nagisa.
+<1066> \{渚}Yes?
+<1067> \{\m{B}}How about you help, too?
+<1068> \{渚}Of course.
+<1069> \{\m{B}}You know what I'm asking you to help with, then?
+<1070> \{渚}You're a kind person, 
+<1071> -kun, so it's obvious.
+<1072> \{渚}You want Yoshino-san to go back to making CDs so people will listen to him again.
+<1073> \{\m{B}}Yeah, exactly.
+<1074> It was a stupid question on my part.
+<1075> It's the day she's going to visit Ibuki-sensei.
+<1076> We go by Nagisa's house first.
+<1077> It was so we could buy some bread as a present for Ibuki-sensei.
+<1078> \{渚}We're back.
+<1079> \{早苗}Welcome back.
+<1080> Sanae-san is looking after the store.
+<1081> \{早苗}Good afternoon, 
+<1082> -san!
+<1083> \{\m{B}}Wassup.
+<1084> \{渚}Mom!
+<1085> \{早苗}Yes, what is it?
+<1086> \{渚}We came for some bread.
+<1087> \{早苗}Okay. Please take however many you'd like.
+<1088> \{渚}No, I'll buy them with my own money.
+<1089> \{早苗}There are going to be leftovers anyway, so you really don't need to pay.
+<1090> \{渚}No, I can't just not pay!
+<1091> \{早苗}You really don't need to pay.
+<1092> Neither of them is budging even an inch.
+<1093> \{\m{B}}I guess... I'll pay, then.
+<1094> It's kind of amusing how I surprised the both of them.
+<1095> \{\m{B}}I have a job, so no worries there.
+<1096> \{渚}Oh, no, 
+<1097> -kun. Now I feel bad.
+<1098> \{早苗}That's right, 
+<1099> -san. We should be helping each other out when things get tough.
+<1100> \{\m{B}}No, I'm not the one who's gonna eat these...
+<1101> \{渚}I told you on the phone yesterday that we're going to visit Ibuki-sensei.
+<1102> \{早苗}Yes, I remember that.
+<1103> Did she really remember?
+<1104> \{渚}She wasn't at home, so I asked you.
+<1105> \{早苗}Yes. I did just as you wanted, and told Ibuki-sensei that you were coming.
+<1106> \{早苗}So she's waiting at her home right now.
+<1107> \{渚}I wonder if she was actually busy...
+<1108> \{早苗}Oh, it's fine. Don't worry. Just go visit her.
+<1109> \{渚}Okay, I will.
+<1110> \{渚}And I'll bring lots of bread too.
+<1111> \{渚}Since Sensei really likes our bread.
+<1112> \{\m{B}}It doesn't seem right to be giving a present you got for free, though.
+<1113> \{早苗}That's true. All right, then.
+<1114> \{早苗}In that case, I'll make them 10 yen a piece.
+<1115> \{\m{B}}Please don't!
+<1116> \{渚}Please let us pay the regular price.
+<1117> \{早苗}Oh, well... all right.
+<1118> \{早苗}I'll just treat you the same as any customer.
+<1119> \{渚}Thank you very much.
+<1120> She gives her thanks and picks up a tray.
+<1121> \{渚}
+<1122> -kun, could you grab the bread?
+<1123> \{\m{B}}O-Okay...
+<1124> \{渚}Please take two of this. And one of this, also.
+<1125> I do as she instructs and fill the tray with bread.
+<1126> \{早苗}Well, be sure to say hi to her for me, okay?
+<1127> \{渚}Okay.
+<1128> We receive the bag of bread, and leave Furukawa Bread behind.
+<1129> \{渚}Over here.
+<1130> We walk, Nagisa guiding us.
+<1131> I wonder what kind of teacher she is...
+<1132> I'm a bit nervous.
+<1133> \{渚}It's right over there.
+<1134> In front of the house, a woman is watering the plants with a watering can in her hand.
+<1135> \{渚}Oh, she's there.
+<1136> Nagisa immediately calls out to her.
+<1137> Ah, I see now.
+<1138> She does seem like she has a gentle bearing to her, which explains why Nagisa has such affinity with her.
+<1139> Not to mention she's beautiful.
+<1140> \{渚}Sensei!
+<1141> Nagisa runs up to her.
+<1142> \{渚}Good afternoon. It's me, Furukawa.
+<1143> \{伊吹}Good afternoon. You're quite early.
+<1144> She welcomes Nagisa with a full smile.
+<1145> \{渚}Yes. I wanted to meet you as quickly as possible, so I came early.
+<1146> \{伊吹}Your teacher's quite happy to hear that.
+<1147> \{伊吹}Well, not that I'm still anyone's teacher, though.
+<1148> \{伊吹}Thank you for coming today.
+<1149> \{伊吹}Now please, come on in.
+<1150> She passes through the door and goes inside.
+<1151> \{渚}No... but...
+<1152> However, Nagisa remained standing there on the street.
+<1153> \{伊吹}Is something the matter?
+<1154> She approaches Nagisa, asking her that gently.
+<1155> \{渚}Um...
+<1156> \{渚}I'm still wearing my uniform...
+<1157> \{伊吹}Yes, I know.
+<1158> \{渚}So I can't go into your house just yet.
+<1159> \{渚}I don't want you to have to watch what you say around me.
+<1160> \{伊吹}That's not something you should worry about.
+<1161> \{渚}I knew you were going to say that.
+<1162> \{渚}But the next time I can have a calm conversation with you...
+<1163> \{渚}I would want you to be able to be yourself, and not have to hesitate.
+<1164> \{渚}That's what I've decided.
+<1165> Nagisa tries her best to convey her feelings.
+<1166> \{伊吹}Oh, well... all right.
+<1167> \{伊吹}I'll be looking forward to that day, then.
+<1168> \{伊吹}Let's try our best!
+<1169> \{渚}All right!
+<1170> The two tightly hold each other's hands.
+<1171> It's a heartwarming sight.
+<1172> \{伊吹}Is the person over there your friend?
+<1173> Ibuki-sensei looks over at me.
+<1174> \{渚}Yes.
+<1175> \{伊吹}Is he your boyfriend?
+<1176> A straight-on attack covered with a smile.
+<1177> \{渚}Er...
+<1178> \{渚}Yes... that's right...
+<1179> Nagisa answers abashedly.
+<1180> \{渚}His name is 
+<1181> \ Tomoyo-kun.
+<1182> \{\m{B}}Wassup.
+<1183> I keep the greeting simple.
+<1184> \{\m{B}}Nagisa. The bread.
+<1185> I hold the bags up to remind her.
+<1186> \{渚}Ah, I totally forgot about them. I'll give them to her now.
+<1187> \{渚}Sensei, this is some bread from our store. Please, have them.
+<1188> Nagisa hands Ibuki the bags I was holding.
+<1189> \{伊吹}Thank you very much.
+<1190> \{伊吹}This much? It really is quite a lot. Is that really all right?
+<1191> \{渚}Yes, please don't hold back.
+<1192> \{伊吹}In that case, thank you very much.
+<1193> Ibuki turns and smiles to me, too.
+<1194> \{\m{B}}(I wonder how many men have been deceived by that smile...)
+<1195> The thought appears in my mind.
+<1196> \{伊吹}...
+<1197> Ibuki's now fixing her eyes on me...
+<1198> ...and smiles again.
+<1199> \{\m{B}}...
+<1200> I keep up a serious face.
+<1201> \{伊吹}Nagisa-chan.
+<1202> \{渚}Yes.
+<1203> \{伊吹}Where did you find such a fine young man? I seem to have underestimated you~
+<1204> \{\m{B}}(So that's what she was thinking...)
+<1205> \{渚}No... well...
+<1206> Nagisa gives me a quick, shy look.
+<1207> \{渚}Even I don't understand...
+<1208> \{伊吹}No, that itself is your charm, Nagisa-chan. I can tell.
+<1209> \{渚}I wonder about that...
+<1210> \{渚}I wonder if I really look like I'm 
+<1211> -kun's girlfriend...
+<1212> \{伊吹}Of course you do. I can tell at first glance that you two love each other.
+<1213> ...This is super embarrassing.
+<1214> \{\m{B}}(Have we really been sending such love rays at each other that even strangers can see them...?)
+<1215> \{\m{B}}(Let's be a bit more discreet from now on, at least while we're outside...)
+<1216> \{渚}Umm, I actually had something I wanted to tell you today.
+<1217> Finally ending this lovey-dovey talk, Nagisa gets down to business.
+<1218> \{伊吹}
+<1219> -san, was it?
+<1220> Ibuki-sensei looks over at me.
+<1221> \{\m{B}}Yep, it's 
+<1222> .
+<1223> \{伊吹}You've been holding Nagisa-chan dear, haven't you?
+<1224> Just how am I supposed to respond to that...? Well, I decide to just give her a carefree "Yeah."
+<1225> \{伊吹}I can tell, just looking at Nagisa-chan's lively facial expression right now.
+<1226> \{伊吹}You've really found a nice boyfriend, haven't you?
+<1227> \{渚}Ah, yes. I think that a lot myself, too...
+<1228> \{伊吹}You'd better not let him go, all right?
+<1229> \{渚}Yes. I definitely won't!
+<1230> \{\m{B}}Nagisa. The bread.
+<1231> I hold up the bag in my hand to put an end to this love-talk.
+<1232> \{渚}Ah, I totally forgot about them. I'll give them to her now.
+<1233> \{渚}Sensei, this is some bread from our store. Please, have them.
+<1234> Nagisa hands Ibuki the bags I was holding.
+<1235> \{伊吹}Thank you very much.
+<1236> \{伊吹}This much? It really is quite a lot. Is that really all right?
+<1237> \{渚}Yes, please don't hold back.
+<1238> \{伊吹}In that case, thank you very much.
+<1239> Ibuki turns and smiles to me too.
+<1240> Nagisa holds out her hand, giving her the bread.
+<1241> \{渚}Umm, I actually had something I wanted to tell you today.
+<1242> \{伊吹}Yes, what could it be?
+<1243> \{渚}
+<1244> -kun had me listen to this CD.
+<1245> \{伊吹}Yes.
+<1246> \{渚}And it was incredibly good... it really moved me.
+<1247> \{渚}Both the lyrics and the melody were incredibly good.
+<1248> \{伊吹}Yes.
+<1249> \{渚}And the singing voice was also... incredibly good.
+<1250> Is "incredibly good" the only phrase you know?
+<1251> \{伊吹}What kind of CD is it? I'm interested in what kind of music it would be that you like so much.
+<1252> \{渚}Um... it's this one.
+<1253> She says, and takes a single CD out of the bag she holds in her hand, handing it over to the teacher.
+<1254> \{伊吹}Huh...?
+<1255> The teacher almost looks like she's going to drop the CD the moment she sees its label.
+<1256> \{渚}Wah, are you all right?
+<1257> \{伊吹}Y-Yes. I'm sorry.
+<1258> \{伊吹}I'm quite surprised, though.
+<1259> \{渚}Yes.
+<1260> \{伊吹}So you listen to this kind of music, Nagisa-chan?
+<1261> \{\m{B}}That's obviously not it.
+<1262> I butt into the conversation.
+<1263> \{\m{B}}It's also a CD by someone familiar to you.
+<1264> \{伊吹}...
+<1265> \{伊吹}So... you know, 
+<1266> -kun?
+<1267> \{\m{B}}Yeah, it's because he's my senior at work.
+<1268> \{伊吹}Huh...?
+<1269> \{伊吹}So that means you're THAT 
+<1270> ?
+<1271> \{\m{B}}I'm not sure what you mean by THAT 
+<1272> -kun...
+<1273> \{伊吹}Oh I'm sorry. The name 
+<1274> -kun just pops up quite often when I talk to him.
+<1275> ...I wonder what he's saying about me.
+<1276> \{伊吹}It's quite a coincidence, though, isn't it?
+<1277> \{\m{B}}Right. And Nagisa liking his music is also just a coincidence.
+<1278> \{\m{B}}Because it's not like we came here just because it was a CD by someone close to you.
+<1279> \{渚}That's right.
+<1280> \{\m{B}}This girl was just so moved by it, she wanted to convey her feelings to you, no matter what...
+<1281> \{\m{B}}Even though she'd decided she wouldn't come see you until she graduated, she came all the way here despite that.
+<1282> \{伊吹}Is that so...
+<1283> \{渚}Yes... That's how much I was moved by it.
+<1284> \{\m{B}}I also had someone have me listen to it just once, and it made such a good impression that it immediately had me buying the CD.
+<1285> \{渚}It's unfair, 
+<1286> -kun, to keep him a secret from me up until now.
+<1287> \{渚}I wish you'd've let me listen to it sooner.
+<1288> \{\m{B}}I just never thought you'd be into this kind of music, is all.
+<1289> \{\m{B}}I mean, you're usually all about the "
+<1290> \ 
+<1291> !" and stuff.
+<1292> \{渚}Of course, I love the Big 
+<1293> \ Family.
+<1294> \{渚}But I love Yoshino-san's music too.
+<1295> \{伊吹}Just as I thought...
+<1296> Ibuki-sensei murmurs to herself while we're in our little skit.
+<1297> \{伊吹}Yuu-kun's music is amazing...
+<1298> Nagisa and I answer at the same time.
+<1299> \{\m{B}}Agh, we ended up firing our love rays again...
+<1300> \{渚}Eh? Did I do something wrong?
+<1301> \{\m{B}}N-No...
+<1302> \{伊吹}Thank you very much, you two.
+<1303> For some reason, Ibuki-sensei bows her head.
+<1304> \{渚}Huh, why?
+<1305> \{伊吹}No, I just feel like I've finally noticed what I need to do.
+<1306> \{伊吹}Although that might have some serious repercussions.
+<1307> It seems Nagisa's actions might have been the start of some new development here.
+<1308> \{\m{B}}Say, Nagisa.
+<1309> \{渚}Yes?
+<1310> \{\m{B}}How about you help too?
+<1311> \{渚}Sure.
+<1312> \{\m{B}}You know what I'm asking you to help with, then?
+<1313> \{渚}You're a kind person, 
+<1314> -kun, so it's obvious.
+<1315> \{渚}You want Yoshino-san to go back to making CDs so people will listen to him again.
+<1316> \{\m{B}}Yeah, exactly.
+<1317> It was a stupid question on my part.
+<1318> The next day.
+<1319> \{渚}Ibuki-sensei has come up with a really good plan.
+<1320> Nagisa brings it up over dinner.
+<1321> \{\m{B}}What kind of plan?
+<1322> \{渚}He'll do an independent production.
+<1323> \{\m{B}}Huh, well, I've heard about people shooting their own films and the like.
+<1324> \{渚}Yes. And so we'll do the same with a music CD.
+<1325> \{渚}The large CD stores apparently have a section dedicated to those kinds of artists.
+<1326> \{\m{B}}Huh... They do...?
+<1327> \{渚}We will have to do all the work ourselves, so it'll be pretty rough.
+<1328> \{\m{B}}Yeah, I bet. That sounds like it's gonna be ridiculously hard.
+<1329> \{渚}Yes.
+<1330> \{渚}But in exchange...
+<1331> \{渚}He will be able to make the music he likes.
+<1332> \{渚}He can continue making the music he likes.
+<1333> \{\m{B}}I see...
+<1334> Indeed... If that's the case, even Yoshino-san might get in the mood for it.
+<1335> \{\m{B}}That's a pretty good plan.
+<1336> \{渚}Yes.
+<1337> \{渚}But there's just one problem.
+<1338> \{渚}We don't have anyone who can bang a drum.
+<1339> \{\m{B}}...
+<1340> ...Bang a drum.
+<1341> So Yoshino-san's changing directions toward traditional Japanese music, is he?
+<1342> ...Don't be ridiculous.
+<1343> \{\m{B}}...Could it be you mean "play the drums"?
+<1344> \{渚}Yes, that's right. I'm sorry, I always get mixed up.
+<1345> \{\m{B}}Nah... the same thing actually happens to me, too.
+<1346> \{渚}It seems Yoshino-san can play the other instruments by himself, but apparently only the drums are difficult for him.
+<1347> \{\m{B}}Shouldn't Yoshino-san know someone who's good at it, though?
+<1348> \{渚}You mean someone who used to play music along with him?
+<1349> \{\m{B}}That's what I thought.
+<1350> \{渚}It looks like asking them would require money.
+<1351> \{\m{B}}Oh, yeah... we'd end up asking a pro, after all...
+<1352> \{渚}Right. And there's apparently no point in asking for help from someone like that to make his CD.
+<1353> \{\m{B}}True. It does seem meaningless to go indie if he's gonna ask for help from a pro...
+<1354> \{渚}Yes.
+<1355> \{渚}And so, we're in a pickle.
+<1356> \{渚}
+<1357> -kun.
+<1358> \{\m{B}}Hm?
+<1359> \{渚}Can't you play?
+<1360> \{\m{B}}Nope.
+<1361> \{渚}Then what would you think about practicing?
+<1362> \{\m{B}}Come on now...
+<1363> \{\m{B}}I've lived my life up until now completely out of touch with music, so I'm not gonna have any sense for it, anyway.
+<1364> \{\m{B}}Even if someone like me practiced his entire life, they're not gonna be at a level to sit behind Yoshino-san and play along with him.
+<1365> \{渚}Don't say that.
+<1366> \{渚}You'd be able to, someday.
+<1367> \{\m{B}}Yeah, it'd be nice if it took less than ten years of practice.
+<1368> \{渚}...
+<1369> \{渚}Why don't you try a little harder than that?
+<1370> \{\m{B}}Five years, then.
+<1371> \{渚}Why don't you try a teeny bit harder?
+<1372> \{\m{B}}Three years, then.
+<1373> \{渚}Why don't you try your absolute best, and shorten it to one month?
+<1374> \{\m{B}}As if I could do that!
+<1375> \{\m{B}}Even three or five years would be unreasonable.
+<1376> \{\m{B}}I'd definitely get frustrated and quit halfway.
+<1377> \{\m{B}}Not to mention asking me is a big mistake to begin with. You'd better realize that.
+<1378> \{渚}That's not true. You're the type to keep to things, no matter what.
+<1379> \{\m{B}}That's not the problem here... You know how people have their strong points and their weak points, right?
+<1380> \{\m{B}}And how you should put the right person in the right place?
+<1381> \{\m{B}}Well, I'm the wrong person, and this is the wrong place for me.
+<1382> \{渚}Really...?
+<1383> \{\m{B}}Besides, you're being thoughtless here.
+<1384> \{\m{B}}You probably just optimistically thought it'd be nice if I could do it, right?
+<1385> \{\m{B}}So, did Ibuki-sensei approve of this plan?
+<1386> \{渚}No, I haven't told her yet.
+<1387> \{\m{B}}Figured as much... She'd be flabbergasted at you if you did.
+<1388> \{渚}Ibuki-sensei wouldn't be flabbergasted or anything.
+<1389> \{渚}I'm sure she'd help us.
+<1390> \{\m{B}}Seriously...?
+<1391> \{渚}Yes. That's just the kind of person Ibuki-sensei is.
+<1392> I see... So that's why Nagisa can let her guard down around her, despite her being a teacher.
+<1393> \{\m{B}}(Actually, with her around, it's almost like there's two Nagisas...)
+<1394> \{\m{B}}(Me being supported... by two people like that!?)
+<1395> I shudder at the thought. And the fact they don't mean any ill will makes it even worse.
+<1396> \{\m{B}}...
+<1397> This is true... I'm scared that that woman might actually agree...
+<1398> \{\m{B}}Stop! Don't ask her!
+<1399> \{渚}Huh?
+<1400> \{\m{B}}In any case...! It'll be impossible for me. So don't bring up that idea again.
+<1401> \{渚}That's not good...
+<1402> \{渚}I already told Ibuki-sensei to leave everything to me because I had an incredibly good idea, and walked out all confidently...
+<1403> \{\m{B}}...You're a stupid girl, aren't you?
+<1404> \{渚}In that case, that makes you a stupid girl's boyfriend.
+<1405> \{\m{B}}I may be a stupid girl's boyfriend, but at least I'm not stupid.
+<1406> \{渚}We're living together, so you'll catch it soon enough.
+<1407> \{渚}So you're a stupid boy too, 
+<1408> -kun.
+<1409> \{\m{B}}Like I said, I'm not. Don't put me in the same league as you.
+<1410> \{渚}Think up a plan yourself, then.
+<1411> \{渚}You should be able to think up a truly good plan, since you're not a stupid boy.
+<1412> \{\m{B}}Ugh... so that's where this was going...
+<1413> I feel my cunning has rubbed off on Nagisa, rather than her stupidity rubbing off on me...
+<1414> \{\m{B}}Someone who can play the drums, huh...
+<1415> I throw myself down and recall the faces of everyone I know as I stare at the ceiling.
+<1416> Do I know anyone who seems like they might be able to play?
+<1417> It'd have to be someone good enough that they could play on the same level as Yoshino-san without holding him back...
+<1418> Is there really anyone like that in this town...?
+<1419> \{\m{B}}(Of course not...)
+<1420> Though...
+<1421> If there was, then...
+<1422> \{秋生}...Hm?
+<1423> It's a plot development you see quite often in manga.
+<1424> In times like these, there will invariably be a master of all trades somewhere right under your nose.
+<1425> Someone that surprises the reader, and makes the development of the story all the more exciting.
+<1426> I can see through it.
+<1427> This is a guy who fits that exact pattern.
+<1428> \{\m{B}}Come with me!
+<1429> \{秋生}What's this about!?
+<1430> \{秋生}Woah, you've gotten stronger, haven't you!?
+<1431> I take him by the arm and drag him outside.
+<1432> \{\m{B}}Yoshino-san!
+<1433> \{芳野}...
+<1434> \{芳野}...What is it?
+<1435> \{\m{B}}I've got someone I would like you to meet.
+<1436> \{芳野}Hm? And this is?
+<1437> \{\m{B}}The owner of Furukawa Bread.
+<1438> \{秋生}I don't really know what this is all about... but I'm Akio Furukawa.
+<1439> \{芳野}I'm Yusuke Yoshino.
+<1440> \{秋生}...
+<1441> \{\m{B}}Come on, you two, shake hands.
+<1442> \{秋生}I don't really know what this is about... but nice to meet you.
+<1443> \{芳野}I also have no idea what this is about, but nice to meet you.
+<1444> They give each other a firm handshake.
+<1445> ...This exact moment will be known henceforth as the birth of the greatest band this town had ever seen.
+<1446> \{\m{B}}You'd better make an awesome CD, all right?
+<1447> \{秋生}...Hm? He's gonna do what?
+<1448> \{\m{B}}Make a CD.
+<1449> \{秋生}Oh, well, good luck.
+<1450> \{\m{B}}That goes for you, too, old man!
+<1451> \{秋生}What, you're trying to make me sing a song?
+<1452> \{\m{B}}You're not the vocals, you're the drums!
+<1453> \{秋生}The drums...?
+<1454> \{\m{B}}Yeah, the drums.
+<1455> \{秋生}I see... The drums, huh...
+<1456> The old man looks up at the ceiling with a distant gaze.
+<1457> He must be having a flashback to his former self.
+<1458> To those days where he would play, and make his audience go crazy.
+<1459> I knew it. This was the guy...
+<1460> I've always had an eye for this kind of thing.
+<1461> \{秋生}I've never played the drums in my life. See ya.
+<1462> *THUD*\shake{3}
+<1463> I do a somersault, and slide all over the floor.
+<1464> \{芳野}...
+<1465> \{芳野}...Just what were you trying to accomplish here?
+<1466> Yoshino-san gives me a painful gaze.
+<1467> \{\m{B}}That guy looks like he could do just about anything, so I was deceived...
+<1468> \{渚}You're a stupid boy, too, 
+<1469> -kun.
+<1470> \{\m{B}}Fine. I admit it... I'm a stupid boy.
+<1471> Quite some time passes after that.
+<1472> One evening when I return home, Nagisa is standing in the kitchen in awfully high spirits.
+<1473> She's humming to herself.
+<1474> \{\m{B}}Did something happen?
+<1475> \{渚}Nothing at all.
+<1476> \{渚}...Ehehe.
+<1477> \{\m{B}}And that's why you laughed just now?
+<1478> \{渚}I just remembered something funny.
+<1479> \{\m{B}}Huh, what'd you remember?
+<1480> \{渚}About when you dragged my dad all the way to Yoshino-san.
+<1481> \{\m{B}}Please, forget about that...
+<1482> The next day.
+<1483> \{芳野}Rejoice, my fan.
+<1484> \{\m{B}}...Eh?
+<1485> \{芳野}I am going to be making CDs again.
+<1486> \{\m{B}}Really!?
+<1487> It's quite sudden, so I'm a bit bewildered.
+<1488> The situation must have gotten better while I wasn't paying attention.
+<1489> \{芳野}What do you mean, "Really?" Wasn't this your plot to begin with?
+<1490> \{芳野}Yours and your wife's, that is.
+<1491> \{\m{B}}No, we haven't actually married yet.
+<1492> \{芳野}I don't care about that.
+<1493> \{芳野}But this was something that you two plotted along with that woman, wasn't it?
+<1494> \{\m{B}}No, all we did was tell her our impressions of the CD, that's all...
+<1495> \{芳野}And what about that drummer you introduced to me, then?
+<1496> \{\m{B}}Oh, yeah. What happened to the drummer you needed?
+<1497> \{芳野}Obviously, I just have to do it.
+<1498> \{\m{B}}You're going to do it yourself?
+<1499> \{芳野}Yeah. I've screwed around on the drums in the past.
+<1500> \{芳野}I managed to at least get the hang of it back then.
+<1501> \{芳野}I suppose all that's left now is to practice.
+<1502> \{\m{B}}It must be tough.
+<1503> \{芳野}Yeah, it's ridiculously tough.
+<1504> \{芳野}Since I'll even have to rent a studio just to practice.
+<1505> \{芳野}Not to mention recording a song takes insane amounts of money.
+<1506> \{芳野}Just the pay for the studio is already several hundred thousand yen.
+<1507> \{\m{B}}Are you serious...?
+<1508> \{芳野}Yeah.
+<1509> \{芳野}And doing everything by myself will take lots of time, too, so I've no idea just how much the costs pile up...
+<1510> \{芳野}I'll also have to deal with the advertising myself... making fliers, visiting music clubs and CD shops, everything.
+<1511> \{芳野}Even if I sell every CD I make, I still won't be making a profit.
+<1512> \{芳野}Instead, I'll have to toil hard just to earn the money to make the CDs...
+<1513> \{芳野}That's the world indie artists live in.
+<1514> \{芳野}There's not a single good thing about it...
+<1515> \{芳野}Really, why do I have to go this far...?
+<1516> Was it just as Yoshino-san said, because we instigated him?
+<1517> Is it because of us that he can't back down on this anymore...?
+<1518> Maybe we really have dropped a big burden on him...
+<1519> Onto Yoshino-san's calm, peaceful life up until now.
+<1520> \{芳野}...
+<1521> \{芳野}The answer is simple.
+<1522> \{芳野}...It's because I want to myself.
+<1523> \{\m{B}}...
+<1524> Yeah. All I have to do is remember.
+<1525> Two years ago, what face did this person make when Sunohara announced to him he was in a band?
+<1526> Huh... A band...?
+<1527> That's pretty nice.
+<1528> I recall that innocent, child-like smile.
+<1529> He never stopped loving music.
+<1530> \{\m{B}}But if it gets popular... wouldn't things repeat themselves again?
+<1531> \{芳野}Don't worry about that.
+<1532> \{芳野}I'm not going to sing about random strangers anymore.
+<1533> \{芳野}I will sing about myself, and the people near me...
+<1534> \{芳野}That's right. I'll sing about this town.
+<1535> \{芳野}I'm also not planning on doing anything more than being an indie.
+<1536> \{芳野}Well, it's not like I think I'm going to get an invite to anything at this point, though.
+<1537> \{芳野}All I'll do is take the money I earned myself... and use it to make the songs I myself want to sing.
+<1538> \{芳野}Because that is what I want.
+<1539> \{芳野}And if other people happen to like my songs, too, that's all the better.
+<1540> He never stopped loving music.
+<1541> And he never stopped loving others hearing him.
+<1542> \{\m{B}}It's a hobby, then?
+<1543> \{芳野}Right. It's a hobby.
+<1544> \{芳野}One that costs tons of money, at that.
+<1545> He says, laughing.
+<1546> \{芳野}That's right. I'll make sure to sing about you, too.
+<1547> \{\m{B}}Please don't...!
+<1548> \{芳野}Using you as inspiration, I feel like I could come up with quite a nice song.
+<1549> \{芳野}Something like...
+<1550> \{芳野}Amour et Cle.
+<1551> \{芳野}How about it?
+<1552> \{\m{B}}...What?
+<1553> \{芳野}Doesn't that epitomize you, who is working solely for his girl?
+<1554> \{芳野}Yeah, that sounds like it would make for a good album title.
+<1555> \{\m{B}}I can't say this looks like it's gonna sell...
+<1556> \{芳野}I suppose it might sound better in our native language.
+<1557> \{芳野}All right, then. How about "The Man Who Turns His Spanner with Love."
+<1558> \{\m{B}}It's not very scary though, is it?
+<1559> \{芳野}Scary?
+<1560> \{\m{B}}How about we instead add "FEAR!!" in giant letters above your head?
+<1561> \{芳野}What's love got to do with fear?
+<1562> \{\m{B}}Yeah, I guess it'd be scary if he used his nose instead, though.
+<1563> \{芳野}I can't say this is very scary, either...
+<1564> \{\m{B}}Ah, I just got an idea!
+<1565> \{\m{B}}We just have to reverse it!
+<1566> \{芳野}Reverse it?
+<1567> \{芳野}Man, that's scary!!
+<1568> \{\m{B}}How about we now try making it more suspenseful?
+<1569> \{芳野}Who the hell wants to see that─?!
+<1570> \{芳野}Wait, just what kind of album is this supposed to be!?
+<1571> \{\m{B}}Weren't you the one who suggested it?
+<1572> \{芳野}You were the one who proposed adding stuff like "FEAR!!" or "nose."
+<1573> \{\m{B}}Huh? Really?
+<1574> \{芳野}Honestly, let's just go with Amour et Cle.
+<1575> \{\m{B}}Seriously...? I'll be honest, it sounds kind of lame...
+<1576> \{芳野}Who cares, as long as I like it.
+<1577> \{芳野}That's what it means to be an indie.
+<1578> \{\m{B}}Good news, Nagisa.
+<1579> \{渚}What is it?
+<1580> \{\m{B}}Yoshino-san said he was making a new CD.
+<1581> \{渚}Really?
+<1582> \{\m{B}}Yeah, he's gotten pretty enthusiastic about it, too.
+<1583> \{渚}To be honest, I already knew yesterday. Ehehe.
+<1584> \{渚}Ibuki-sensei told me not to say anything, because she wanted you to hear it directly from Yoshino-san.
+<1585> \{\m{B}}That so...
+<1586> I scratch my head, embarrassed that some woman I'd never even met made me grow suspicious.
+<1587> I scratch my head, embarrassed that I'd kind of grown suspicious for no reason.
+<1588> \{\m{B}}I guess so.
+<1589> \{\m{B}}You and Ibuki-sensei have been working hard together, after all.
+<1590> \{渚}No, Ibuki-sensei and Yoshino-san are the ones that worked hard.
+<1591> \{渚}There was nothing I could do to help, so all I did was hear what they had to say.
+<1592> \{\m{B}}Even so, you probably helped them in your own way.
+<1593> \{\m{B}}Since you're the one that started this all to begin with.
+<1594> \{渚}I wonder about that...
+<1595> \{渚}It would be nice if I did manage to help them somehow.
+<1596> \{渚}But they're the ones who worked the hardest.
+<1597> \{渚}Yoshino-san... couldn't easily admit that he wanted other people to listen to his music.
+<1598> \{渚}Apparently he was afraid that he would someday end up once again making music he didn't truly want to make.
+<1599> \{渚}But if we just continue making it with our own two hands, then that won't happen.
+<1600> \{渚}And then only the people who can empathize with the music he wants to make himself will buy his music... is what I told him.
+<1601> \{\m{B}}That's true...
+<1602> \{\m{B}}Besides, I don't think he'll ever lose sight of his music again.
+<1603> \{\m{B}}With the person he loves right there beside him...
+<1604> \{\m{B}}And him being here in the town he loves...
+<1605> \{渚}You said something wonderful just now, 
+<1606> -kun.
+<1607> \{\m{B}}You think so?
+<1608> \{渚}Yes.
+<1609> \{\m{B}}Still... so you can't live off just your dreams, huh? Reality's pretty harsh.
+<1610> \{\m{B}}That must be something he understands himself quite well.
+<1611> \{渚}Yup. So, 
+<1612> -kun, let's go buy his CD!
+<1613> \{\m{B}}Yeah, you don't have to tell me that.
+<1614> \{渚}We'll buy one each for the both of us.
+<1615> \{\m{B}}Even though we live together?
+<1616> \{渚}Yes.
+<1617> \{\m{B}}It's almost like you're making sure we both have it in case we'll someday break up.
+<1618> \{渚}Huh...?
+<1619> \{渚}In that case, just one for the both of us is enough. It'll be our CD!
+<1620> \{\m{B}}I'm just kidding.
+<1621> \{\m{B}}It's fine. Let's get one each.
+<1622> \{\m{B}}We'll use one to listen to, and keep one to hold onto.
+<1623> \{\m{B}}They'll both belong to the two of us.
+<1624> \{渚}Yes... I'd like that.
+<1625> It's got enough value to warrant that.
+<1626> I mean, it's Yusuke Yoshino singing about the actual town we live in.
+<1627> \{渚}Um, 
+<1628> -kun.
+<1629> \{\m{B}}Hm?
+<1630> \{渚}Were you happy about it?
+<1631> \{\m{B}}Why, of course...
+<1632> \{\m{B}}I'm a fan of his, just so you know.
+<1633> \{渚}Me, too.
+<1634> \{渚}And a ton of fans are waiting for him still.
+<1635> \{\m{B}}That's true...
+<1636> \{\m{B}}I hope they'll all find him.
+<1637> \{渚}Yes!
+<1638> Sunday afternoon.
+<1639> We are waiting for a visitor.
+<1640> Nagisa's been fidgety ever since last night.
+<1641> Well... of course she would be nervous.
+<1642> Considering who's coming.
+<1643> The doorbell rings.
+<1644> Nagisa and I exchange glances.
+<1645> We both answer at the same time, and stand up.
+<1646> And we go greet him together.
+<1647> Yoshino
+<1648> \{芳野}Good afternoon.
+<1649> ...Yusuke Yoshino.
+<1650> \{渚}Here, have some tea.
+<1651> \{芳野}Thank you.
+<1652> \{渚}Please don't mind how small it is in here.
+<1653> \{芳野}Not at all. I was just about thinking it felt nostalgic.
+<1654> \{芳野}I also lived in a room quite similar to this one.
+<1655> \{渚}Is that so...
+<1656> \{渚}Um, let's have a formal introduction.
+<1657> \{芳野}You're right.
+<1658> \{芳野}I'm Yusuke Yoshino.
+<1659> \{渚}I'm Nagisa Furukawa!
+<1660> Nagisa's been quite enthusiastic for a while now.
+<1661> \{\m{B}}Oh yeah, this isn't the first time you've met, is it?
+<1662> \{\m{B}}You met back at school, when we were having our basketball match.
+<1663> \{渚}Huh?
+<1664> \{芳野}Ah, you're that girl...
+<1665> \{渚}I never knew...
+<1666> \{渚}
+<1667> -kun, I wish you'd told me.
+<1668> \{\m{B}}Yeah, I completely forgot about it.
+<1669> \{渚}Um... I'm really happy I was able to meet you again.
+<1670> \{渚}It was all because of you that we were able to win the basketball match too.
+<1671> \{渚}I'd like to give you my gratitude again. Thank you very much.
+<1672> \{芳野}No, well, please don't worry too much about that.
+<1673> \{渚}Also, I really love your music, Yoshino-san.
+<1674> \{渚}Um... I'm really happy I was able to meet you.
+<1675> \{渚}Since I really love your music.
+<1676> \{芳野}Thank you very much.
+<1677> \{\m{B}}Don't you have anything else to say about it other than that it's "good" and that you "love" it?
+<1678> \{渚}Ah... I'm sorry.
+<1679> \{芳野}Not at all, 
+<1680> ...
+<1681> \{芳野}Such simplistic impressions are something to be happy about.
+<1682> \{渚}Is that so... I'm glad if that's the case.
+<1683> \{芳野}Well, then, here's my new album. I finished it at long last.
+<1684> \{芳野}Please take it, Nagisa-san.
+<1685> \{渚}Ah, okay.
+<1686> \{渚}B-But what about money...
+<1687> \{芳野}I won't need it.
+<1688> \{芳野}This is something I was able to make solely because of you and him.
+<1689> \{芳野}Please take it as a gift from me to you.
+<1690> \{渚}B-But...
+<1691> Nagisa looks over at me.
+<1692> I give her a nod, telling her to accept it in this situation.
+<1693> I figured we can just buy it again when we see it in the store.
+<1694> \{渚}Okay... Thank you very much, then.
+<1695> She receives the album.
+<1696> \{芳野}Nagisa-san, if you don't mind me asking, I would like you to promise me something in return.
+<1697> \{渚}Huh?
+<1698> \{芳野}A man like him needs someone like you.
+<1699> I feel like I've heard this somewhere before...
+<1700> \{芳野}Nothing good can come of people like us living all by themselves.
+<1701> \{芳野}We would only end up doing useless stuff...
+<1702> \{芳野}However, as long as you're here, he'll be able to earnestly work hard, and earn an income.
+<1703> \{芳野}Even if it's for your own sake...
+<1704> \{芳野}It will be for his sake as well.
+<1705> \{渚}Yes, I think... that's a really great thing.
+<1706> \{芳野}That's right. It's a wonderful thing.
+<1707> \{芳野}So, please, stay with him...
+<1708> \{芳野}Stay with 
+<1709> ...
+<1710> \{芳野}And please let him live his life, in order to make you happy.
+<1711> Yeah, I would have been moved, too, if I hadn't actually heard this line before...
+<1712> Yoshino-san...
+<1713> \{\m{B}}(You're really damn amazing for being able to say such an embarrassing line with such a straight face...)
+<1714> \{渚}Okay... I'll promise.
+<1715> Nagisa holds the CD to her chest and nods.
+<1716> \{渚}Even though it's me, of all people.
+<1717> \{\m{B}}You silly, I wouldn't be able to work this hard if it were someone else.
+<1718> \{渚}It would be nice if I did manage to help them somehow.
+<1719> \{\m{B}}Seriously, have some confidence already.
+<1720> \{渚}Okay, I'll be confident.
+<1721> \{渚}I want you to work hard for me, 
+<1722> -kun.
+<1723> \{\m{B}}Yeah, I will, definitely.
+<1724> \{芳野}Hmph...
+<1725> \{芳野}You two are so close, it's almost embarrassing.
+<1726> \{\m{B}}(Oh, crap!)
+<1727> Before I knew it, I got swallowed up by the lovey-dovey wave again!
+<1728> \{芳野}But still...
+<1729> \{芳野}Things do change as time passes.
+<1730> \{芳野}It's difficult even just to protect a single thing.
+<1731> \{芳野}But as long as you're together, things will definitely be fine.
+<1732> \{芳野}As long as love doesn't perish from this town...
+<1733> I'm begging you, use these lines for your lyrics, and not in casual conversation...
+<1734> \{芳野}Well, it's about time for me to head back.
+<1735> \{\m{B}}Huh, already?
+<1736> \{芳野}Yeah. I have something else I have to do after this. I'll have to head to the neighboring town.
+<1737> \{渚}Is that so... That's too bad.
+<1738> \{渚}It was a lot of fun, though.
+<1739> \{渚}Thanks a lot for today.
+<1740> \{芳野}Likewise. Thank you for the meal.
+<1741> \{芳野}See you again, Nagisa-san.
+<1742> \{渚}Yes. Please come by again sometime.
+<1743> \{芳野}Yes. Definitely.
+<1744> \{芳野}Well, see you, 
+<1745> . You'd better work like mad starting tomorrow, all right?
+<1746> \{\m{B}}A'ight.
+<1747> Nagisa and I line up in front of the apartment to see Yoshino-san off.
+<1748> After he walks for a while, he turns around.
+<1749> \{芳野}You two be happy together, all right?!
+<1750> He really is an embarrassing person...
+<1751> \{渚}Yoshino-san is a really good person.
+<1752> \{\m{B}}They do seem like they'd fit you... these embarrassing things he says, I mean.
+<1753> \{渚}The conversations with him are just as deep as his lyrics.
+<1754> \{渚}I was really moved.
+<1755> \{渚}He's really a wonderful person.
+<1756> \{\m{B}}...
+<1757> \{\m{B}}Whatever you say.
+<1758> \{渚}Ah...
+<1759> \{渚}
+<1760> -kun...
+<1761> \{\m{B}}What's up?
+<1762> She looks fixedly at my face...
+<1763> and gently joins hands with me.
+<1764> \{渚}You're a wonderful person, too, 
+<1765> -kun.
+<1766> \{渚}And you're also the most important person in my life.
+<1767> \{\m{B}}...
+<1768> \{\m{B}}Silly...
+<1769> And so now...
+<1770> Yoshino-san's new song could be heard far and wide in our small apartment.
+<1771> ─Love & Spanner
+<1772> This title track had truly been my song.
+<1773> And it was also... Yoshino-san's song.
+<1774> Cohabitation Arc

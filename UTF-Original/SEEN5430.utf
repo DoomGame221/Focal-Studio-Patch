@@ -1,0 +1,2631 @@
+// Resources for SEEN5430.TXT
+
+#character '＊Ｂ'
+#character '宮沢'
+#character '春原'
+#character '声'
+#character '男の子'
+#character '勇'
+#character '女生徒'
+#character '教師'
+#character '男'
+#character '女の人'
+#character '勇の母'
+#character '椋'
+#character '男子'
+#character 'クラス一同'
+#character '女子'
+
+<0000> Yukine
+<0001> I feel like coming here has become my daily ritual...
+<0002> \{\m{B}}It's so quiet today...
+<0003> I look around the room.
+<0004> ...Miyazawa is nowhere to be found.
+<0005> \{\m{B}}Ooi, Miyazawaa.
+<0006> \{\m{B}}...
+<0007> \{\m{B}}And I came here empty-handed, hoping she would make me lunch... 
+<0008> \{\m{B}}...
+<0009> It seems she's not just hiding somewhere; she really isn't here.
+<0010> \{\m{B}}I guess it can't be helped...
+<0011> I turn around, considering going to the cafeteria, but suddenly that seems like too much of a bother.  
+<0012> \{\m{B}}Guess I'll make something myself...
+<0013> It shouldn't be too hard since all the cookware and spices are here.
+<0014> I walk over to stand where Miyazawa usually makes her dishes.
+<0015> \{\m{B}}...
+<0016> There's a white container close to my feet.
+<0017> \{\m{B}}(I see... She's got a cooler box here...)
+<0018> The inside is stuffed with frozen food.
+<0019> \{\m{B}}(So I just have to heat this in a frying pan...)
+<0020> *Jaaa─*!
+<0021> The air carries the sound of rice being fried throughout the room.
+<0022> \{\m{B}}The fire is kinda weak, though...
+<0023> \{\m{B}}Well, it's just a portable stove... Beggars can't be choosers, I guess...
+<0024> The door behind me suddenly opens.
+<0025> \{宮沢}Ah... 
+<0026> -san.
+<0027> \{\m{B}}Oh, Yukine, welcome home!
+<0028> I'm taking my revenge for what she did before by greeting her as if we were in a "close relationship."
+<0029> \{宮沢}Ah... Haha... I'm home.
+<0030> She shows me a smile, somewhat ticklishly.
+<0031> \{\m{B}}You're late today.
+<0032> \{宮沢}Yes, it was my turn to clean after class today.
+<0033> \{\m{B}}I see. So you haven't had lunch yet, right?
+<0034> \{宮沢}No, not yet.
+<0035> \{\m{B}}I'm making enough for two. Fried rice okay?
+<0036> \{宮沢}Yes, I'll have some.
+<0037> Sitting at opposite ends of the table, we pick up our spoons and start digging into the dishes.
+<0038> \{宮沢}It's really good.
+<0039> \{\m{B}}All I did was warm it up, though.
+<0040> \{宮沢}It must be thanks to the secret spice: the sincere heart of the cook.
+<0041> \{\m{B}}Oh, that. I poured my entire stock in, so that has to be it.
+<0042> \{宮沢}Thank you very much.
+<0043> \{\m{B}}Then it should taste even better if I do this, right?
+<0044> I scoop up some fried rice with my spoon and then reach out to hold it close to Miyazawa's mouth.
+<0045> \{宮沢}Haha... This is embarrassing.
+<0046> \{\m{B}}Come on, open wide.
+<0047> \{宮沢}If you insist... Aah.
+<0048> *Munch*
+<0049> The instant she takes my spoon in her mouth...
+<0050> *Rattle*
+<0051> \{春原}Yahoo! Yukine-chan!
+<0052> \{春原}ARGH. HEEEAART BREEEAAKKK!!
+<0053> *Fwump!*
+<0054> Due to his vigorous entry method, momentum takes him sliding to the floor.
+<0055> \{宮沢}Ah, Sunohara-san, welcome.
+<0056> With a sinfully angelic smile, Miyazawa looks down and greets him.
+<0057> \{春原}...
+<0058> Unable to say a word, Sunohara rises up from the floor.
+<0059> \{春原}So while I wasn't looking, you two got into a relationship like this...
+<0060> \{宮沢}Sorry?
+<0061> \{春原}
+<0062> -kun, you're such a meanie... A sneaky meanie...
+<0063> \{\m{B}}Nah, what I did just now didn't have any special meaning.
+<0064> \{春原}Stop lying!
+<0065> \{\m{B}}I mean it. Right, Miyazawa?
+<0066> \{宮沢}Right.
+<0067> \{春原}Really...? Can I trust your words...?
+<0068> \{\m{B}}Yep, absolutely.
+<0069> \{春原}Th-Thank God...
+<0070> \{宮沢}Ah, now it's my turn. Please open your mouth.
+<0071> \{\m{B}}Aah. *Munch*
+<0072> *Fwump!*
+<0073> Next to us, Sunohara is sliding down onto the floor again.
+<0074> \{\m{B}}Stop doing that, will you? The dirt is getting into our food.
+<0075> \{宮沢}Don't worry. I clean this room every day.
+<0076> \{宮沢}So please lie down wherever you like.
+<0077> \{\m{B}}Sunohara is such a kid, geez.
+<0078> \{宮沢}I think it's a wonderful thing to be childish in a school like this.
+<0079> \{\m{B}}He's just dumb, though.
+<0080> \{宮沢}That's not true. I think Sunohara-san simply knows how to treasure his inner child.
+<0081> \{\m{B}}That aside, how long are you going to sleep there?
+<0082> \{春原}...I don't think I'll be able to stand up any time soon.
+<0083> \{宮沢}Is something wrong, Sunohara-san...?
+<0084> \{\m{B}}Why don't you do a spell for him?
+<0085> \{宮沢}Ah, that's right!
+<0086> She takes the usual book out of her pocket.
+<0087> \{宮沢}Are you ready, Sunohara-san?
+<0088> \{春原}Go ahead...
+<0089> \{宮沢}Please put the palm of your dominant hand on your forehead, just like when you check your temperature.
+<0090> \{春原}Okay...
+<0091> \{宮沢}Now chant this phrase: "WITH A WARM GAZE, WITH A WARM GAZE, WITH A WARM GAZE..."
+<0092> \{宮沢}...three times in your heart.
+<0093> \{春原}Okay...
+<0094> \{春原}...
+<0095> \{宮沢}Are you done?
+<0096> \{春原}Yeah...
+<0097> \{春原}So... What does it do?
+<0098> \{宮沢}Let me see...
+<0099> \{宮沢}It helps you find joy in your friend's happiness like it's your own.
+<0100> *Thud*
+<0101> Now he's doing a somersault.
+<0102> \{春原}It's like proclaiming your status as a loser!
+<0103> \{\m{B}}Are you happy, Sunohara?
+<0104> \{春原}It's like I'm stumbling down to the bottom of a black abyss!
+<0105> \{宮沢}So you don't like the spell...
+<0106> Says Miyazawa, regretfully.
+<0107> \{宮沢}Since you seemed to be unwell lately...
+<0108> \{宮沢}I wanted to cheer you up even just a little, to be like 
+<0109> -san...
+<0110> \{春原}Ah... no... I'm really happy for your feelings, Yukine-chan, really.
+<0111> \{宮沢}I'm sorry. Now I'm just making you worry about me...
+<0112> \{春原}Look at how cheerful I am right now!
+<0113> \{宮沢}Really?
+<0114> Seriously, though...
+<0115> \{\m{B}}(Miyazawa did say something about learning about how to make people happy, but...)
+<0116> \{\m{B}}(...she's naturally thick-headed...)
+<0117> \{\m{B}}(Well, that means her charisma isn't faked at least, but...)
+<0118> \{\m{B}}(I wonder if I should tell her...)
+<0119> \{春原}Yep, I'm all fine now!
+<0120> \{宮沢}I'm so glad!
+<0121> \{\m{B}}(Nah, I guess she's fine the way she is...)
+<0122> I come to that conclusion when I see how quickly the smile has returned to her face.
+<0123> Then comes another day.
+<0124> As I'm enjoying talking with Miyazawa, the window makes a sound and slowly opens.
+<0125> Must be one of her friends again.
+<0126> Guessing that, I turn to look, but nothing's coming into the room other than the wind.
+<0127> \{\m{B}}That's strange. Did someone come in just now?
+<0128> I ask Miyazawa.
+<0129> \{宮沢}Sorry?
+<0130> Suddenly, a shadow appears behind her.
+<0131> \{\m{B}}Ah...
+<0132> \{声}Don't move!
+<0133> The person behind her speaks in a high-pitched voice.
+<0134> And their arm goes around her neck.
+<0135> \{宮沢}Eh, yes.
+<0136> Miyazawa meekly replies.
+<0137> \{\m{B}}...
+<0138> \{声}Very good... Now hold still...
+<0139> \{宮沢}Yes.
+<0140> \{\m{B}}You know...
+<0141> \{\m{B}}It's just a brat.
+<0142> Just a grade school kid. I can't tell if it's a boy or girl thanks to the genderless features usually associated with the age.
+<0143> But guessing from the short cut, a 'he' is more probable. (Well, or a girl with very short hair.)
+<0144> \{宮沢}I see.
+<0145> \{宮沢}But I can't turn around to look. I've already been told not to move.
+<0146> \{\m{B}}Why do you care? What can a brat like him do?
+<0147> \{宮沢}No, that's not the problem here. It's a matter of good faith.
+<0148> \{男の子}Are you making fun of me?
+<0149> \{宮沢}I am not!
+<0150> It's just like her to answer so clearly...
+<0151> \{男の子}Then, will you do what I say?
+<0152> \{宮沢}If it's something I'm capable of.
+<0153> \{宮沢}But please don't ask for anything strange.
+<0154> \{男の子}I'm not 'asking.' I'm ordering you.
+<0155> \{男の子}It's a threat, you see?
+<0156> \{宮沢}That's quite problematic.
+<0157> \{宮沢}Then I have to do it even if it's a strange request.
+<0158> \{\m{B}}Just don't make her do anything perverted, okay?
+<0159> \{男の子}I won't!
+<0160> \{\m{B}}Ooh, he's getting angry.
+<0161> \{宮沢}So, then, what do you want me to do?
+<0162> \{男の子}Y-Yeah...
+<0163> \{男の子}Give...
+<0164> \{男の子}Give back... my onee-chan.
+<0165> \{宮沢}Sorry...?
+<0166> \{\m{B}}I see. This must be some sort of misunderstanding.
+<0167> \{\m{B}}Well, tell us in detail. I'll make you some coffee.
+<0168> \{宮沢}No, I'll make the coffee. Please wait here.
+<0169> Miyazawa hastily stands up, unknowingly carrying the child behind her along.
+<0170> \{男の子}Uwaa.
+<0171> \{宮沢}Ah, I'm sorry, I totally forgot.
+<0172> \{男の子}I told you not to move!
+<0173> \{宮沢}But I'm only going to make coffee. It's right over there.
+<0174> \{宮沢}You can see me, so don't worry.
+<0175> \{男の子}That's not the problem here!
+<0176> \{宮沢}Then, you want me to carry you on my back?
+<0177> \{男の子}...
+<0178> \{男の子}Fine! I got it!
+<0179> He finally removes his arm and lets go of Miyazawa.
+<0180> \{男の子}But after you're done with the coffee, get back in the position you were just in.
+<0181> \{宮沢}Sure, I will.
+<0182> \{男の子}...
+<0183> \{男の子}Tch...
+<0184> The kid clicks his tongue, looking at Miyazawa from behind.
+<0185> He's completely forced into her pace.
+<0186> \{\m{B}}(It's like she's got her own laws of physics around her that you're forced to obey...)
+<0187> \{宮沢}You're not going to put in any sugar?
+<0188> \{男の子}No sugar.
+<0189> *Sip*
+<0190> \{男の子}Mmm...
+<0191> He frowns from the bitter taste of the coffee.
+<0192> \{宮沢}Please let me introduce myself first.
+<0193> \{宮沢}My name is Yukine Miyazawa.
+<0194> She then turns to look at me.
+<0195> \{\m{B}}
+<0196> .
+<0197> Now both of us move our eyes onto the boy, who is looking down at his cup.
+<0198> \{男の子}...Yuu.
+<0199> He doesn't tell us his surname. Maybe he thinks it's still too early to let his guard down.
+<0200> \{宮沢}So it's Yuu-kun.
+<0201> \{宮沢}Now, Yuu-kun.
+<0202> \{宮沢}Please tell us your story.
+<0203> \{勇}...
+<0204> \{勇}Give...
+<0205> \{勇}Give back... my onee-chan.
+<0206> \{\m{B}}I heard that already.
+<0207> \{\m{B}}What I want to know now is, what happened to your sister?
+<0208> \{勇}She started hanging around with a bunch of weirdos.
+<0209> \{\m{B}}What do you mean by "a bunch of weirdos"?
+<0210> \{勇}Those people with weird hair colors.
+<0211> \{\m{B}}Students?
+<0212> \{勇}Yes... From some school.
+<0213> \{\m{B}}Then what does that have to do with Miyazawa?
+<0214> \{勇}I was told she's the one who's responsible.
+<0215> \{\m{B}}By who?
+<0216> \{勇}My friend's brother.
+<0217> I glance at Miyazawa.
+<0218> She waves her hand, trying to tell me that's not true.
+<0219> \{勇}I don't really know, but he said a girl from this school was their boss.
+<0220> \{勇}And in order to leave that world, you have to cut off your finger!
+<0221> \{\m{B}}...
+<0222> \{\m{B}}That is...
+<0223> \{\m{B}}...rather interesting.
+<0224> \{宮沢}It's not interesting at all!
+<0225> \{\m{B}}But he's talking about the yakuza. The yakuza!
+<0226> \{宮沢}I don't think that's something to joke about.
+<0227> \{\m{B}}But yeah, I can sort of understand why someone would think that way.
+<0228> \{\m{B}}The delinquents in this area are all idolizing you.
+<0229> \{宮沢}Just some of them!
+<0230> \{\m{B}}Even so, same difference. Look at how much they trust you.
+<0231> \{宮沢}That may be true, but...
+<0232> \{\m{B}}It's possible that you may know his sister or her friends, right?
+<0233> \{宮沢}Indeed, I can't rule that possibility out.
+<0234> \{\m{B}}Excellent. We're going to gather all the delinquents in this area here.
+<0235> \{勇}Eh, really?!
+<0236> \{宮沢}You can do such a thing?
+<0237> \{\m{B}}No, not me, you.
+<0238> \{宮沢}How am I supposed to do that?
+<0239> \{\m{B}}Isn't there a communication system to summon them here?
+<0240> \{\m{B}}Like, "What did you say?! Big Sis is in trouble?!"
+<0241> \{\m{B}}"Oo-rah, let's go save her, guys! Woo!"
+<0242> \{\m{B}}Something like that?
+<0243> \{宮沢}You're a very interesting person, 
+<0244> -san.
+<0245> Apparently, there's no such system.
+<0246> \{勇}So then... does that mean this person is not the boss?
+<0247> \{宮沢}I think your friend's brother must have said that as a joke.
+<0248> \{\m{B}}Well, he may have told you what he thought was true. But if you want a working solution to your problem, that's not what you're looking for.
+<0249> \{勇}But you know many people who do bad things, right?
+<0250> Miyazawa tears the top off a sugar stick...
+<0251> \{宮沢}I don't know anyone like that.
+<0252> ...and pours the sugar into the boy's cup.
+<0253> \{宮沢}They are just labeled as delinquents by society.
+<0254> \{宮沢}There are times when they don't know how to control their words and actions...
+<0255> \{宮沢}...and end up being blamed by other people.
+<0256> \{宮沢}But every single one of them is so full of chivalry, so full of kindness.
+<0257> These are just different ways of thinking...
+<0258> Common sense defines those people as "bad."
+<0259> And for that reason, no one anywhere could accept them but her.
+<0260> That's why they keep coming here.
+<0261> They want to be accepted.
+<0262> They want to believe that not everyone in this world hates them.
+<0263> \{勇}Then, you don't know the people who are with my onee-chan...
+<0264> \{宮沢}I can't say that for certain, but if they're really my friends, I don't think they would go as far as deceiving a girl.
+<0265> \{勇}I see...
+<0266> He seems to have come to trust Miyazawa.
+<0267> Losing the only lead to save his sister, the boy droops his head in disappointment.
+<0268> \{\m{B}}Come on, don't be so down.
+<0269> \{\m{B}}I'm going to make you some pilaf, so cheer up.
+<0270> \{宮沢}Ah, that's a nice idea.
+<0271> \{宮沢}Do you want something to eat, Yuu-kun?
+<0272> \{勇}Hmm... I want to, but Mom should already have started making dinner for me at home...
+<0273> \{\m{B}}So what? Just say you've already eaten and go upstairs.
+<0274> Like they do on TV.
+<0275> \{勇}She would get mad at me for that... Besides, my room is on the first floor...
+<0276> \{\m{B}}Dumbass. You've got to be more aggressive as a man.
+<0277> \{\m{B}}Maybe that's why your sister won't hang out with you. No?
+<0278> \{勇}I'm not sure...
+<0279> \{\m{B}}Think more about that. I'll go make our food.
+<0280> \{宮沢}I'll help, too.
+<0281> \{\m{B}}Really? Thanks.
+<0282> Side by side, Miyazawa and I stand before the tiny kitchen (which is basically just a short bookshelf).
+<0283> I turn around to check up on the boy, just to find him reading a manga he must have found somewhere.
+<0284> \{宮沢}Somehow, this whole situation feels like a family scene.
+<0285> *Rattle*
+<0286> \{春原}Yoo-hoo! Yukine-chan!
+<0287> \{春原}ARGH. HAPPYYY FAMIIILYYYYY!
+<0288> *Fwump!*
+<0289> Due to his vigorous entry method, momentum takes him spinning and sliding to the floor.
+<0290> \{宮沢}Ah, Sunohara-san, welcome.
+<0291> It doesn't take him long to raise his head up from the floor.
+<0292> \{春原}Who is that brat reading manga over there?! Is he you two's child?!
+<0293> \{\m{B}}Idiot, how is that even possible?
+<0294> \{宮沢}Of course it's not possible.
+<0295> \{勇}Ahaha, that's one heck of a misunderstanding.
+<0296> \{春原}If you people are really not related, stop laughing so harmoniously! 
+<0297> \{宮沢}That's because Sunohara-san is so funny.
+<0298> \{春原}Eh, you really think so? Haha...
+<0299> \{\m{B}}This kid just suddenly came in here through the window.
+<0300> \{春原}Then he's like that, eh? Wandering in here? Let's hand him over to the teachers.
+<0301> \{宮沢}Please don't. He's come all this way to see me.
+<0302> \{春原}Whaaat?
+<0303> \{春原}What did you come here for, brat? Targeting an older girl?
+<0304> What are you doing threatening a child...
+<0305> \{春原}Brats ain't supposed to be here. Go home.
+<0306> \{勇}Whoa...
+<0307> \{勇}And you were just saying how all your friends were kind people...
+<0308> \{宮沢}No, Sunohara-san is also very kind.
+<0309> \{春原}Yep, I'm always kind to you.
+<0310> \{春原}But you see, you have to be tough with brats.
+<0311> \{\m{B}}You're the biggest brat here.
+<0312> \{春原}Who are you talking about?! I dare you to say that to my face!
+<0313> \{勇}It's people like him who took Onee-chan away!
+<0314> \{勇}And his head is yellow, too.
+<0315> \{春原}What is he blabbing about...?
+<0316> \{宮沢}That's the reason he's here.
+<0317> Miyazawa explains the boy's story to Sunohara.
+<0318> \{春原}Why? You have nothing to do with his sister, right? Then isn't he the one at fault here?
+<0319> \{宮沢}It's no one's fault.
+<0320> \{春原}I wonder.
+<0321> \{\m{B}}It's Sunohara's fault.
+<0322> \{春原}I am totally an outsider here!
+<0323> \{\m{B}}Stop yelling, will you? You're spilling the rice all over the table.
+<0324> \{春原}That's because you keep setting yourself up for comebacks!
+<0325> \{春原}Very well then, we have to teach him how much of a spoiled naive brat he is.
+<0326> \{春原}Listen, it's simple. You have a sister complex.
+<0327> Sunohara's starting to give a sermon all by himself.
+<0328> \{春原}Siblings aren't meant to get along well forever.
+<0329> \{春原}The moment you hit puberty, you'll start wanting to hang out with pretentious types, thinking you're all grown up.
+<0330> \{春原}You're barking up the wrong tree saying someone took away your sister or demanding that someone give her back. Geez.
+<0331> It's so rare for Sunohara to be saying something so to-the-point.
+<0332> \{春原}Listen, brat, if you're a man, stop chasing after your sister's ass.
+<0333> \{春原}Become independent, like me!
+<0334> \{勇}Is he independent?
+<0335> \{\m{B}}Nope.
+<0336> \{春原}Can you please let me uphold some dignity here?!!
+<0337> \{\m{B}}But, well, what he said isn't completely wrong.
+<0338> \{勇}Eh... Is that so...
+<0339> \{勇}Do you think so, too?
+<0340> The boy turns to Miyazawa and asks.
+<0341> \{宮沢}If I had to say... That's quite a rough way to put it, but yes, I think what he said makes sense.
+<0342> \{宮沢}Even you, Yuu-kun, may someday stand in the same place your sister does now.
+<0343> \{春原}That's what it means to grow up... You have to change.
+<0344> \{\m{B}}Well, YOUR inside still hasn't changed at all since grade school, though.
+<0345> \{春原}Thank you very much for your unneeded remark.
+<0346> \{\m{B}}I get rashes every time I let you go on with your serious talk. It's an illness, so bear with me.
+<0347> \{春原}What a wonderful illness you've got there.
+<0348> \{\m{B}}Well, anyway, that's how it is.
+<0349> \{勇}...
+<0350> The boy's eyes are fixed on the spoon in his hand.
+<0351> \{勇}...
+<0352> Without any warning, tears start flowing from his eyes and roll down his cheeks.
+<0353> Miyazawa quickly stands up and reaches out to him, holding a handkerchief to wipe away the tears.
+<0354> \{春原}Eh? Was the illness talk that scary?! It's just a joke!
+<0355> \{\m{B}}Dumbass, as if anyone would cry over that.
+<0356> \{宮沢}Yuu-kun already knew it.
+<0357> \{宮沢}He knew his sister wouldn't be with him forever.
+<0358> Having dried his tears, she now gently embraces the boy's tiny head against her chest.
+<0359> \{宮沢}I'm sure you and your sister... must have been inseparable.
+<0360> \{宮沢}But don't worry...
+<0361> \{宮沢}No matter what changes may come...
+<0362> \{宮沢}...you'll find a new place, with a new sort of friend waiting for you.
+<0363> \{宮沢}That's just the way things are, right?
+<0364> She looks at us, asking for agreement.
+<0365> \{\m{B}}Yeah... I think so, too.
+<0366> I know I'm not really qualified to answer at this point in my life.
+<0367> But this is the place I've found.
+<0368> Even though I don't know when that happened.
+<0369> \{春原}Young boy...
+<0370> you are a seed from a flower.
+<0371> \{春原}You will be carried away by the wind to go on a long trip.
+<0372> \{春原}You'll arrive at new places and have new encounters.
+<0373> \{春原}...
+<0374> \{\m{B}}Sunohara... \p
+<0375> Your booger is sticking out.
+<0376> \{春原}Excellent timing!
+<0377> \{\m{B}}It will be carried away by your finger to go on a long trip.
+<0378> \{春原}It won't be long at all!
+<0379> \{宮沢}It's wonderful.
+<0380> \{春原}The booger?!
+<0381> \{宮沢}Your analogy about the flower seed.
+<0382> \{春原}Ah, I see, that one!
+<0383> \{宮沢}That's right. Yuu-kun, you are like a seed from a flower.
+<0384> \{宮沢}The wind can be strong and rough at times.
+<0385> \{宮沢}But that's how it's going to carry you to new lands.
+<0386> \{宮沢}I'm sure you will arrive at a wonderful place.
+<0387> Miyazawa keeps embracing the boy. 
+<0388> The following day.
+<0389> \{春原}...
+<0390> \{声}Look... I wonder if that's Sunohara-kun's little brother.
+<0391> \{声}Heh, I didn't know he had such a cute brother.
+<0392> \{声}...But why is he here in our school?
+<0393> \{声}...Maybe he's just here to deliver something?
+<0394> \{声}I'm sure it must be very hard having a blockhead like that for an older brother...
+<0395> \{声}I feel sorry for him... having a brother like that...
+<0396> \{春原}You there! I can hear everything you're saying!
+<0397> \{\m{B}}Now, just calm down, Sunohara.
+<0398> \{春原}How can I calm down with these people saying all those things...
+<0399> \{春原}But seriously, why are you here?!
+<0400> The boy who came to the reference room yesterday, Yuu, is standing right behind Sunohara.
+<0401> \{\m{B}}This must be his way of trying his best to grow up.
+<0402> \{\m{B}}He must have skipped school to come here. Give him some credit, will you?
+<0403> With his lips tightly closed, Yuu just keeps looking up at Sunohara's back.
+<0404> His eyes tell me he's already prepared to follow Sunohara to the ends of the earth.
+<0405> \{\m{B}}After all that preaching you did to him, I hope you understand your responsibilities.
+<0406> \{春原}What responsibility?
+<0407> \{春原}Should I teach him how to act like a delinquent?
+<0408> \{春原}Or should I make him my errand boy?
+<0409> \{\m{B}}It's all up to you.
+<0410> There's no rule when it comes to this. The boy may not have the most pleasant time being with Sunohara, but eventually it will become a valuable experience to him.
+<0411> Especially if he's desperately trying to change.
+<0412> \{春原}Very good, then...
+<0413> Sunohara rubs his hands together.
+<0414> \{女生徒}Kyaaa, Sunohara-kun is going to use his little brother to do something naughty!
+<0415> \{春原}I haven't done anything!
+<0416> Sunohara shakes his shoulders in irritation and walks away.
+<0417> Yuu trots along after him.
+<0418> This may very well be the beginning of his trip to unknown lands.
+<0419> *Ding dong ding dong*
+<0420> The lady of the reference room is obviously absent.
+<0421> I pick up an old magazine and lean my back against the wall.
+<0422> A few steps away, Sunohara is lying down, reaching to grab another magazine.
+<0423> \{勇}Didn't you hear that? The bell already rang.
+<0424> \{春原}Yeah, it did.
+<0425> \{勇}Then your class is starting already, isn't it?
+<0426> \{春原}I guess it is.
+<0427> \{勇}Then why are you still here...?
+<0428> \{春原}If you're already doing what you're supposed to, there's no need to take any classes. That's the common sense of this society.
+<0429> \{勇}Is he doing what he's supposed to?
+<0430> \{\m{B}}Nope.
+<0431> \{春原}You're the same as me!
+<0432> \{\m{B}}But I'm acknowledging that fact.
+<0433> \{勇}...Could it be that you two are outcasts at this school?
+<0434> \{\m{B}}That's what he is, but I'm not.
+<0435> \{春原}Neither am I!
+<0436> \{\m{B}}Those who are not aware of their own actions are the ones you have to look out for. Don't forget about that, kid.
+<0437> \{春原}Hahahah! I see that your self-awareness is still as sharp as ever, 
+<0438> .
+<0439> \{勇}Got it.
+<0440> \{春原}Why'd you nod when you looked at me?!
+<0441> \{\m{B}}Keep it down. The teachers are going to find out about us.
+<0442> \{春原}Let them find out. I'll just be a man and apologize.
+<0443> With that said, Sunohara turns his eyes back to the magazine.
+<0444> \{勇}How does that have anything to do with being a man?
+<0445> \{春原}The most important thing about being a man is to acknowledge your own faults.
+<0446> \{\m{B}}But in his case, it's all about being a loser.
+<0447> \{勇}Got it.
+<0448> \{春原}Stop nodding at his words, will you?!
+<0449> \{春原}And you too, 
+<0450> ! Can you stop meddling while I'm trying to educate him?
+<0451> \{\m{B}}So that's how you're educating him...?
+<0452> \{春原}Haven't you heard of the phrase "negative exemplum"? That's exactly what I'm trying to do.
+<0453> \{\m{B}}Do you even know what that means?
+<0454> \{春原}Dunno, but it's Latin-ish so it's cool, right?
+<0455> \{春原}Anyway, instead of moving your mouth, watch and learn from me, okay?
+<0456> \{\m{B}}...
+<0457> I've always known he's an idiot, but I didn't expect it to be this bad...
+<0458> \{春原}I'm going to make you into a fine man. Try to grow up watching my back.
+<0459> \{勇}Got it.
+<0460> \{春原}Excellent reply.
+<0461> If Yuu can grow up being the opposite of Sunohara, I have no doubt he will become a fine young man.
+<0462> *Tap* ... *Tap* ... *Tap* ... *Tap* ...
+<0463> \{\m{B}}Crap... Someone is coming...
+<0464> \{春原}Eh? Eh? Are they going to come here?
+<0465> \{\m{B}}Hide now.
+<0466> \{春原}Eh, ah, um, okay.
+<0467> A flustered Sunohara quickly slides under the table...
+<0468> ...leaving Yuu standing alone.
+<0469> \{勇}Eh? Eh? Eh?
+<0470> \{\m{B}}Kid, come here!
+<0471> \{勇}O-Okay.
+<0472> I pull him along and hide under another table.
+<0473> Hold on... With the table Sunohara's hiding under, his dumb ass is going to be completely visible to anyone coming through the door!
+<0474> *Slide*
+<0475> \{教師}...Hm...? Hey, what are you doing there?
+<0476> It didn't even take the teacher two seconds to spot the ball of meat sticking out.
+<0477> Well, I don't remember any teacher in this school who is visually impaired enough not to notice such a big lame thing hidden so unnaturally under the table.
+<0478> Even now, being completely confident in his concealment technique, Sunohara's still sitting on all fours without the slightest movement.
+<0479> *Thud* ... *Thud* ...
+<0480> *Kick*!\shake{2}
+<0481> \{春原}Ouch!
+<0482> *Pow*!\shake{1}
+<0483> Sunohara squeaks from the kick in the ass the teacher gave him.
+<0484> And immediately after, thanks to his sudden movement to stand up, his head bumps into the table, making a nice clear sound.
+<0485> \{教師}So it's you... Class is already starting.
+<0486> \{春原}Yes, I'm sorry. I was so into our game of hide-and-seek, I lost track of time.
+<0487> \{春原}Hey, 
+<0488> , let's go back to the classroom.
+<0489> Good job, comrade... Pulling me down to hell along with you, eh?
+<0490> \{教師}There's someone else here?
+<0491> \{春原}Hahahah, he's always such a kid. It's unbelievable how good he is at hiding.
+<0492> \{\m{B}}...
+<0493> \{勇}(You're coming out...?)
+<0494> \{\m{B}}(Stay quiet. I'll return here later.)
+<0495> \{勇}(Okay...)
+<0496> After having made sure Yuu nodded, I crawl out from under the table.
+<0497> \{教師}There's no one else here, is there?
+<0498> \{\m{B}}No one.
+<0499> \{教師}I see. Come to the Guidance room before going back to your class. I'll make you some nice hot tea.
+<0500> \{春原}Actually, I would very much like to not miss this class.
+<0501> \{教師}One or two classes won't change anything about your grades now, will they?
+<0502> \{春原}Hahahah, now that you mention it~
+<0503> \{\m{B}}...
+<0504> I wonder what Yuu's going to learn from watching him...
+<0505> Oh right, he did say something about "negative exemplum"...
+<0506> Then I guess the boy's going to learn quite a lot...
+<0507> \{春原}Excuse me─
+<0508> *Slide* ... *Click* ...
+<0509> After over thirty minutes of loving "guidance"...
+<0510> The bell rings, marking the end of the class and giving us back our freedom.
+<0511> \{春原}Phew, that sucked. How the hell did he find us?
+<0512> *PUNCH*\shake{2}
+<0513> Okay, that punch was enough for now.
+<0514> \{春原}What was that for?! Don't take it out on me!
+<0515> \{\m{B}}It was completely your fault, dumbass!
+<0516> \{春原}It wouldn't be fair if I were the only one to get caught, would it?
+<0517> \{\m{B}}Learn to wipe your own ass!
+<0518> \{春原}Of course I can wipe my own ass! Who do you think I am?!
+<0519> \{春原}If you come with me to the washroom now, I'll prove it to you right away!
+<0520> \{春原}Wait! Are you some kind of pervert asking me that?!
+<0521> \{\m{B}}Don't take it literally!
+<0522> Damn... I'm going to catch his idiocy if we keep going on like this...
+<0523> Letting out a sigh, I turn my feet in a different direction.
+<0524> \{春原}Hey, where are you going?
+<0525> \{\m{B}}The reference room. We left Yuu there alone, remember?
+<0526> \{春原}Ah, right. I totally forgot.
+<0527> \{\m{B}}...Negative exemplum, huh?...
+<0528> \{春原}Hm? Did you say something?
+<0529> \{\m{B}}Nah, you are the real thing, aren't you?
+<0530> \{春原}Do you really mean it? Thanks, mate!
+<0531> I open the door to the reference room.
+<0532> Looks like a guest has come while we weren't around.
+<0533> It's a young man with a grim face and flamboyant hair.
+<0534> Yuu is kneeling straight-backed in front of him, apparently listening very attentively.
+<0535> \{春原}(Wh-Who's that?)
+<0536> \{\m{B}}(Another one of Miyazawa's friends. Who else?)
+<0537> \{春原}(They seem really absorbed in the conversation.)
+<0538> \{\m{B}}(Yeah.)
+<0539> Just what are they talking about?
+<0540> \{男}Very good. Now try it.
+<0541> \{勇}O-Okay.
+<0542> \{男}What's the reply again?
+<0543> \{勇}Y-Yes, sir!
+<0544> ...He seems to be teaching the boy something...
+<0545> Yuu stands up and turns to look in my direction.
+<0546> He must have noticed when we entered the room.
+<0547> His eyes fix on me... then move onto Sunohara...
+<0548> He's now walking toward us.
+<0549> His hands are tucked in his pockets. His back slightly bends forward, and his legs stoop down a little with each step...
+<0550> I'll voice my honest opinion here... it looks hilarious.
+<0551> \{春原}O-Oh... For some reason, I'm feeling some serious pressure here...
+<0552> \{\m{B}}...
+<0553> Okay. There's an idiot here who is being overwhelmed by a grade schooler...
+<0554> Yuu goes past me and stops in front of Sunohara.
+<0555> The boy then raises his eyes up to gaze... I mean, to glare at Sunohara.
+<0556> \{春原}Wh-What do you want?
+<0557> The big boy is getting panicked...
+<0558> \{勇}U-Um, jump now.
+<0559> \{春原}O-Okay?
+<0560> *Hop* *Hop*
+<0561> *Cha-chik* *Cha-chik*
+<0562> Something, most likely the coins in his pockets, are making metallic sounds.
+<0563> Yuu's eyes sparkle for an instant.
+<0564> \{勇}I told you to hand over everything!
+<0565> \{春原}Eek! When did you start mugging me?! 
+<0566> Even with that said, Sunohara takes out the coins and gives them to Yuu...
+<0567> ...Can you be any more pathetic acting like that in front of a kid...?
+<0568> \{男}Very well done.
+<0569> The man who has been sitting in silence suddenly claps his hands, looking satisfied.
+<0570> \{\m{B}}What are you teaching a kid to do?
+<0571> \{男}Hah? He asked me how to act like a man, so I taught him exactly that.
+<0572> \{\m{B}}What's so manly about mugging people?
+<0573> \{勇}Next, I have to buy food for abandoned cats that are suffering in the rain with this money, right?
+<0574> \{男}Exactly. After that, put your umbrella over them. Let the rain hit you on the way home.
+<0575> \{\m{B}}...
+<0576> That's pretty manly...
+<0577> \{男}The good girls are going to fall for you when they see that. Don't forget.
+<0578> \{勇}Yes, sir!
+<0579> \{男}Oh well, guess I'll leave now.
+<0580> The man puts his hands on his knees and stands up.
+<0581> \{\m{B}}Didn't you come to see Miyazawa?
+<0582> \{男}Got something else to do now... I was hoping to see her face before going, but, well...
+<0583> \{男}The timing was a little off.
+<0584> \{男}Well... guess this is also fate...
+<0585> He lets out a sigh... and then looks out the window with a melancholic expression.
+<0586> \{男}Little boy. Make use of what I taught you.
+<0587> \{勇}Yes, sir!
+<0588> \{男}Farewell!
+<0589> With that said, he jumps out of the window, holding a steel pipe.
+<0590> \{春原}...I wonder... where he is going...
+<0591> \{\m{B}}...Who knows.
+<0592> There must be worlds out there we don't need to know about...
+<0593> \{春原}Speaking of which, give me back my 300 yen, brat.
+<0594> \{勇}Eh? No. I'm going to buy food for stray cats with this and have some girl fall for me.
+<0595> \{春原}Try to live in reality, boy.
+<0596> \{勇}Who are you to say it won't happen?
+<0597> \{春原}You damn brat! I don't care if it would happen or not! Just give back my money!
+<0598> \{勇}Waaaah! Stop it!
+<0599> The big boy is pressing the small boy down.
+<0600> And right at that moment...
+<0601> *Clatter* ...the door opens.
+<0602> \{宮沢}Ah...
+<0603> Miyazawa tilts her head at the sight of Sunohara pinning Yuu to the floor.
+<0604> \{宮沢}What's happening?
+<0605> \{春原}Whatever's happening.
+<0606> \{春原}
+<0607> , explain it to her.
+<0608> \{\m{B}}Sunohara is trying to take money from the kid.
+<0609> \{春原}You're forgetting the first half of the story! The first half, 
+<0610> !!
+<0611> \{\m{B}}Well, I figured it didn't matter.
+<0612> \{春原}Do you know how much of an asshole I would look to her without that part?!
+<0613> \{宮沢}I see... Are you having a hard time with money, Sunohara-san?
+<0614> \{春原}Please listen to what I'm trying to say...
+<0615> \{宮沢}But I don't think that's an excuse to take anything from other people by force.
+<0616> \{宮沢}Sunohara-san, I don't have much, but if it helps at all, please take this.
+<0617> Miyazawa takes a 1000 yen bill from her wallet and puts it in Sunohara's hand.
+<0618> \{春原}Agh... I-I said... that...
+<0619> \{宮沢}I believe you must have your reasons. You don't have to tell me if you don't want to.
+<0620> \{宮沢}But if it would make you feel any better, I'm all ears.
+<0621> \{宮沢}Not to mention there might be a chance I could be of help...
+<0622> \{宮沢}It's forbidden by the school, but I can introduce you to some part time jobs...
+<0623> \{春原}AR...AR...ARGHHHH! GODDAMMIT!
+<0624> \{宮沢}Ah...
+<0625> Sunohara flies out of the room, still gripping the bill Miyazawa handed him.
+<0626> \{宮沢}I didn't know he was suffering so much...
+<0627> \{\m{B}}Ah... actually...
+<0628> Looking at Sunohara running out of the room crying like that makes me feel sorry for him. I decide to tell Miyazawa the truth.
+<0629> \{宮沢}So that's how it is... I have done something bad to Sunohara-san.
+<0630> \{\m{B}}Nah, it's fine. He was just being immature and all.
+<0631> \{宮沢}I'll apologize to him later.
+<0632> \{\m{B}}Well, I won't stop you.
+<0633> \{宮沢}But before that...
+<0634> Miyazawa turns her eyes to Yuu, who is sitting silently at a distance.
+<0635> She then walks to him and sits down in front of him.
+<0636> \{宮沢}Yuu-kun.
+<0637> She lowers her eyes down to Yuu's level and gently calls out his name.
+<0638> \{宮沢}It's not right to take money from other people.
+<0639> \{勇}But I was told to use that money to buy treats for cats...
+<0640> \{宮沢}Would you feel happy eating something bought with that money?
+<0641> \{勇}That... is...
+<0642> \{宮沢}How is that compared with something bought with the money you've worked hard for?
+<0643> \{勇}...The money I've worked for...
+<0644> \{宮沢}That's what I'm trying to say.
+<0645> She gives a big smile.
+<0646> \{宮沢}Even if the taste is the same, everyone still prefers things bought with honest money.
+<0647> \{宮沢}It's the feelings that are important.
+<0648> \{宮沢}No one can feel happy having their money forcibly taken away.
+<0649> \{宮沢}You don't want anyone to take anything from you, right, Yuu-kun?
+<0650> \{勇}No...
+<0651> \{宮沢}It's the same for everyone. That's why you must not do anything to others you wouldn't want done to you.
+<0652> \{勇}...Yes...
+<0653> Still facing down, Yuu nods to her.
+<0654> Miyazawa takes the boy's hand in hers and smiles brightly.
+<0655> \{宮沢}Then let's go find Sunohara-san.
+<0656> \{宮沢}So we both can apologize to him properly.
+<0657> \{勇}Yes.
+<0658> That's a basic rule to live by in this world, and I'm sure everyone is sick of hearing about it already. But coming from Miyazawa, even the same words sound unbelievably convincing.
+<0659> No... Perhaps this may be what she's been doing up until now: reminding everyone of things like this that are simple but easy to forget.
+<0660> Things anyone can say, but rarely ever bother to put into action.
+<0661> It isn't meant to change anyone; it's to help them return to how they used to be...
+<0662> With all the sincerity in the world, she looks straight into our eyes; her words make us remember things that are too obvious to ever truly sink into our mind.
+<0663> It's such a simple thing to do, and yet it's so impossible.
+<0664> \{春原}Ah, it's like that, you know. My heart is kinda... bigger?... than normal people's, so I don't mind at all.
+<0665> It's lunch break, and Sunohara is looking extremely pleased while filling his mouth with food.
+<0666> \{春原}But seriously, the pilaf Yukine-chan makes is just over the top.
+<0667> \{春原}It's like the absolutely very best dish there is, y'know?
+<0668> \{宮沢}It's just simple frozen food, but I'm very happy you think of it that way.
+<0669> \{春原}Non non! Food is all about love! The feelings inside is what makes this pilaf rock!
+<0670> Sunohara's so excited, he keeps shooting rice out of his mouth. Yuu and I are having to enjoy our meal at a minimum safe distance from him.
+<0671> Suddenly, the boy puts his dish down and stands up.
+<0672> \{勇}I'm sorry... Please have these back...
+<0673> \{春原}Hm?
+<0674> \{勇}The money I took...
+<0675> The boy takes three 100 yen coins out of his pocket and holds them out to Sunohara.
+<0676> \{勇}I'm very sorry.
+<0677> \{春原}Nah, don't worry about it. I wasn't exactly acting mature back then.
+<0678> \{春原}So both of us were at fault.
+<0679> \{春原}Well, just use this money to buy juice or treats for your cats or whatever.
+<0680> \{勇}Eh? Can I really have it?
+<0681> \{春原}Yep! No prob, no prob. Hahahah!
+<0682> \{宮沢}Sunohara-san is so mature.
+<0683> \{\m{B}}I didn't expect that from him.
+<0684> To be honest, I thought he would give the poor kid some silly lesson again...
+<0685> \{春原}Listen, boy. Try to become an adult like me.
+<0686> \{勇}Yes!
+<0687> \{\m{B}}By the way, Sunohara.
+<0688> \{春原}Hm? What is it?
+<0689> \{\m{B}}Your 300 yen generosity is good and all, but make sure you give Miyazawa back her money.
+<0690> \{春原}...?
+<0691> \{\m{B}}She handed you a 1000 yen bill, didn't she?
+<0692> \{春原}Ah, yeah, right... That.
+<0693> \{春原}It's gone.
+<0694> \{\m{B}}...What?
+<0695> \{春原}I spent it all buying juice to drown my desperation. Yukine-chan, thanks for the funding.
+<0696> \{宮沢}Ah, yes, you're welcome.
+<0697> \{\m{B}}...
+<0698> \{\m{B}}Yuu, come here for a sec.
+<0699> \{勇}What is it?
+<0700> \{\m{B}}Listen up...
+<0701> \{\m{B}}No matter what you do, don't ever become that kind of person.
+<0702> \{勇}Huh?
+<0703> \{\m{B}}Just nod.
+<0704> \{勇}O-Okay.
+<0705> Our walk home is dyed red by the setting sun.
+<0706> Yuu is following right after Sunohara.
+<0707> And behind him, Miyazawa and I are walking side by side watching the boys.
+<0708> ...It's quite an odd arrangement we are walking in...
+<0709> \{宮沢}From here, they look like siblings.
+<0710> \{\m{B}}Those two?
+<0711> \{宮沢}Yes.
+<0712> \{\m{B}}...Such a tragedy.
+<0713> \{宮沢}You think so?
+<0714> \{\m{B}}With a big brother like that, totally.
+<0715> \{宮沢}But I don't think Yuu-kun thinks of it that way.
+<0716> \{宮沢}Or else he wouldn't be following behind Sunohara-san like that.
+<0717> \{\m{B}}You really think so?
+<0718> \{宮沢}Yes.
+<0719> Miyazawa breaks into a smile as she gazes at them.
+<0720> \{宮沢}They really are just like siblings...
+<0721> The gentle light in her eyes gives me the impression she's feeling nostalgic over something.
+<0722> \{声}Yuu!
+<0723> \{\m{B}}Hm?
+<0724> \{宮沢}Ah...
+<0725> Hearing the voice, Sunohara's feet come to a halt.
+<0726> At the same time, Yuu stops too. In fact, he's taking a step back.
+<0727> As we walk up next to them, we realize a woman is standing before us.
+<0728> \{女の人}Yuu! Why didn't you go to school?! What are you doing here?!
+<0729> She must be his mother.
+<0730> The boy's absence from school must have gotten back to her.
+<0731> \{春原}Is she your mother?
+<0732> \{勇}Y-Yes...
+<0733> He nods, still hiding behind Sunohara.
+<0734> \{勇の母}I got a phone call from school. Just what on earth have you been doing?
+<0735> \{勇}Ah... umm... well...
+<0736> \{勇の母}...What did you people make my son do?
+<0737> \{春原}Huh? We?
+<0738> Her focus switches away from Yuu onto us.
+<0739> The woman narrows her eyes.
+<0740> She's scanning all over our uniform before stopping at Sunohara's head. 
+<0741> \{勇の母}Dying your hair like that... Yuu is a good kid. He should not hang around people like you.
+<0742> \{勇の母}He has never been late to class before, and now he's skipping school...
+<0743> \{勇の母}I don't know what you people have taught him, but please don't ever come near him again.
+<0744> \{春原}W-We didn't do anything...
+<0745> \{勇の母}If something, anything, happens again, I'll go straight to the authorities at your school.
+<0746> \{春原}...
+<0747> Bombarded with the mother's accusations, Sunohara can only stand in silence.
+<0748> \{勇の母}Yuu, you are different from your sister.
+<0749> \{勇の母}You have to go to school properly, study, and become a decent person.
+<0750> \{\m{B}}...
+<0751> The way she puts it clearly indicates that none of us here are "decent people" to her.
+<0752> That's certainly not something pleasant to hear...
+<0753> \{勇の母}We're going home. Come here. Hurry.
+<0754> \{勇}Ah...!
+<0755> She grabs Yuu's hand and forcibly pulls him away.
+<0756> \{宮沢}Excuse me...
+<0757> Miyazawa says as she takes a step forward.
+<0758> \{勇の母}What is it?
+<0759> \{宮沢}Yuu-kun is a very good boy.
+<0760> \{勇の母}Hah...?
+<0761> \{宮沢}At first, he came to my place because he was worried about his sister.
+<0762> \{宮沢}Yes, it's a fact that he didn't go to school today, but he has his reasons.
+<0763> \{勇の母}No matter what reasons he may have, if what he's doing is wrong, it's my duty as a parent to lead him back to the right path.
+<0764> \{宮沢}I don't think what he's intending on doing is wrong.
+<0765> \{宮沢}I believe Yuu-kun is well aware that skipping school is a bad thing to do.
+<0766> \{宮沢}But even so, he's decided to come here in order to change himself.
+<0767> \{宮沢}It's one of those things schools cannot teach you.
+<0768> \{宮沢}To think by yourself, then put it into action. Even if you fail, there's always something to be gained from that failure.
+<0769> \{宮沢}The most important thing here is that Yuu-kun has acted of his own accord.
+<0770> \{宮沢}I don't think anyone who only knows how to obediently follow what others throw at them can become a "decent person."
+<0771> \{宮沢}Yes, Yuu-kun has done something wrong. It's totally reasonable for you to get angry at him.
+<0772> \{宮沢}But please, don't deny everything he has done today.
+<0773> \{宮沢}Please.
+<0774> Miyazawa bows deeply.
+<0775> At a loss for words, the mother can only stand, watching the girl in front of her dazedly.
+<0776> \{勇の母}...Anyway, please don't come near my son again.
+<0777> It sounds like no more than a parting shot to me.
+<0778> But that must have been all she could manage before taking Yuu away.
+<0779> Miyazawa's eyes keep lingering on the boy's small back as it gets farther and farther away.
+<0780> I put my hand on her head.
+<0781> \{宮沢}
+<0782> -san...?
+<0783> \{\m{B}}You're amazing.
+<0784> \{宮沢}Huh?
+<0785> \{\m{B}}I don't know anyone who could speak to someone's parent like that.
+<0786> \{宮沢}No, I don't think that deserves a compliment.
+<0787> \{宮沢}It's like I was just forcing my opinions on her...
+<0788> \{\m{B}}But you did it because you thought that was the right thing to do, no?
+<0789> \{宮沢}Eh? Ah, yes...
+<0790> \{\m{B}}Then it's fine, isn't it? You said it yourself. "Even if you fail, there's always something to be gained from that failure," right?
+<0791> \{宮沢}Yes.
+<0792> Miyazawa must have regained some of her strength as she smiles and nods at me.
+<0793> \{\m{B}}Well, even if it had no effect on the mother, I'm sure it's reached Yuu.
+<0794> \{\m{B}}What you wanted to say... I think it reached him.
+<0795> \{宮沢}That's all I could ask for.
+<0796> \{春原}Argggh! Who the heck does that hag think she is?! It's sooo annoying!
+<0797> \{春原}She was blaming us for everything.
+<0798> \{春原}That brat came here on his own, didn't he?!
+<0799> \{春原}She's completely ignoring her pathetic skills as a parent and acting all high and mighty!
+<0800> \{春原}That brat is going to turn out JUST right. Yep, I can bet on that.
+<0801> \{\m{B}}*Sigh*
+<0802> \{宮沢}A-Ahaha...
+<0803> My sigh joins in with Miyazawa's dry laugher.
+<0804> \{春原}Huh? What? What's with you two?
+<0805> There's really, seriously nothing that can help this boy here...
+<0806> Miyazawa doesn't seem to notice me entering the room. She's sitting still on her chair, her eyes closed.
+<0807> She must have fallen asleep.
+<0808> As I walk past her, she comes to and opens her eyes.
+<0809> \{宮沢}Ah... 
+<0810> -san, welcome.
+<0811> \{\m{B}}It's fine, just stay still.
+<0812> \{\m{B}}I can make my own drink.
+<0813> \{宮沢}I'm sorry.
+<0814> She's unusually passive today. On any other day, she would make me sit down to wait for her coffee.
+<0815> \{\m{B}}Do you want some, too?
+<0816> \{宮沢}Sorry. If you could.
+<0817> \{\m{B}}With pleasure.
+<0818> I make two cups, put them on the table, and sit down facing her.
+<0819> \{\m{B}}You look really tired.
+<0820> \{宮沢}No, I just have something on my mind.
+<0821> Well... I guess it's natural to feel tired.
+<0822> Being suspected as the culprit for turning a kid, especially a good kid like Yuu, into a wanna-be delinquent doesn't seem like a pleasant experience.
+<0823> \{\m{B}}Want me to try... that spell on you?
+<0824> \{宮沢}Sorry?
+<0825> \{\m{B}}The one you taught me. Injecting positive whatever... the super embarrassing spell.
+<0826> \{宮沢}Haha... Yes, it's really embarrassing to perform.
+<0827> She takes the spell book from her pocket and flips through the pages.
+<0828> \{宮沢}If I need a spell right now...
+<0829> \{宮沢}...it would be this one.
+<0830> \{\m{B}}Found the one you want?
+<0831> \{宮沢}Yes.
+<0832> \{宮沢}Will you do exactly as I say?
+<0833> \{\m{B}}Come at me. I'll do whatever embarrassing thing you throw at me today.
+<0834> \{宮沢}Then please just sit still. I'll come over there.
+<0835> \{\m{B}}Okay.
+<0836> Miyazawa stands up and walks to me, tracing her hand along the table.
+<0837> She then pulls out the chair next to me and sits down.
+<0838> \{\m{B}}Now what?
+<0839> \{宮沢}Please push your chair outward a little.
+<0840> \{\m{B}}Like this?
+<0841> I do as she says.
+<0842> \{宮沢}Yes.
+<0843> \{宮沢}Excuse me.
+<0844> \{\m{B}}Huh?
+<0845> Miyazawa lowers her upper body...
+<0846> ...and sets her head on my lap.
+<0847> Is this the infamous lap pillow?
+<0848> \{\m{B}}What am I supposed to do next...?
+<0849> Bewildered at the weight and warmth pressing on my thigh, I try to ask her with a calm voice.
+<0850> \{宮沢}Please tell me a bedtime story.
+<0851> With that said, she closes the book.
+<0852> \{\m{B}}Any story at all?
+<0853> \{宮沢}Yes.
+<0854> \{\m{B}}Then I guess I'll go with that one story anyone would go for in cases like this...
+<0855> \{\m{B}}One day, an old man and his wife went on a trip to beat the hell out of the evil ogre.
+<0856> \{宮沢}Such a powerful old couple.
+<0857> \{\m{B}}I tried to shorten it, and it just kind of turned out this way.
+<0858> She giggles.
+<0859> \{宮沢}Please continue the story.
+<0860> \{\m{B}}Okay.
+<0861> \{\m{B}}Along the way, a monkey, a dog, a pheasant, and 
+<0862> \ joined in their journey.
+<0863> \{宮沢}So 
+<0864> -san has become a sidekick now.
+<0865> \{\m{B}}I just remembered he exists, so I kinda added him in.
+<0866> \{宮沢}Then let's hope he does his job.
+<0867> \{\m{B}}Totally.
+<0868> \{宮沢}Please continue the story.
+<0869> \{\m{B}}Okay.
+<0870> .........
+<0871> ......
+<0872> ...
+<0873> \{\m{B}}And they all lived happily ever after.
+<0874> \{\m{B}}How wonderful, how wonderful.
+<0875> I look down and notice Miyazawa's fallen asleep.
+<0876> \{\m{B}}How do you even fall asleep to a story like that...
+<0877> \{\m{B}}The old man did all the work and 
+<0878> 's only job was to scream "Now's the time, Grandpa!"... 
+<0879> \{\m{B}}You were chuckling the whole time...
+<0880> \{\m{B}}You know, maybe you can add "sleep-laughing" to the special skills on your 
+<0881> .
+<0882> \{\m{B}}You hear me, Miyazawa?
+<0883> \{宮沢}...
+<0884> She doesn't show any sign of waking up even after I called her name.
+<0885> \{\m{B}}...So, what am I supposed to do now?
+<0886> Wake her up
+<0887> Let her sleep
+<0888> \{\m{B}}Come on, Miyazawa. If you sleep like that, the spell's gonna all be in vain.
+<0889> I shake her shoulder.
+<0890> \{宮沢}Ah...
+<0891> \{宮沢}I'm sorry...
+<0892> She slowly opens her eyes and sits up.
+<0893> \{宮沢}I must have fallen asleep in the middle of your story.
+<0894> \{\m{B}}Don't worry. You only slept for a few minutes.
+<0895> \{\m{B}}So, how did the spell do?
+<0896> \{宮沢}It worked. I felt very at ease.
+<0897> \{\m{B}}So that's how you fell asleep.
+<0898> \{\m{B}}Well, all's good, then.
+<0899> \{宮沢}I will try to not be a burden on you next time, 
+<0900> -san.
+<0901> \{\m{B}}Nah, I'm fine with that.
+<0902> After that, I escort the half-asleep Miyazawa to the main gate.
+<0903> I wouldn't feel right pulling my lap away now.
+<0904> I decide to wait until she wakes up.
+<0905> \{\m{B}}But seriously... what kind of spell is this?
+<0906> \{\m{B}}Is it really written in that book?
+<0907> The spell book is about to fall out from her hand.
+<0908> I raise my hand to slowly pull it out and start skimming through the pages.
+<0909> \{\m{B}}So this is the spell for rheumatism...
+<0910> \{\m{B}}This one's for rough skin...
+<0911> \{\m{B}}And this is for poor blood circulation...
+<0912> \{\m{B}}Wait. Aren't they all the effects you get from hot springs...?
+<0913> \{\m{B}}"A must-have book for high school girls," huh? Sounds legit...
+<0914> I look through page after page, but in the end, there's no mention of the spell she asked me to perform.
+<0915> \{\m{B}}So I was tricked...?
+<0916> \{\m{B}}You just wanted to sleep, didn't you...?
+<0917> \{\m{B}}Even worse, you didn't have a pillow ready so you decided to use my lap...?
+<0918> \{\m{B}}It's never been used like this before, you know?
+<0919> \{\m{B}}Quite a taste for luxury you've got there...
+<0920> Zzzzzzz...
+<0921> She replies to me with quiet sleeping breaths.
+<0922> \{\m{B}}(She must be really tired...)
+<0923> \{\m{B}}(Letting her guard down this much...)
+<0924> \{宮沢}...
+<0925> Her small lips are moving slightly...
+<0926> ...but she herself shows no signs of waking up.
+<0927> \{\m{B}}(Is she sleep talking...?)
+<0928> It's even fainter than a whisper.
+<0929> ...Onii-san...
+<0930> That's the only audible word I could pick up.
+<0931> \{\m{B}}(...So she has a brother.)
+<0932> Aah... So that's how it is.
+<0933> In short, Miyazawa has a brother she's close to, and I'm just his substitute.
+<0934> \{\m{B}}(Well, it's not like I'd mind something like that...)
+<0935> Even with disappointment weighing on me, I decide to let her sleep.
+<0936> The sky outside is getting dark. I slightly shake Miyazawa's shoulder to wake her up and then escort the half-asleep girl to the school gate.
+<0937> \{\m{B}}Are you sure you can go home on your own?
+<0938> \{宮沢}Yes... I'm so sorry~
+<0939> I watch as she walks farther and farther away with a vaguely drunken stagger.
+<0940> \{\m{B}}(Oh, well, there shouldn't be anyone around here stupid enough to put a finger on her...)
+<0941> In her case, the more dangerous the dark road is, the more allies she has.
+<0942> \{\m{B}}(Daily routine, huh...)
+<0943> The next day, I head toward the old building once again.
+<0944> My destination is none other than the reference room.
+<0945> I roughly open the door.
+<0946> \{宮沢}Welcome.
+<0947> There's her smile again.
+<0948> And at the same time it brightens up my eyes, my nose is excited by the piquant smell drifting in the room. 
+<0949> From the looks of the place, it's like she's ready to hold a party there.
+<0950> Food in various colors is neatly arranged in dishes laid all over the tables.
+<0951> \{\m{B}}What do we have here...
+<0952> \{宮沢}Please let me...
+<0953> \{宮沢}...apologize for yesterday!
+<0954> She bows down deeply.
+<0955> \{\m{B}}Huh?
+<0956> \{宮沢}It seems that... I've greatly troubled you...
+<0957> \{\m{B}}Ah... You sleeping on my lap?
+<0958> \{宮沢}Yes... Really, I only intended to sleep for a few minutes.
+<0959> \{宮沢}Okay...
+<0960> \{\m{B}}I didn't really mind, so raise your head.
+<0961> \{宮沢}I'm really sorry.
+<0962> \{\m{B}}Well, if I have to say it out loud, I was happy. As any man would be.
+<0963> \{宮沢}Is that true?
+<0964> \{\m{B}}Well, sure...
+<0965> \{\m{B}}And also, I don't like being bowed to.
+<0966> \{宮沢}That's... I'm sorry.
+<0967> \{\m{B}}Make sure that's the last time you do it.
+<0968> \{宮沢}Right.
+<0969> The smile's returned to her face.
+<0970> I have the feeling if I was ever to have a fight with her, it wouldn't last ten seconds.
+<0971> \{\m{B}}(Actually, even the idea of having a fight with her seems improbable enough...)
+<0972> \{宮沢}And as for today, I want to... thank you.
+<0973> \{宮沢}For letting me sleep on your lap, and the story.
+<0974> \{\m{B}}This feast sure is quite something.
+<0975> \{宮沢}I tried my best making it.
+<0976> So on top of having had her sleep on my lap, now I'm getting to eat all this home-cooked food?
+<0977> At least ninety nine other guys would join in a fight to the death to take my place.
+<0978> Well, in her case, it's very likely that she'd just stop them and invite everyone to join in.
+<0979> In the end, that's just like her to treat everyone equally.
+<0980> If it hadn't been me but Sunohara who came here yesterday, it would have been him here enjoying this feast today.
+<0981> \{\m{B}}(I'll bet plenty of other guys before me have misunderstood her intentions...)
+<0982> Quite a sinful woman, isn't she?
+<0983> \{\m{B}}I'm going to warn you on one thing.
+<0984> I speak as I sit on a chair, stuffing myself with marvelous food.
+<0985> \{宮沢}Yes?
+<0986> \{\m{B}}I don't think you should sleep so carelessly in front of guys.
+<0987> \{宮沢}Haha... You're right.
+<0988> \{宮沢}I think so, too.
+<0989> \{宮沢}It's just that I hadn't slept much the night before.
+<0990> \{\m{B}}Figured as much.
+<0991> \{宮沢}And because it's you, 
+<0992> -san. I feel so at ease being around you.
+<0993> \{\m{B}}Is it because I'm like your brother?
+<0994> \{宮沢}Eh...?
+<0995> \{宮沢}I'm surprised. So you know about him?
+<0996> \{\m{B}}Well, you talked about him in your sleep.
+<0997> \{宮沢}Ah... I see.
+<0998> \{宮沢}I'm sorry about that.
+<0999> She forces a smile and continues.
+<1000> \{宮沢}The atmosphere around you is a bit like him.
+<1001> \{宮沢}But you're you, 
+<1002> -san.
+<1003> She must be trying to reassure me.
+<1004> \{\m{B}}I see...
+<1005> \{\m{B}}But you know, I don't mind being your brother's replacement. 
+<1006> \{\m{B}}And I don't think there's anyone in this school you can show your weakness to.
+<1007> \{宮沢}No, it's okay, really.
+<1008> \{\m{B}}You look really tired, you know.
+<1009> \{宮沢}Do I really look that tired to you...?
+<1010> \{\m{B}}Don't hold back on me.
+<1011> \{\m{B}}You can borrow my lap whenever you want.
+<1012> \{宮沢}Actually... you know... I really love being pampered...
+<1013> \{宮沢}So I'll surely become... a burden to you...
+<1014> \{\m{B}}I'll never think of you as a burden.
+<1015> \{宮沢}...
+<1016> \{宮沢}Are you sure I won't become a burden to you...?
+<1017> Her face looks like she's trying to fight the temptation. I'm having so much fun just looking at it.
+<1018> \{\m{B}}Yeah. If I had to put it into words, I'm happy.
+<1019> \{宮沢}Why is that?
+<1020> \{\m{B}}Shouldn't you be the one to know the answer?
+<1021> \{宮沢}Eh...?
+<1022> \{\m{B}}"It all goes round and round in circles," right?
+<1023> \{\m{B}}I'm not sure what that means, though.
+<1024> \{宮沢}Ah... Yes! It's exactly like that.
+<1025> \{宮沢}Then... please let me take you up on your offer.
+<1026> She hesitantly walks to me, step by step...
+<1027> ...And here she comes.
+<1028> Her head's resting on my shoulder.
+<1029> My arms are wide open to embrace the small, soft body.
+<1030> \{宮沢}...
+<1031> I keep on savoring the scent of her silky hair...
+<1032> \{\m{B}}(I wonder what her friends would do to me if they saw the two of us like this...)
+<1033> \{\m{B}}(This embrace is literally... life threatening...)
+<1034> The thought drifts through my vacant mind.
+<1035> \{春原}Hahahahah!
+<1036> \{春原}So she's been close to you only because you resemble her brother!
+<1037> \{春原}And here I kept thinking there was something going on between you two.
+<1038> \{\m{B}}Keep dancing, happy little Sunohara.
+<1039> \{春原}Well, I do feel bad for you, but now it's me who has the better chance with her.
+<1040> \{春原}She's not going to look at you that way, with you being the replacement for her brother.
+<1041> \{\m{B}}Figured as much.
+<1042> \{\m{B}}But intimacy-wise, I still have the upper hand, don't I?
+<1043> \{春原}Well, of course, you're the onii-sama.
+<1044> \{\m{B}}That means your relationship with her totally depends on me.
+<1045> \{春原}What...?
+<1046> \{\m{B}}Because she will listen to me if I tell her "Don't pay attention to that guy." Yep.
+<1047> \{\m{B}}What's more, I can even make shit up about you. Yep.
+<1048> \{春原}...
+<1049> \{\m{B}}Oh man, it's going to be soooo much fun tomorrow.
+<1050> \{春原}Excuse me...
+<1051> \{\m{B}}What?
+<1052> \{春原}Onii-sama, I'm totally depending on you!
+<1053> He's bowing to me so deeply his forehead is rubbing the table.
+<1054> \{\m{B}}Have you no pride as a person?
+<1055> \{春原}
+<1056> , let's go. Reference room.
+<1057> \{春原}Oopsie...
+<1058> \{春原}I forgot I have to call you Brother (in law) from now on.
+<1059> \{\m{B}}Stop that.
+<1060> \{春原}Come on, don't be shy. I'm going to be in your care from now on.
+<1061> \{\m{B}}I won't promise anything like that...
+<1062> \{\m{B}}Why?
+<1063> \{宮沢}I wonder why.
+<1064> Love... \p
+<1065> doesn't seem to be the reason here.
+<1066> Let's just file that under "personal virtue" for now.
+<1067> \{春原}
+<1068> , you went to see her without me again, didn't you?
+<1069> \{\m{B}}Eh? Yeah, but you weren't around then.
+<1070> \{春原}Even I can be busy sometimes!
+<1071> \{\m{B}}Busy, huh? Knowing you, it was the pachinko shop or something like that, right?
+<1072> \{春原}Ugh...
+<1073> \{\m{B}}So I was right?
+<1074> \{春原}
+<1075> ... Let me tell you a piece of trivia.
+<1076> \{\m{B}}What's that?
+<1077> \{春原}Pachinko shops...
+<1078> don't allow underage customers.
+<1079> \{春原}Heh~! Heh~! Heh~! Heh~! Heh~!
+<1080> \{\m{B}}Well, even grade-schoolers know about that...
+<1081> \{春原}In other words, you got it wrong. I was busy doing something else.
+<1082> \{\m{B}}Is that so.
+<1083> \{春原}
+<1084> , let's go. Reference room.
+<1085> \{春原}I won't let you sneak off to see her today!
+<1086> \{\m{B}}What are you going to do about lunch?
+<1087> \{春原}I wouldn't want to trouble her about that, so let's bring something there to eat.
+<1088> \{\m{B}}Bread?
+<1089> \{春原}Eating bread in front of a girl? That's so lame.
+<1090> \{春原}We can buy lunch from the cafeteria and take it with us.
+<1091> \{\m{B}}I think it's even lamer to carry the food tray around.
+<1092> \{春原}It's not like Yukine-chan will see us doing that.
+<1093> \{\m{B}}So you don't care what other people think?
+<1094> \{春原}Brother, please go first!
+<1095> He's becoming like my underling...
+<1096> \{宮沢}Ah...
+<1097> As always, Miyazawa is reading books alone.
+<1098> \{\m{B}}Yo.
+<1099> \{宮沢}Welcome, you two.
+<1100> \{宮沢}Getting along well as always, right?
+<1101> \{春原}Obviously, we are brothers!
+<1102> \{\m{B}}That's gross!
+<1103> \{宮沢}Have you had... Ah, you've brought your lunches.
+<1104> \{宮沢}Did you buy them from the cafeteria?
+<1105> \{春原}Yep, today's lunch specials.
+<1106> \{春原}Here's one for you, too.
+<1107> \{\m{B}}Were you an apprentice in a circus somewhere...
+<1108> Judging from the way he was carrying two trays full of food while walking around, I would say he has the potential, at least.
+<1109> \{宮沢}Sorry for the trouble. Please let me have it.
+<1110> \{春原}I'm just trying to make up for the trouble my brother's been giving you.
+<1111> \{\m{B}}Your brother?
+<1112> I turn to look at the wall.
+<1113> \{春原}It's you!
+<1114> \{春原}It seems my companion has been troubling you while I was away.
+<1115> \{\m{B}}Your companion?
+<1116> I turn to look at the wall.
+<1117> \{春原}It's you!
+<1118> \{宮沢}*Giggle* ...I can see that your skills as a comedy duo are still as good as ever.
+<1119> \{春原}We're going to keep making you laugh, Yukine-chan.
+<1120> \{\m{B}}Excellent. Are you ready to bathe in boiling water today, Sunohara?
+<1121> \{春原}I'm going to use my verbal skills! Verbal skills!
+<1122> \{\m{B}}How are YOU going to make anyone laugh without doing some reckless silly tricks?
+<1123> \{春原}I'm going to show her my brainy side today.
+<1124> *Rattle*
+<1125> Suddenly, the familiar sound of someone opening the window puts me on alert.
+<1126> A man wearing a muddy uniform climbs over the window frame and falls rolling into the room.
+<1127> \{男}Yukinee...
+<1128> \{男}Are you there... Yukinee...
+<1129> Still facing the floor, the man strains his voice to call for her.
+<1130> \{宮沢}Yes, I am here.
+<1131> Miyazawa rushes to his side and helps him up.
+<1132> \{男}*Splutter*
+<1133> \{春原}He's in quite a condition again today...
+<1134> \{男}I was betrayed, Yukinee...
+<1135> \{男}I can't do it anymore...
+<1136> \{男}I... can't stand up again any...more...
+<1137> \{宮沢}Everything will be okay... No matter what happens, please don't give up hope.
+<1138> \{男}Yukinee...
+<1139> \{宮沢}Yes... I'm listening.
+<1140> \{男}I... am so glad I met you...
+<1141> \{宮沢}Okay...
+<1142> \{男}Yukinee...
+<1143> \{宮沢}Yes...
+<1144> \{男}Thank... you...
+<1145> ......\p
+<1146> *Thunk*
+<1147> .........
+<1148> \{春原}...
+<1149> \{春原}He... stopped moving...
+<1150> \{\m{B}}I guess so...
+<1151> \{春原}Our lunches... are getting cold...
+<1152> \{\m{B}}I guess so...
+<1153> \{春原}Please remind me, this is the reference room, right?
+<1154> \{\m{B}}I guess so...
+<1155> \{春原}Lunch break is almost over, right...?
+<1156> \{\m{B}}I guess so...
+<1157> \{春原}When it's over... we're going to wake up from this dream, right...?
+<1158> \{\m{B}}I sure hope so...
+<1159> *Diiiing doooong*
+<1160> ...The school bell is ringing.
+<1161> \{春原}...
+<1162> \{春原}Nothing has changed so far...
+<1163> \{\m{B}}I guess so...
+<1164> \{春原}Listen, 
+<1165> .
+<1166> \{\m{B}}What...
+<1167> \{春原}...I feel more and more like it's okay to lose my sanity now.
+<1168> \{\m{B}}Yeah, take my share as well...
+<1169> \{春原}...
+<1170> \{春原}GUOHHHHHHHHHHHHH───! SOMEONE JUST DIIIIIIIED!
+<1171> \{\m{B}}Shut up! 
+<1172> *Kick*!\shake{2}
+<1173> Eating my kick, Sunohara drops down on the floor.
+<1174> \{春原}Ugh, 
+<1175> ...
+<1176> He raises his face to look at me.
+<1177> \{\m{B}}What?
+<1178> \{春原}You... are... 
+<1179> the worst thing that's ever happened to me...
+<1180> \{\m{B}}I feel the same way, Sunohara.
+<1181> *Thunk*
+<1182> \{\m{B}}...Oh no.
+<1183> \{\m{B}}We've got a casualty on this side as well...
+<1184> \{宮沢}
+<1185> -san.
+<1186> \{\m{B}}Hm?
+<1187> \{宮沢}Could you please help me carry him?
+<1188> \{\m{B}}I don't mind... but is he okay?
+<1189> \{宮沢}He just fell asleep from fatigue. 
+<1190> \{\m{B}}C'mon... That was way too misleading...
+<1191> \{\m{B}}Can we bring him to the infirmary?
+<1192> \{宮沢}Yes, please. I've already talked to the teacher there.
+<1193> \{\m{B}}I see...
+<1194> I carry the man to the infirmary and then return to Miyazawa, who's waiting in the corridor.
+<1195> \{\m{B}}Don't you ever get tired of all the troubles they bring?
+<1196> \{宮沢}Huh?
+<1197> \{\m{B}}Hanging around with these people.
+<1198> \{宮沢}Of course, there may be troubles sometimes.
+<1199> \{宮沢}But there are many good things as well.
+<1200> \{\m{B}}Well, I already know you won't listen no matter what I say...
+<1201> \{\m{B}}But keep in mind that, with your appearance and personality...
+<1202> \{\m{B}}...you could lead a much easier life...
+<1203> \{\m{B}}I can't help feeling like you keep bringing these troubles on yourself...
+<1204> \{宮沢}Thank you very much.
+<1205> \{宮沢}But I'm fine with the way things are.
+<1206> \{宮沢}Because I like the way I am...
+<1207> She says as she puts a hand on her chest.
+<1208> \{宮沢}...I want to keep staying this way... forever and ever.
+<1209> \{\m{B}}I see...
+<1210> \{宮沢}How about class?
+<1211> \{\m{B}}I forgot. The class already started ages ago.
+<1212> \{宮沢}Then, shall we return to our classrooms?
+<1213> \{\m{B}}I guess so.
+<1214> We're walking side by side.
+<1215> The girl beside me is only as tall as my shoulder.
+<1216> Yet, so many people out there are trying to find support from her. Where can that tiny body of hers find the strength to hold up everything?
+<1217> She doesn't have a single person to support her within this school.
+<1218> Is it all right for me to become... a person she can depend on?
+<1219> It's all right
+<1220> It's not all right
+<1221> If it's possible, I would want to become that person for her.
+<1222> \{\m{B}}Yeah, I have to tell you this.
+<1223> Before we part, I turn and look at her in the eyes.
+<1224> \{\m{B}}I understand that you like the way you are now...
+<1225> \{\m{B}}...but when you feel down or tired, come find me.
+<1226> \{宮沢}Eh...?
+<1227> \{\m{B}}It's not too much to ask for a person you can depend on, is it?
+<1228> \{\m{B}}When there's no one around, I don't mind lending you my lap or shoulder... Just tell me.
+<1229> \{\m{B}}...Actually, if I think you're pushing yourself too hard, I'll come to your place to make you borrow my lap.
+<1230> \{宮沢}...
+<1231> \{\m{B}}Well, or my shoulder, sometimes.
+<1232> \{宮沢}...
+<1233> \{\m{B}}...
+<1234> \{宮沢}...
+<1235> \{\m{B}}...Miyazawa...?
+<1236> \{宮沢}Ah, I-I'm sorry. I just spaced out.
+<1237> \{\m{B}}Want to borrow my lap now?
+<1238> \{宮沢}No, I'm not tired... It's just that...
+<1239> \{宮沢}That's the first time anyone has said that to me.
+<1240> \{宮沢}Ah, haha... I'm sorry. I don't know how to reply to you.
+<1241> \{\m{B}}I see. My bad. What I said just makes things harder for you.
+<1242> \{宮沢}No, that's not it. I really appreciate what you said. 
+<1243> \{宮沢}But it's troubling because I don't feel troubled at all...
+<1244> \ Mm? What I wanted to say is...
+<1245> \{\m{B}}...
+<1246> \{宮沢}Thank you very much!
+<1247> Half happy, half embarrassed, Miyazawa has to look down to hide her blush.
+<1248> I let out a sigh of relief, knowing my risky moment hasn't resulted in any disaster.
+<1249> Raising my hand to say goodbye to her, I turn my feet to enter the classroom.
+<1250> What I said to her may very well be just for my self-satisfaction...
+<1251> That's how she's been living up until now.
+<1252> Is there any reason for her to need my support now?
+<1253> I can't help wondering.
+<1254> Just as the teacher steps down from the podium and leaves the classroom...
+<1255> \{春原}...
+<1256> Sunohara appears like a ghost before me.
+<1257> \{\m{B}}Sorry, I totally forgot about you.
+<1258> \{春原}Whatever, mate. I've known you enough to expect that from you.
+<1259> \{春原}But Yukine-chan is totally different. She cared for me after I fainted, you know.
+<1260> \{春原}"Please wake up, Sunohara-san" ...Aah, the way she gently shook me.
+<1261> \{\m{B}}Yep, how kind of her.
+<1262> \{\m{B}}It took her a whole hour, though.
+<1263> \{春原}...Eh?
+<1264> \{春原}But lunch break just ended, right?
+<1265> \{\m{B}}Fifth period just ended.
+<1266> \{春原}...
+<1267> \{\m{B}}That means she forgot about you for like, what, one hour?
+<1268> \{春原}Yukine-chan can be playful, too! Don't you think?
+<1269> \{\m{B}}I'm so jealous of how you always manage to force yourself to think positively.
+<1270> \{\m{B}}People like you are called "clowns," you know?
+<1271> \{春原}
+<1272> ...
+<1273> He suddenly changes his tone.
+<1274> \{\m{B}}What's that?
+<1275> \{春原}You have said the forbidden word...
+<1276> He must be referring to the word "clown."
+<1277> \{\m{B}}So what's going to happen to me now?
+<1278> \{春原}From now on, this very day...
+<1279> \{春原}...shall be known to the future generations as the day I've made a vow to defeat you with all my strength.
+<1280> For this ridiculously pathetic reason? You're okay with that? 
+<1281> *Crash*
+<1282> A loud noise echoes in the classroom as a table falls down to the floor.
+<1283> The girls start to scream.
+<1284> \{椋}S-Sunohara-san, p-please stop...!
+<1285> \{春原}UGGAAOOOO!
+<1286> Another table is blown away. It's moving fast toward me.
+<1287> *Bang* *CRASH* *Ba-BANG*
+<1288> Failing to make me its shock absorber, the table crashes into others of its kind, raising the noise level in the classroom even further.
+<1289> How the hell did he snap over something so silly?!
+<1290> \{春原}Stop dodging!
+<1291> \{\m{B}}What kind of joke is this?!
+<1292> \{春原}It's not a damn joke!
+<1293> He's now throwing a chair at me.
+<1294> Naturally, I evade to the side.
+<1295> \{男子}GAAH!\shake{1}
+<1296> Thanks to that, the chair seems to have hit someone else.
+<1297> The poor victim dramatically drops dead on the floor. 
+<1298> The atmosphere in the classroom is frozen.
+<1299> \{\m{B}}...
+<1300> \{春原}...
+<1301> \{クラス一同}...
+<1302> \{春原}It's all your fault!
+<1303> \{\m{B}}How dare you say something like that?!
+<1304> The door to the classroom slides opens with a bang.
+<1305> \{教師}What's all this ruckus?!
+<1306> Predictably, unable to ignore all the noises from the turmoil, a teacher flies into the classroom.
+<1307> \{女子}S-Sunohara-kun suddenly broke into a rampage...
+<1308> \{教師}What? You two again...? Sunohara! 
+<1309> !
+<1310> \{\m{B}}What? Me?!
+<1311> .........
+<1312> ......
+<1313> ...
+<1314> The sun has completely set, leaving only darkness outside the window.
+<1315> Leaning my back against the bed, I'm now sitting on the floor, facing Sunohara who is kneeling with his back straight.
+<1316> \{\m{B}}...
+<1317> \{春原}...
+<1318> \{\m{B}}Hey, idiot.
+<1319> \{春原}...Yes...
+<1320> \{\m{B}}It's all thanks to you that we have three whole days to sit around now...
+<1321> \{春原}...Yes...
+<1322> Yep... After the incident, we were taken to the teachers' room, where a three-day suspension was bestowed upon us.
+<1323> \{\m{B}}...
+<1324> \{春原}...
+<1325> \{\m{B}}Can I hit you once with full power?
+<1326> \{春原}With your fist?
+<1327> \{\m{B}}With your cassette player.
+<1328> \{春原}I wish you wouldn't...
+<1329> \{\m{B}}Geez...
+<1330> I let out a sigh and look up at the ceiling.
+<1331> \{\m{B}}Well, whatever...
+<1332> \{春原}Huh? Are you going to forgive me?
+<1333> \{\m{B}}Well, everyone has something they don't want to be called.
+<1334> \{春原}Mm~ Well, at first I intended it to be a joke, though.
+<1335> \{\m{B}}...Hah...?
+<1336> \{春原}But when I started acting, the rage... I got too absorbed in it. Haha~ Quite an actor, ain't I?
+<1337> *Punch*\shake{1}
+<1338> \{春原}IT HURTS! You just hit me with your fist?!
+<1339> *Slap*!\shake{1}
+<1340> \{春原}You palm does just as much damage!
+<1341> *Poik*!\shake{2}
+<1342> \{春原}GAHHHH! MY EYES!!
+<1343> I end the combo with my kung fu finger.
+<1344> \{\m{B}}Okay... Can I kick you now?
+<1345> \{春原}You still haven't had enough after all those attacks?!
+<1346> \{\m{B}}Obviously.
+<1347> \{春原}Please remember your humanity and our friendship...
+<1348> Sunohara bows so deeply his forehead is rubbing on the floor.
+<1349> \{\m{B}}*Sigh* ...I'm going home.
+<1350> \{春原}You're not going to stay up all night with me?
+<1351> \{\m{B}}Being suspended means you're under house arrest, remember?
+<1352> \{\m{B}}Well, it's not like they would know even if I go out, but let's just say I'll be a model student for at least one day.
+<1353> \{春原}Hmmm~ It must be nice living in your own house~
+<1354> \{春原}Everything dorm dwellers like me do is exposed for all to see.
+<1355> \{\m{B}}In your case, it's called "you reap what you sow."
+<1356> \{春原}I can't even go see Yukine-chan.
+<1357> \{\m{B}}...
+<1358> That reminds me... being suspended also means that I can't execute my daily routine of going to the reference room...
+<1359> \{春原}Ah, right! This is the perfect chance for some love strategy!
+<1360> \{春原}Imagine when someone who comes to visit you every day suddenly stops coming.
+<1361> \{春原}She can't help worrying, "I wonder what's happened to him..." And at the same time, she'd feel a sense of loss, like something's missing inside her.
+<1362> \{春原}Over time, she's going to realize the reason for her loneliness.
+<1363> \{春原}Then she will be like "Aah... Since when have I become so weak? I can't do anything without Sunohara-san..."
+<1364> \{春原}The next time I go there, she'll fly into my arms.
+<1365> \{\m{B}}I've known this for a long time, but you really can be such a cheerful asshole...
+<1366> \{春原}You think so? Thanks, man!
+<1367> My eyes struggle to open. It's already eleven in the morning.
+<1368> I sluggishly crawl out of the futon and reach for my uniform.
+<1369> \{\m{B}}...Ah...
+<1370> Not today. I'm still suspended.
+<1371> I lower my hand and just stand there vacantly.
+<1372> House arrest... right... there's nothing to do...
+<1373> ...I'm bored...
+<1374> I don't want to stay in this house. Guess I'll go to Sunohara's place...
+<1375> Putting on my casual clothes, I step out to walk on the usual, albeit unusually refreshing, route. It's still noon time on a weekday. 
+<1376> The passersby don't pay much attention to me.
+<1377> I could feel their eyes on me quite often when I was wearing the uniform, though...
+<1378> Speaking of which, lunch break should be starting at school soon.
+<1379> The thought lingers as I keep on walking.
+<1380> \{\m{B}}Hey, Sunohara. I'm coming in.
+<1381> I say, then open the door to enter.
+<1382> ...He isn't here.
+<1383> \{\m{B}}Tch... So he's breaking the rules and went out, too...
+<1384> \{\m{B}}Geez. Guess we're two of a kind, after all.
+<1385> I turn around to leave the room and close the door behind me.
+<1386> \{\m{B}}...
+<1387> I think I'll change my direction a little.
+<1388> Keeping on moving, I deliberately choose the deserted roads.
+<1389> I'm feeling like a spy today.
+<1390> My appearance isn't the best choice for this environment. If someone finds me, there's going to be trouble.  
+<1391> I stick my back to the wall and keep on scouting ahead before making any advancement.
+<1392> And finally...
+<1393> *Rattle*
+<1394> \{\m{B}}Here we go.
+<1395> I lean over through the window and enter my destination.
+<1396> There she is as always.
+<1397> \{宮沢}
+<1398> -san?
+<1399> \{\m{B}}Yo!
+<1400> Predictably, she seems surprised seeing me climbing through the window.
+<1401> \{宮沢}So you're attempting a new entry today.
+<1402> \{\m{B}}Well, things happened.
+<1403> \{宮沢}I see. Have you had lunch yet?
+<1404> \{\m{B}}Nope, I was hoping to get fed here.
+<1405> \{宮沢}Yes?
+<1406> After nodding to me, Miyazawa takes out a bag of frozen pilaf from her cooler box and turns on the portable stove.
+<1407> ...So no comment on my clothes?
+<1408> A moment later, the sound of the pilaf being heated can be heard.
+<1409> \{宮沢}Was it a fight?
+<1410> She asks, still facing the stove.
+<1411> \{\m{B}}Huh?
+<1412> \{宮沢}I saw the notice being hung in front of the teachers' room.
+<1413> \{宮沢}You and Sunohara-san have been suspended for three days.
+<1414> \{\m{B}}So you already knew about that.
+<1415> \{宮沢}Sorry. Did I ruin your chance for a dramatic announcement?
+<1416> She turns her head around to smile at me teasingly.
+<1417> I can only laugh wryly in reply.
+<1418> \{\m{B}}It wasn't really a fight or anything. I was one hundred percent the victim there.
+<1419> \{\m{B}}Sunohara deserves it, though.
+<1420> \{宮沢}Is that true?
+<1421> \{\m{B}}Yeah.
+<1422> She reaches for the knob on the stove and turns it off, making a small clicking sound.
+<1423> \{宮沢}Thanks for being patient.
+<1424> Holding the paper plate containing the pilaf, she makes her way toward my seat at the table.
+<1425> \{\m{B}}Gracias.
+<1426> Right after I take the plate from her hand, she sits down in the chair next to me.
+<1427> Then...
+<1428> \{宮沢}...
+<1429> She turns to the side and gazes at me.
+<1430> \{\m{B}}...? What's the matter?
+<1431> \{宮沢}Nothing. Please don't mind me and go ahead.
+<1432> \{\m{B}}...? Well, bon appetit.
+<1433> \{宮沢}Enjoy your meal.
+<1434> \{\m{B}}*Munch* *Munch* ... *Munch* *Munch* ...
+<1435> \{宮沢}...
+<1436> \{\m{B}}*Munch* *Munch* ... *Munch* *Munch* ...
+<1437> \{宮沢}...
+<1438> \{\m{B}}*Munch* ...
+<1439> \{宮沢}...
+<1440> \{\m{B}}Excuse me...
+<1441> \{宮沢}Yes?
+<1442> \{\m{B}}It's really hard to eat with you looking at me like that...?
+<1443> \{宮沢}Ah, I'm sorry.
+<1444> But even after saying that, she doesn't move her eyes away from me.
+<1445> \{\m{B}}...Is there something on my face?
+<1446> \{宮沢}There's rice on your mouth.
+<1447> \{\m{B}}Rice?
+<1448> I reach my hand to my mouth.
+<1449> \{宮沢}No, on the other side.
+<1450> Miyazawa stretches out her hand, touching my lips.
+<1451> My heart begins to race at the ticklish sensation.
+<1452> \{宮沢}I got it off.
+<1453> \{\m{B}}Y-Yeah, thanks.
+<1454> \{宮沢}...
+<1455> Her eyes are now fixed on the grain of rice resting on her finger.
+<1456> Then, with an unexpected movement, she puts it into her mouth.
+<1457> \{\m{B}}Ah...
+<1458> \{宮沢}The taste is so rich, even if it's just a single grain.
+<1459> \{宮沢}Frozen food is made really well these days.
+<1460> \{\m{B}}I-I guess so...
+<1461> Her big smile confuses me.
+<1462> Can my resemblance to her brother really make her act so... carelessly in front of me to such a degree...?
+<1463> Now I'm feeling conflicted...
+<1464> In the end, she watches me intently until I completely clean my plate.
+<1465> \{\m{B}}Thanks for the meal.
+<1466> \{宮沢}Yes?
+<1467> She takes the empty plate to the kitchen and folds it twice before sending it off to the trash bin.
+<1468> Then she returns to her chair next to me and continues with the observation game.
+<1469> \{\m{B}}Just what's with you today?
+<1470> \{宮沢}Umm...
+<1471> \{宮沢}
+<1472> -san.
+<1473> \{\m{B}}What's wrong?
+<1474> \{宮沢}I have a request. Would you hear it...?
+<1475> \{\m{B}}Go ahead.
+<1476> \{宮沢}Please pamper me for a bit.
+<1477> Hearing that, I turn my eyes down to my lap and then look back at her.
+<1478> She nods.
+<1479> I pull my chair a little away from the table.
+<1480> \{\m{B}}Is this enough?
+<1481> \{宮沢}Yes.
+<1482> \{宮沢}All right. Excuse me, then.
+<1483> Miyazawa lowers her upper body...
+<1484> ...and sets her head on my lap.
+<1485> \{\m{B}}Want a bedtime story today?
+<1486> \{宮沢}No, it's okay...
+<1487> \{宮沢}Just let me stay like this today.
+<1488> \{\m{B}}All right.
+<1489> With that said, I softly caress her hair.
+<1490> \{宮沢}Ah...
+<1491> \{\m{B}}Sorry, you don't like it?
+<1492> \{宮沢}No, it's because my brother used to do that for me...
+<1493> \{\m{B}}...I see...
+<1494> I've accidentally linked myself with her brother, whom I haven't even met.
+<1495> This action I'm doing right now must have reinforced the equation "ME = ONII-SAN" in her.
+<1496> To be honest, this feels even more complicated than I was expecting.
+<1497> We just stay like that for a while without talking.
+<1498> Eventually, the bell rings, marking the end of lunch break.
+<1499> \{\m{B}}...?
+<1500> Miyazawa doesn't show any reaction.
+<1501> I put my ear closer, just to hear small sleeping breaths coming from her.
+<1502> \{\m{B}}...Are you serious...?
+<1503> She's either overly careless or overly trusting of me...
+<1504> I don't know which I prefer.
+<1505> Wake her up
+<1506> Let her sleep
+<1507> \{\m{B}}Hey, Miyazawa, wake up.
+<1508> I shake her shoulder.
+<1509> \{宮沢}Mm...
+<1510> She's slowly opening her eyes.
+<1511> She moves her head on my lap slightly, her half-asleep eyes moving to look up at me.
+<1512> \{宮沢}...
+<1513> You can't get any more defenseless than this.
+<1514> \{\m{B}}...The bell already rang.
+<1515> \{宮沢}The bell...
+<1516> \{宮沢}...
+<1517> \{宮沢}...Ah...!
+<1518> Surprised, she sits up in a hurry. I assume she must be fully awake now.
+<1519> \{宮沢}I'm sorry. I fell asleep...
+<1520> \{\m{B}}I thought you wanted to sleep when you asked for my lap?
+<1521> \{宮沢}No, I wasn't intending to sleep.
+<1522> \{宮沢}I just wanted to lie down for a bit...
+<1523> \{宮沢}But when you started stroking my head, it felt so warm...
+<1524> \{宮沢}I'm sorry.
+<1525> \{\m{B}}Don't worry. I rather liked it.
+<1526> \{\m{B}}If this is enough to please you, I'm always available.
+<1527> \{宮沢}...Can I really?
+<1528> \{\m{B}}If you want.
+<1529> \{宮沢}*Giggle*
+<1530> \{\m{B}}What's wrong?
+<1531> \{宮沢}
+<1532> -san, you really are like my brother.
+<1533> \{\m{B}}Is that so.
+<1534> \{宮沢}Yes.
+<1535> *Sigh* ...I'm becoming more and more of a "nice guy" to her...
+<1536> That means being less and less a candidate for a relationship...
+<1537> \{\m{B}}...
+<1538> I try caressing her hair again.
+<1539> But she still shows no sign of waking up.
+<1540> She must be really tired...
+<1541> Her class is about to start, but she's sleeping so soundly I'd feel bad waking her up now.
+<1542> ...No, that's an excuse...
+<1543> Maybe I just don't want this to end...
+<1544> \{\m{B}}A brother, huh...?
+<1545> I wonder what he's like...
+<1546> ...or even more importantly, how much he understands her...
+<1547> The way those delinquents are idolizing her...
+<1548> Or how she doesn't make any friend at school and instead spends all her time here in this room...
+<1549> If I were her brother...
+<1550> I would never wish her to be like this...
+<1551> *Ding dong ding dong*
+<1552> \{\m{B}}That's the bell signaling the start of classes...
+<1553> \{宮沢}...Um... Umm...
+<1554> She's turning her body.
+<1555> Did she wake up...?
+<1556> \{宮沢}"Zzzzzzz."
+<1557> Nope, she just changed her position...
+<1558> It seems like she's still deeply asleep...
+<1559> But the weight and warmth pressing against my thighs... They feel so good...
+<1560> Even my stomach is fulfilled from the lunch she made...
+<1561> The overall satisfaction is pulling my consciousness away.
+<1562> .........
+<1563> ......
+<1564> ...
+<1565> *Ding dong ding dong ding dong*
+<1566> \{\m{B}}Mm...
+<1567> As always, I'm woken up by the sounds of the bell.
+<1568> And right before my eyes...
+<1569> \{\m{B}}...
+<1570> \{宮沢}...
+<1571> \{\m{B}}...
+<1572> \{宮沢}Good morning.
+<1573> \{\m{B}}Morning.
+<1574> ...Miyazawa's still there on my lap.
+<1575> She's already woken up, but for some reason she's just lying still.
+<1576> \{宮沢}Looks like I've skipped a class.
+<1577> \{\m{B}}Yeah.
+<1578> \{宮沢}It was such a good sleep.
+<1579> \{\m{B}}So it seems.
+<1580> \{宮沢}But I was able to see your sleeping face.
+<1581> \{\m{B}}And I saw yours.
+<1582> \{宮沢}So we're even?
+<1583> \{\m{B}}Yep, we're even.
+<1584> We both laugh.
+<1585> \{宮沢}I'd better get to sixth period.
+<1586> \{\m{B}}Yeah, that's probably for the best.
+<1587> \{\m{B}}It's about time for me to leave, too.
+<1588> \{宮沢}You're under "house arrest," right?
+<1589> \{\m{B}}Yeah.
+<1590> \{宮沢}I was so relieved when I saw you came.
+<1591> \{\m{B}}Eh...?
+<1592> \{宮沢}The notice only said you were suspended, so I was worried that you'd had a fight and been wounded...
+<1593> \{\m{B}}Ah, yeah, I see.
+<1594> \{宮沢}...We still have a little time left until the class bell rings.
+<1595> \{宮沢}Can I stay here until then?
+<1596> \{\m{B}}You've been here all this time. Why do you need my permission now?
+<1597> \{\m{B}}Stay, if you want to.
+<1598> \{宮沢}Then I'll stay.
+<1599> She laughs happily and rests her head on my lap once again.
+<1600> \{\m{B}}Hey, this isn't in the contract...
+<1601> \{宮沢}Ah... I'm sorry, I just kind of...
+<1602> Sensing she's trying to sit up, I put my hand on her head and gently press her down.
+<1603> \{\m{B}}It's okay. The old contract's still valid.
+<1604> \{宮沢}Is it really all right...?
+<1605> \{\m{B}}As long as you don't drool.
+<1606> \{宮沢}If that happens, I'll apologize.
+<1607> \{\m{B}}Tell me you won't...
+<1608> \{宮沢}Okay, I won't drool.
+<1609> She's now giggling on my lap.
+<1610> I can't help laughing as well.
+<1611> Until the bell rings again, Miyazawa just lies there with her head resting on my lap.
+<1612> But the class eventually starts, and the whole school sinks into silence.
+<1613> I should be able to sneak out safely now.
+<1614> I step toward the window.
+<1615> *Rattle*
+<1616> \{\m{B}}Hm?
+<1617> The window is opening on its own.
+<1618> Right after that, the body of a well-built man appears, crouches down, and leans forward over the window frame to get in.
+<1619> \{男}Here we go... Can't they make this thing just a bit bigger...
+<1620> The man uses his big hands to dust off his clothes while looking at me with narrowed eyes.
+<1621> \{男}...
+<1622> He keeps on staring at me.
+<1623> It's not a glare, nor does it look like he's trying to pick a fight.
+<1624> These are the eyes of an inspector examining his target. 
+<1625> \{\m{B}}What is it?
+<1626> \{男}I haven't seen you before.
+<1627> \{\m{B}}Isn't that because you're not a student at this school?
+<1628> \{男}Neither are you.
+<1629> \{\m{B}}I am, actually.
+<1630> \{男}You're not wearing the uniform.
+<1631> \{\m{B}}I'm under suspension.
+<1632> \{男}Suspension? So there are people stupid enough to get suspended even in this school?
+<1633> \{\m{B}}Are you picking a fight with me?
+<1634> \{男}Nope, not my intention. It's just that I don't find people like you often in this kind of school.
+<1635> \{\m{B}}Well, I guess.
+<1636> \{男}So.
+<1637> \{\m{B}}Hm?
+<1638> \{男}What are you to Yukine?
+<1639> \{\m{B}}I'm not sure how to answer that question.
+<1640> \{男}Her boyfriend or something?
+<1641> \{\m{B}}...No... That's not it.
+<1642> \{男}Figured as much, or else you wouldn't be kicking around like this now. Yep.
+<1643> \{\m{B}}...
+<1644> I feel like he just said something pretty scary...
+<1645> I suppose this just goes to show how much these people adore Miyazawa.
+<1646> Or perhaps there's an unspoken agreement among them against sneaky advancement on her. 
+<1647> Still fixing his eyes on me, the man sits down on a nearby chair.
+<1648> \{\m{B}}Why are you looking at me like that...
+<1649> \{男}I was watching.
+<1650> \{\m{B}}Watching what?
+<1651> \{男}Yukine sleeping on your lap.
+<1652> \{男}How could I step in seeing something like that? Geez.
+<1653> \{\m{B}}When did you start watching us...?
+<1654> \{男}When you started eating the pilaf she made.
+<1655> \{\m{B}}...
+<1656> So he's seen almost everything...
+<1657> That aside, what the hell made you sit outside the window watching for over an hour...?
+<1658> \{男}So.
+<1659> \{\m{B}}Hm?
+<1660> The man bends forward, setting his elbows on his knees while putting his chin on interlaced fingers and sharpens his eyes.
+<1661> \{男}What are you to Yukine?
+<1662> The same question as before.
+<1663> \{\m{B}}...I'm an upperclassman to her. That's all...
+<1664> \{男}So upperclassmen offer that kind of service now? Lap-pillow, was it?
+<1665> Hmph... He laughs through his nose.
+<1666> \{男}I haven't seen Yukine fawning on anyone for quite some time...
+<1667> \{\m{B}}Isn't that just because there wasn't anyone for her to fawn on?
+<1668> \{男}I guess so. People like us just ain't the best substitutes.
+<1669> \{\m{B}}Substitute?
+<1670> \{男}Or rather, it's also because we were fawning on her first.
+<1671> \{男}Now that I think about it carefully, that's such a strange thing we did. Geez.
+<1672> \{男}I still remember what a sweet little thing she was back then...
+<1673> \{男}Truth be told, we should've been the ones pampering her. And yet...
+<1674> \{\m{B}}I don't understand what you are talking about.
+<1675> \{\m{B}}And what did you mean by "substitute"?
+<1676> \{男}So you don't know anything?
+<1677> \{\m{B}}...?
+<1678> \{男}Even about her brother?
+<1679> \{\m{B}}Miyazawa only told me that I felt like her brother.
+<1680> \{男}Aah... So that's how it is.
+<1681> The man slowly nods twice, having seemingly understood everything.
+<1682> Then he raises his eyes to stare at me again.
+<1683> \{男}...Which part of you did she find to be like him...?
+<1684> \{\m{B}}How should I know?
+<1685> \{男}Well, it's not like we could put you and him side by side to compare...
+<1686> \{\m{B}}...Does her brother know about what she's doing right now?
+<1687> \{\m{B}}If I were her brother, I would never want her to be like she is now.
+<1688> \{男}Same here. I'm sure he himself wouldn't have wanted this to happen.
+<1689> \{\m{B}}Can't he stop her?
+<1690> \{男}That's... just not possible.
+<1691> \{\m{B}}So he's scared of confronting the delinquents? What a gutless guy.
+<1692> *Punch*
+<1693> Suddenly, the world before me shakes violently.
+<1694> My vision is dyed in white for an instant, then in black, and finally covered with the tiled pattern of the floor. 
+<1695> My sore, hot cheek is screaming with pain.
+<1696> \{\m{B}}Son of a b-
+<1697> \{男}NEVER BAD MOUTH A DEAD GUY!
+<1698> \{\m{B}}What...?
+<1699> I'm frozen, still in the middle of getting up off the floor.
+<1700> A dead guy...?
+<1701> The man is now standing with his feet apart, looking down at me with a shaking fist.
+<1702> His fierce eyes tell me he's ready to give me another punch.
+<1703> \{\m{B}}...M-Miyazawa's brother has...
+<1704> \{\m{B}}He's...
+<1705> \{男}He is dead. Almost one year ago.
+<1706> \{\m{B}}...
+<1707> So that's how it is...
+<1708> So her brother... is no longer in this world...
+<1709> \{\m{B}}...I'm sorry...
+<1710> \{男}Haah?
+<1711> \{\m{B}}He was also your friend, right?
+<1712> \{\m{B}}That's why... I'm sorry. I shouldn't have said that about him...
+<1713> \{男}...
+<1714> \{男}...Tch...
+<1715> The man relaxes his fist and throws his butt down onto the chair.
+<1716> All followed by a sigh.
+<1717> \{男}I sort of understand what Yukine meant by saying you felt like her brother now.
+<1718> \{\m{B}}...?
+<1719> \{男}Nasty mouth, but always knew exactly when to say sorry...
+<1720> \{男}No one could hate him... Geez.
+<1721> His eyes are on me, but he is not looking at me. They are chasing after something far away in the past, carrying a certain sense of nostalgia.
+<1722> But suddenly, he furrows his brows.
+<1723> \{男}It's coming.
+<1724> \{\m{B}}Eh? What is?
+<1725> \{男}Move your ass already.
+<1726> I'm not sure which is faster, the words coming out of his mouth, or his hand pulling me out of the window.
+<1727> *Rattle*
+<1728> \{声}Was I imagining things...? I was sure I heard someone talking in here...
+<1729> Sounds like a teacher just stormed in...
+<1730> The man and I are hiding in the shade of a tree, holding our breath. 
+<1731> \{男}(Phew, that was a close shave.)
+<1732> \{\m{B}}(Gracias. You saved my ass.)
+<1733> \{男}(If you're going to dwell here, at least learn how to sense danger from the footsteps.)
+<1734> \{\m{B}}(...Were you able to hear the teacher coming just now?)
+<1735> \{男}(Dumbass. You gotta listen with your instincts.)
+<1736> \{\m{B}}(...)
+<1737> Just what are you people...?
+<1738> \{春原}Hmm... So... Yukine-chan's brother has passed away.
+<1739> \{\m{B}}Yeah.
+<1740> \{春原}Seriously, though, I can't believe you did that.
+<1741> \{\m{B}}What are you talking about?
+<1742> \{春原}You're still under suspension, remember? Did you think about what would happen if a teacher caught you?
+<1743> \{\m{B}}I'll think about it when it happens.
+<1744> \{春原}I'm amazed.
+<1745> \{春原}But it seems to me you've cemented your position as a "nice guy" to her.
+<1746> \{\m{B}}You think so, too?
+<1747> \{春原}Yep. Yukine-chan sees her brother through you, right?
+<1748> \{春原}That means you can never go beyond the "brother" status.
+<1749> \{春原}In other words, not a candidate for anything romantic.
+<1750> \{\m{B}}...So I'm just a first-class pillow...
+<1751> \{春原}What does that even mean?
+<1752> \{\m{B}}Nah, well, she asked me to lend her my lap to sleep on.
+<1753> \{春原}When was that blessing bestowed upon you?
+<1754> \{\m{B}}When you weren't around. Do you expect her and me to do that with you watching?
+<1755> \{春原}Sorry, but... the feeling of jealousy is overflowing in me.
+<1756> \{\m{B}}You don't know even half of the agony of not being able to do anything. I may as well be dead.
+<1757> \{春原}Ah~ that's right. You're stuck at being the "nice guy" no matter how much you try.
+<1758> \{春原}And even worse, the harder you try, the higher your "nice guy" level becomes.
+<1759> \{\m{B}}...
+<1760> \{春原}I'm looking forward to seeing our decisive difference after the suspension is over.
+<1761> \{春原}I'm going to stand ahead looking back at you, stuck behind the "nice guy" wall.
+<1762> \{春原}Try not to cry when you see me embrace her.
+<1763> \{\m{B}}Keep blabbing.
+<1764> Here comes the second day of the suspension.
+<1765> My current situation is pretty bleak.
+<1766> \{\m{B}}...
+<1767> I'm leaning my back against a wall, intensely watching my surroundings. 
+<1768> I keep my breath light and my ears high.
+<1769> \{声}I thought he was coming this way.
+<1770> \{声}Let's split up to find him.
+<1771> \{声}Yeah, sure.
+<1772> \{\m{B}}(Shit...)
+<1773> One of them is coming this way.
+<1774> I try to move away without making a single sound.
+<1775> The washroom is this way... but it's a dead-end, so I probably should take another route...
+<1776> Maybe it's safer to take refuge in the courtyard...
+<1777> \{\m{B}}This is bad...
+<1778> Yes... The stage is my school.
+<1779> And right now, I'm being chased.
+<1780> The pursuers are none other than the respectable teachers.
+<1781> I was seen trying to climb through the window of the reference room.
+<1782> I should have sneaked in there during lunch break instead...
+<1783> *Ding dong ding dong ding dong*
+<1784> \{\m{B}}Gaah... Lunch break has already started...
+<1785> Things are getting worse.
+<1786> If other teachers start joining in the hunt as well, there's no way I can escape.
+<1787> Even better, the students are going to make a ruckus when they see me.
+<1788> I should have worn the freaking uniform.
+<1789> It could have helped me blend into the crowd.
+<1790> Anyway... gotta find a way out of here...
+<1791> In the first place, why was I being such an overly honest fool coming to the reference room?
+<1792> Is anyone going to die if I don't go there for one day?
+<1793> \{声}Let's hurry to the cafeteria! 
+<1794> \{声}Yeah!
+<1795> I'm in serious shit now...!
+<1796> The main gate is too far from here...
+<1797> \{\m{B}}...Tch...
+<1798> I guess going to the reference room is the safer choice for now...
+<1799> *Rattle*
+<1800> Still crouching down, I reach out to open the window from the courtyard's side, and then I stay still, waiting.
+<1801> There's no reaction from the other side.
+<1802> At least there doesn't seem to be any teachers around.
+<1803> I put my hands on the window frame and use it as a support to fling myself inside. 
+<1804> \{宮沢}Welcome.
+<1805> \{\m{B}}...
+<1806> She's greeting me with a smile.
+<1807> \{宮沢}Is something the matter?
+<1808> \{\m{B}}No... Just a bit surprised.
+<1809> \{宮沢}You still haven't had lunch yet, right?
+<1810> \{\m{B}}Y-Yeah...
+<1811> \{宮沢}I'm going to fix something. It's curry pilaf today.
+<1812> \{\m{B}}I see...
+<1813> Happily swaying her shoulders, Miyazawa takes out a bag of frozen pilaf along with a frying pan and stands in front of the portable stove.
+<1814> I rest down on a chair nearby and let out a long breath.
+<1815> \{宮沢}You must be pretty tired from being chased around.
+<1816> \{\m{B}}Huh?
+<1817> \{宮沢}The teachers saw you, right?
+<1818> \{\m{B}}How do you know that?
+<1819> \{宮沢}A teacher came here earlier asking if I'd seen someone suspicious.
+<1820> \{\m{B}}"Someone suspicious," huh?
+<1821> Well, I suppose wandering around the school wearing casual clothes when everyone else is sitting in class does qualify you as "suspicious."
+<1822> \{\m{B}}Even so, how did you know it was me?
+<1823> \{宮沢}No particular reason.
+<1824> Still handling the frying pan, she turns her head around to look at me.
+<1825> \{宮沢}It's done.
+<1826> The stove makes a small clicking sound as it's turned off.
+<1827> She transfers the curry-infused pilaf to a plate and brings it to me.   
+<1828> \{宮沢}Here you go.
+<1829> \{\m{B}}Thanks.
+<1830> I take the spoon she gives me and start digging into my lunch.
+<1831> Miyazawa takes her seat on the opposite side of the table and, just like yesterday, starts gazing at me.
+<1832> You could cut the intimacy with a knife.
+<1833> Even though Miyazawa may only see me as a replacement for her brother...
+<1834> In my eyes, she's the very definition of the female species.
+<1835> \{\m{B}}(This is not like me at all...)
+<1836> I pretend to focus on shoving the pilaf into my mouth to hide my embarrassment.
+<1837> \{宮沢}Does it taste good?
+<1838> \{\m{B}}Yeah.
+<1839> \{宮沢}That's good.
+<1840> \{\m{B}}Sorry you have to make lunch for me like this all the time.
+<1841> \{宮沢}No, please don't worry about that. I'm only doing it because I want to.
+<1842> \{\m{B}}I have to give you something in return later.
+<1843> \{宮沢}You always eat the food I make with such satisfaction. It's the best payment I can receive. 
+<1844> \{\m{B}}That's good enough for you?
+<1845> \{宮沢}Yes. That's good enough for me.
+<1846> \{\m{B}}So I guess you don't need my lap-pillow.
+<1847> \{宮沢}Huh?
+<1848> I grin at her mischievously.
+<1849> \{宮沢}Ah, but... I...
+<1850> \{宮沢}I want it...
+<1851> \{宮沢}It makes me feel really at ease... and it's so warm...
+<1852> \{宮沢}That's why...
+<1853> I lightly put my hand on her faltering head.
+<1854> \{\m{B}}Wait 'til I'm done with the meal.
+<1855> \{宮沢}Ah...
+<1856> \{宮沢}Yes.
+<1857> She nods happily, her cheeks slightly reddened.
+<1858> Time just flows by quietly.
+<1859> The air, tinted with the scent of curry, encircles the two of us.
+<1860> No words are needed.
+<1861> And there's no denying the warmth I'm feeling right now.
+<1862> The scale of our bodily contact is ever so limited...
+<1863> ...and yet, her warmth can be felt so clearly.
+<1864> But that is, by no means, completely satisfactory for me.
+<1865> If anything...
+<1866> It's tightening my chest with an invisible rope.
+<1867> ...Is this the feeling of impatience urging for more...?
+<1868> Just what do I want to do...?
+<1869> Am I forever going to be just a replacement for her brother...?
+<1870> \{宮沢}...
+<1871> -san?
+<1872> \{\m{B}}Huh?
+<1873> Miyazawa's gazing up at me from my lap.
+<1874> \{\m{B}}I thought you were sleeping?
+<1875> \{宮沢}Yes.
+<1876> She blushes as she nods.
+<1877> \{\m{B}}...I see...
+<1878> \{宮沢}What are you thinking about?
+<1879> \{\m{B}}What makes you ask that?
+<1880> She slowly sits up and looks at me.
+<1881> \{宮沢}Your eyes told me...
+<1882> \{宮沢}Is something troubling you?
+<1883> \{\m{B}}It's nothing that serious.
+<1884> \{宮沢}Would it make you feel better to have someone to talk to about it?
+<1885> \{\m{B}}I'm not sure.
+<1886> I laugh.
+<1887> Something's going to break if I tell her about it.
+<1888> Something's going to end the instant I speak this out loud.
+<1889> I don't dare to expect any other outcomes for the current state of our relationship and our time together...
+<1890> Those people who keep coming here must be aware of that, too.
+<1891> Many of them must have been restraining themselves.
+<1892> *Ding dong ding dong ding dong*
+<1893> \{宮沢}Looks like lunch break has ended...
+<1894> \{\m{B}}Yeah, it's over.
+<1895> Miyazawa slowly rises from my lap, stands up from her chair and starts moving her body around.
+<1896> Following her, I straighten my legs and begin to do some stretching.
+<1897> \{宮沢}
+<1898> -san.
+<1899> \{\m{B}}Hm?
+<1900> \{宮沢}It's about tomorrow, but... are you going to come here?
+<1901> \{\m{B}}Well, if it won't be a bother to you...
+<1902> \{宮沢}Then, please come.
+<1903> \{宮沢}I know there would be a lot of trouble if the teachers catch you, but I really want you to come.
+<1904> \{\m{B}}...? I don't know why you insist so much, but yeah, I'll come.
+<1905> \{宮沢}Thank you very much.
+<1906> She says that with a hand on her chest, as if in relief.
+<1907> \{\m{B}}I'll do a better job tomorrow. Those annoying teachers won't even catch a whiff of me.
+<1908> \{宮沢}I'm sure you can. But please don't force yourself too much.
+<1909> \{\m{B}}I know.
+<1910> Miyazawa smiles and bows at my reply.
+<1911> The bell is ringing again, marking the start of the classes, reminding me that she's gone.
+<1912> Guess I'll stay for a bit more to make sure the teachers aren't lurking around before sneaking out.
+<1913> I pick up an old magazine from a shelf and find a seat to kill time.
+<1914> *Rattle*
+<1915> \{\m{B}}Hm?
+<1916> It's the sound of someone opening the window.
+<1917> I keep my eyes on the window, expecting some macho to appear.
+<1918> But instead, a familiar yellow head's rising into my vision.
+<1919> \{\m{B}}...Sunohara...?
+<1920> \{春原}...Yo...
+<1921> \{\m{B}}What are you doing here? Lunch break is already over.
+<1922> \{春原}I came here during lunch.
+<1923> \{\m{B}}Huh?
+<1924> \{春原}You expect me to just knock and enter during that scene between you and her?
+<1925> Sunohara says as if sulking.
+<1926> \{\m{B}}...When did you start watching?
+<1927> \{春原}Right before Yukine-chan lay down and put her head on your lap.
+<1928> \{\m{B}}...
+<1929> So he's seen more than enough...
+<1930> \{春原}Dammit... I know she only did that because you're like her brother, but that still wasn't enough to stop my jealousy from flowing out.
+<1931> \{春原}But seriously, I'm getting all worried now, having seen it with my own eyes.
+<1932> \{\m{B}}What are you talking about?
+<1933> \{春原}That you'll someday take advantage of her weakness and turn into a beast.
+<1934> \{\m{B}}Stop talking stupid. I wouldn't be able to walk around at night after doing that to her.
+<1935> \{春原}I guess that's true.
+<1936> Considering how much those guys who keep coming here idolize her, no sane person would dare to touch her that way.
+<1937> To be honest, letting her sleep on my lap is already pushing the paper-thin line between life and death...
+<1938> \{春原}I wonder what she has in mind for tomorrow.
+<1939> \{\m{B}}Isn't your eavesdropping skill a bit too high...?
+<1940> \{春原}I was just being watchful in case you decided to try something funny with her.
+<1941> \{\m{B}}I won't!
+<1942> \{春原}You didn't, this time.
+<1943> \{春原}Well, if it was me, I probably wouldn't be able to hold it in.
+<1944> Shrugging his shoulders, Sunohara declares that with a proud tone for absolutely no reason.
+<1945> \{声}Oh...? Hold what in?
+<1946> A rugged voice echoes inside the room.
+<1947> \{春原} Eh?! Eh?! Where is that voice coming from?!
+<1948> Even I get on my feet and start looking around the room.
+<1949> \{男}Here.
+<1950> The sound of rustling fabric rises from under the table as a big man crawls out. It's the guy who came yesterday.
+<1951> Sunohara contorts his face while I take a step back.
+<1952> \{\m{B}}Wh-When did you get here?! 
+<1953> \{男}Ah... Seriously... I came right at the start of lunch break and was talking with Yukine...
+<1954> \{男}Then a teacher came, so I had to hide under here.
+<1955> \{男}After that, you came and...
+<1956> He's now glaring at me.
+<1957> \{男}Even worse, you and her started making that mood like yesterday...
+<1958> \{男}I couldn't come out like that, could I...? Geez...
+<1959> I... I didn't notice him at all...
+<1960> So does that mean... he was right next to my feet when I was lending my lap to Miyazawa...?
+<1961> \{男}And even Yukine... She completely forgot about me...
+<1962> Maybe to relieve the pain from crouching for too long, the man lightly hits his midsection and starts stretching.
+<1963> \{男}...So...
+<1964> He relaxes his shoulders, takes a breath, and starts looking at Sunohara. No, "glaring" at Sunohara, to be exact.
+<1965> \{男}What wouldn't you be able to hold in, hmm?
+<1966> \{春原}E-Eeek! Th-Th-That is, just...
+<1967> Sunohara's screaming for help with his eyes.
+<1968> \{\m{B}}You wouldn't be able to hold your beastly desires in, right?
+<1969> \{春原}GUOHHH, OKAZAKI, YOU BASTARD!
+<1970> \{男}Blonde boy! Come here for a sec!
+<1971> \{春原}Ah, wa─ please don't pull, you're going to tear my clothes... Wait, why are we going toward the window?!
+<1972> Sunohara's trying to resist, albeit in vain, as the man grips his collar firmly and pulls him toward the window.
+<1973> A few seconds later, they go out through the window, vanishing from my vision...
+<1974> \{\m{B}}Uwaah...
+<1975> The overly vivid sound of a blow echoes through the air...
+<1976> \{男}Phew... Geez...
+<1977> Having done his work, the man again climbs inside.
+<1978> \{\m{B}}...Where is Sunohara?
+<1979> \{春原}F-Feeling pain means I'm still alive, right...?
+<1980> His shaking hand can be seen holding onto the window frame, accompanied by his faint voice.
+<1981> \{男}So...
+<1982> The man raises his voice, pulling my attention to him.
+<1983> \{男}You're also going to come tomorrow, right?
+<1984> \{\m{B}}..."Also"? More importantly, is something gonna happen tomorrow?
+<1985> Now that I think about that, it's the first time Miyazawa's asked me to come.
+<1986> His eyes are soaked with sorrow as he answers my question.
+<1987> \{男}...You'll know when you come.
+<1988> \{男}Anyway, don't screw up like you did today and get chased around by the teachers.
+<1989> \{\m{B}}I won't.
+<1990> \{\m{B}}So you guys are coming as well tomorrow?
+<1991> \{男}Ah? Well, yeah.
+<1992> ...That means she didn't ask me to come because I'm special or anything.
+<1993> \{男}What's that face? Looking all disappointed.
+<1994> \{\m{B}}I'm not.
+<1995> \{男}You must be thinking "so she didn't ask me to come because I'm special or anything," right?
+<1996> \{\m{B}}...Ugh...
+<1997> His overly pinpoint guess crumbles my calm face.
+<1998> \{男}...Honestly, I think you're pretty special...
+<1999> \{\m{B}}Huh?
+<2000> \{男}It's special for an outsider to be invited for tomorrow.
+<2001> \{\m{B}}What's tomorrow?
+<2002> \{男}...
+<2003> \{男}...You'll know when you come...
+<2004> With that said, the man steps to the window.
+<2005> \{\m{B}}Leaving already?
+<2006> \{男}Hmm? Well, it's not like Yukine's going to come here again today, anyway.
+<2007> Lifting a leg over the window, he turns this head around to answer.
+<2008> \{男}'Til tomorrow, then.
+<2009> After his short words, the man jumps away from the window.
+<2010> \{春原}GWEEH!
+<2011> \{男}Ah. Sorry, I kind of stomped on you.
+<2012> \{\m{B}}...
+<2013> \{春原}Ouchy...
+<2014> Sunohara groans as he presses a wet towel on his face.
+<2015> \{\m{B}}Looks like it hurts pretty bad.
+<2016> \{春原}It hurts ridiculously bad.
+<2017> \{\m{B}}Yeah, the blow made quite a sound.
+<2018> \{春原}Couldn't you have come out and saved me?
+<2019> \{\m{B}}Nope, I didn't feel like doing that at all.
+<2020> \{春原}Please do! Aren't we friends?!
+<2021> \{\m{B}}Ahahahahahahaha.
+<2022> \{春原}Why are you laughing?!
+<2023> \{\m{B}}It's not something I have to nod in agreement to with a straight face, is it?
+<2024> \{春原}I'm going to cry...
+<2025> \{\m{B}}Feel free to.
+<2026> I reply to him indifferently and reach for a magazine.
+<2027> A few steps away, Sunohara starts to weep copiously.
+<2028> \{\m{B}}Listen, Sunohara.
+<2029> \{春原}Uu... What now... I don't need you to console me now...
+<2030> \{\m{B}}You're an eyesore, so go find a corner to cry in.
+<2031> \{春原}You already sold your heart away, didn't you?!
+<2032> \{\m{B}}Well, leave the jokes aside.
+<2033> \{春原}...Was it really just a joke?
+<2034> \{\m{B}}I'd say just under one percent of it was a joke.
+<2035> \{春原}Uu...u...uuu.
+<2036> Tears start spilling from his eyes again.
+<2037> Let's ignore that for now to keep the conversation going.
+<2038> \{\m{B}}What do you think will happen tomorrow?
+<2039> \{春原}Uu... How should I know? U...uu...
+<2040> \{\m{B}}...I guess you wouldn't know...
+<2041> I suppose I wasn't thinking straight asking him that...
+<2042> \{春原}U...u...uu...uuu...
+<2043> \{\m{B}}...You're still kind of annoying crying in the corner. Can't you leave the room?
+<2044> \{春原}THIS IS MY ROOM!
+<2045> Yukine
+<2046> It's the third day of my suspension...
+<2047> A model student would obey the rules and stay locked inside their house all day today...
+<2048> ...but I'm just the kind of student to get suspended in the first place...
+<2049> \{\m{B}}...Here we go.
+<2050> I slide my arms through the sleeves of the uniform and fix my necktie.
+<2051> This is the answer I came up with after reflecting upon yesterday's failure.
+<2052> I will blend in with other students during lunch break.
+<2053> As long as none of the teachers recognize me, there shouldn't be any problem.
+<2054> I glance at the clock. It's about time to go.
+<2055> Lunch break just began a moment ago, and the campus is already overflowing with life.
+<2056> Blending into the crowd, I nonchalantly advance my steps.
+<2057> Even though my suspension has been announced school-wide, there shouldn't be that many people who know both my name and face.
+<2058> Not to mention my current "cover" ─ that is, my uniform ─ should provide a sufficient level of anonymity.
+<2059> \{声}Hey, 
+<2060> ? Has your suspension been lifted?
+<2061> A guy in my class suddenly appears, piercing through my perfect camouflage with his exceptional observation skill. I dash away in silence before any danger can develop.
+<2062> Maybe I should pay more attention to my surroundings...
+<2063> *Slide*
+<2064> I open the door to discover Miyazawa sitting in her seat, looking down.
+<2065> It doesn't take her long to notice my presence. She raises her head to look at me.
+<2066> \{宮沢}Ah...
+<2067> \{\m{B}}Yo. Here I am.
+<2068> \{宮沢}Thank you very much for coming.
+<2069> She smiles happily as she bows to me. 
+<2070> \{宮沢}Do you want something for lunch?
+<2071> \{\m{B}}Yeah, sure.
+<2072> \{宮沢}Any special requests?
+<2073> \{\m{B}}Omelet rice.
+<2074> \{宮沢}Got it. Please wait a moment.
+<2075> She nods, beaming, and then heads toward the portable stove with a frying pan in hand.
+<2076> \{\m{B}}Wait! It's on the menu now?!
+<2077> \{宮沢}Yes. Although the chicken rice inside is just the usual frozen stuff.
+<2078> She takes out a bag similar to the usual pilaf from the cooler box. They must be from the same line of products.
+<2079> After that, she takes out two eggs.
+<2080> \{宮沢}The first time you came here, you said you wanted omelet rice, so I've been keeping the ingredients in stock in case you requested it again.
+<2081> \{\m{B}}You should have told me then...
+<2082> \{宮沢}It always tastes best when you can eat something you have the urge for, right? I can make it for you whenever you like.
+<2083> \{\m{B}}But eggs expire quickly. Wouldn't it be a waste if I didn't request in time?
+<2084> \{宮沢}Don't worry. I always bring them home for dinner right before they expire.
+<2085> \{\m{B}}Watch out for your cholesterol level. 
+<2086> \{宮沢}I'm still young, so it's no problem.
+<2087> She grins at me.
+<2088> She's skillfully handling the frying pan and the spatula to make my lunch.
+<2089> Even though the stuffing is just frozen food, the outside is without a doubt her home cooking.
+<2090> It's on a whole different level compared to what I've had the fortune to eat here. A top-class meal, it is.
+<2091> \{宮沢}Okay, it's done.
+<2092> The omelet rice is neatly transferred onto a plate and put in front of me.
+<2093> \{\m{B}}Yep. It's marvelous.
+<2094> \{宮沢}You haven't even tried it.
+<2095> \{\m{B}}I don't have to try it to know that it tastes wonderful.
+<2096> \{宮沢}*Giggle* Please enjoy your meal.
+<2097> \{\m{B}}You know I will.
+<2098> I scoop up a spoonful of the freshly cooked omelet rice and put it into my mouth.
+<2099> \{宮沢}
+<2100> -san.
+<2101> \{\m{B}}Hm?
+<2102> \{宮沢}I have a request to make after you're done eating.
+<2103> \{\m{B}}*Munch* *Munch* ... *Swallow* ...
+<2104> \{\m{B}}What kind of request? My lap?
+<2105> \{宮沢}No, it's a spell.
+<2106> \{\m{B}}You need me to do it?
+<2107> \{宮沢}Yes... because... I can't do it alone.
+<2108> \{\m{B}}...
+<2109> \{\m{B}}That injecting spirit ball one?
+<2110> \{宮沢}Maybe that would work as well.
+<2111> She giggles.
+<2112> \{宮沢}But it's a little different today.
+<2113> \{\m{B}}I can do any of your spells as long as it's not the embarrassing ones.
+<2114> \{宮沢}...
+<2115> Her smile freezes.
+<2116> \{\m{B}}So it's an embarrassing one...
+<2117> \{宮沢}Mm, I suppose... Haha, maybe just a little.
+<2118> \{\m{B}}How is it compared to the spirit ball spell?
+<2119> \{宮沢}I think the spirit ball spell is about one hundred times easier to do.
+<2120> \{\m{B}}...Just "a little," huh?...
+<2121> Or rather... just what on earth does she want me to do...?
+<2122> \{宮沢}But it will have an instant effect, so I don't think it's a bad trade-off.
+<2123> \{\m{B}}...Well... I can't exactly turn you down after you've made me this wonderful lunch...
+<2124> \{宮沢}If you don't want to do it, you can say no.
+<2125> \{\m{B}}Tell me what I am supposed to do first. I'll answer later.
+<2126> With that said, I return to eating again.
+<2127> My enthusiasm has somewhat eroded, though...
+<2128> And eventually─...
+<2129> \{\m{B}}Thanks for the meal.
+<2130> \{宮沢}You're welcome.
+<2131> The meal could only last so long.
+<2132> I've resolved myself enough to take on her request now.
+<2133> \{\m{B}}Well then, time for the spell.
+<2134> \{宮沢}Y-Yes... I would be really happy if you could do it.
+<2135> She bows to me, but still can't hide her reddened cheeks.
+<2136> \{\m{B}}So, what should I do?
+<2137> \{宮沢}...Please...
+<2138> \{宮沢}...
+<2139> \{宮沢}...Take me... in your arms... 
+<2140> \{\m{B}}!!?!
+<2141> For an instant, I feel like every hair on my body is standing on end.
+<2142> I can't help looking around frantically, hearing those words from her.
+<2143> Did anyone other than us hear what she just said?
+<2144> Is there any dude hiding under the table like yesterday?
+<2145> I sure hope no one is crouching outside that window. 
+<2146> \{宮沢}I want you to hold me tight like last time.
+<2147> \{\m{B}}Eh? Ah... You mean an embrace?
+<2148> \{宮沢}Yes.
+<2149> She nods to me, blushing.
+<2150> I let out a sigh of relief.
+<2151> \{宮沢}And at the same time, we close our eyes and chant "FACING FORWARD" three times in our hearts together.
+<2152> \{\m{B}}What does this spell do?
+<2153> \{宮沢}It helps me stay strong all day today.
+<2154> \{宮沢}So that I won't lose myself no matter what happens...
+<2155> \{宮沢}...and be able to stand up straight, facing forward...
+<2156> \{宮沢}...so that I can keep doing my best.
+<2157> \{\m{B}}...
+<2158> \{宮沢}Could you please help me with it?
+<2159> \{\m{B}}...I just have to embrace you, right?
+<2160> \{宮沢}Is it all right?
+<2161> I open my arms wide to answer her.
+<2162> Miyazawa breaks into a smile as she looks at me.
+<2163> \{宮沢}All right. Excuse me, then.
+<2164> She walks step by step to stand before me.
+<2165> Then, just like last time, she rests her head on my shoulder.
+<2166> I slowly close my arms.
+<2167> I hold her gently, but tightly enough so that not the tiniest bit of the warmth coming from her body could escape.
+<2168> \{宮沢}Please close your eyes.
+<2169> \{\m{B}}Okay.
+<2170> I do as I'm told.
+<2171> My vision is now covered in darkness...
+<2172> For all I know, this warmth in my arms may very well be the only true thing in the world at this moment.
+<2173> I can feel her heartbeat with my entire body.
+<2174> Now I feel embarrassed. I should have learned how to control the speed of my heartbeat.
+<2175> The scent of her silky hair is making me dizzy...
+<2176> Aah... This is indeed embarrassing, but is that all there is to it...? 
+<2177> \{宮沢}In your mind...
+<2178> From the darkness, her voice takes me by surprise.
+<2179> I was so immersed in her warmth, I've forgotten why we're even here...
+<2180> \{宮沢}...In your mind, please chant the phrase I said three times.
+<2181> FACING FORWARD, FACING FORWARD, FACING FORWARD...
+<2182> That should be enough...
+<2183> The silence of this spell is getting to me.
+<2184> How long am I supposed to embrace her...?
+<2185> Has it been long enough already...?
+<2186> At least, she hasn't shown any sign of wanting me to let go yet.
+<2187> As I slightly pull my head down, I can feel her hair touching my lips.
+<2188> Slowly... I press my lips against her head while praying she doesn't notice.
+<2189> The ticklish sensation...
+<2190> The softness...
+<2191> The pleasant scent...
+<2192> I wonder what those people would do to me if they found me with her like this...
+<2193> This spell could literally cost me my life...
+<2194> *Ding dong ding dong ding dong*
+<2195> \{\m{B}}...
+<2196> \{宮沢}...
+<2197> The bell is ringing indiscriminately, marking the end of lunch break.
+<2198> I slowly loosen my arms, reluctantly letting go of her warmth.
+<2199> \{\m{B}}...Miyazawa...?
+<2200> But she doesn't let go of mine.
+<2201> Still resting her head on my shoulder, she refuses to move.
+<2202> \{\m{B}}Lunch time is already over.
+<2203> \{宮沢}...Yes...
+<2204> \{\m{B}}Don't you have to go back to your classroom?
+<2205> \{宮沢}...
+<2206> \{\m{B}}Miyazawa...?
+<2207> \{宮沢}I'm taking the rest of the day off.
+<2208> \{\m{B}}Huh?
+<2209> \{宮沢}There's a place I have to go now.
+<2210> \{宮沢}And 
+<2211> -san, I want you to be there as well...
+<2212> \{宮沢}That's why I asked you to come today.
+<2213> \{\m{B}}Where are you going?
+<2214> \{宮沢}...
+<2215> Her expression clouds over for a moment at my question.
+<2216> I can see sadness on her face... loneliness... and even then, the strong will to keep smiling. It's just that fragile.
+<2217> \{宮沢}...To visit a grave.
+<2218> \{\m{B}}...
+<2219> With that said, her smile vanishes from her face...
+<2220> ...and all that's left is the pain... There she stands, with an expression she's never shown me.
+<2221> The spell she wanted me to do...
+<2222> Now I know why she wants to stay strong for this one day...
+<2223> \{宮沢}Today is... the anniversary of my brother's passing.
+<2224> \{\m{B}}...I see...
+<2225> \{宮沢}I'm sorry. I shouldn't have told you this so out of the blue...
+<2226> \{\m{B}}No, it's my fault for not telling you...
+<2227> \{宮沢}Telling me what?
+<2228> \{\m{B}}Hm... I knew... about your brother's death.
+<2229> \{宮沢}Huh?
+<2230> \{\m{B}}One of your friends came over when you weren't here. They told me.
+<2231> \{\m{B}}And... they also told me... that I resembled your brother.
+<2232> \{宮沢}Is that so.
+<2233> She smiles, letting out a giggle.
+<2234> Even then, the Miyazawa standing before me right now is ever so fragile...
+<2235> The more she tries to stay strong, the sadder her smile looks to me.
+<2236> I feel the impulse... to embrace her.
+<2237> \{\m{B}}...Miyazawa...
+<2238> The once-increased distance between us is closed with one single step.
+<2239> *Rattle*
+<2240> \{\m{B}}Hm?
+<2241> \{宮沢}Ah...
+<2242> Taken by surprise by the sound of the window, we both turn our eyes in its direction.
+<2243> \{春原}Eh, hmmm, I'm sorry for disturbing, but...
+<2244> \{\m{B}}...
+<2245> \{春原}Eek! D-Don't glare at me with such serious eyes!
+<2246> \{春原}He... wants me to tell you two that it's almost time...
+<2247> \{\m{B}}He...?
+<2248> \{男}That's how it is.
+<2249> \{\m{B}}Whoa...
+<2250> The man from yesterday appears right beside Sunohara.
+<2251> In his hand is a flower.
+<2252> \{男}Yukine. It's time to go.
+<2253> With that said, he hands her the flower.
+<2254> \{宮沢}Right.
+<2255> It's still early in the afternoon; the blue sky is stretching all the way to the horizon.
+<2256> Sunohara and I are walking, still wearing our uniforms.
+<2257> In front of us, Miyazawa in her uniform is walking next to the casually-dressed man...
+<2258> From time to time, we're greeted by the suspecting looks of passersby, but I suppose that's to be expected.
+<2259> After all, we should still be sitting in classes at this time of day.
+<2260> \{春原}...
+<2261> \{\m{B}}...What is it...?
+<2262> \{春原}You're walking on a tightrope, about to fall down to your death any time, you know?
+<2263> \{\m{B}}What are you talking about?
+<2264> \{春原}...
+<2265> \{春原}I arrived outside the window during lunch break.
+<2266> \{\m{B}}...
+<2267> So he saw me again...
+<2268> \{春原}Hell, he was there even before me.
+<2269> \{\m{B}}Eh...? Seriously?
+<2270> My feet slow down a little as I take a glance at the man walking beside Miyazawa.
+<2271> \{春原}I didn't know humans could break rock with their bare hands.
+<2272> \{\m{B}}...
+<2273> So he's seen everything...
+<2274> I wonder if I can make it back home in one piece today...
+<2275> \{声}Yo, Yukinee.
+<2276> \{宮沢}Ah, Arai-san.
+<2277> Coming from another route, a man holding a flower calls out to Miyazawa.
+<2278> He isn't showing any of the cheerfulness I saw the other day.
+<2279> It's a dimmed greeting from both sides.
+<2280> \{声}Yuki-chan.
+<2281> \{宮沢}Kusakari-san, were you waiting for us here?
+<2282> \{男}Yeah, I hoped we could go there together.
+<2283> \{宮沢}Me, too. Let's go.
+<2284> \{男}Here. I brought some of his favorite sweets.
+<2285> \{宮沢}Thank you very much. I think he will be very excited to receive this.
+<2286> The number of our companions increases as we keep going forward.
+<2287> Despite the brightness of their voices, I can sense the loneliness hidden somewhere in their expressions.
+<2288> \{\m{B}}...So all these people were her brother's friends...
+<2289> \{春原}Probably. Now I wonder if it was a good idea to come along...
+<2290> \{\m{B}}...
+<2291> I definitely think we are out of place...
+<2292> Everyone who's gathered here are those who shared memories with her brother, and they're here to mourn him.
+<2293> But I've never even met him. All I can do now is keep my mouth shut and sympathize with the crowd's atmosphere. 
+<2294> Why did she even call me here...
+<2295> Why did she ask me to do that embracing spell...
+<2296> I have a convenient interpretation for everything, but in the end it's just that: my own interpretation.
+<2297> If it's wrong, then continuing to push forward will just turn me into an excessively self-conscious clown...
+<2298> Several people have already gathered in front of the grave even before our arrival.
+<2299> They all greet Miyazawa in the same manner.
+<2300> Sunohara and I stand off at a distance and watch.
+<2301> They are now putting their offerings before the gravestone, and one by one, they start to report on their present lives.
+<2302> ─I'm going to a professional school now.─
+<2303> With that, an incense stick is put down...
+<2304> ─Actually, I've become a father. I'm getting married soon.─
+<2305> Another stick...
+<2306> ─I've found a job. It's just labor, but I'm feeling very satisfied.─
+<2307> And another stick...
+<2308> ─In the end, you never let me take my revenge.─
+<2309> One after another...
+<2310> ─I wanted to play around with you more.─
+<2311> The white smoke drifts away toward the sky...
+<2312> \{宮沢}
+<2313> -san.
+<2314> \{\m{B}}Hm? What is it?
+<2315> \{宮沢}Please take this.
+<2316> She hands me a lit incense stick.
+<2317> \{宮沢}Could you please offer it to my brother?
+<2318> \{\m{B}}You know I will.
+<2319> She takes my hand and walks to the grave.
+<2320> The incense holder placed in front of the perfectly cleaned gravestone is already tightly packed with everyone's offerings.
+<2321> Even so, I somehow manage to put mine in without breaking anything.
+<2322> I put my hands together and close my eyes...
+<2323> There's only one thing I can report to him...
+<2324> \{\m{B}}...
+<2325> ─Your sister... She's still doing her best.
+<2326> ─Even with all these people adoring her, she never goes easy on herself...
+<2327> ─And she keeps living on so strongly, so straightforward.
+<2328> \{宮沢}Would you please listen to my story?
+<2329> I open my eyes in surprise upon hearing her voice.
+<2330> Did she say that to me alone? Or did she mean it to be heard by everyone here?
+<2331> The only thing I know is, she's gotten the attention of all the attendees.
+<2332> \{宮沢}It's the story of my family.
+<2333> \{宮沢}I once had a brother.
+<2334> \{宮沢}When he was at home, he would always fight with our parents.
+<2335> \{宮沢}Because they wanted to raise both of us as strictly as possible...
+<2336> \{宮沢}My brother must have felt discontent with that.
+<2337> \{宮沢}Why do we have to walk the road our parents have decided for us?
+<2338> \{宮沢}There must be a freer way to live.
+<2339> \{宮沢}There are just as many roads out there as there are people... he said.
+<2340> \{宮沢}That's how he rebelled.
+<2341> \{宮沢}I grew up constantly following what my parents told me to. Learning the arts, studying for school.
+<2342> \{宮沢}My brother became rougher as he got bigger...
+<2343> \{宮沢}At the same time, I came to be called "courteous" by other people...
+<2344> \{宮沢}It was as if... we'd grown up on different sides of a mirror.
+<2345> \{宮沢}Even then... we were so close, my brother and I.
+<2346> \{宮沢}You could say that we cared about each other like a couple of lovers.
+<2347> \{宮沢}But then, when he got into high school, he made many new friends and stopped coming home.
+<2348> \{宮沢}Everyone would point at him and call him...
+<2349> \{宮沢}...a delinquent.
+<2350> \{宮沢}But on the occasions when I got to meet him, he always seemed so lively.
+<2351> \{宮沢}He even told me, living inside our house was no less than hell, but the outside world was so exciting he couldn't help it.
+<2352> \{宮沢}My brother... he'd made a lot of companions.
+<2353> \{宮沢}No matter what society might think, he was very proud of them.
+<2354> \{宮沢}At the time, I didn't dare to meet my brother's friends.
+<2355> \{宮沢}Back then, I was just a normal girl...
+<2356> \{宮沢}I was scared of them.
+<2357> \{宮沢}My brother had found his own place to be, living as freely as he pleased.
+<2358> \{宮沢}Thinking back, it would have been no different if my parents had disowned him or not...
+<2359> \{宮沢}Every time they met him, he would find something to fight about and leave.
+<2360> \{宮沢}He started living far away from our parents.
+<2361> \{宮沢}But even then, he would come back just to see me.
+<2362> \{宮沢}Bringing lots of sweets as presents for me.
+<2363> \{宮沢}Those sweets he gave me... my parents would never allow them.
+<2364> \{宮沢}But I ate them all, until my teeth decided to rebel against me.
+<2365> \{宮沢}The times we spent together were nothing short of joy.
+<2366> \{宮沢}My brother would eat the lunch I made...
+<2367> \{宮沢}...and I would sleep on his lap...
+<2368> \{宮沢}It was so much fun... I never felt more peaceful.
+<2369> \{宮沢}But... it didn't last for long.
+<2370> \{宮沢}My brother, an accident... took him away from me forever.
+<2371> \{宮沢}In the very end, I heard he was still trying to protect one of his friends.
+<2372> \{宮沢}My parents lamented... "That was what he got for staying with those people."
+<2373> \{宮沢}I didn't understand...
+<2374> \{宮沢}...if what they'd said was true or not.
+<2375> \{宮沢}But...
+<2376> \{宮沢}...I knew my brother was a respectable man.
+<2377> \{宮沢}On the day of his funeral...
+<2378> \{宮沢}A lot of his friends came.
+<2379> \{宮沢}They had so many colors on them... and their attitude, too, wasn't appreciated by other guests... 
+<2380> \{宮沢}And yet... their eyes when they stood before my brother were so earnest.
+<2381> \{宮沢}Some of them even cried...
+<2382> \{宮沢}They were truly connected with my brother through a deep bond of friendship. They were his true friends.
+<2383> \{宮沢}That's why I decided to...
+<2384> \{宮沢}...gather my courage and speak to them.
+<2385> \{宮沢}I told them I was the younger sister of Kazuto Miyazawa...
+<2386> \{宮沢}We only talked for a little...
+<2387> \{宮沢}...but thanks to that, I came to know how much pain they felt from losing my brother...
+<2388> \{宮沢}And...
+<2389> \{宮沢}...I realized I wanted to help those people who had been together with my dear brother...
+<2390> \{宮沢}...by filling in the empty space in their hearts...
+<2391> \{宮沢}That's what I thought at that moment.
+<2392> \{宮沢}Because they were...
+<2393> \{宮沢}Every one of them felt just like him.
+<2394> \{宮沢}They were so rash, so rough, so dishonest with themselves...
+<2395> \{宮沢}More than anything, they were kind, enough to become reckless for the sake of others.
+<2396> \{宮沢}To me, they looked just like my brother.
+<2397> \{宮沢}But it wasn't easy at all.
+<2398> \{宮沢}Because, you see, I was but a normal girl...
+<2399> \{宮沢}And being just as strong as any other normal girl, I was powerless...
+<2400> \{宮沢}Even then, I started going to places my brother had been.
+<2401> \{宮沢}I started talking to many people.
+<2402> \{宮沢}I can't even remember how many times I was pushed away.
+<2403> \{宮沢}There were even times when fright seized me.
+<2404> For the old Miyazawa, those places must have been like a whole other world.
+<2405> What a fragile creature she must have been.
+<2406> How I wish I could have known her then...
+<2407> I would have run to her side, to be with her. 
+<2408> \{宮沢}Then came the winter. I remember knitting gloves for everyone.
+<2409> \{宮沢}On especially cold nights, I would give away hot bean soup.
+<2410> \{宮沢}But it wasn't quite successful. My taste was too sweet for everyone...
+<2411> \{宮沢}Christmas Eve was really memorable for me. I was running around delivering the cakes I made.
+<2412> \{宮沢}But for some reason, I was the only one dressing as Santa Claus...
+<2413> \{宮沢}It was so embarrassing...
+<2414> \{宮沢}But even then, everyone... accepted and ate my cakes.
+<2415> \{宮沢}That was when they started to respond to me.
+<2416> \{宮沢}They'd start saying things like "Thanks for the treats"...
+<2417> \{宮沢}More than that, I was no longer the first one to start up a conversation. They'd start greeting me themselves, saying "You've come again"...
+<2418> \{宮沢}Then people began to gather around me...
+<2419> \{宮沢}They've given me so much warmth...
+<2420> \{宮沢}Before I noticed... they became a place where I could find my peace of mind.
+<2421> \{宮沢}They've become a second family to me.
+<2422> Perhaps tired from the long speech, Miyazawa starts closing her eyes.  
+<2423> Or maybe she's trying to redraw the kindness-filled scenery on the back of her eyelids.
+<2424> But for what reason? It's right there before her the moment she opens her eyes.
+<2425> ...It's right here.
+<2426> \{宮沢}I am being supported by so many friends.
+<2427> I feel like she's compressed everything into those few words.
+<2428> The life she's been devoted to until this very day.
+<2429> \{\m{B}}I see... So you're all right now.
+<2430> \{宮沢}Yes. If I were not, I wouldn't know how to apologize to everyone.
+<2431> \{宮沢}I think I must be the luckiest person in the world to be supported by this many people.
+<2432> \{\m{B}}Pretty much...
+<2433> To give support, to be supported...
+<2434> It all goes round and round in circles...
+<2435> At some point, a lot of people started to gather around her...
+<2436> \{\m{B}}(I guess I'm just one of them...)
+<2437> I squint against the blazing sun.
+<2438> And from the sky, at this exact moment... a white light is falling down, drifting above my head.
+<2439> Then it just stays there, as if watching over Miyazawa and her friends.
+<2440> I try extending my arm toward it.
+<2441> The ball of light lands softly on my arm and instantly vanishes, as if absorbed into my hand.
+<2442> From there, a warm sensation spreads throughout my body.
+<2443> I don't know why, but I feel like this must be how she's feeling right now.
+<2444> \{宮沢}I'm sorry. I must have dampened the mood.
+<2445> But no one is saying a word in return.
+<2446> They just stand there, each holding a flower in their hand.
+<2447> I don't know what memory is recurring in their mind at this moment.
+<2448> But I do have one thing in common with them.
+<2449> \{\m{B}}In that case, do you want me to do a spell that will get everyone hyped up?
+<2450> An idea pops up in my head.
+<2451> \{宮沢}Eh? Is there really such a spell?
+<2452> \{\m{B}}I can guarantee you everyone here's going to make an uproar.
+<2453> \{宮沢}Ah, it sounds like just what we need now. Please give it a try.
+<2454> \{\m{B}}Then, please excuse me...
+<2455> I pull her slender body closer with my arms... and press my lips on hers.
+<2456> Very soon now... \p
+<2457> the inevitable war will break out.
+<2458> The thought runs through my brain.
+<2459> *Sigh*
+<2460> Making this girl fall for me...
+<2461> It's going to be truly, literally...\wait{600}
+<2462> \ a suicide mission.\wait{4400}
+<2463> Yukine's epilogue
+<2464> It's the usual reference room again today.
+<2465> The air still has a hint of the scent of pilaf.
+<2466> My eyes are wandering freely outside the window as I'm enjoying this hot cup of coffee. 
+<2467> Miyazawa is sitting next to me, reading her spellbook.
+<2468> As for Sunohara...
+<2469> \{春原}Listen well. The more strong spirited a girl is, the easier it is for her to feel lonely.
+<2470> \{勇}Is that true?
+<2471> \{春原}Yep. That's why those girls are weak against men who are willing to pamper them.
+<2472> \{春原}Or, to put it simply, men like me.
+<2473> \{勇}Is that true?
+<2474> \{\m{B}}He's the type who loves to be toyed with.
+<2475> \{春原}I don't mind being toyed around with as long as I can date a girl!
+<2476> That's a pathetically unmanly thing to say in front of a kid...
+<2477> \{\m{B}}More than that, Yuu, what about school?
+<2478> \{勇}It's the Founding Memorial day today.
+<2479> \{\m{B}}Does your school have a founding memorial day every week...?
+<2480> \{勇}Mm-hmm.
+<2481> \{\m{B}}...
+<2482> He just said that without a millisecond of hesitation...
+<2483> The kid's gotten tough.
+<2484> \{宮沢}Ah, Sunohara-san, I found just the perfect spell for you.
+<2485> \{春原}Eh? What's that? A spell that helps get you a girlfriend?
+<2486> \{宮沢}I'm not sure about that, but it looks like it can help two people become more compatible with each other.
+<2487> \{春原}How do I do it?
+<2488> \{宮沢}Let's see, first you have to put your hands on the person's shoulders.
+<2489> \{春原}
+<2490> , come help me experiment.
+<2491> \{\m{B}}Why would I help you make me more compatible with you...?
+<2492> Ignoring my complaint, Sunohara keeps walking until he's right in front of me.
+<2493> Then he casually puts his hands on my shoulders.
+<2494> ...Can I punch him now...?
+<2495> \{春原}So what's next?
+<2496> \{宮沢}Make the person close their eyes.
+<2497> \{春原}Hear that?
+<2498> \{\m{B}}I don't like where this is going...
+<2499> Regardless, I follow the instruction and close my eyes while imagining how the two of us would look to a third person.
+<2500> \{宮沢}Then, please close your eyes as well.
+<2501> \{春原}Mm-hm, mm-hm.
+<2502> \{宮沢}Now keep that position and move your face forward...
+<2503> I can feel the air touching my face.
+<2504> There's this weird pressure coming from the front, triggering an unpleasant feeling.
+<2505> The sound of Miyazawa flipping the pages reaches my ears clearly.
+<2506> \{宮沢}Let's see... If you can kiss well even with your eyes closed, happiness between you two shall be guaranteed!
+<2507> \{\m{B}}Hold on! What?!
+<2508> I hastily open my eyes, but Sunohara's face is already approaching.
+<2509> \{\m{B}}Holy shit!!
+<2510> By reflex, I pull my head down and smash my forehead right into the middle of Sunohara's face.
+<2511> \{春原}MmBWAAHH!\shake{3}
+<2512> Sunohara is blown away facing the ceiling. The blood coming from his nose makes a red arc in the air.
+<2513> \{\m{B}}That was one second away from...
+<2514> \{春原}...Actually... I'm one second away from death right now...
+<2515> Still lying on the floor, Sunohara's groaning, his body trembling.
+<2516> \{宮沢}Ah, the footnote says that this spell is only for couples.
+<2517> \{春原}I HAVEN'T REACHED THAT STAGE YET!
+<2518> Sunohara screams as he jerks up from the floor, still crying.
+<2519> \{春原}Uuu... It hurts... That headbutt attack was super effective...
+<2520> \{\m{B}}Duh, there was this "thwack" sound when it hit.
+<2521> \{春原}And I'm seeing something sparkling in the depths of my eyes now...
+<2522> \{\m{B}}Something sparkling...
+<2523> His word makes me gaze at my hand.
+<2524> That thing felt... soft... no, more like warm and soft...  
+<2525> \{宮沢}Is something the matter?
+<2526> \{\m{B}}Mm... Well...
+<2527> \{\m{B}}It was during the visit to your brother's grave.
+<2528> \{\m{B}}There was this ball of light flying above my head.
+<2529> \{\m{B}}That thing... I wonder if anyone else saw it.
+<2530> \{春原}Speaking of which, you were raising your hand then... weren't you?
+<2531> \{\m{B}}Yeah, that. I stretched my hand to that light. You saw it too, didn't you?
+<2532> \{春原}Nope... You looked like you were trying to catch something, but there was nothing there so I was wondering what you were doing.
+<2533> \{\m{B}}It was there, a ball of light.
+<2534> \{春原}Wait a sec...
+<2535> \{春原}Could it have been... someone's spirit...?
+<2536> \{\m{B}}What are you talking about...
+<2537> \{春原}But it was the cemetery, right?
+<2538> \{春原}It's not that strange for something like that to float around!
+<2539> \{春原}So, what did you do to that light ball?!
+<2540> \{\m{B}}Umm... It fell down and vanished into my hand.
+<2541> \{春原}He's already possessed!
+<2542> \{春原}The person talking now isn't 
+<2543> . It's the spirit!
+<2544> \{\m{B}}Stop being ridiculous, will you?
+<2545> \{春原}Then prove it to me!
+<2546> \{春原}...Argh!\shake{3}
+<2547> Okay. My kick hits him in the solar plexus.
+<2548> \{春原}This merciless kick... You can only be 
+<2549> ...
+<2550> \{春原}I'm sure... a spirit...
+<2551> \ still
+<2552> \ has more
+<2553> \ of a heart...
+<2554> \ than you...
+<2555> Sunohara drops face-down onto the table.
+<2556> \{宮沢}Is Sunohara-san okay?
+<2557> \{\m{B}}Yeah, just leave him. This is like our everyday snack time for us.
+<2558> \{宮沢}I see.
+<2559> Miyazawa puts a folded towel under Sunohara's head, probably for him to use as a pillow.
+<2560> Then she turns to me.
+<2561> \{宮沢}It's about the light, but...
+<2562> \{\m{B}}Yeah?
+<2563> \{宮沢}A long time ago, it seemed to have been witnessed quite frequently.
+<2564> \{\m{B}}Eh... Seriously?
+<2565> \{宮沢}Yes. That's why I think 
+<2566> -san is telling the truth.
+<2567> \{\m{B}}Do you know what it was?
+<2568> \{宮沢}There are several local history books archived in this room, and something much like the ball of light you saw was mentioned as a folktale.
+<2569> \{宮沢}Do you want to read it?
+<2570> \{\m{B}}Nah, reading isn't my thing... I want to hear it from you.
+<2571> \{宮沢}Sure. But even with that said, there's not much detail written anywhere.
+<2572> \{宮沢}Some said they're the pappi on the seeds of some plant, others said they're a species of dragonfly... There is nothing but speculation.
+<2573> \{宮沢}However, there is one thing they have in common...
+<2574> \{宮沢}I don't know since when, but the light balls have come to be associated with happiness.
+<2575> \{宮沢}Apparently, many of them were seen when something good happened.
+<2576> \{宮沢}When they found something happy, the light balls would float around as if to watch over it.
+<2577> It was the same for me...
+<2578> The scenery back then was exactly the symbol of Miyazawa's current happiness.
+<2579> I can't help gazing down at my hand again...
+<2580> ...but nothing that reminds me of the white light can be seen anymore.
+<2581> \{宮沢}It was just a folktale, though. I don't think there's anyone who believes in their existence nowadays.
+<2582> \{宮沢}Because no one has ever seen them.
+<2583> \{\m{B}}But I did.
+<2584> \{宮沢}Yes, indeed. That's why I'll believe in them, too.
+<2585> \{\m{B}}I see...
+<2586> She has no idea how much what she just said means to me.
+<2587> \{\m{B}}But then, why was I the only one who saw it?
+<2588> \{宮沢}I don't know.
+<2589> \{宮沢}Perhaps there's something special about 
+<2590> -san.
+<2591> \{宮沢}No, that's not it. We're the special ones.
+<2592> \{宮沢}Because everyone was able to see them a long time ago.
+<2593> \{\m{B}}Then how come we can't see them anymore...?
+<2594> \{宮沢}I think... that's because of the change in people's hearts.
+<2595> \{宮沢}Maybe it requires a heart that truly cares about this town.
+<2596> \{宮沢}If we were still living connected deeply to the town like the people once were, maybe many would still be able to see them.
+<2597> \{宮沢}Things that have changed from the old times...
+<2598> \{宮沢}All of them were the result of people remembering that they were living for themselves.
+<2599> \{\m{B}}Egotism, is that it?
+<2600> \{\m{B}}Then it's the same for me. In the first place, I really hate this town.
+<2601> \{宮沢}Is that true?
+<2602> \{\m{B}}Yeah...
+<2603> \{\m{B}}Putting Sunohara aside, it's you, not me, who should be able to see them.
+<2604> \{宮沢}I wonder why I couldn't see it, then.
+<2605> Let's stop with the thinking.
+<2606> But there's one thing I have to admit...
+<2607> I don't hate this town as much as I used to.
+<2608> \{\m{B}}Hahaha.
+<2609> I feel like I have seen this scenery somewhere before.
+<2610> The thought occurs to me as I'm laughing.
+<2611> Actually, there's another thing. I don't really feel like I hate this school anymore, either.
+<2612> ...All thanks to a certain someone.
