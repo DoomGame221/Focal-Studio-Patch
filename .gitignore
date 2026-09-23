@@ -41,6 +41,9 @@ Dsound-dll/*.lib
 Images.fc.xz
 FocalXZ.exe
 /installer/vn/
+/installer/dsound.dll
+/installer/thai_pua_mapping.json
+/installer/PatchConfig.ini
 
 # Inno Setup output
 /installer/Output/

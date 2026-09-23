@@ -1,5 +1,5 @@
 ; =====================================================================
-;  Clannad Thai Patch V9.7 - Inno Setup Installer Script
+;  Clannad Thai Patch V10 - Inno Setup Installer Script
 ;  (เวอร์ชันภาษาไทยเต็มรูปแบบ พร้อมหน้าข้อตกลงก่อนติดตั้ง และภาพประกอบ)
 ; =====================================================================
 ;  วิธีใช้:
@@ -19,7 +19,7 @@
 ; =====================================================================
 
 #define MyAppName "Clannad Thai Patch"
-#define MyAppVersion "9.7"
+#define MyAppVersion "10"
 #define MyAppPublisher "Focal Studio"
 #define MyAppAuthor "Focalors Tsubasa"
 #define SteamAppID "324160"
