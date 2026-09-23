@@ -651,7 +651,7 @@ SET_GRPCOM_WINDOWCLOSE_OFF
 farcall_with (9600, 0, special<0>(100800500), special<0>(4))
 {- kidoku 067 line 290 -}
 #res<0070>
-intA[1000] = 36 * 115
+intA[1000] = 49 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @21
 intA[1001] += 1

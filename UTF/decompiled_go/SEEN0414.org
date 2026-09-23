@@ -1233,7 +1233,7 @@ pause
 pause
 {- kidoku 146 line 451 -}
 #res<0146>
-intA[1000] = 36 * 115
+intA[1000] = 49 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @27
 intA[1001] += 1
@@ -1502,7 +1502,7 @@ farcall_with (9600, 0, special<0>(41400920), special<0>(7))
 {- kidoku 173 line 528 -}
 #res<0173>
 pause
-intA[1000] = 36 * 115
+intA[1000] = 49 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @29
 intA[1001] += 1

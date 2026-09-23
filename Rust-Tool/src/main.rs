@@ -1464,6 +1464,79 @@ fn revert_mismatched_resource(
     }
 }
 
+/// Width, in engine text cells, that `s` will occupy once encoded. Every Thai
+/// cluster maps to one PUA codepoint that the engine advances a full fixed
+/// pitch for, so clusters count 1; ASCII stays half-width.
+fn display_cells(s: &str, map: &Mapping) -> f64 {
+    let (pua, _, _) = encode_text(s, map);
+    pua.chars()
+        .map(|ch| if ch.is_ascii() { 0.5 } else { 1.0 })
+        .sum()
+}
+
+/// Insert explicit `\n` breaks at Thai word boundaries.
+///
+/// The engine's own wrap fires at exactly `MOJI_CNT` cells with no notion of
+/// where a word ends, and Thai writes without spaces, so its breaks land
+/// mid-word (observed: "หนึ่ง" split as "…นึ่" / "ง…"). Breaking first, at
+/// boundaries a dictionary agrees with, means the engine's hard wrap is never
+/// the thing that decides. Widths are counted in cells rather than characters
+/// because one Thai cluster (consonant plus its stacked marks) is several
+/// `char`s but a single cell.
+fn wrap_thai_for_display(
+    text: &str,
+    map: &Mapping,
+    dict: &rlbabel_codegen::ThaiDictionary,
+    max_cells: f64,
+) -> String {
+    let mut out = String::new();
+    let mut used = 0.0f64;
+
+    for part in split_tags(text) {
+        if part.starts_with('\\') {
+            // A break already in the source resets the budget; every other
+            // control code is emitted as-is and assumed to cost no width
+            // (speaker tags render in their own nameplate box).
+            if part == "\\n" || part == "\\r" || part == "\\p" {
+                used = 0.0;
+            }
+            out.push_str(&part);
+            continue;
+        }
+        if !contains_thai(&part) {
+            used += display_cells(&part, map);
+            out.push_str(&part);
+            continue;
+        }
+        for word in dict.segment(&part) {
+            let w = display_cells(&word, map);
+            // Never strand a break at the very start of a line, and never try
+            // to fold a single word that is itself wider than the box - the
+            // engine's hard wrap has to handle that one.
+            if used > 0.0 && used + w > max_cells {
+                out.push_str("\\n");
+                used = 0.0;
+            }
+            out.push_str(&word);
+            used += w;
+        }
+    }
+    out
+}
+
+/// Cells per line the wrapper targets; matches `#WINDOW.NNN.MOJI_CNT` in
+/// Gameexe.ini. Override with `CLANNAD_TH_WRAP_CELLS`, or set it to `0` to
+/// leave line breaking entirely to the engine.
+fn wrap_cells() -> Option<f64> {
+    match std::env::var("CLANNAD_TH_WRAP_CELLS") {
+        Ok(v) => match v.trim().parse::<f64>() {
+            Ok(n) if n > 0.0 => Some(n),
+            _ => None,
+        },
+        Err(_) => Some(38.0),
+    }
+}
+
 fn replace_thai_dialogue(
     input: &str,
     map: &Mapping,
@@ -1472,13 +1545,32 @@ fn replace_thai_dialogue(
     let mut placeholders = HashMap::new();
     let mut output = String::new();
     let mut lines = 0;
+
+    let wrap_at = wrap_cells();
+    let dictionary = wrap_at.map(|_| {
+        let mut d = rlbabel_codegen::ThaiDictionary::new_with_builtin_words();
+        // The builtin vocabulary is only a few hundred words, far too small to
+        // segment real prose; the shipped ICU list carries ~26k entries.
+        for candidate in ["Rust-Tool/thai_wordlist_icu.txt", "thai_wordlist_icu.txt"] {
+            let p = Path::new(candidate);
+            if p.exists() {
+                let _ = d.load_file(p);
+                break;
+            }
+        }
+        d
+    });
+
     for raw in input.lines() {
         if let Some((prefix, text)) = dialog_line(raw) {
             if contains_thai(text) {
                 let mut line = String::new();
-                let processed = decompose_sara_am(&normalize_punctuation(&pair_ascii_quotes(
-                    &collapse_thai_spaces(text),
-                )));
+                let mut processed = decompose_sara_am(&normalize_punctuation(
+                    &pair_ascii_quotes(&collapse_thai_spaces(text)),
+                ));
+                if let (Some(max), Some(dict)) = (wrap_at, dictionary.as_ref()) {
+                    processed = wrap_thai_for_display(&processed, map, dict, max);
+                }
                 for part in split_tags(&processed) {
                     if part.starts_with('\\') || !contains_thai(&part) {
                         line.push_str(&part);
@@ -1905,20 +1997,44 @@ fn make_placeholder(counter: usize, byte_len: usize) -> Result<Vec<u8>> {
     if byte_len < 2 {
         return Err("placeholder length must be at least 2".into());
     }
-    let mut pairs = Vec::new();
-    for lead in 0x88..=0x9E {
-        for trail in 0x40..=0xFC {
+    // Heads and fillers are drawn from DISJOINT pools, split on whether the
+    // trail byte falls in the lead-byte range. That buys two guarantees at
+    // once, and both are needed for the uniqueness check downstream to pass:
+    //
+    //  * a short (single-pair) placeholder can never match the filler bytes
+    //    padding out a longer one, because the pools share no pair;
+    //  * a head can never match a pair straddling two adjacent pairs either,
+    //    since such a pair reads (trail, lead) and every head's trail byte is
+    //    deliberately outside the lead range.
+    //
+    // Before this split both pools were the same list, so a 2-byte placeholder
+    // routinely collided with filler inside other placeholders - "8AB4 occurs
+    // 35 times". It only became common once word wrapping started splitting
+    // lines into short runs, which produce far more single-pair placeholders.
+    let mut heads = Vec::new();
+    let mut fillers = Vec::new();
+    for lead in 0x88..=0x9Eu8 {
+        for trail in 0x40..=0xFCu8 {
             if trail == 0x7F {
                 continue;
             }
             let bytes = [lead, trail];
-            if !decode_sjis(&bytes).contains('\u{FFFD}') {
-                pairs.push(bytes);
+            if decode_sjis(&bytes).contains('\u{FFFD}') {
+                continue;
+            }
+            if (0x88..=0x9E).contains(&trail) {
+                fillers.push(bytes);
+            } else {
+                heads.push(bytes);
             }
         }
     }
-    let mut out = pairs[counter % pairs.len()].to_vec();
-    let filler = pairs[(counter * 7 + 13) % pairs.len()];
+    if heads.is_empty() || fillers.is_empty() {
+        return Err("no usable placeholder byte pairs".into());
+    }
+
+    let mut out = heads[counter % heads.len()].to_vec();
+    let filler = fillers[(counter * 7 + 13) % fillers.len()];
     let remain = byte_len - 2;
     for _ in 0..remain / 2 {
         out.extend_from_slice(&filler);
@@ -2626,18 +2742,26 @@ pub fn run_github_ci_build(root: &Path) -> Result<()> {
 
     ui::say_info(&format!("Checking repository root: {}", root.display()));
 
-    if !seen_template.is_file() {
-        ui::say_warn("Seen.txt not found in repository root. Checking backup/...");
-        let backup_seen = root.join("UTF").join("backup").join("Seen.txt");
-        if backup_seen.is_file() {
-            fs::copy(&backup_seen, &seen_template)?;
-            ui::say_ok(&format!("Restored baseline Seen.txt from {}", backup_seen.display()));
-        } else {
-            return Err("Seen.txt required for CI build is missing from repository root and backup/.".into());
-        }
-    } else {
-        ui::say_ok(&format!("Found base Seen.txt: {} ({} bytes)", seen_template.display(), fs::metadata(&seen_template)?.len()));
+    // Always start from the pristine baseline, overwriting any Seen.txt left
+    // by a previous run. Reusing that output as the template made the build
+    // non-idempotent: run one patched the baseline, run two patched run one's
+    // result, and the file drifted a little further every time. CI never
+    // noticed because each job starts from a fresh checkout, but the drift is
+    // real for anyone building locally.
+    let backup_seen = root.join("UTF").join("backup").join("Seen.txt");
+    if !backup_seen.is_file() {
+        return Err(format!(
+            "Baseline Seen.txt required for the build is missing: {}",
+            backup_seen.display()
+        )
+        .into());
     }
+    fs::copy(&backup_seen, &seen_template)?;
+    ui::say_ok(&format!(
+        "Baseline Seen.txt: {} ({} bytes)",
+        backup_seen.display(),
+        fs::metadata(&backup_seen)?.len()
+    ));
 
     if !base_font.is_file() {
         return Err(format!("Base font not found at: {}", base_font.display()).into());
@@ -2660,13 +2784,29 @@ pub fn run_github_ci_build(root: &Path) -> Result<()> {
     // Step 1: Update/Build Font
     ui::say_header("\n[CI Step 1/3] Generating Thai Vector Font (DFRule71.ttf)...");
     let output_font = root.join("DFRule71.ttf");
-    let thai_font = PathBuf::from(r"C:\Windows\Fonts\tahoma.ttf");
+    // Prefer the Thai face bundled with the repository. CI runs on a clean
+    // Windows image with no game and no extra fonts installed, so anything not
+    // committed here simply is not available to it - and until this lookup
+    // existed the build silently fell back to Tahoma, shipping releases drawn
+    // in a different typeface from the one actually play-tested (the project
+    // moved to Sainaka Bold on 2026-09-11, calibrated at 1.378x). Redistributing
+    // it is allowed: see Rust-Tool/FONT-LICENSE-Sainaka.txt (SIL OFL 1.1).
+    let thai_font = [
+        root.join("Rust-Tool").join("Sainaka-Bold.ttf"),
+        root.join("Sainaka-Bold.ttf"),
+        PathBuf::from(r"C:\Windows\Fonts\Sainaka-Bold.ttf"),
+        PathBuf::from(r"C:\Windows\Fonts\tahoma.ttf"),
+    ]
+    .into_iter()
+    .find(|p| p.is_file())
+    .ok_or("no Thai source font found (expected Rust-Tool/Sainaka-Bold.ttf)")?;
+    ui::say_info(&format!("Thai source font: {}", thai_font.display()));
     font_patcher::update_font(
         root,
         Some(base_font),
         output_font.clone(),
         "DFRuLei-W7",
-        if thai_font.is_file() { Some(thai_font) } else { None },
+        Some(thai_font),
         1.25,
         1.25,
         0.60,

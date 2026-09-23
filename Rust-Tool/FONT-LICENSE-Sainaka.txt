@@ -1,0 +1,36 @@
+Sainaka Bold - bundled Thai source font
+=======================================
+
+File:     Sainaka-Bold.ttf
+Version:  2.000 (June 27, 2025)
+License:  SIL Open Font License, Version 1.1
+          http://scripts.sil.org/OFL
+Upstream license URL recorded in the font itself:
+          http://dev.naver.com/wiki/nanumfont/index.php/OpenFontLicense
+
+Why it is here
+--------------
+`update-font` reads this file for the Thai letterforms and composes them into
+the game's own base font (Rust-Tool/migmix-1m-regular.ttf) to produce
+DFRule71.ttf. Before it was bundled, the CI build fell back to a hardcoded
+C:\Windows\Fonts\tahoma.ttf, so released patches shipped a different typeface
+from the one actually play-tested. Keeping the font in the repository is what
+makes the CI build reproduce the tested result on a machine with no game and
+no locally installed fonts.
+
+Licence notes
+-------------
+The SIL Open Font License permits redistribution and bundling, including with
+commercial works, provided the font is not sold on its own and this notice
+travels with it. That is why this file exists - please keep it next to
+Sainaka-Bold.ttf.
+
+The generated DFRule71.ttf is a derivative: Thai glyphs from Sainaka Bold are
+composed into new Private Use Area glyphs and the family is renamed to
+"DFRuLei-W7", the name the RealLive engine expects. Renaming the derivative is
+both required by the engine and consistent with the OFL's reserved-font-name
+rule.
+
+The original font's name table credits: Kwon Bruce; Nicolas Noh; Sung-woo Choi;
+Go-un Cha; Soo-hyun Park, and records that NanumGothicCoding is a registered
+trademark of NHN Corporation.

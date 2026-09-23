@@ -5,7 +5,7 @@ use std::path::{Path, PathBuf};
 use ttf_parser::Face;
 
 use crate::ttf_builder::{build_complete_cmap, SfntFont};
-use crate::ttf_glyph_composer::compose_cluster_glyph;
+use crate::ttf_glyph_composer::{calibrate_scale, compose_cluster_glyph};
 
 pub struct DiscoveredFont {
     pub name: String,
@@ -439,6 +439,15 @@ pub fn update_font(
     let p2c = mapping_json["pua_to_cluster"].as_object().ok_or("Invalid pua_to_cluster")?;
     println!("  → Loaded {} Thai clusters from mapping", p2c.len());
 
+    // Different Thai source fonts draw their letterforms at very different
+    // proportions of their own em-square (see calibrate_scale's doc comment)
+    // - measure this once for the chosen font and correct for it, so
+    // swapping the Thai source font doesn't also silently change the
+    // in-game apparent text size the way it did going Tahoma -> Sainaka
+    // Bold (2026-09-11: user-reported "text got very small").
+    let scale_calibration = calibrate_scale(&thai_face);
+    println!("  → Size calibration vs. reference (Tahoma-scale): {scale_calibration:.3}x");
+
     // Decode original loca offsets (format 1 - 32 bit): keep entries 0..orig_num_glyphs
     let mut loca_offsets = Vec::with_capacity((orig_num_glyphs as usize) + 1 + p2c.len());
     for i in 0..orig_num_glyphs as usize {
@@ -452,8 +461,41 @@ pub fn update_font(
     }
 
     let mut new_glyf_bytes = orig_glyf_bytes;
-    let mut new_hmtx_bytes = orig_hmtx_bytes;
+    // hmtx supports a compressed form: only the first `numberOfHMetrics`
+    // glyphs store a full (advanceWidth, lsb) pair; every glyph after that
+    // stores an lsb alone and reuses the last full entry's advance. Below we
+    // set hhea.numberOfHMetrics = new_total_glyphs (each composed PUA glyph
+    // needs its own advance), which declares a FULLY EXPANDED table - so the
+    // base font's compressed tail has to be expanded to match, or the table
+    // ends up shorter than its own header promises and Windows rejects the
+    // entire font container: AddFontResourceExW returns 0, the game falls
+    // back to a font with no PUA glyphs, and every Thai line renders as tofu.
+    // 2026-09-23: this is the root cause of the font-rejection bug that had
+    // blocked all font regeneration since 2026-09-18. It only shows up with
+    // base fonts whose hmtx actually uses the compressed tail - the game's
+    // own dat/migmix-1m-regular.ttf does (145 shared-advance glyphs, 290
+    // bytes short), while the Rust-Tool/ copy does not, which is the entire
+    // reason fonts built from the latter kept working and masked the bug.
+    let base_num_h_metrics = {
+        let hhea = sfnt.tables.get(b"hhea").ok_or("hhea table missing")?;
+        u16::from_be_bytes([hhea[34], hhea[35]])
+    };
+    let mut new_hmtx_bytes = expand_hmtx(&orig_hmtx_bytes, base_num_h_metrics, orig_num_glyphs);
     let mut new_pua_cmap = BTreeMap::new();
+    // Track the tallest/lowest point any composed PUA glyph actually
+    // reaches, starting from the base font's own already-correct bounds.
+    // Thai double-stacked marks (e.g. "นี้", "ที่") legitimately need more
+    // vertical room than a typical Latin/CJK glyph set was designed for -
+    // 2026-09-11: found that a specific cluster's actual yMax (up to 1454)
+    // was exceeding the base font's declared head.yMax/hhea.ascent (1075,
+    // inherited unchanged from the base font, never re-validated after
+    // adding taller PUA glyphs on top), which can make GDI/the game engine
+    // misjudge line height or vertical placement for exactly the tallest
+    // glyphs - reported in-game as a stacked-mark cluster's base consonant
+    // appearing to "sink" relative to its neighbors on the same line.
+    let base_head_bytes = sfnt.tables.get(b"head").ok_or("head table missing")?.clone();
+    let mut overall_y_max = i16::from_be_bytes([base_head_bytes[42], base_head_bytes[43]]);
+    let mut overall_y_min = i16::from_be_bytes([base_head_bytes[38], base_head_bytes[39]]);
 
     // Sort by PUA codepoint
     let mut sorted_pua: Vec<(u32, String)> = Vec::new();
@@ -479,7 +521,7 @@ pub fn update_font(
             &thai_face,
             &thai_bytes,
             base_face.units_per_em(),
-            1.0,
+            scale_calibration,
         ) {
             let cur_offset = new_glyf_bytes.len() as u32;
             loca_offsets.push(cur_offset);
@@ -487,6 +529,8 @@ pub fn update_font(
 
             new_hmtx_bytes.extend_from_slice(&comp_glyph.advance_width.to_be_bytes());
             new_hmtx_bytes.extend_from_slice(&comp_glyph.lsb.to_be_bytes());
+            overall_y_max = overall_y_max.max(comp_glyph.y_max);
+            overall_y_min = overall_y_min.min(comp_glyph.y_min);
         } else {
             let cur_offset = new_glyf_bytes.len() as u32;
             loca_offsets.push(cur_offset);
@@ -500,6 +544,7 @@ pub fn update_font(
 
     let new_total_glyphs = next_gid;
     println!("  → Total glyphs: {} (+{} Thai PUA)", new_total_glyphs, p2c.len());
+    println!("  → Font bounding box widened to y=[{overall_y_min}, {overall_y_max}] to fit the tallest composed glyph");
 
     // Build new loca table bytes (format 1 - 32 bit offsets)
     let mut new_loca_bytes = Vec::with_capacity(loca_offsets.len() * 4);
@@ -514,10 +559,63 @@ pub fn update_font(
     // Update hhea table (numberOfHMetrics at offset 34)
     let mut hhea_bytes = sfnt.tables.get(b"hhea").ok_or("hhea table missing")?.clone();
     hhea_bytes[34..36].copy_from_slice(&new_total_glyphs.to_be_bytes());
+    // Keep ascent/descent (offsets 4/6) consistent with head's widened
+    // yMax/yMin above - most text-layout line-height calculations read
+    // hhea's ascent/descent rather than head's box, so both need to agree.
+    if overall_y_max > hhea_bytes.get(4..6).map_or(0, |b| i16::from_be_bytes([b[0], b[1]])) {
+        hhea_bytes[4..6].copy_from_slice(&overall_y_max.to_be_bytes());
+    }
+    if overall_y_min
+        < hhea_bytes
+            .get(6..8)
+            .map_or(0, |b| i16::from_be_bytes([b[0], b[1]]))
+    {
+        hhea_bytes[6..8].copy_from_slice(&overall_y_min.to_be_bytes());
+    }
 
     // Update head table (indexToLocFormat = 1 at offset 50)
     let mut head_bytes = sfnt.tables.get(b"head").ok_or("head table missing")?.clone();
     head_bytes[50..52].copy_from_slice(&1u16.to_be_bytes());
+    // Widen the font's declared bounding box (yMin at offset 38, yMax at
+    // offset 42) if any composed PUA glyph exceeded the base font's own
+    // original bounds - see the comment above overall_y_max's declaration
+    // for why this matters (a font whose declared box is smaller than its
+    // tallest actual glyph can render/position that glyph incorrectly).
+    // Only ever widens, never shrinks the base font's own original bounds.
+    head_bytes[38..40].copy_from_slice(&overall_y_min.to_be_bytes());
+    head_bytes[42..44].copy_from_slice(&overall_y_max.to_be_bytes());
+
+    // OS/2 usWinAscent (offset 74) / usWinDescent (offset 76) are what GDI
+    // actually derives TEXTMETRIC's tmAscent/tmDescent from - NOT hhea's
+    // ascent/descent, and not head's bounding box. Measured directly
+    // (2026-09-23): a font carrying hhea.ascent=1454 but usWinAscent=1075
+    // still reports tmAscent=28 at lfHeight=36, i.e. 1075's worth of room,
+    // so the two widenings above are invisible to GDI on their own. Leaving
+    // usWinAscent at the base font's Japanese-oriented 1075 while composed
+    // Thai clusters reach 1454 means the engine lays every line out with
+    // ~26% less headroom than the tallest glyphs need, which is what makes a
+    // double-stacked-mark cluster's base consonant appear to sink below its
+    // neighbours. usWinDescent is unsigned and stores a positive magnitude.
+    let mut os2_bytes = sfnt.tables.get(b"OS/2").ok_or("OS/2 table missing")?.clone();
+    if os2_bytes.len() >= 78 {
+        let win_ascent = u16::from_be_bytes([os2_bytes[74], os2_bytes[75]]);
+        let win_descent = u16::from_be_bytes([os2_bytes[76], os2_bytes[77]]);
+        let needed_ascent = overall_y_max.max(0) as u16;
+        let needed_descent = overall_y_min.unsigned_abs();
+        if needed_ascent > win_ascent {
+            os2_bytes[74..76].copy_from_slice(&needed_ascent.to_be_bytes());
+        }
+        if needed_descent > win_descent {
+            os2_bytes[76..78].copy_from_slice(&needed_descent.to_be_bytes());
+        }
+        println!(
+            "  → OS/2 winAscent {} -> {}, winDescent {} -> {} (GDI line-height source)",
+            win_ascent,
+            needed_ascent.max(win_ascent),
+            win_descent,
+            needed_descent.max(win_descent)
+        );
+    }
 
     // Build complete cmap table
     let new_cmap_bytes = build_complete_cmap(&existing_unicode_cmap, &new_pua_cmap);
@@ -533,6 +631,7 @@ pub fn update_font(
     sfnt.tables.insert(*b"maxp", maxp_bytes);
     sfnt.tables.insert(*b"hhea", hhea_bytes);
     sfnt.tables.insert(*b"head", head_bytes);
+    sfnt.tables.insert(*b"OS/2", os2_bytes);
     sfnt.tables.insert(*b"cmap", new_cmap_bytes);
     sfnt.tables.insert(*b"name", new_name_bytes);
 
@@ -543,6 +642,42 @@ pub fn update_font(
     println!("============================================================");
 
     Ok(())
+}
+
+/// Rewrite an `hmtx` table into its fully expanded form: one 4-byte
+/// (advanceWidth, lsb) pair for every glyph. Glyphs past the base font's
+/// `numberOfHMetrics` only store a 2-byte lsb and share the last full entry's
+/// advance; they are re-emitted with that advance written out explicitly.
+/// See the call site for why a partially compressed table is fatal here.
+fn expand_hmtx(orig: &[u8], num_h_metrics: u16, num_glyphs: u16) -> Vec<u8> {
+    let num_h = num_h_metrics as usize;
+    let num_g = num_glyphs as usize;
+    if num_h >= num_g {
+        return orig.to_vec();
+    }
+
+    let full_len = (num_h * 4).min(orig.len());
+    let mut out = Vec::with_capacity(num_g * 4);
+    out.extend_from_slice(&orig[..full_len]);
+
+    let last_advance = if full_len >= 4 {
+        u16::from_be_bytes([orig[full_len - 4], orig[full_len - 3]])
+    } else {
+        0
+    };
+
+    for i in num_h..num_g {
+        let off = num_h * 4 + (i - num_h) * 2;
+        let lsb = if off + 2 <= orig.len() {
+            i16::from_be_bytes([orig[off], orig[off + 1]])
+        } else {
+            0
+        };
+        out.extend_from_slice(&last_advance.to_be_bytes());
+        out.extend_from_slice(&lsb.to_be_bytes());
+    }
+
+    out
 }
 
 // 2026-09-11: a mandatory Python/fontTools post-process step

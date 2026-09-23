@@ -95,19 +95,50 @@ jobs:
       - name: 📦 Create Release Zip Package
         shell: bash
         run: |
+          set -euo pipefail
           TAG="${{ steps.vars.outputs.tag }}"
           PKG_NAME="Clannad-Thai-Patch-${TAG}"
-          mkdir -p "${PKG_NAME}"
-          cp Seen.txt "${PKG_NAME}/"
-          cp DFRule71.ttf "${PKG_NAME}/"
-          cp clannad-thai-tool-rs.exe "${PKG_NAME}/"
-          cp thai_pua_mapping.json "${PKG_NAME}/" || cp Rust-Tool/thai_pua_mapping.json "${PKG_NAME}/" || true
-          cp INSTALL_THAI.txt "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt" || true
-          cp README.md "${PKG_NAME}/" || true
-          cp LICENSE "${PKG_NAME}/" || true
+
+          # Lay the package out exactly as it must land in the game folder, so
+          # installing is "copy everything in here over your CLANNAD folder".
+          # Shipping only Seen.txt + the font is NOT enough: the font now
+          # reserves real vertical room for stacked Thai marks, so without the
+          # matching Gameexe.ini (MOJI_SIZE/MOJI_REP) text renders ~27% too
+          # small, and without dsound.dll the PUA remap never runs at all.
+          mkdir -p "${PKG_NAME}/vn/data" "${PKG_NAME}/vn/Font"
+
+          cp Seen.txt        "${PKG_NAME}/vn/data/"
+          cp Gameexe.ini     "${PKG_NAME}/vn/data/"
+          cp DFRule71.ttf    "${PKG_NAME}/vn/Font/"
+          cp Dsound-dll/dsound_new.dll "${PKG_NAME}/dsound.dll"
+          cp installer/PatchConfig.ini "${PKG_NAME}/"
+          cp Rust-Tool/thai_pua_mapping.json "${PKG_NAME}/"
+
+          # Reference copies - handy for rebuilding, not required to play.
+          cp clannad-thai-tool-rs.exe "${PKG_NAME}/" || true
+          cp README.md  "${PKG_NAME}/" || true
+          cp LICENSE    "${PKG_NAME}/" || true
+          cp Rust-Tool/FONT-LICENSE-Sainaka.txt "${PKG_NAME}/" || true
+          cp docs/INSTALL_THAI.txt "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt" || true
+
+          # Fail loudly if anything the patch cannot run without is missing,
+          # rather than publishing a half-complete release.
+          for required in \
+            "${PKG_NAME}/vn/data/Seen.txt" \
+            "${PKG_NAME}/vn/data/Gameexe.ini" \
+            "${PKG_NAME}/vn/Font/DFRule71.ttf" \
+            "${PKG_NAME}/dsound.dll" \
+            "${PKG_NAME}/PatchConfig.ini" \
+            "${PKG_NAME}/thai_pua_mapping.json" ; do
+            if [ ! -s "$required" ]; then
+              echo "::error::Release package is missing required file: $required"
+              exit 1
+            fi
+          done
 
           7z a -tzip "${PKG_NAME}.zip" "${PKG_NAME}"
-          echo "Created package ${PKG_NAME}.zip successfully."
+          echo "Package contents:"
+          find "${PKG_NAME}" -type f | sort
 
       - name: 🏷️ Push Git Tag (if manual workflow run)
         if: github.event_name == 'workflow_dispatch'
@@ -130,8 +161,5 @@ jobs:
           generate_release_notes: true
           files: |
             Clannad-Thai-Patch-${{ steps.vars.outputs.tag }}.zip
-            Seen.txt
-            DFRule71.ttf
-            clannad-thai-tool-rs.exe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

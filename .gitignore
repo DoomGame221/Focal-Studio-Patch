@@ -19,3 +19,32 @@ __pycache__/
 *.bak
 *.bak-*
 *.pre-audit.bak
+
+# Build outputs. `--github` writes these to the repo root, and the release
+# workflow packages them - but they are regenerated from the tracked sources
+# every run, so tracking them only creates noisy multi-MB diffs.
+/Seen.txt
+/DFRule71.ttf
+/Clannad-Thai-Patch-*/
+/Clannad-Thai-Patch-*.zip
+Dsound-dll/*.obj
+Dsound-dll/*.exp
+Dsound-dll/*.lib
+
+# Local full-tree snapshots - git history already serves this purpose
+/BackUp/
+
+# Bulk art assets: ~2.4 GB of source images and ~766 MB of built .g00 files.
+# They live here so the Inno Setup build can find them locally, but git stores
+# every revision of a binary in full and forever, and the CI runner has no use
+# for them - see installer/README.md.
+Images.fc.xz
+FocalXZ.exe
+/installer/vn/
+
+# Inno Setup output
+/installer/Output/
+
+# Ghidra decompilation of the retail game executable: useful locally for
+# reverse-engineering the text layout, never redistributed from here
+SiglusEngine_Steam-Decompile.c
