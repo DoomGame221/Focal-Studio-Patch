@@ -1100,6 +1100,7 @@
     "ฮี": "0xe3f1",
     "ฮี่": "0xe3e9",
     "ฮี้": "0xE450",
+    "ฮี๊": "0xe490",
     "ฮึ": "0xe191",
     "ฮึ่": "0xe39e",
     "ฮื": "0xe196",
@@ -1162,12 +1163,12 @@
   "meta": {
     "adv_scale_factor": 0.6,
     "font_size_pt": 256,
-    "pua_end": "0xe48f",
+    "pua_end": "0xe490",
     "pua_start": "0xe000",
     "render_scale_factor": 1.45,
     "render_scale_x": 1.45,
     "render_scale_y": 1.25,
-    "total_clusters": 1158
+    "total_clusters": 1159
   },
   "pua_to_cluster": {
     "0xE01C": "ดุ่",
@@ -2327,6 +2328,7 @@
     "0xe42e": "รึ้",
     "0xe42f": "งึ",
     "0xe430": "ง็",
-    "0xe48f": "ปึ"
+    "0xe48f": "ปึ",
+    "0xe490": "ฮี๊"
   }
 }
