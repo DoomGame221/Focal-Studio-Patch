@@ -13,10 +13,12 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **28 of 204** |
-| Dialogue translated | **6,303 of 106,228 slots (5.9%)** |
+| Scenes translated | **30 of 204** |
+| Dialogue translated | **7,358 of 106,228 slots (6.9%)** |
 
 **April 14–20 is complete and unbroken** — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
+
+**The Illusionary World arc is complete** — the boy and the girl in the world that already ended, the thread that surfaces between chapters all the way through the game. All 1,031 lines of `SEEN6900`, from the prologue you see at first launch to the scene it turns out to have been.
 
 Past that point the story reverts to English. To see what is left:
 
