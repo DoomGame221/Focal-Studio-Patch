@@ -1491,6 +1491,25 @@ fn ends_with_leading_vowel(s: &str) -> bool {
     matches!(s.chars().last(), Some('\u{0E40}'..='\u{0E44}'))
 }
 
+/// True when `s` is punctuation that belongs to the word before it.
+///
+/// `segment` hands back every non-Thai, non-alphanumeric character on its own,
+/// so a run like `．．．？` is four tokens and a break could land inside it -
+/// seen in-game as "…กันนะ．．" on one line and "．？" on the next. Gluing these
+/// back keeps a run whole and stops punctuation ever opening a line.
+fn is_trailing_punctuation(s: &str) -> bool {
+    !s.is_empty()
+        && s.chars().all(|c| {
+            matches!(
+                c,
+                '.' | ',' | '!' | '?' | ':' | ';' | ')' | ']' | '}'
+                    | '\u{3002}' | '\u{3001}' | '\u{FF0E}' | '\u{FF0C}'
+                    | '\u{FF01}' | '\u{FF1F}' | '\u{FF1A}' | '\u{FF1B}'
+                    | '\u{FF09}' | '\u{2026}' | '\u{2015}'
+            )
+        })
+}
+
 /// Insert explicit `\n` breaks at Thai word boundaries.
 ///
 /// The engine's own wrap fires at exactly `MOJI_CNT` cells with no notion of
@@ -1541,6 +1560,7 @@ fn wrap_thai_for_display(
         let mut words: Vec<String> = Vec::new();
         for token in dict.segment(&part) {
             let joins_back = starts_with_dependent_sign(&token)
+                || is_trailing_punctuation(&token)
                 || words.last().is_some_and(|w| ends_with_leading_vowel(w));
             match words.last_mut() {
                 Some(prev) if joins_back => prev.push_str(&token),
