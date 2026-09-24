@@ -121,6 +121,12 @@ docs/                  Documentation and bug-hunt notes
 4. Trailing spaces are load-bearing: that is where the game splices the player's name in
 5. Verify with `audit` (must stay 0/0), `stats` (no missing clusters) and `CLANNAD_TH_WRAP_DEBUG=1`
 
+⚠️ **A scene translated for the first time will be compiled for the first time.** If its `.org` has no `#line` directives, `rlc` auto-numbers the line markers, the VM's line counter desyncs, and the scene either freezes or prints a lone `i`. The tool **refuses to compile** in that case; regenerate the `.org` first:
+
+```
+python regen_org.py --apply SEEN####
+```
+
 ⚠️ Seven scenes are never rebuilt by the compiler (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) because recompiling them freezes the game. Translating them has no effect; `scene_queue.py` reports them as BLOCKED.
 
 ---

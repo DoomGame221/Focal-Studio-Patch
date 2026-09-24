@@ -4,11 +4,56 @@
 #resource 'SEEN9801.utf'
 
 #val_0x2c 9
+#line 2
+#line 3
+#line 4
+#line 5
+#line 6
 #entrypoint 000
+#line 7
+#line 8
+#line 9
+#line 10
+#line 11
+#line 12
+#line 13
+#line 14
+#line 15
+#line 16
+#line 17
+#line 18
+#line 19
+#line 20
+#line 21
+#line 22
+#line 23
+#line 24
+#line 25
+#line 26
+#line 27
+#line 28
+#line 29
+#line 30
+#line 31
+#line 32
+#line 33
+#line 34
+#line 35
+#line 36
+#line 37
+#line 38
+#line 39
+#line 40
+#line 41
+#line 42
 H_FLAG_ALLOC (100)
+#line 43
 VAR07[0] = CallStackSize
+#line 44
 goto_unless (!VAR07[0]) @2
+#line 45
 title (#res<0000>)
+#line 46
 strS[1000] = 'BG027'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @1
@@ -18,6 +63,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 47
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -32,44 +78,90 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 48
 bgmLoop ('BGM05A')
 intZ[307] = 1
+#line 49
 goto @3
+#line 50
 
   @2
+#line 51
 VAR07[20] = GET_CURRENT_WINDOW
+#line 52
 SET_WINDOW_DISP_OFF (VAR07[20])
+#line 53
 CCOM_MESSAGEWINDOW_ON
+#line 54
 VAR07[1] = intF[1112]
+#line 55
 intF[1112] = 0
+#line 56
+#line 57
 
   @3
 SET_WINDOW_DISP_OFF (0)
+#line 58
 HideSyscom
+#line 59
+#line 60
+#line 61
+#line 62
+#line 63
 goto_unless (!VAR07[0]) @4
+#line 64
 GetWindowAttr2 (VAR07[2], VAR07[3], VAR07[4], VAR07[5], VAR07[6])
+#line 65
 grpFill (32, 32, 300, 70, 0, VAR07[2], VAR07[3], VAR07[4], VAR07[5])
+#line 66
 grpTextout (#res<0001>, 36, 32, 0, 32, 255, 255, 255, 0, 0, 0, 1)
-farcall_with (9600, 0, special<0>(251102960), special<0>(13))
+#line 67
+op<0:Jmp:00018, 0> (9600, 0, special<0>(251102960), special<0>(13))
+#line 68
+#line 69
+#line 70
+#line 71
+#line 72
+#line 73
+#line 74
 
   @4
 SET_SELCOM_WINDOWCLOSE_OFF
+#line 75
 SET_SELCOM_WINDOWCLEAR_OFF
+#line 76
 SET_SELCOM_FLUSH_OFF
+#line 77
 SET_MSGBK_OFF
+#line 78
+#line 79
 MESSAGE_NOWAIT_START
-{- kidoku 001 line 80 -}
+#line 80
+{- kidoku 001 -}
 MULTI_MESSAGE (4, 5)
 #res<0002>
+#line 81
+#line 82
+#line 83
+#line 84
+#line 85
 TextWindow (5)
+#line 86
 goto_unless (intD[0] == 1) @5
+#line 87
 VAR07[11] = intD[3] / 20 * 20
+#line 88
 VAR07[10] = intD[3] % 20
+#line 89
 intD[0] = 0
+#line 90
 gosub @49
+#line 91
 goto @7
+#line 92
 
   @5
+#line 93
 intA[1000] = 22 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @6
@@ -77,47 +169,93 @@ intA[1001] += 1
 
   @6
 \size{intA[1001]}
-{- kidoku 002 line 93 -}
+{- kidoku 002 -}
 #res<0003>
 gosub @27
+#line 94
+#line 95
+#line 96
+#line 97
+#line 98
+#line 99
 
   @7
 DATABASEFIND_STR (0, 0, 'EOL')
 VAR07[8] = store
+#line 100
 VAR07[9] = VAR07[8] - 1
+#line 101
+#line 102
+#line 103
+#line 104
+#line 105
+#line 106
 
   @8
+#line 107
+#line 108
 VAR07[12] = 0
 
   @9
 goto_unless (VAR07[12] < 20) @13
+#line 109
+#line 110
+#line 111
 DATABASEGET_STR (0, VAR07[12] + VAR07[11], 0, strS[1200 + VAR07[12]])
+#line 112
 strS[1221] = itoa(VAR07[12] + VAR07[11] + 1, 3)
+#line 113
 strS[1221] += '. '
+#line 114
+#line 115
 goto_unless (intG2b[1600 + VAR07[11] + VAR07[12]]) @11
+#line 116
 strS[1221] += strS[1200 + VAR07[12]]
+#line 117
 strS[1200 + VAR07[12]] = strS[1221]
+#line 118
+#line 119
 VAR07[13] = strcharlen (strS[1200 + VAR07[12]])
+#line 120
 goto_unless (VAR07[13] > 36) @10
+#line 121
 strtrunc (strS[1200 + VAR07[12]], 36)
+#line 122
 strS[1200 + VAR07[12]] += '...'
+#line 123
+#line 124
 
   @10
 goto @12
+#line 125
 
   @11
+#line 126
 strS[1221] += '---'
+#line 127
 strS[1200 + VAR07[12]] = strS[1221]
+#line 128
+#line 129
 
   @12
 VAR07[12] += 1
 goto @9
 
   @13
+#line 130
 strclear (strS[1221])
+#line 131
 VAR07[12] = 0
+#line 132
 VAR07[13] = 0
-{- kidoku 003 line 139 -}
+#line 133
+#line 134
+#line 135
+#line 136
+#line 137
+#line 138
+#line 139
+{- kidoku 003 -}
 select_cancel[4](
     title(155) if intG2b[1600 + VAR07[11]] == 0; colour(156) if intG2b[1600 + VAR07[11]] == 1: #res<0004>,
     title(155) if intG2b[1600 + VAR07[11] + 1] == 0; colour(156) if intG2b[1600 + VAR07[11] + 1] == 1; blank if VAR07[11] + 1 > VAR07[9]: #res<0005>,
@@ -145,82 +283,191 @@ select_cancel[4](
     #res<0027>
 )
 VAR07[10] = store
+#line 165
+#line 166
 goto_unless (VAR07[10] == -1 || VAR07[10] == 23) @14
+#line 167
 goto @20
+#line 168
+#line 169
+#line 170
 
   @14
 TextWindow (5)
+#line 171
 msgClear (5)
+#line 172
+#line 173
+#line 174
 goto_unless (VAR07[10] == 20) @17
+#line 175
 goto_unless (VAR07[11] >= 20) @15
+#line 176
 VAR07[11] -= 20
+#line 177
 goto @16
+#line 178
 
   @15
 goto_unless (VAR07[11] < 20) @16
+#line 179
 VAR07[11] = 0
+#line 180
+#line 181
 
   @16
 gosub @24
+#line 182
 goto @19
+#line 183
 
   @17
 goto_unless (VAR07[10] == 21) @19
+#line 184
 goto_unless (VAR07[11] < VAR07[9]) @18
+#line 185
 VAR07[11] += 20
+#line 186
+#line 187
 
   @18
 gosub @24
+#line 188
+#line 189
+#line 190
+#line 191
 
   @19
 gosub @49
+#line 192
+#line 193
 goto @8
 
   @20
+#line 194
+#line 195
+#line 196
+#line 197
+#line 198
+#line 199
+#line 200
+#line 201
 CloseAllInputs
+#line 202
 msgClear (4)
 msgClear (5)
+#line 203
 msgHide (4)
 msgHide (5)
+#line 204
+#line 205
 SET_SELCOM_WINDOWCLOSE_ON
+#line 206
 SET_SELCOM_WINDOWCLEAR_ON
+#line 207
 SET_SELCOM_FLUSH_ON
+#line 208
 MESSAGE_NOWAIT_END
+#line 209
 SET_MSGBK_ON
+#line 210
 EnableSyscom
+#line 211
+#line 212
+#line 213
+#line 214
+#line 215
+#line 216
 goto_unless (!VAR07[0]) @21
+#line 217
 H_FLAG_FREE
+#line 218
 MenuReturn
+#line 219
 goto @22
+#line 220
 
   @21
+#line 221
 intF[1112] = VAR07[1]
+#line 222
 SET_WINDOW_DISP_ON (VAR07[20])
+#line 223
 CCOM_MESSAGEWINDOW_OFF
+#line 224
 H_FLAG_FREE
+#line 225
 rtl
+#line 226
+#line 227
+#line 228
+#line 229
+#line 230
+#line 231
+#line 232
 
   @22
 #entrypoint 001
+#line 233
+#line 234
 DATABASEGET_STR (0, intL[0], 0, strK[0])
-rtl_with
+#line 235
+#line 236
+op<0:Jmp:00019, 1>
+#line 237
+#line 238
+#line 239
+#line 240
+#line 241
+#line 242
 #entrypoint 002
+#line 243
+#line 244
 intD[0] = intG2b[1600 + intL[0]]
+#line 245
 goto_unless (!intD[0]) @23
+#line 246
 intG2b[1600 + intL[0]] = 1
+#line 247
+#line 248
+#line 249
 
   @23
 rtl
+#line 250
+#line 251
+#line 252
+#line 253
+#line 254
+#line 255
+#line 256
 #entrypoint 003
+#line 257
 intD[0] = 1
+#line 258
+#line 259
 farcall (9801, 0)
+#line 260
+#line 261
 rtlButton
+#line 262
+#line 263
 #entrypoint 004
+#line 264
 rtl
+#line 265
+#line 266
+#line 267
+#line 268
+#line 269
+#line 270
 
   @24
+#line 271
 TextWindow (5)
+#line 272
 msgClear (5)
+#line 273
 intA[1000] = 22 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @25
@@ -228,14 +475,20 @@ intA[1001] += 1
 
   @25
 \size{intA[1001]}
-{- kidoku 008 line 273 -}
+{- kidoku 008 -}
 #res<0028>
+#line 274
 VAR07[7] = rnd (3)
+#line 275
+#line 276
 goto_case (VAR07[7]) { 0: @26; 1: @32; 2: @37; 3: @42; _: @47 }
+#line 277
 
   @26
+#line 278
 
   @27
+#line 279
 strS[0] = 'Welcome to Dangopedia, your one stop source to explanations of the Japanese cultural items found in the game.'
 
   @28
@@ -245,13 +498,13 @@ strcpy (strS[1], strS[0], 46)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 009 line 279 -}
+{- kidoku 009 -}
 #res<0029>
 strS[0] = strsub(strS[0], intA[1])
 goto @30
 
   @29
-{- kidoku 010 line 279 -}
+{- kidoku 010 -}
 #res<0030>
 goto @31
 
@@ -260,10 +513,13 @@ goto @28
 
   @31
 strclear (strS[0], strS[1])
+#line 280
 gosub @48
+#line 281
 goto @47
 
   @32
+#line 282
 strS[0] = 'Why am I adding a tip of the day here? I have no idea.'
 
   @33
@@ -273,13 +529,13 @@ strcpy (strS[1], strS[0], 46)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 011 line 282 -}
+{- kidoku 011 -}
 #res<0031>
 strS[0] = strsub(strS[0], intA[1])
 goto @35
 
   @34
-{- kidoku 012 line 282 -}
+{- kidoku 012 -}
 #res<0032>
 goto @36
 
@@ -288,10 +544,13 @@ goto @33
 
   @36
 strclear (strS[0], strS[1])
+#line 283
 gosub @48
+#line 284
 goto @47
 
   @37
+#line 285
 strS[0] = 'Did you know that Kyou has more dictionaries than the number of books that have a title in Kotomi\'s route?'
 
   @38
@@ -301,13 +560,13 @@ strcpy (strS[1], strS[0], 46)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 013 line 285 -}
+{- kidoku 013 -}
 #res<0033>
 strS[0] = strsub(strS[0], intA[1])
 goto @40
 
   @39
-{- kidoku 014 line 285 -}
+{- kidoku 014 -}
 #res<0034>
 goto @41
 
@@ -316,10 +575,13 @@ goto @38
 
   @41
 strclear (strS[0], strS[1])
+#line 286
 gosub @48
+#line 287
 goto @47
 
   @42
+#line 288
 strS[0] = 'I am probably deleting these before it hits RC, but if you are an end user and you can read this, well...'
 
   @43
@@ -329,13 +591,13 @@ strcpy (strS[1], strS[0], 46)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 015 line 288 -}
+{- kidoku 015 -}
 #res<0035>
 strS[0] = strsub(strS[0], intA[1])
 goto @45
 
   @44
-{- kidoku 016 line 288 -}
+{- kidoku 016 -}
 #res<0036>
 goto @46
 
@@ -344,31 +606,53 @@ goto @43
 
   @46
 strclear (strS[0], strS[1])
+#line 289
 gosub @48
+#line 290
 \ind{}
+#line 291
 goto @47
 
   @47
+#line 292
 VAR07[7] = 0
+#line 293
 ret
+#line 294
+#line 295
 
   @48
+#line 296
 \r
 \r
-{- kidoku 017 line 297 -}
+#line 297
+{- kidoku 017 -}
 #res<0037>
-{- kidoku 018 line 298 -}
+#line 298
+{- kidoku 018 -}
 #res<0038>
-{- kidoku 019 line 299 -}
+#line 299
+{- kidoku 019 -}
 #res<0039>
-{- kidoku 020 line 300 -}
+#line 300
+{- kidoku 020 -}
 #res<0040>
+#line 301
 ret
+#line 302
+#line 303
 
   @49
+#line 304
+#line 305
 goto_unless (VAR07[10] < 20) @59
+#line 306
 DATABASEGET (0, VAR07[10] + VAR07[11], __special[1](0, strS[1221]), __special[1](1, strS[1222]))
+#line 310
+#line 311
 strS[1222] = zentohan(strS[1222])
+#line 312
+#line 313
 intA[1000] = 22 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @50
@@ -376,6 +660,7 @@ intA[1001] += 1
 
   @50
 \size{intA[1001]}
+#line 314
 strS[0] = strS[1221]
 
   @51
@@ -385,13 +670,13 @@ strcpy (strS[1], strS[0], 34)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 021 line 314 -}
+{- kidoku 021 -}
 #res<0041>
 strS[0] = strsub(strS[0], intA[1])
 goto @53
 
   @52
-{- kidoku 022 line 314 -}
+{- kidoku 022 -}
 #res<0042>
 goto @54
 
@@ -401,6 +686,7 @@ goto @51
   @54
 strclear (strS[0], strS[1])
 #res<0043>
+#line 315
 strS[0] = strS[1222]
 
   @55
@@ -410,13 +696,13 @@ strcpy (strS[1], strS[0], 46)
 intA[1] = strlpos (strS[1], ' ')
 intA[1] += 1
 strcpy (strS[1], strS[1], intA[1])
-{- kidoku 023 line 315 -}
+{- kidoku 023 -}
 #res<0044>
 strS[0] = strsub(strS[0], intA[1])
 goto @57
 
   @56
-{- kidoku 024 line 315 -}
+{- kidoku 024 -}
 #res<0045>
 goto @58
 
@@ -425,8 +711,15 @@ goto @55
 
   @58
 strclear (strS[0], strS[1])
+#line 316
+#line 317
+#line 318
 goto_unless (intG2b[1600 + VAR07[11] + VAR07[10]] == 1) @59
+#line 319
 intG2b[1600 + VAR07[11] + VAR07[10]] = 2
+#line 320
+#line 321
+#line 322
 
   @59
 ret

@@ -1090,6 +1090,59 @@ fn compile_options(
     })
 }
 
+/// Scenes that are compiled from a `.org` with no `#line` directives and are
+/// nevertheless known to play correctly, each confirmed by hand.
+///
+/// They are debt, not a target: every one of them ships a line-marker stream
+/// that disagrees with the genuine bytecode, from +22 markers (SEEN3504) to
+/// +3977 (SEEN0415). Regenerating their `.org` with `regen_org.py` would bring
+/// them all to zero; until someone does that and re-tests them, they stay
+/// listed so the guard below can be strict about everything else.
+const MARKER_DRIFT_ACCEPTED: &[&str] = &[
+    "SEEN0414", "SEEN0415", "SEEN0416", "SEEN0417", "SEEN0418", "SEEN0419",
+    "SEEN0420", "SEEN1002", "SEEN1008", "SEEN1417", "SEEN1422", "SEEN1512",
+    "SEEN2416", "SEEN2417", "SEEN3416", "SEEN3504", "SEEN4800", "SEEN5419",
+];
+
+/// Refuse to compile a scene whose `.org` carries no `#line` directives.
+///
+/// Without them `rlc` numbers the `0a <u16>` line markers from the physical
+/// `.org` line instead of the original source line, and emits far more than
+/// the genuine bytecode has - SEEN4415 came out at 671 against a genuine 473.
+/// The VM's line counter then desyncs, and the scene either stalls outright or
+/// prints a lone `i` and stops. It has bitten this project twice: SEEN6416 in
+/// September, and SEEN2415/3415/4415 on 2026-09-24, both times only after a
+/// scene was translated and so compiled for the first time.
+///
+/// The fix is to regenerate the `.org` from the pristine container:
+/// `python regen_org.py --apply SEEN####`. Scenes already shipping with the
+/// wrong markers are listed in `MARKER_DRIFT_ACCEPTED` and pass through.
+fn check_line_markers(scene: &str, org_raw: &str) -> Result<()> {
+    if org_raw.contains("\n#line ") {
+        return Ok(());
+    }
+    if MARKER_DRIFT_ACCEPTED.contains(&scene) {
+        return Ok(());
+    }
+    if std::env::var("CLANNAD_TH_ALLOW_MARKER_DRIFT").ok().as_deref() == Some("1") {
+        ui::say_warn(&format!(
+            "{scene}: .org has no #line directives, so its line markers will be \
+             auto-numbered and will not match the genuine bytecode \
+             (CLANNAD_TH_ALLOW_MARKER_DRIFT=1 is set, compiling anyway)"
+        ));
+        return Ok(());
+    }
+    Err(format!(
+        "{scene}: refusing to compile. Its .org carries no #line directives, so rlc \
+         would auto-number the line markers and desync the VM's line counter \
+         -- that is the freeze / lone-'i' bug. Regenerate the .org first:\n\n\
+         \x20\x20\x20\x20python regen_org.py --apply {scene}\n\n\
+         then check its marker count against the genuine bytecode. If the scene is \
+         already known to play correctly as it is, add it to MARKER_DRIFT_ACCEPTED \
+         in main.rs; CLANNAD_TH_ALLOW_MARKER_DRIFT=1 skips the check for one build."
+    )
+    .into())
+}
 fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let scene = supplied
         .trim()
@@ -1163,10 +1216,16 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     // `\p` inline, so without this the page-wait is emitted twice and the
     // scene stalls for a second click at every page break. Drop the trailing
     // `\p` from the resource text; the `.org` opcode already provides it.
+    // Not every `-g` org hoists them, though: SEEN6416 carries six of the
+    // opcodes, while SEEN2415 and SEEN6900 carry none and keep their `\p`
+    // inline exactly like a non-`-g` org. Stripping on the strength of
+    // `#line` alone deleted those page breaks outright, so the opcode count
+    // is what decides. Zero hoisted means nothing to strip.
     let org_raw = read_utf8_lossy(&org).unwrap_or_default();
-    let source = if org_raw.contains("\n#line ") {
+    check_line_markers(&scene, &org_raw)?;
+    let org_pbreaks = org_raw.matches("op<0:003:00205, 0>").count();
+    let source = if org_raw.contains("\n#line ") && org_pbreaks > 0 {
         let (stripped, n) = strip_trailing_page_breaks(&source);
-        let org_pbreaks = org_raw.matches("op<0:003:00205, 0>").count();
         if n != org_pbreaks {
             ui::say_warn(&format!(
                 "{scene}: stripped {n} trailing \\p from the resource but the -g .org has \

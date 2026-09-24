@@ -3,21 +3,50 @@
 #file 'SEEN4427.TXT'
 #resource 'SEEN4427.utf'
 
+#line 2
+#line 3
 #entrypoint 000
+#line 4
+#line 5
+#line 6
 intF[1108] = 0
+#line 7
 intF[1109] = 4
+#line 8
 intF[1110] = 27
+#line 9
 intF[1111] = 0
+#line 10
 intF[1112] = 1
+#line 11
 strS[1004] = 'SDTA0427'
 intA[1000] = strcmp (strS[1004], 'NONE')
 goto_unless (!intA[1000]) @1
 strclear (strS[1004])
+#line 12
 
   @1
 title (#res<0000>)
+#line 13
 Savepoint
 farcall (9053, 0)
+#line 14
+#line 15
+#line 16
+#line 17
+#line 18
+#line 19
+#line 20
+#line 21
+#line 22
+#line 23
+#line 24
+#line 25
+#line 26
+#line 27
+#line 28
+#line 29
+#line 30
 strS[1000] = 'BG009'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @2
@@ -27,6 +56,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 31
 intF[1101] = 0
 intF[1102] = 3
 intF[1103] = 0
@@ -41,26 +71,40 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 32
+#line 33
 bgmLoop ('BGM15')
 intZ[320] = 1
-{- kidoku 001 line 35 -}
+#line 34
+#line 35
+{- kidoku 001 -}
 #res<0001>
 pause
-{- kidoku 002 line 38 -}
+#line 36
+#line 37
+#line 38
+{- kidoku 002 -}
 #res<0002>
 pause
-{- kidoku 003 line 39 -}
+#line 39
+{- kidoku 003 -}
 #res<0003>
 pause
-{- kidoku 004 line 40 -}
+#line 40
+{- kidoku 004 -}
 #res<0004>
 pause
-{- kidoku 005 line 41 -}
+#line 41
+{- kidoku 005 -}
 #res<0005>
 pause
-{- kidoku 006 line 42 -}
+#line 42
+{- kidoku 006 -}
 #res<0006>
 pause
+#line 43
+#line 44
+#line 45
 strS[1000] = 'KURO'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @3
@@ -70,6 +114,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 46
 intF[1101] = 0
 intF[1102] = 3
 intF[1103] = 0
@@ -84,14 +129,34 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 007 line 49 -}
+#line 47
+#line 48
+#line 49
+{- kidoku 007 -}
 #res<0007>
 pause
-{- kidoku 008 line 50 -}
+#line 50
+{- kidoku 008 -}
 #res<0008>
 pause
+#line 51
+#line 52
 msgHide
+#line 53
+#line 54
 bgmFadeOut (3000)
+#line 55
+#line 56
+#line 57
+#line 58
+#line 59
+#line 60
+#line 61
 jump (4428)
+#line 62
+#line 63
+#line 64
+#line 65
+#line 66
 eof
 halt

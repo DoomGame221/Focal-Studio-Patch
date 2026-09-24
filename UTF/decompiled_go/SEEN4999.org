@@ -4,22 +4,58 @@
 #resource 'SEEN4999.utf'
 
 #val_0x2c 6
+#line 2
+#line 3
+#line 4
+#line 5
 #entrypoint 000
+#line 6
+#line 7
+#line 8
 intF[1108] = 0
+#line 9
 intF[1109] = 0
+#line 10
 intF[1110] = 0
+#line 11
 intF[1111] = 1
+#line 12
 intF[1112] = 0
+#line 13
 strS[1004] = 'SDTA4999'
 intA[1000] = strcmp (strS[1004], 'NONE')
 goto_unless (!intA[1000]) @1
 strclear (strS[1004])
+#line 14
+#line 15
+#line 16
 
   @1
 title (#res<0000>)
+#line 17
+#line 18
+#line 19
+#line 20
+#line 21
+#line 22
+#line 23
+#line 24
+#line 25
+#line 26
+#line 27
+#line 28
+#line 29
+#line 30
 \wait{2000}
+#line 31
+#line 32
+#line 33
 bgmLoop ('BGM15')
 intZ[320] = 1
+#line 34
+#line 35
+#line 36
+#line 37
 strS[1000] = 'BG023'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @2
@@ -29,6 +65,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 38
 intF[1101] = 0
 intF[1102] = 4
 intF[1103] = 0
@@ -43,27 +80,40 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 001 line 41 -}
+#line 39
+#line 40
+#line 41
+{- kidoku 001 -}
 #res<0001>
 pause
-{- kidoku 002 line 42 -}
+#line 42
+{- kidoku 002 -}
 #res<0002>
 pause
-{- kidoku 003 line 43 -}
+#line 43
+{- kidoku 003 -}
 #res<0003>
 pause
-{- kidoku 004 line 44 -}
+#line 44
+{- kidoku 004 -}
 #res<0004>
 pause
-{- kidoku 005 line 45 -}
+#line 45
+{- kidoku 005 -}
 #res<0005>
 pause
-{- kidoku 006 line 46 -}
+#line 46
+{- kidoku 006 -}
 #res<0006>
 pause
-{- kidoku 007 line 47 -}
+#line 47
+{- kidoku 007 -}
 #res<0007>
 pause
+#line 48
+#line 49
+#line 50
+#line 51
 strS[1000] = 'KURO'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @3
@@ -73,6 +123,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 52
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -87,23 +138,48 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 008 line 55 -}
+#line 53
+#line 54
+#line 55
+{- kidoku 008 -}
 #res<0008>
 pause
-{- kidoku 009 line 56 -}
+#line 56
+{- kidoku 009 -}
 #res<0009>
 pause
-{- kidoku 010 line 57 -}
+#line 57
+{- kidoku 010 -}
 #res<0010>
 pause
+#line 58
+#line 59
+#line 60
 \wait{500}
+#line 61
+#line 62
+#line 63
 msgHide
+#line 64
+#line 65
 bgmFadeOut (3000)
+#line 66
+#line 67
 \wait{5000}
+#line 68
+#line 69
+#line 70
 \wait{2000}
+#line 71
+#line 72
 intG[1004] = 0
+#line 73
 intG[1005] = 0
+#line 74
 intG[1006] = 0
+#line 75
 ReturnMenu
+#line 76
+#line 77
 eof
 halt
