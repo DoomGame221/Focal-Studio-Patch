@@ -1090,19 +1090,15 @@ fn compile_options(
     })
 }
 
-/// Scenes that are compiled from a `.org` with no `#line` directives and are
-/// nevertheless known to play correctly, each confirmed by hand.
+/// Scenes compiled from a `.org` with no `#line` directives that are known
+/// to play correctly anyway.
 ///
-/// They are debt, not a target: every one of them ships a line-marker stream
-/// that disagrees with the genuine bytecode, from +22 markers (SEEN3504) to
-/// +3977 (SEEN0415). Regenerating their `.org` with `regen_org.py` would bring
-/// them all to zero; until someone does that and re-tests them, they stay
-/// listed so the guard below can be strict about everything else.
-const MARKER_DRIFT_ACCEPTED: &[&str] = &[
-    "SEEN0414", "SEEN0415", "SEEN0416", "SEEN0417", "SEEN0418", "SEEN0419",
-    "SEEN0420", "SEEN1002", "SEEN1008", "SEEN1417", "SEEN1422", "SEEN1512",
-    "SEEN2416", "SEEN2417", "SEEN3416", "SEEN3504", "SEEN4800", "SEEN5419",
-];
+/// Empty, and meant to stay that way. It held 18 scenes between the
+/// 2026-09-24 fix and the cleanup later the same day; all of them had their
+/// `.org` regenerated and now carry a marker stream identical to the genuine
+/// bytecode. Add an entry only if a scene is proven in-game to be fine with
+/// auto-numbered markers, and say who proved it.
+const MARKER_DRIFT_ACCEPTED: &[&str] = &[];
 
 /// Refuse to compile a scene whose `.org` carries no `#line` directives.
 ///
