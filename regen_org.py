@@ -33,6 +33,35 @@ DROP = re.compile(r'^(#line\b|\{-# |#resource\b)')
 KIDOKU = re.compile(r'\{- kidoku (\d+)(?: line \d+)? -\}')
 
 
+# The Thai font needs a bigger cell than the Japanese one, so Gameexe.ini's
+# #WINDOW.000.MOJI_SIZE was raised from the stock 36 to 49. A few scenes also
+# set a font size of their own inside the bytecode, as `intA[1000] = N * 115`
+# feeding `\size{intA[1001]}`, and those Ns have to be scaled by the same ratio
+# or the shout they style comes out at the old size, visibly smaller than the
+# body text around it.
+#
+# This belongs here because a fresh disassembly always carries the stock
+# numbers. The scaling used to be a hand-edit on top of the .org, so the first
+# regeneration threw it away without a word and SEEN0415's shout shrank back.
+STOCK_MOJI_SIZE = 36
+MOJI_SIZE = 49
+SIZE_LITERAL = re.compile(r'(intA\[\d+\] = )(\d+)( \* 115)')
+
+
+def scale_font_sizes(text):
+    """Scale every in-bytecode font size by MOJI_SIZE / STOCK_MOJI_SIZE."""
+    changes = []
+
+    def one(m):
+        base = int(m.group(2))
+        scaled = round(base * MOJI_SIZE / STOCK_MOJI_SIZE)
+        if scaled != base:
+            changes.append((base, scaled))
+        return '%s%d%s' % (m.group(1), scaled, m.group(3))
+
+    return SIZE_LITERAL.sub(one, text), changes
+
+
 def normalise(text):
     out = []
     for line in text.split('\n'):
@@ -76,12 +105,15 @@ def regen(scene):
     n_line = fresh.count('\n#line ')
     fresh = fresh.replace('{-# cp cp932 #-', '{-# cp utf8 #-', 1)
     fresh = fresh.replace("#resource '%s.sjs'" % scene, "#resource '%s.utf'" % scene, 1)
+    fresh, scaled = scale_font_sizes(fresh)
+    note = '' if not scaled else ', font size %s' % ', '.join(
+        '%d->%d' % c for c in sorted(set(scaled)))
     if not apply:
-        return '%s: OK, would add %d #line directive(s)' % (scene, n_line)
+        return '%s: OK, would add %d #line directive(s)%s' % (scene, n_line, note)
 
     shutil.copyfile(current_path, current_path + STAMP)
     io.open(current_path, 'w', encoding='utf-8', newline='\n').write(fresh)
-    return '%s: replaced, %d #line directive(s)' % (scene, n_line)
+    return '%s: replaced, %d #line directive(s)%s' % (scene, n_line, note)
 
 
 apply = '--apply' in sys.argv

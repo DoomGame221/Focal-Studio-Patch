@@ -6240,7 +6240,7 @@ op<0:Jmp:00018, 0> (9600, 0, special<0>(41703180), special<0>(7))
 ResetExTimer
 {- kidoku 481 -}
 #res<0484>
-intA[1000] = 36 * 115
+intA[1000] = 49 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @119
 intA[1001] += 1

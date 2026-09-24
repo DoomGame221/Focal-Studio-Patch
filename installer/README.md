@@ -5,7 +5,7 @@
 
 *(English version below — [jump](#english))*
 
-ไฟล์สคริปต์: `ClannadTHPatch.iss` · เวอร์ชันปัจจุบัน: **V10**
+ไฟล์สคริปต์: `ClannadTHPatch.iss` · เวอร์ชันปัจจุบัน: **V10.1**
 
 ---
 
@@ -89,7 +89,7 @@ cd ..
 
 หรือเปิด `ClannadTHPatch.iss` ด้วย Inno Setup Compiler แล้วกด **F9**
 
-ผลลัพธ์: `installer/Output/ClannadTHPatch_V10_Setup.exe` (~40 MB)
+ผลลัพธ์: `installer/Output/ClannadTHPatch_V10.1_Setup.exe` (~40 MB)
 
 ใช้การบีบอัดแบบ `lzma2/max` กับ `SolidCompression` การ compile ครั้งหนึ่งใช้เวลาประมาณ **1 นาที**
 
@@ -100,8 +100,8 @@ cd ..
 แก้สองบรรทัดนี้ใน `ClannadTHPatch.iss`
 
 ```
-#define MyAppVersion "10"
-VersionInfoVersion=10.0.0.0
+#define MyAppVersion "10.1"
+VersionInfoVersion=10.1.0.0
 ```
 
 `MyAppVersion` ถูกนำไปใช้ต่อทั้งชื่อไฟล์ผลลัพธ์ ข้อความหน้า Welcome และหน้า Finished โดยอัตโนมัติ
@@ -145,7 +145,7 @@ VersionInfoVersion=10.0.0.0
 
 This document is for **whoever builds the installer**, not for players. Players should read [`../docs/INSTALL_THAI.txt`](../docs/INSTALL_THAI.txt).
 
-Script: `ClannadTHPatch.iss` · Current version: **V10**
+Script: `ClannadTHPatch.iss` · Current version: **V10.1**
 
 ## 1. Requirements
 
@@ -179,7 +179,7 @@ The translated artwork in `vn/data/g00/` (407 files, ~766 MB) is not in git. Cop
 "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" ClannadTHPatch.iss
 ```
 
-or open the script in Inno Setup Compiler and press **F9**. The result is `installer/Output/ClannadTHPatch_V10_Setup.exe`, about 40 MB, and takes roughly a minute at `lzma2/max` with solid compression.
+or open the script in Inno Setup Compiler and press **F9**. The result is `installer/Output/ClannadTHPatch_V10.1_Setup.exe`, about 40 MB, and takes roughly a minute at `lzma2/max` with solid compression.
 
 > ⚠️ **Inno Setup does not rebuild itself.** If you rebuild `Seen.txt` or the font, recompile the `.iss` too, or the setup will still ship the old payload. Compare the mtime of `Output/*.exe` against every payload file before releasing.
 
@@ -188,8 +188,8 @@ or open the script in Inno Setup Compiler and press **F9**. The result is `insta
 Edit two lines in `ClannadTHPatch.iss`:
 
 ```
-#define MyAppVersion "10"
-VersionInfoVersion=10.0.0.0
+#define MyAppVersion "10.1"
+VersionInfoVersion=10.1.0.0
 ```
 
 `MyAppVersion` feeds the output filename and the Welcome and Finished pages. `VersionInfoVersion` must be the four-part `x.x.x.x` form — Windows shows it on the `.exe`'s Properties tab.

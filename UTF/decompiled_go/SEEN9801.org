@@ -162,7 +162,7 @@ goto @7
 
   @5
 #line 93
-intA[1000] = 22 * 115
+intA[1000] = 30 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @6
 intA[1001] += 1
@@ -468,7 +468,7 @@ TextWindow (5)
 #line 272
 msgClear (5)
 #line 273
-intA[1000] = 22 * 115
+intA[1000] = 30 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @25
 intA[1001] += 1
@@ -653,7 +653,7 @@ DATABASEGET (0, VAR07[10] + VAR07[11], __special[1](0, strS[1221]), __special[1]
 strS[1222] = zentohan(strS[1222])
 #line 312
 #line 313
-intA[1000] = 22 * 115
+intA[1000] = 30 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @50
 intA[1001] += 1

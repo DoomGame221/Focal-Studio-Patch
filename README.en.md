@@ -12,7 +12,7 @@ By **Focal Studio** (Focalors Tsubasa)
 
 | | |
 |---|---|
-| Latest version | **V10** |
+| Latest version | **V10.1** |
 | Scenes translated | **28 of 204** |
 | Dialogue translated | **6,303 of 106,228 slots (5.9%)** |
 
@@ -30,7 +30,7 @@ python scene_queue.py
 
 **Requires:** CLANNAD, Steam HD Edition — App ID 324160
 
-1. Download `ClannadTHPatch_V10_Setup.exe` from the [Releases](../../releases) page
+1. Download `ClannadTHPatch_V10.1_Setup.exe` from the [Releases](../../releases) page
 2. Run it and click through. The installer finds your game folder from Steam by itself
 3. Launch the game normally through Steam
 
