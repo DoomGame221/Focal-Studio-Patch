@@ -28,15 +28,55 @@ import sys
 
 DECOMPILED = os.path.join('UTF', 'decompiled_go')
 THAI = re.compile(r'[฀-๿]')
+# Scenes the compiler refuses to rebuild: `compile_scene` in Rust-Tool packs
+# their genuine bytecode straight through, because recompiling them crashes or
+# freezes the game. Translating their text has no effect at all, so they are
+# reported as BLOCKED rather than offered as easy work. Keep in step with
+# `system_subroutines` in Rust-Tool/src/main.rs.
+BLOCKED = {'SEEN0001', 'SEEN9032', 'SEEN9033', 'SEEN9034',
+           'SEEN9075', 'SEEN9820', 'SEEN9999'}
 SLOT = re.compile(r'^<(\d+)> ?(.*)$')
-# Speaker tags, `\s{...}` variable substitutions and bare commands are engine
-# furniture, not text to translate.
-FURNITURE = re.compile(r'\\\{[^}]*\}|\\[A-Za-z]+\{[^}]*\}|\\[A-Za-z]+|\\ ')
-SYMBOLS_ONLY = re.compile(r'[.…。\s"\'!?*\-]*\Z')
+# Punctuation only - nothing for a translator to do. The fullwidth forms are
+# in the set too, because normalize_punctuation has already converted an
+# already-translated line's ASCII marks to them.
+SYMBOLS_ONLY = re.compile('[.…。\\s"\'!?*\\-{}()（）．！？，：；―、]*\\Z')
+
+
+def strip_furniture(s):
+    """Remove speaker tags, `\\s{...}` substitutions and bare commands.
+
+    Brace counting, not a regex: `\\{\\m{B}}` nests, and a regex stopping at
+    the first `}` left a stray brace behind that then read as English prose -
+    which made every translated scene look unfinished.
+    """
+    out = []
+    i = 0
+    while i < len(s):
+        if s[i] != '\\':
+            out.append(s[i])
+            i += 1
+            continue
+        i += 1                                    # the backslash
+        while i < len(s) and (s[i].isalnum() or s[i] == '_'):
+            i += 1                                # the command name
+        if i < len(s) and s[i] == '{':
+            depth = 0
+            while i < len(s):
+                if s[i] == '{':
+                    depth += 1
+                elif s[i] == '}':
+                    depth -= 1
+                    if depth == 0:
+                        i += 1
+                        break
+                i += 1
+        elif i < len(s) and s[i] == ' ':
+            i += 1                                # the escaped space `\ `
+    return ''.join(out)
 
 
 def profile(path):
-    slots = thai = real = symbolic = blank = chars = 0
+    slots = thai = real = symbolic = blank = left = chars = 0
     first = ''
     for line in io.open(path, encoding='utf-8', errors='replace'):
         m = SLOT.match(line.rstrip('\n'))
@@ -44,20 +84,23 @@ def profile(path):
             continue
         body = m.group(2)
         slots += 1
-        if THAI.search(body):
-            thai += 1
-        text = FURNITURE.sub('', body).strip()
+        is_thai = bool(THAI.search(body))
+        thai += is_thai
+        text = strip_furniture(body).strip()
         if not text:
             blank += 1
         elif SYMBOLS_ONLY.match(text):
             symbolic += 1
         else:
             real += 1
-            chars += len(text)
-            if not first:
-                first = text
+            if not is_thai:
+                # A real slot still carrying English: this is the work left.
+                left += 1
+                chars += len(text)
+                if not first:
+                    first = text
     return dict(slots=slots, thai=thai, real=real, symbolic=symbolic,
-                blank=blank, chars=chars, first=first)
+                blank=blank, left=left, chars=chars, first=first)
 
 
 def collect(root):
@@ -74,9 +117,12 @@ def collect(root):
             continue
         row = profile(os.path.join(d, fn))
         row['scene'] = stem
-        # A scene counts as translated once most of its slots carry Thai; a
-        # handful of Thai lines in an otherwise English scene does not.
-        row['translated'] = row['thai'] > row['slots'] * 0.5
+        # Done means no real slot is still English. Counting "more than half
+        # the slots carry Thai" instead left SEEN9801 looking unfinished
+        # forever: 34 of its 46 slots are `\s{}` substitutions that no
+        # translator will ever touch, so it could never cross the halfway mark.
+        row['translated'] = row['left'] == 0
+        row['blocked'] = stem.upper() in BLOCKED
         out.append(row)
     return out
 
@@ -101,16 +147,23 @@ def main():
           % (len(done), len(todo), done_slots, total_slots, 100.0 * done_slots / total_slots))
     print()
 
-    shown = done if args.done else todo
-    shown = sorted(shown, key=lambda r: (r['real'], r['chars']))
+    blocked = [r for r in todo if r['blocked']]
+    if blocked:
+        print('BLOCKED - the compiler packs these through untouched, so'
+              ' translating them does nothing:')
+        print('  ' + ', '.join(r['scene'] for r in blocked))
+        print()
+
+    shown = done if args.done else [r for r in todo if not r['blocked']]
+    shown = sorted(shown, key=lambda r: (r['left'], r['chars']))
     if not args.all:
         shown = shown[:args.limit]
 
-    print('%-4s %-10s %6s %6s %6s %6s  %s'
-          % ('#', 'scene', 'slots', 'real', 'sym', 'chars', 'opens with'))
+    print('%-4s %-10s %6s %6s %6s %7s  %s'
+          % ('#', 'scene', 'slots', 'real', 'left', 'chars', 'next English line'))
     for n, r in enumerate(shown, 1):
-        print('%-4d %-10s %6d %6d %6d %6d  %s'
-              % (n, r['scene'], r['slots'], r['real'], r['symbolic'], r['chars'], r['first'][:44]))
+        print('%-4d %-10s %6d %6d %6d %7d  %s'
+              % (n, r['scene'], r['slots'], r['real'], r['left'], r['chars'], r['first'][:42]))
 
     if args.json:
         json.dump(rows, io.open(args.json, 'w', encoding='utf-8'),
