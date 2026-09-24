@@ -587,7 +587,36 @@ pub fn compose_cluster_glyph(
         }
     }
 
-    // 4. Encode Simple Glyph
+    // 4. Keep all ink at or right of the origin before encoding.
+    //
+    // Thai typography shifts an upper vowel leftwards on a consonant that has
+    // an ascender or a tall tail (ฝ ฟ ป ง ร), and HarfBuzz does exactly that -
+    // for ฝ the vowel lands 160 units left of the consonant's centre, at
+    // x = -134. That is correct on a proportional renderer, which honours the
+    // negative left-side bearing. This engine does not: it blits each glyph's
+    // ink box into a fixed-width cell, so ink reaching left of the origin
+    // spills onto the character already drawn there and the pair reads as one
+    // dark blob (reported in-game on "ฝืน", 2026-09-24).
+    //
+    // Shifting the whole cluster right by the overflow keeps the vowel exactly
+    // where HarfBuzz put it *relative to its consonant* - only the cluster's
+    // position inside its own cell changes. 80 of 1157 clusters were affected.
+    if let Some(overflow) = composed_contours
+        .iter()
+        .flatten()
+        .map(|pt| pt.x)
+        .min()
+        .filter(|&x| x < 0)
+    {
+        let shift = -(overflow as i32);
+        for contour in composed_contours.iter_mut() {
+            for pt in contour.iter_mut() {
+                pt.x = (pt.x as i32 + shift).clamp(i16::MIN as i32, i16::MAX as i32) as i16;
+            }
+        }
+    }
+
+    // 5. Encode Simple Glyph
     let (glyf_data, x_min, y_min, x_max, y_max) = encode_simple_glyph(&composed_contours);
 
     Some(ComposedGlyph {

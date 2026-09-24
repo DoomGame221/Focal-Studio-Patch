@@ -11,6 +11,8 @@ UTF/decompiled_go/*_temp.org
 
 # Build caches - always regenerable, never worth tracking
 Rust-Tool/target
+Source-Code-Rldev-And-Rust-Tool.fc.xz
+FocalXZ.exe
 rldev-source-code/.gocache
 rldev-source-code/.gotmp
 __pycache__/
@@ -39,7 +41,6 @@ Dsound-dll/*.lib
 # every revision of a binary in full and forever, and the CI runner has no use
 # for them - see installer/README.md.
 Images.fc.xz
-FocalXZ.exe
 /installer/vn/
 /installer/dsound.dll
 /installer/thai_pua_mapping.json
@@ -47,6 +48,17 @@ FocalXZ.exe
 
 # Inno Setup output
 /installer/Output/
+
+# Locally built copies of the Go toolchain. The compilers the build actually
+# uses are the checked-in ones in rldev-tools/bin/; these are whatever `go
+# build` last left behind, and goversioninfo regenerates the .syso resources.
+rldev-source-code/bin/
+*.syso
+
+# Old working copies of scenes. Only Seen.txt matters here - it is the BUILD
+# BASELINE every compile starts from, not a disposable backup.
+/UTF/backup/*
+!/UTF/backup/Seen.txt
 
 # Ghidra decompilation of the retail game executable: useful locally for
 # reverse-engineering the text layout, never redistributed from here

@@ -1150,8 +1150,8 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     let (source, reverted) = revert_mismatched_resource(opt, &scene, ext, &source);
     if !reverted.is_empty() {
         ui::say_warn(&format!(
-            "{scene}: reverted {} mismatched line(s) to English (re-translate against \
-             UTF/{scene}_DESYNC_REPORT.md or the EN column): {}",
+            "{scene}: reverted {} mismatched line(s) to English (re-translate slot by slot \
+             against UTF-Original/{scene}.utf): {}",
             reverted.len(),
             summarize_ranges(&reverted),
         ));
@@ -1474,6 +1474,23 @@ fn display_cells(s: &str, map: &Mapping) -> f64 {
         .sum()
 }
 
+/// True when `s` opens with a sign that cannot begin a Thai syllable: a vowel,
+/// a tone mark, thanthakhat, or the repetition mark. Such a character has to
+/// stay on the display line of the consonant it belongs to.
+fn starts_with_dependent_sign(s: &str) -> bool {
+    matches!(
+        s.chars().next(),
+        Some('\u{0E31}'..='\u{0E3A}') | Some('\u{0E45}'..='\u{0E4E}')
+    )
+}
+
+/// True when `s` ends with one of the five vowels written to the LEFT of their
+/// consonant. The consonant follows in the next token, so a break after this
+/// one would leave the vowel dangling at the end of a line.
+fn ends_with_leading_vowel(s: &str) -> bool {
+    matches!(s.chars().last(), Some('\u{0E40}'..='\u{0E44}'))
+}
+
 /// Insert explicit `\n` breaks at Thai word boundaries.
 ///
 /// The engine's own wrap fires at exactly `MOJI_CNT` cells with no notion of
@@ -1488,9 +1505,16 @@ fn wrap_thai_for_display(
     map: &Mapping,
     dict: &rlbabel_codegen::ThaiDictionary,
     max_cells: f64,
-) -> String {
+    reserved_cells: f64,
+) -> (String, f64) {
     let mut out = String::new();
-    let mut used = 0.0f64;
+    // `reserved_cells` is width the engine has already put on this display
+    // line that is not in this string: the text of the resource before it plus
+    // the protagonist's name spliced between them. The engine renders that
+    // whole run as ONE line, so measuring each resource from zero let the pair
+    // overrun and got hard-wrapped mid-word (seen in-game as
+    // "…เป็น[Okazaki] กาแล็กซี…ยิ่งใ / หญ่…").
+    let mut used = reserved_cells;
 
     for part in split_tags(text) {
         if part.starts_with('\\') {
@@ -1508,20 +1532,48 @@ fn wrap_thai_for_display(
             out.push_str(&part);
             continue;
         }
-        for word in dict.segment(&part) {
+        // Greedy longest matching can strand a dependent sign at the start of
+        // a token: in "เก็บแกมาได้" the trie matches the real word "แกม" and
+        // leaves a bare "า" behind. Breaking there put a vowel with no
+        // consonant under it at the head of the next line. Glue any token that
+        // cannot begin a syllable back onto the one before it so that no break
+        // can land inside a cluster.
+        let mut words: Vec<String> = Vec::new();
+        for token in dict.segment(&part) {
+            let joins_back = starts_with_dependent_sign(&token)
+                || words.last().is_some_and(|w| ends_with_leading_vowel(w));
+            match words.last_mut() {
+                Some(prev) if joins_back => prev.push_str(&token),
+                _ => words.push(token),
+            }
+        }
+
+        for word in words {
             let w = display_cells(&word, map);
+            let is_space = !word.is_empty() && word.chars().all(char::is_whitespace);
+            // `>=`, not `>`: a line allowed to fill all MOJI_CNT cells makes
+            // the engine wrap by itself, and our own break landing on top of
+            // that one showed up in-game as an extra, blank line. Stopping one
+            // cell short costs a little width and means the engine's wrap
+            // never fires, so its exact semantics stop mattering.
+            let overflows = used + w >= max_cells;
             // Never strand a break at the very start of a line, and never try
             // to fold a single word that is itself wider than the box - the
             // engine's hard wrap has to handle that one.
-            if used > 0.0 && used + w > max_cells {
+            if used > 0.0 && overflows {
                 out.push_str("\\n");
                 used = 0.0;
+                // A space at a break is invisible at the end of the line it
+                // left and a stray indent on the one it would start.
+                if is_space {
+                    continue;
+                }
             }
             out.push_str(&word);
             used += w;
         }
     }
-    out
+    (out, used)
 }
 
 /// Cells per line the wrapper targets; matches `#WINDOW.NNN.MOJI_CNT` in
@@ -1561,15 +1613,73 @@ fn replace_thai_dialogue(
         d
     });
 
+    // Width the engine has already committed to the current display line.
+    // Set when the previous resource looked like the opening half of a name
+    // interpolation - a speaker tag with no text, or a line ending in a space.
+    // The engine splices the protagonist's name between the two and renders
+    // the whole run as one line, so the continuation has to keep counting from
+    // where the opener left off rather than starting over at zero.
+    let mut carried_cells: Option<f64> = None;
+
     for raw in input.lines() {
         if let Some((prefix, text)) = dialog_line(raw) {
+            // Test the RAW line: `dialog_line` trims trailing whitespace, and
+            // that trailing space is the whole signal that a name gets spliced
+            // in after this resource.
+            let opens_interpolation = {
+                let body = raw.trim_end_matches(['\r', '\n']);
+                let trimmed = body.trim_end();
+                // A trailing space is the usual signal. The other case is a
+                // resource holding a speaker tag and NOTHING else, which the
+                // engine follows with the spliced-in name.
+                body.len() > trimmed.len() || speaker_tag_only(text.trim())
+            };
             if contains_thai(text) {
                 let mut line = String::new();
                 let mut processed = decompose_sara_am(&normalize_punctuation(
                     &pair_ascii_quotes(&collapse_thai_spaces(text)),
                 ));
+                let mut ended_at = 0.0f64;
                 if let (Some(max), Some(dict)) = (wrap_at, dictionary.as_ref()) {
-                    processed = wrap_thai_for_display(&processed, map, dict, max);
+                    let reserved = carried_cells.map_or(0.0, |c| c + name_cells());
+                    let (wrapped, used) =
+                        wrap_thai_for_display(&processed, map, dict, max, reserved);
+                    processed = wrapped;
+                    ended_at = used;
+                }
+                carried_cells = if opens_interpolation {
+                    Some(ended_at)
+                } else {
+                    None
+                };
+                // `CLANNAD_TH_WRAP_DEBUG=1` shows what the wrapper decided:
+                // each resource's display lines with their cell widths, so a
+                // break that looks wrong in-game can be traced to the line
+                // that produced it without guessing.
+                if std::env::var("CLANNAD_TH_WRAP_DEBUG").ok().as_deref() == Some("1") {
+                    eprintln!("{prefix}");
+                    let mut width = 0.0f64;
+                    let mut shown = String::new();
+                    let flush = |w: &mut f64, s: &mut String| {
+                        if !s.is_empty() || *w > 0.0 {
+                            eprintln!("    [{:5.1}] {}", *w, s);
+                        }
+                        s.clear();
+                        *w = 0.0;
+                    };
+                    for part in split_tags(&processed) {
+                        if part == r"\n" || part == r"\r" || part == r"\p" {
+                            flush(&mut width, &mut shown);
+                            continue;
+                        }
+                        if part.starts_with('\\') {
+                            shown.push_str(&part);
+                            continue;
+                        }
+                        width += display_cells(&part, map);
+                        shown.push_str(&part);
+                    }
+                    flush(&mut width, &mut shown);
                 }
                 for part in split_tags(&processed) {
                     if part.starts_with('\\') || !contains_thai(&part) {
@@ -1594,11 +1704,41 @@ fn replace_thai_dialogue(
                 lines += 1;
                 continue;
             }
+            carried_cells = if opens_interpolation { Some(0.0) } else { None };
+        } else {
+            carried_cells = None;
         }
         output.push_str(raw);
         output.push_str("\r\n");
     }
     Ok((output, placeholders, lines))
+}
+
+/// Cells to reserve for a name the engine splices in ahead of a continuation
+/// resource. The protagonist's name is player-settable, so this is a budget
+/// rather than a measurement: the shipped default "Okazaki" is 7 half-width
+/// characters, and the reserve is rounded up to leave room for a longer one.
+/// Override with `CLANNAD_TH_NAME_CELLS`.
+fn name_cells() -> f64 {
+    std::env::var("CLANNAD_TH_NAME_CELLS")
+        .ok()
+        .and_then(|v| v.trim().parse::<f64>().ok())
+        .filter(|n| *n >= 0.0)
+        .unwrap_or(5.0)
+}
+
+/// True when `s` is a speaker tag and nothing else, so the engine splices the
+/// protagonist's name in after it and the next resource continues the same
+/// display line.
+///
+/// Matching "starts with a tag AND ends with `}`" was not enough: an ordinary
+/// line that happens to close on a command, such as
+/// `\{Sunohara}Waaaah!!\shake{7}`, passed the test and made the resource after
+/// it reserve width for a name that never arrives. SEEN0420 `<0055>` lost 19
+/// cells that way and wrapped a line early.
+fn speaker_tag_only(s: &str) -> bool {
+    let mut parts = split_tags(s);
+    parts.len() == 1 && parts.pop().is_some_and(|t| t.starts_with("\\{"))
 }
 
 fn dialog_line(line: &str) -> Option<(&str, &str)> {
@@ -1644,8 +1784,17 @@ fn split_tags(text: &str) -> Vec<String> {
                 }
             }
         } else {
-            while i < c.len() && (c[i].is_ascii_alphanumeric() || c[i] == '_') {
+            // `\n`, `\r` and `\p` are complete on their own, and no
+            // longer command starts with those letters, so they end here.
+            // Reading on through the letters would make the `\n` the
+            // wrapper inserts swallow an English word that happens to
+            // follow it, emitting the whole run as one unknown tag.
+            if i < c.len() && matches!(c[i], 'n' | 'r' | 'p') {
                 i += 1;
+            } else {
+                while i < c.len() && (c[i].is_ascii_alphanumeric() || c[i] == '_') {
+                    i += 1;
+                }
             }
             if i < c.len() && c[i] == '{' {
                 let mut depth = 0;

@@ -31,6 +31,14 @@ AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 AppCopyright=Copyright (C) 2026 {#MyAppPublisher} - {#MyAppAuthor}
+; Windows shows this on the setup .exe's Properties > Details tab. It needs the
+; four-part x.x.x.x form, which MyAppVersion ("10") is not, so it is spelled out.
+VersionInfoVersion=10.0.0.0
+VersionInfoProductVersion=10.0.0.0
+VersionInfoProductName={#MyAppName}
+VersionInfoCompany={#MyAppPublisher}
+VersionInfoDescription={#MyAppName} V{#MyAppVersion} Setup
+VersionInfoCopyright=Copyright (C) 2026 {#MyAppPublisher} - {#MyAppAuthor}
 ; ไฟล์ทั้งหมดในแพตช์นี้เป็นไฟล์ใหม่ ไม่ทับไฟล์เกมต้นฉบับ จึงสามารถถอนการติดตั้งได้ตามปกติ
 Uninstallable=yes
 UninstallDisplayIcon={app}\{#GameExeName}
