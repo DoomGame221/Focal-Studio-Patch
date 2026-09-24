@@ -116,7 +116,8 @@ jobs:
 
           # Reference copies - handy for rebuilding, not required to play.
           cp clannad-thai-tool-rs.exe "${PKG_NAME}/" || true
-          cp README.md  "${PKG_NAME}/" || true
+          cp README.md    "${PKG_NAME}/" || true
+          cp README.en.md "${PKG_NAME}/" || true
           cp LICENSE    "${PKG_NAME}/" || true
           cp Rust-Tool/FONT-LICENSE-Sainaka.txt "${PKG_NAME}/" || true
           cp docs/INSTALL_THAI.txt "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt" || true
