@@ -39,7 +39,7 @@ SLOT = re.compile(r'^<(\d+)> ?(.*)$')
 # Punctuation only - nothing for a translator to do. The fullwidth forms are
 # in the set too, because normalize_punctuation has already converted an
 # already-translated line's ASCII marks to them.
-SYMBOLS_ONLY = re.compile('[.…。\\s"\'!?*\\-{}()（）．！？，：；―、]*\\Z')
+SYMBOLS_ONLY = re.compile(r"""[.…。\s"'!?*~ー─―{}()（）．！？，、：；]*\Z""")
 
 
 def strip_furniture(s):
