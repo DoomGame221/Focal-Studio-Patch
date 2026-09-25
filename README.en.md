@@ -13,8 +13,8 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **40 of 204** |
-| Dialogue translated | **8,110 of 106,228 slots (7.6%)** |
+| Scenes translated | **41 of 204** |
+| Dialogue translated | **8,227 of 106,228 slots (7.7%)** |
 
 **April 14–20 is complete and unbroken** — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
 
