@@ -35,6 +35,12 @@ THAI = re.compile(r'[฀-๿]')
 # `system_subroutines` in Rust-Tool/src/main.rs.
 BLOCKED = {'SEEN0001', 'SEEN9032', 'SEEN9033', 'SEEN9034',
            'SEEN9075', 'SEEN9820', 'SEEN9999'}
+# Slots that stay in English on purpose, so the scene is not offered again as
+# unfinished work. SEEN9074 is a flip-book, not dialogue: its `You Are Dead!` /
+# `You Are Die!` frames are an arcade game-over card whose joke IS the broken
+# English, they arrive one English word at a time, and the slide is made out of
+# the leading ideographic spaces. Its title card and `COMING SOON!!` are Thai.
+KEPT_ENGLISH = {'SEEN9074': 40}
 SLOT = re.compile(r'^<(\d+)> ?(.*)$')
 # Punctuation only - nothing for a translator to do. The fullwidth forms are
 # in the set too, because normalize_punctuation has already converted an
@@ -121,6 +127,8 @@ def collect(root):
         # the slots carry Thai" instead left SEEN9801 looking unfinished
         # forever: 34 of its 46 slots are `\s{}` substitutions that no
         # translator will ever touch, so it could never cross the halfway mark.
+        row['kept'] = KEPT_ENGLISH.get(stem.upper(), 0)
+        row['left'] -= row['kept']
         row['translated'] = row['left'] == 0
         row['blocked'] = stem.upper() in BLOCKED
         out.append(row)
@@ -146,6 +154,13 @@ def main():
     print('scenes: %d translated, %d remaining (%d of %d slots done = %.1f%%)'
           % (len(done), len(todo), done_slots, total_slots, 100.0 * done_slots / total_slots))
     print()
+
+    kept = [r for r in rows if r['kept']]
+    if kept:
+        print('KEPT IN ENGLISH on purpose (counted as done):')
+        for r in kept:
+            print('  %s - %d slot(s)' % (r['scene'], r['kept']))
+        print()
 
     blocked = [r for r in todo if r['blocked']]
     if blocked:
