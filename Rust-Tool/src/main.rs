@@ -10,7 +10,7 @@ pub mod ui;
 use clap::{Parser, Subcommand};
 use encoding_rs::SHIFT_JIS;
 use serde::Deserialize;
-use std::collections::{HashMap, HashSet};
+use std::collections::{BTreeSet, HashMap, HashSet};
 use std::error::Error;
 use std::ffi::OsStr;
 use std::fs;
@@ -1259,7 +1259,12 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
         ));
     }
 
-    let (updated, placeholders, thai_lines) = replace_thai_dialogue(&source, &opt.mapping)?;
+    // The wrapper needs to know which resources the script continues with an
+    // interpolated name, so it can keep counting the display line across the
+    // pair instead of starting over at zero.
+    let interpolation_openers = resource_audit::find_name_interpolation_openers(&org_raw);
+    let (updated, placeholders, thai_lines) =
+        replace_thai_dialogue(&source, &opt.mapping, &interpolation_openers)?;
     if is_utf {
         fs::write(&temp_resource, updated.as_bytes())?;
     } else {
@@ -1546,6 +1551,31 @@ fn ends_with_leading_vowel(s: &str) -> bool {
     matches!(s.chars().last(), Some('\u{0E40}'..='\u{0E44}'))
 }
 
+/// True when `s` ends on a vowel sign that cannot close a Thai syllable, so the
+/// consonant it needs is still in the next token.
+///
+/// The mirror image of [`ends_with_leading_vowel`]: that one catches a vowel
+/// written before its consonant, this one a vowel written above or below it
+/// that is only ever spelled with a following consonant. Segmenting
+/// "…ออกไปยังไง" can hand back `ยั | งไ | ง`, and without this rule a break
+/// landed between `ยั` and `งไง` -- a line ending on a floating MAI HAN AKAT.
+///
+/// Only the signs that are *never* final are listed. Most Thai vowel signs can
+/// end a word perfectly well (มี, ดู, ไม่, ที่), and gluing those would defeat
+/// the wrapper by growing one enormous unbreakable token.
+fn ends_with_dangling_vowel(s: &str) -> bool {
+    matches!(
+        s.chars().last(),
+        // ั (mai han akat), ึ ื (sara ue/uee), ฺ (phinthu), and ํ (nikhahit,
+        // which `decompose_sara_am` leaves still needing its า).
+        //
+        // NOT ็ (mai taikhu): ก็ is a whole word and one of the commonest in
+        // the language, so treating it as dangling moved a break on dozens of
+        // lines that were already correct.
+        Some('\u{0E31}' | '\u{0E36}' | '\u{0E37}' | '\u{0E3A}' | '\u{0E4D}')
+    )
+}
+
 /// True when `s` is punctuation that belongs to the word before it.
 ///
 /// `segment` hands back every non-Thai, non-alphanumeric character on its own,
@@ -1616,7 +1646,9 @@ fn wrap_thai_for_display(
         for token in dict.segment(&part) {
             let joins_back = starts_with_dependent_sign(&token)
                 || is_trailing_punctuation(&token)
-                || words.last().is_some_and(|w| ends_with_leading_vowel(w));
+                || words
+                    .last()
+                    .is_some_and(|w| ends_with_leading_vowel(w) || ends_with_dangling_vowel(w));
             match words.last_mut() {
                 Some(prev) if joins_back => prev.push_str(&token),
                 _ => words.push(token),
@@ -1667,6 +1699,7 @@ fn wrap_cells() -> Option<f64> {
 fn replace_thai_dialogue(
     input: &str,
     map: &Mapping,
+    interpolation_openers: &BTreeSet<u32>,
 ) -> Result<(String, HashMap<Vec<u8>, Vec<u8>>, usize)> {
     let mut counter = 0usize;
     let mut placeholders = HashMap::new();
@@ -1702,12 +1735,37 @@ fn replace_thai_dialogue(
             // that trailing space is the whole signal that a name gets spliced
             // in after this resource.
             let opens_interpolation = {
+                // Test the RAW line: `dialog_line` trims trailing whitespace,
+                // and that trailing space is how the English writes an opener
+                // that a name gets spliced onto.
                 let body = raw.trim_end_matches(['\r', '\n']);
                 let trimmed = body.trim_end();
-                // A trailing space is the usual signal. The other case is a
-                // resource holding a speaker tag and NOTHING else, which the
-                // engine follows with the spliced-in name.
-                body.len() > trimmed.len() || speaker_tag_only(text.trim())
+                // ...but a trailing space ALONE is not proof. Pristine lines
+                // end in stray whitespace often enough -- SEEN2428 has four
+                // (<0048> <0053> <0075> <0084>) that no `farcall` follows --
+                // and every false positive made the wrapper reserve a phantom
+                // name's width on the NEXT resource, breaking it many cells
+                // early. <0085> came out "แต่โชค / ร้ายดวงตา…", split inside a
+                // word. So the script has to confirm it.
+                //
+                // Deliberately a narrowing, not a replacement: requiring the
+                // trailing space as well means no resource becomes an opener
+                // that was not one before, so no already play-tested scene
+                // changes. Trusting the script alone would be more correct
+                // still -- it would also catch openers the English wrote
+                // without a trailing space -- but it moves the wrap on ~20
+                // lines across scenes that are already shipped, so that is a
+                // separate change that needs its own play-test.
+                let confirmed_by_script = prefix
+                    .trim_start_matches('<')
+                    .trim_end_matches('>')
+                    .parse::<u32>()
+                    .is_ok_and(|id| interpolation_openers.contains(&id));
+                // A resource holding a speaker tag and NOTHING else is an
+                // opener regardless: it has no text of its own, so carrying
+                // its zero width forward cannot push anything off the line.
+                (body.len() > trimmed.len() && confirmed_by_script)
+                    || speaker_tag_only(text.trim())
             };
             if contains_thai(text) {
                 let mut line = String::new();

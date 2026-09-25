@@ -26,6 +26,14 @@ import os
 import re
 import sys
 
+# The "next English line" column prints whatever the script happens to hold,
+# and some scenes use characters outside the Windows console's default cp1252
+# -- SEEN4510 opens on one containing U+2606. That crashed the whole listing
+# partway through with a UnicodeEncodeError, so the console is asked for UTF-8
+# and told to replace anything it still cannot draw.
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+
 DECOMPILED = os.path.join('UTF', 'decompiled_go')
 THAI = re.compile(r'[฀-๿]')
 # Scenes the compiler refuses to rebuild: `compile_scene` in Rust-Tool packs

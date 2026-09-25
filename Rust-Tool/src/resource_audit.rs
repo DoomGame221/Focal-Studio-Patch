@@ -144,6 +144,84 @@ pub fn find_name_insertion_sites(org_text: &str) -> Vec<NameInsertionSite> {
     sites
 }
 
+/// Returns every `#res<NNNN>` that the script follows with a call into 9820,
+/// i.e. the resources the engine continues with an interpolated name.
+///
+/// This is the authoritative answer to "does the next resource share a display
+/// line with this one?", and the wrapper needs it. The wrapper used to infer it
+/// from a trailing space on the resource text, which is how the English writes
+/// such an opener (`"It's morning, "`) -- but plenty of pristine lines simply
+/// end in stray whitespace. `SEEN2428` has four (`<0048>` `<0053>` `<0075>`
+/// `<0084>`), and each one made the wrapper reserve the opener's width plus a
+/// phantom name on the FOLLOWING resource, which then broke far too early:
+/// `<0085>` came out as "แต่โชค / ร้ายดวงตา…", a break inside a word.
+///
+/// Deliberately broader than [`find_name_insertion_sites`], which only matches
+/// `farcall (9820, 4X)` because the spacing repair it feeds is only correct for
+/// the player-name forms. Here every spelling counts, including `farcall_with`
+/// and the unnamed `op<0:Jmp:00018, 0>` disassembly of the same call, because
+/// they all concatenate onto the same display line -- `SEEN0419` splices the
+/// word "kotatsu" with `farcall_with (9820, 3, special<1>('kotatsu'))`.
+pub fn find_name_interpolation_openers(org_text: &str) -> BTreeSet<u32> {
+    // Not every call into 9820 puts text on the line. `(9820, 4,
+    // special<0>(N))` sits directly after a resource and is followed by
+    // `pause`: it closes the line rather than continuing it, and counting it
+    // made the wrapper reserve a name that never arrives. Only two shapes
+    // actually interpolate, and both are attested in the scripts:
+    //   * `(9820, NN)` -- two arguments, a bare subroutine number. The
+    //     player-name calls (41, 42, 45, 46, 47).
+    //   * `(9820, 3, special<1>('word'))` -- subroutine 3 splices a literal,
+    //     e.g. 'Anpan' in SEEN0415 or 'kotatsu' in SEEN0419.
+    fn interpolates(args: &str) -> bool {
+        let args = args.trim();
+        match args.split_once(',') {
+            None => args.trim_end_matches(')').trim().parse::<u32>().is_ok(),
+            Some((first, rest)) => {
+                first.trim() == "3" && rest.trim_start().starts_with("special<1>(")
+            }
+        }
+    }
+
+    let lines: Vec<&str> = org_text.lines().collect();
+    let mut openers = BTreeSet::new();
+    for (i, line) in lines.iter().enumerate() {
+        let trimmed = line.trim();
+        let calls_9820 = match trimmed.find("(9820,") {
+            Some(at) => {
+                let head = trimmed[..at].trim_end();
+                (head == "farcall" || head == "farcall_with" || head.ends_with('>'))
+                    && interpolates(&trimmed[at + "(9820,".len()..])
+            }
+            None => false,
+        };
+        if !calls_9820 {
+            continue;
+        }
+        // `nearest_res_id` walks back over the `{- kidoku -}` comment that sits
+        // between a `#res<>` and the opcode consuming it.
+        let mut j = i as isize;
+        for _ in 0..3 {
+            j -= 1;
+            if j < 0 {
+                break;
+            }
+            let prev = lines[j as usize].trim();
+            if let Some(rest) = prev.strip_prefix("#res<") {
+                if let Some(close) = rest.find('>') {
+                    if let Ok(id) = rest[..close].parse::<u32>() {
+                        openers.insert(id);
+                    }
+                }
+                break;
+            }
+            if !prev.starts_with("{- kidoku") {
+                break;
+            }
+        }
+    }
+    openers
+}
+
 /// Applies the whitespace fix described on [`find_name_insertion_sites`]:
 /// appends a trailing space to each `before` slot and prepends a leading
 /// space to each `after` slot, but only where the touching end (a) contains
