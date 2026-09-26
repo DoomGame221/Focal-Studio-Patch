@@ -5,132 +5,132 @@
 #character '＊Ｂ'
 #character '男子生徒'
 
-<0000> A girl is running toward me.
-<0001> And for whatever reason, she is stopping in front of me.
-<0002> \{女生徒}You are...
-<0003> \{女生徒}...Excuse me.
-<0004> The bandage-covered arm already tells me who she is. The dangerous carving artist... Fuko. 
-<0005> \{風子}Here, take this.
-<0006> With that said, Fuko holds out a cube of wood.
-<0007> I have seen this before. It's something used during art classes.
-<0008> \{\m{B}}Why are you giving it to me?
-<0009> \{風子}At the moment, it belongs to you.
-<0010> \{風子}Well, then!
-<0011> Immediately after, she threads her way under my arm and runs away.
-<0012> In my confusion, I can only stand there and watch.
-<0013> Just as Fuko vanishes around the corner, a male student runs toward me.
-<0014> And just as Fuko did, he stops in front of me.
-<0015> \{男子生徒}Did someone just run past...? Hey, isn't that...
-<0016> \{\m{B}}Something you want?
-<0017> \{男子生徒}The thing you're holding. That.
-<0018> \{\m{B}}This?
-<0019> I look down at the block of wood.
-<0020> \{男子生徒}So that's what happened... 
-<0021> , you're the real culprit.
-<0022> \{\m{B}}Of what?
-<0023> \{男子生徒}Just how low can you stoop, using a girl like that to steal from us?
-<0024> \{男子生徒}You are a total piece of human trash.
-<0025> \{\m{B}}Sorry, I couldn't hear you very well. Care to repeat that, please?
-<0026> I don't miss my chance to apply the glaring technique.
-<0027> \{男子生徒}Eek!
-<0028> \{\m{B}}Did you say something about human trash?
-<0029> \{男子生徒}No, not at all... 
-<0030> -kun's always such a n-nice guy!
-<0031> That doesn't make me happy at all...
-<0032> \{男子生徒}But you see, I'm in trouble without the cube in your hand.
-<0033> \{\m{B}}So you want this thing?
-<0034> I throw the block of wood up in the air and catch it with one hand.
-<0035> \{男子生徒}Yes, yes, very much.
-<0036> \{男子生徒}A girl suddenly came during my art class and stole it...
-<0037> \{男子生徒}She just appeared out of nowhere, said to me 'So you don't need this? Thank you very much,' and took the wood piece, all within a single second.
-<0038> \{男子生徒}There's no way I didn't need it, right? Haha.
-<0039> \{\m{B}}Is that so.
-<0040> \{男子生徒}Yeah, so please give it back.
-<0041> \{\m{B}}This is something I picked up. You see, it was just lying around there.
-<0042> \{男子生徒}What...?
-<0043> \{\m{B}}Where was it again... Right, inside the trash can.
-<0044> \{\m{B}}If I hadn't picked it up, it would have been thrown away.
-<0045> \{\m{B}}So, it's fine to say this belongs to me now, right?
-<0046> I turn my back on the male student.
-<0047> \{男子生徒}But I'm in serious trouble without it.
-<0048> Ignoring him, I start walking away.
-<0049> A short girl is waiting for me when I reach the end of the corridor.
-<0050> \{\m{B}}You know.
-<0051> \{風子}Yes?
-<0052> \{\m{B}}Just what are you doing?
-<0053> \{風子}Huh?
-<0054> \{\m{B}}What are you going to do with this?
-<0055> \{風子}It's for carving.
-<0056> \{風子}You cut it with a knife like this, and this...
-<0057> \{風子}It will become something very cute.
+<0000> มีเด็กผู้หญิงคนหนึ่งวิ่งตรงมาทางฉัน
+<0001> แล้วไม่รู้เพราะอะไร เธอก็หยุดลงตรงหน้าฉัน
+<0002> \{女生徒}คุณคือ...
+<0003> \{女生徒}...ขอโทษค่ะ
+<0004> แขนที่พันผ้าพันแผลไว้ก็บอกฉันได้แล้วว่าเธอเป็นใคร ศิลปินแกะสลักจอมอันตราย... ฟูโกะ 
+<0005> \{風子}นี่ค่ะ รับไปเลย
+<0006> พอพูดจบ ฟูโกะก็ยื่นลูกบาศก์ไม้ก้อนหนึ่งมาให้
+<0007> ฉันเคยเห็นของแบบนี้มาก่อน เป็นของที่ใช้ในคาบวิชาศิลปะ
+<0008> \{\m{B}}จะให้ฉันทำไม?
+<0009> \{風子}ตอนนี้มันเป็นของคุณแล้วค่ะ
+<0010> \{風子}งั้น ขอตัวก่อนนะคะ!
+<0011> ทันทีหลังจากนั้น เธอก็ลอดใต้แขนฉันแล้ววิ่งหนีไป
+<0012> ในความสับสน ฉันทำได้แค่ยืนมองอยู่เฉยๆ
+<0013> พอฟูโกะหายลับไปตรงหัวมุมพอดี ก็มีนักเรียนชายคนหนึ่งวิ่งตรงมาทางฉัน
+<0014> และเหมือนที่ฟูโกะทำ เขาก็หยุดลงตรงหน้าฉัน
+<0015> \{男子生徒}เมื่อกี้มีใครวิ่งผ่านมาไหม...? เฮ้ย นั่นไม่ใช่...
+<0016> \{\m{B}}มีอะไรเหรอ?
+<0017> \{男子生徒}ของที่นายถืออยู่น่ะ อันนั้น
+<0018> \{\m{B}}อันนี้เหรอ?
+<0019> ฉันก้มมองก้อนไม้ในมือ
+<0020> \{男子生徒}อ้อ เข้าใจแล้ว... 
+<0021>  นี่แหละตัวการจริงๆ สินะ
+<0022> \{\m{B}}ตัวการอะไร?
+<0023> \{男子生徒}นายจะต่ำได้ถึงขนาดไหนเนี่ย ใช้เด็กผู้หญิงมาขโมยของพวกเราแบบนั้น?
+<0024> \{男子生徒}นายมันเศษสวะสังคมชัดๆ
+<0025> \{\m{B}}โทษที ฉันฟังไม่ค่อยชัดเลย รบกวนพูดอีกรอบได้ไหม?
+<0026> ฉันไม่พลาดโอกาสงัดวิชาถลึงตาออกมาใช้
+<0027> \{男子生徒}เอี๊ยก!
+<0028> \{\m{B}}เมื่อกี้พูดอะไรเรื่องเศษสวะสังคมนะ?
+<0029> \{男子生徒}ไม่เลยครับ... 
+<0030>  คุงใ-ใจดีตลอดเลยครับ!
+<0031> ฟังแล้วไม่ได้ทำให้ดีใจขึ้นเลยสักนิด...
+<0032> \{男子生徒}แต่คือว่า ถ้าไม่มีลูกบาศก์ในมือนายผมเดือดร้อนแน่ๆ ครับ
+<0033> \{\m{B}}อ้อ อยากได้ของชิ้นนี้สินะ?
+<0034> ฉันโยนก้อนไม้ขึ้นกลางอากาศแล้วรับไว้ด้วยมือเดียว
+<0035> \{男子生徒}ครับๆ อยากได้มากเลยครับ
+<0036> \{男子生徒}จู่ๆ ก็มีเด็กผู้หญิงโผล่มาตอนคาบศิลปะแล้วขโมยไปเลยครับ...
+<0037> \{男子生徒}เธอโผล่มาจากไหนไม่รู้ พูดกับผมว่า "ไม่ใช้อันนี้แล้วใช่ไหมคะ? ขอบคุณมากค่ะ" แล้วก็เอาไม้ไปเลย ทั้งหมดนี้ในวินาทีเดียว
+<0038> \{男子生徒}ไม่มีทางที่ผมจะไม่ใช้มันหรอกครับ จริงไหม? ฮ่าๆ
+<0039> \{\m{B}}งั้นเหรอ
+<0040> \{男子生徒}ครับ เพราะงั้นขอคืนหน่อยนะครับ
+<0041> \{\m{B}}ของนี้ฉันเก็บได้นะ รู้ไหม มันวางทิ้งอยู่ตรงนั้นเฉยๆ
+<0042> \{男子生徒}อะไรนะครับ...?
+<0043> \{\m{B}}มันอยู่ที่ไหนนะ... อ้อใช่ ในถังขยะ
+<0044> \{\m{B}}ถ้าฉันไม่เก็บขึ้นมา มันก็คงถูกทิ้งไปแล้ว
+<0045> \{\m{B}}เพราะงั้น บอกว่าตอนนี้มันเป็นของฉันก็ไม่ผิดใช่ไหม?
+<0046> ฉันหันหลังให้นักเรียนชายคนนั้น
+<0047> \{男子生徒}แต่ถ้าไม่มีมันผมเดือดร้อนหนักเลยนะครับ
+<0048> ฉันทำหูทวนลมแล้วเดินจากไป
+<0049> เด็กผู้หญิงตัวเล็กๆ ยืนรอฉันอยู่ตรงสุดทางเดิน
+<0050> \{\m{B}}นี่
+<0051> \{風子}คะ?
+<0052> \{\m{B}}เธอกำลังทำอะไรอยู่เนี่ย?
+<0053> \{風子}เอ๊ะ?
+<0054> \{\m{B}}จะเอาอันนี้ไปทำอะไร?
+<0055> \{風子}เอาไปแกะสลักค่ะ
+<0056> \{風子}เอามีดเฉือนแบบนี้ แล้วแบบนี้...
+<0057> \{風子}มันจะกลายเป็นอะไรที่น่ารักมากๆ เลยล่ะค่ะ
 <0058> \{風子}...
-<0059> Seems like she's gone off to her dreamland again.
+<0059> ดูท่ายัยนี่จะหลุดเข้าไปในแดนความฝันของตัวเองอีกแล้ว
 <0060> \{風子}...
-<0061> It's taking a while.
+<0061> ใช้เวลาอยู่เหมือนกันแฮะ
 <0062> \{風子}...
-<0063> A long while...
-<0064> \{\m{B}}Okay, I got it. Whatever you're carving is super cute.
-<0065> \{風子}Yes.
-<0066> \{\m{B}}Even so, stop doing dangerous stuff like that.
-<0067> \{\m{B}}Getting scolded by teachers is one thing, but you'd eventually get on the nerves of the weirdos. Do you know what that means?
-<0068> Without a millisecond of hesitation, Fuko points at me.
-<0069> \{\m{B}}Well yeah, I wouldn't deny it... But not just me, you know. Other weirdos like me are gonna show up.
-<0070> \{\m{B}}How does that sound?
+<0063> นานเอาเรื่องเลย...
+<0064> \{\m{B}}เออ เข้าใจแล้ว อะไรที่เธอแกะอยู่มันน่ารักสุดๆ
+<0065> \{風子}ค่ะ
+<0066> \{\m{B}}แต่ถึงอย่างนั้นก็เลิกทำเรื่องอันตรายแบบนั้นเถอะ
+<0067> \{\m{B}}โดนอาจารย์ดุก็เรื่องหนึ่ง แต่สุดท้ายเธอจะไปขัดใจพวกเพี้ยนๆ เข้า รู้ไหมว่านั่นหมายความว่าอะไร?
+<0068> ฟูโกะชี้นิ้วมาที่ฉันโดยไม่ลังเลแม้แต่เศษเสี้ยววินาที
+<0069> \{\m{B}}ก็นะ ฉันไม่เถียงหรอก... แต่ไม่ใช่แค่ฉันนะจะบอกให้ พวกเพี้ยนๆ คนอื่นแบบฉันจะโผล่มาอีก
+<0070> \{\m{B}}ฟังดูเป็นไงล่ะ?
 <0071> \{風子}...
-<0072> \{風子}That's the worst.
-<0073> ...She does seem to genuinely dislike the idea.
-<0074> \{\m{B}}So make sure this is the last time you do this. Okay?
-<0075> I put the wooden cube in her hand.
-<0076> \{風子}But...
-<0077> \{風子}...Does it have to stop no matter what?
-<0078> \{\m{B}}No matter what.
+<0072> \{風子}แย่ที่สุดเลยค่ะ
+<0073> ...ดูท่าเธอจะไม่ชอบความคิดนั้นจริงๆ
+<0074> \{\m{B}}งั้นทำครั้งนี้เป็นครั้งสุดท้ายนะ เข้าใจไหม?
+<0075> ฉันวางลูกบาศก์ไม้ลงในมือเธอ
+<0076> \{風子}แต่ว่า...
+<0077> \{風子}...ต้องเลิกให้ได้เลยจริงๆ เหรอคะ?
+<0078> \{\m{B}}ต้องเลิกให้ได้
 <0079> \{風子}...
-<0080> She doesn't nod.
-<0081> \{\m{B}}Just use the cube to make that 'super cute' thing you mentioned. Isn't that enough?
-<0082> \{風子}Of course that's how it's going to be.
-<0083> She holds the wooden cube to her chest.
-<0084> \{風子}But it's not going to be enough.
-<0085> \{\m{B}}Not enough?
-<0086> I raise my voice, dumbfounded at what the girl just said.
-<0087> \{\m{B}}Then just how many do you need to carve?
-<0088> \{風子}Until a really good one comes out.
-<0089> \{風子}After that, another seven-hundred of the same perfect piece. 
+<0080> เธอไม่พยักหน้า
+<0081> \{\m{B}}ก็เอาลูกบาศก์นี้ไปทำของ "น่ารักสุดๆ" ที่เธอว่าไว้สิ แค่นั้นยังไม่พอเหรอ?
+<0082> \{風子}ก็ต้องเป็นแบบนั้นอยู่แล้วค่ะ
+<0083> เธอกอดลูกบาศก์ไม้แนบอก
+<0084> \{風子}แต่แค่นั้นมันจะไม่พอค่ะ
+<0085> \{\m{B}}ไม่พอ?
+<0086> ฉันเผลอขึ้นเสียง เพราะงงกับสิ่งที่เด็กผู้หญิงคนนี้พูดออกมา
+<0087> \{\m{B}}งั้นเธอต้องแกะอีกกี่ชิ้นกันแน่?
+<0088> \{風子}จนกว่าจะออกมาดีจริงๆ ชิ้นหนึ่งค่ะ
+<0089> \{風子}หลังจากนั้นก็แกะแบบเดียวกันให้สมบูรณ์อีกเจ็ดร้อยชิ้นค่ะ 
 <0090> \{\m{B}}...
-<0091> I can't find anything to say back.
-<0092> \{\m{B}}You know...
-<0093> \{風子}Yes.
-<0094> \{\m{B}}I'm just gonna leave you alone.
-<0095> What can I possibly say other than that?
+<0091> ฉันหาคำตอบโต้กลับไปไม่ได้เลย
+<0092> \{\m{B}}นี่...
+<0093> \{風子}คะ
+<0094> \{\m{B}}ฉันจะปล่อยเธอไว้คนเดียวแล้ว
+<0095> นอกจากพูดแบบนั้นฉันจะพูดอะไรได้อีกล่ะ?
 <0096> \{風子}...
-<0097> \{\m{B}}(That's what you said you wanted me to do, but why do you look so sad now...)
-<0098> Fuko looks like she's thinking about something for a while...
-<0099> \{風子}Yes.
-<0100> ...And finally gives me the answer.
-<0101> \{風子}Fuko will do it alone.
-<0102> \{\m{B}}Yeah, good luck. Bye.
-<0103> \{風子}Bye...
-<0104> I turn away from her and start walking.
-<0105> \{風子}You're weird... but Fuko doesn't think you're a bad person.
-<0106> \{\m{B}}Little girl! Wait until someone's gone to give your impression of them!
-<0107> \{風子}Ah... yes. That must have been too loud... Sorry.
-<0108> \{風子}Please wait.
-<0109> \{\m{B}}What now?
-<0110> \{風子}What's your name?
-<0111> \{\m{B}}My name?
-<0112> \{風子}Yes.
+<0097> \{\m{B}}(นั่นคือสิ่งที่เธอบอกว่าอยากให้ฉันทำไม่ใช่เหรอ แล้วทำไมตอนนี้ดูเศร้าขนาดนั้นล่ะ...)
+<0098> ฟูโกะดูเหมือนกำลังคิดอะไรอยู่ครู่หนึ่ง...
+<0099> \{風子}ค่ะ
+<0100> ...แล้วในที่สุดก็ให้คำตอบกับฉัน
+<0101> \{風子}ฟูโกะจะทำคนเดียวค่ะ
+<0102> \{\m{B}}อือ ขอให้โชคดี ไปนะ
+<0103> \{風子}ไปดีนะคะ...
+<0104> ฉันหันหลังให้เธอแล้วเริ่มเดินจากไป
+<0105> \{風子}คุณเป็นคนแปลกๆ... แต่ฟูโกะไม่คิดว่าคุณเป็นคนไม่ดีนะคะ
+<0106> \{\m{B}}ยัยเด็กน้อย! รอให้คนเขาเดินไปก่อนแล้วค่อยพูดความรู้สึกสิ!
+<0107> \{風子}อ๊ะ... ค่ะ เมื่อกี้คงดังเกินไป... ขอโทษค่ะ
+<0108> \{風子}รอเดี๋ยวค่ะ
+<0109> \{\m{B}}มีอะไรอีกล่ะ?
+<0110> \{風子}คุณชื่ออะไรคะ?
+<0111> \{\m{B}}ชื่อฉันเหรอ?
+<0112> \{風子}ค่ะ
 <0113> \{\m{B}}
-<0114> .
-<0115> \{風子}First name?
-<0116> \{\m{B}}Why do you want to know my first name... 
-<0117> . 
+<0114> \ 
+<0115> \{風子}ชื่อจริงล่ะคะ?
+<0116> \{\m{B}}อยากรู้ชื่อจริงไปทำไม... 
+<0117> \ 
 <0118> \ 
-<0119> .
-<0120> I cut my words short and leave from there, for real this time.
-<0121> \{\m{B}}(This school sure has some weirdos...)
-<0122> \{\m{B}}(But then again, with over seven-hundred people, it's not that strange if a few of them...)
-<0123> \{\m{B}}(...Seven-hundred?)
-<0124> ─After that, another seven-hundred of the same perfect piece. 
-<0125> Don't tell me...
-<0126> One for every student in this school...?
-<0127> I turn back to look in her direction...
-<0128> ...But the girl has already left, leaving behind only pattering footsteps and the silhouette of her small back.
+<0119> \ 
+<0120> ฉันตัดบทแล้วเดินจากที่นั่นไป คราวนี้ไปจริงๆ
+<0121> \{\m{B}}(โรงเรียนนี้มีคนเพี้ยนๆ อยู่เหมือนกันแฮะ...)
+<0122> \{\m{B}}(แต่ก็นะ มีคนอยู่เจ็ดร้อยกว่าคน จะมีเพี้ยนๆ อยู่สองสามคนก็ไม่แปลกเท่าไหร่...)
+<0123> \{\m{B}}(...เจ็ดร้อย?)
+<0124> ─หลังจากนั้นก็แกะแบบเดียวกันให้สมบูรณ์อีกเจ็ดร้อยชิ้นค่ะ 
+<0125> อย่าบอกนะว่า...
+<0126> ชิ้นหนึ่งต่อนักเรียนหนึ่งคนในโรงเรียนนี้...?
+<0127> ฉันหันกลับไปมองทางที่เธออยู่...
+<0128> ...แต่เด็กผู้หญิงคนนั้นไปแล้ว เหลือไว้เพียงเสียงฝีเท้าเปาะแปะกับเงาแผ่นหลังเล็กๆ ของเธอ
