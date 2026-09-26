@@ -23,7 +23,7 @@ By **Focal Studio** (Focalors Tsubasa)
 Past that point the story reverts to English. To see what is left:
 
 ```
-python scene_queue.py
+./clannad-thai-tool-rs.exe queue
 ```
 
 ---
@@ -66,7 +66,7 @@ The text box is **38 cells wide by 3 lines** (`#WINDOW.000.MOJI_CNT`). The engin
 ### Requirements
 
 - [Rust](https://rustup.rs/) (stable) for `Rust-Tool`
-- Python 3.9+ for the helper scripts
+- Python 3.9+ only if you want to run `sync_to_patch.py` (the build itself needs no Python)
 - [Inno Setup 6](https://jrsoftware.org/isdl.php) if you want to build the installer
 
 ### Building the patch
@@ -90,8 +90,9 @@ This writes `Seen.txt` and `DFRule71.ttf` to the repository root. It always star
 | `clannad-thai-tool-rs.exe compile-all` | Compile every scene containing Thai |
 | `clannad-thai-tool-rs.exe audit` | Check that dialogue slots still line up with the original script |
 | `clannad-thai-tool-rs.exe stats UTF/decompiled_go` | Find Thai clusters missing from the mapping (`--fix` adds them) |
-| `python scene_queue.py` | Rank the remaining scenes, smallest first |
-| `python sync_to_patch.py` | Sync from the working tree into this repo (dry run by default) |
+| `clannad-thai-tool-rs.exe queue` | Rank the remaining scenes, smallest first |
+| `clannad-thai-tool-rs.exe regen-org --apply SEEN####` | Rebuild a scene's `.org` so it carries `#line` — required before compiling any new scene |
+| `python sync_to_patch.py` | Sync from the working tree into this repo (dry run by default) — the only Python script left, and developer-only |
 
 ### Environment variables
 
@@ -117,7 +118,7 @@ docs/                  Documentation and bug-hunt notes
 
 ### Translating a scene
 
-1. Run `python scene_queue.py` and take the smallest scene
+1. Run `./clannad-thai-tool-rs.exe queue` and take the smallest scene
 2. Edit `UTF/decompiled_go/SEEN####.utf` **only**, against `UTF-Original/SEEN####.utf`
 3. Leave the `\{...}` speaker tags alone — the engine resolves them into nameplate text through `#NAMAE` in `Gameexe.ini`
 4. Trailing spaces are load-bearing: that is where the game splices the player's name in
@@ -126,10 +127,10 @@ docs/                  Documentation and bug-hunt notes
 ⚠️ **A scene translated for the first time will be compiled for the first time.** If its `.org` has no `#line` directives, `rlc` auto-numbers the line markers, the VM's line counter desyncs, and the scene either freezes or prints a lone `i`. The tool **refuses to compile** in that case; regenerate the `.org` first:
 
 ```
-python regen_org.py --apply SEEN####
+./clannad-thai-tool-rs.exe regen-org --apply SEEN####
 ```
 
-⚠️ Seven scenes are never rebuilt by the compiler (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) because recompiling them freezes the game. Translating them has no effect; `scene_queue.py` reports them as BLOCKED.
+⚠️ Seven scenes are never rebuilt by the compiler (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) because recompiling them freezes the game. Translating them has no effect; the `queue` command reports them as BLOCKED.
 
 ---
 

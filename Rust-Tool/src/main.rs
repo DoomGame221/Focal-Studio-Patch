@@ -3,6 +3,7 @@ pub mod game_rules;
 pub mod interactive;
 pub mod rlbabel_codegen;
 pub mod resource_audit;
+pub mod scene_tools;
 pub mod ttf_builder;
 pub mod ttf_glyph_composer;
 pub mod ui;
@@ -185,6 +186,50 @@ enum Commands {
         /// `update-font`). A backup of the mapping file is made first.
         #[arg(long)]
         fix: bool,
+    },
+    /// Regenerate a scene's .org from the baseline container with `kprl -d -g`
+    /// so it carries `#line` directives.
+    ///
+    /// Without them rlc auto-numbers the `0a <u16>` line markers from the
+    /// physical .org line, the VM's line counter desyncs, and the scene either
+    /// freezes at a choice or prints a lone `i`. `compile` refuses to build a
+    /// scene whose .org has no `#line`, and this is the fix it points at.
+    ///
+    /// Dry run by default; pass --apply to replace the files.
+    RegenOrg {
+        /// Scenes to regenerate, e.g. SEEN1421 SEEN1504.
+        #[arg(required = true)]
+        scenes: Vec<String>,
+        /// Actually replace the .org files (a .bak copy is made first).
+        #[arg(long)]
+        apply: bool,
+        #[arg(long)]
+        decompiled_dir: Option<PathBuf>,
+    },
+    /// List the untranslated scenes, smallest first, ranked by how many
+    /// dialogue slots still need a translator.
+    ///
+    /// Slots holding only a variable, only punctuation or nothing at all are
+    /// counted separately: a scene can look big and be almost entirely engine
+    /// furniture. `SEEN9801` is 46 slots of which only 12 ever needed a
+    /// translator.
+    Queue {
+        /// How many scenes to list.
+        #[arg(long, default_value_t = 40)]
+        limit: usize,
+        /// List every untranslated scene.
+        #[arg(long)]
+        all: bool,
+        /// List the finished scenes instead.
+        #[arg(long)]
+        done: bool,
+        /// Also write the full table as JSON.
+        #[arg(long)]
+        json: Option<PathBuf>,
+        #[arg(long)]
+        decompiled_dir: Option<PathBuf>,
+        #[arg(long)]
+        reference_dir: Option<PathBuf>,
     },
     /// Validate mapping structure and Thai -> PUA -> Thai round trips.
     Test {
@@ -762,6 +807,23 @@ fn execute(cli: Cli) -> Result<()> {
                 missing.len().saturating_sub(added.len())
             );
         }
+        Commands::RegenOrg {
+            scenes,
+            apply,
+            decompiled_dir,
+        } => {
+            return run_regen_org(&root, scenes, apply, decompiled_dir);
+        }
+        Commands::Queue {
+            limit,
+            all,
+            done,
+            json,
+            decompiled_dir,
+            reference_dir,
+        } => {
+            return run_queue(&root, limit, all, done, json, decompiled_dir, reference_dir);
+        }
         Commands::Test { mapping } => {
             let map = load_mapping(&mapping_path(&root, mapping))?;
             let mut failed = 0;
@@ -1132,7 +1194,7 @@ fn check_line_markers(scene: &str, org_raw: &str) -> Result<()> {
         "{scene}: refusing to compile. Its .org carries no #line directives, so rlc \
          would auto-number the line markers and desync the VM's line counter \
          -- that is the freeze / lone-'i' bug. Regenerate the .org first:\n\n\
-         \x20\x20\x20\x20python regen_org.py --apply {scene}\n\n\
+         \x20\x20\x20\x20clannad-thai-tool-rs.exe regen-org --apply {scene}\n\n\
          then check its marker count against the genuine bytecode. If the scene is \
          already known to play correctly as it is, add it to MARKER_DRIFT_ACCEPTED \
          in main.rs; CLANNAD_TH_ALLOW_MARKER_DRIFT=1 skips the check for one build."
@@ -1413,6 +1475,16 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
     )?;
     let _ = fs::remove_file(&temp_resource);
     let _ = fs::remove_file(&temp_org);
+    // ...and the compiler's own output, which was copied to `{scene}.TXT` and
+    // `.TXT.rl` above and is dead from here on. Only the two SOURCE temporaries
+    // used to be cleaned up, so every build left one `{scene}_temp.TXT` behind
+    // per scene -- 39 of them, ~14 MB, before this was fixed on 2026-09-26.
+    // `.gitignore` kept them out of the repo, which is why it went unnoticed.
+    if temp_binary != final_txt && temp_binary != final_rl {
+        let _ = fs::remove_file(&temp_binary);
+    }
+    let _ = fs::remove_file(opt.decompiled.join(format!("{scene}_temp.TXT")));
+    let _ = fs::remove_file(opt.decompiled.join(format!("{scene}_temp.TXT.rl")));
     ui::say_ok(&format!("Packed \x1b[1;33m{scene}.TXT\x1b[0m into {}", opt.seen.display()));
     Ok(())
 }
@@ -2112,7 +2184,7 @@ fn is_thai(c: char) -> bool {
 fn is_thai_cluster(s: &str) -> bool {
     s.chars().next().map(is_thai).unwrap_or(false)
 }
-fn contains_thai(s: &str) -> bool {
+pub(crate) fn contains_thai(s: &str) -> bool {
     s.chars().any(is_thai)
 }
 fn is_consonant(c: char) -> bool {
@@ -2360,7 +2432,7 @@ enum TextEncoding {
 
 /// `.org` files in a project can be either UTF-8 (the Go disassembler's
 /// format) or legacy CP932.  Preserve the encoding of the file being edited.
-fn decode_text_auto(bytes: &[u8]) -> (String, TextEncoding) {
+pub(crate) fn decode_text_auto(bytes: &[u8]) -> (String, TextEncoding) {
     match std::str::from_utf8(bytes) {
         Ok(text) => (text.to_owned(), TextEncoding::Utf8),
         Err(_) => (decode_sjis(bytes), TextEncoding::ShiftJis),
@@ -2391,7 +2463,7 @@ fn find_bytes(haystack: &[u8], needle: &[u8]) -> Option<usize> {
 // verified the Seen.txt *container* itself against a known-good baseline.
 // ============================================================================
 
-fn timestamp_tag() -> String {
+pub(crate) fn timestamp_tag() -> String {
     let secs = SystemTime::now()
         .duration_since(UNIX_EPOCH)
         .map(|d| d.as_secs())
@@ -2628,7 +2700,7 @@ fn run_process(command: &mut Command) -> Result<String> {
     }
     Ok(text)
 }
-fn read_utf8_lossy(path: &Path) -> Result<String> {
+pub(crate) fn read_utf8_lossy(path: &Path) -> Result<String> {
     Ok(String::from_utf8_lossy(&fs::read(path)?).into_owned())
 }
 fn absolute(p: &Path) -> Result<PathBuf> {
@@ -2853,6 +2925,175 @@ mod tests {
 ///
 /// Without `--fix` it only reports. With `--fix` it rewrites each damaged file
 /// in place after saving a `.pre-audit.bak` next to it.
+/// `regen-org`: rebuild the named scenes' `.org` so they carry `#line`.
+fn run_regen_org(
+    root: &Path,
+    scenes: Vec<String>,
+    apply: bool,
+    decompiled_dir: Option<PathBuf>,
+) -> Result<()> {
+    let decompiled = resolve_decompiled_dir(root, decompiled_dir)?;
+    let kprl = tool_path(None, root, &["kprl16.exe", "kprl.exe"])?;
+    let kfn = tool_path(None, root, &["reallive.kfn"])?;
+    // Always the pristine container: regenerating from our own Seen.txt would
+    // disassemble the Thai we just compiled into it.
+    let baseline = root.join("UTF").join("backup").join("Seen.txt");
+    if !baseline.exists() {
+        return Err(format!(
+            "baseline container not found at {} - it is the build baseline every \
+             regeneration reads from",
+            baseline.display()
+        )
+        .into());
+    }
+
+    let mut refused = 0usize;
+    for name in &scenes {
+        let scene = name.trim().to_ascii_uppercase();
+        let outcome = scene_tools::regen_org(
+            &scene, &kprl, &kfn, &baseline, &decompiled, root, apply,
+        )?;
+        match outcome.refused {
+            Some(reason) => {
+                refused += 1;
+                ui::say_warn(&format!("{}: {reason}", outcome.scene));
+            }
+            None => {
+                let note = if outcome.font_changes.is_empty() {
+                    String::new()
+                } else {
+                    let mut seen: Vec<(u32, u32)> = outcome.font_changes.clone();
+                    seen.sort_unstable();
+                    seen.dedup();
+                    format!(
+                        ", font size {}",
+                        seen.iter()
+                            .map(|(a, b)| format!("{a}->{b}"))
+                            .collect::<Vec<_>>()
+                            .join(", ")
+                    )
+                };
+                println!(
+                    "  {}: {}{} #line directive(s){note}",
+                    outcome.scene,
+                    if apply { "replaced, " } else { "OK, would add " },
+                    outcome.line_directives
+                );
+            }
+        }
+    }
+    println!("\n{}", if apply { "APPLIED" } else { "DRY RUN" });
+    if refused > 0 {
+        return Err(format!("{refused} scene(s) refused - nothing was replaced for those").into());
+    }
+    Ok(())
+}
+
+/// `queue`: list the untranslated scenes, smallest first.
+#[allow(clippy::too_many_arguments)]
+fn run_queue(
+    root: &Path,
+    limit: usize,
+    all: bool,
+    done: bool,
+    json: Option<PathBuf>,
+    decompiled_dir: Option<PathBuf>,
+    reference_dir: Option<PathBuf>,
+) -> Result<()> {
+    let _ = reference_dir; // kept for CLI compatibility; no reference is needed
+    let decompiled = resolve_decompiled_dir(root, decompiled_dir)?;
+    let rows = scene_tools::collect(&decompiled)?;
+
+    let total_slots: usize = rows.iter().map(|r| r.slots).sum();
+    let finished: Vec<&scene_tools::SceneStats> = rows.iter().filter(|r| r.translated()).collect();
+    let todo: Vec<&scene_tools::SceneStats> = rows.iter().filter(|r| !r.translated()).collect();
+    let done_slots: usize = finished.iter().map(|r| r.slots).sum();
+    println!(
+        "scenes: {} translated, {} remaining ({done_slots} of {total_slots} slots done = {:.1}%)",
+        finished.len(),
+        todo.len(),
+        if total_slots == 0 {
+            0.0
+        } else {
+            100.0 * done_slots as f64 / total_slots as f64
+        }
+    );
+    println!();
+
+    let kept: Vec<&scene_tools::SceneStats> = rows.iter().filter(|r| r.kept_english > 0).collect();
+    if !kept.is_empty() {
+        println!("KEPT IN ENGLISH on purpose (counted as done):");
+        for r in &kept {
+            println!("  {} - {} slot(s)", r.scene, r.kept_english);
+        }
+        println!();
+    }
+
+    let blocked: Vec<&scene_tools::SceneStats> = todo.iter().copied().filter(|r| r.blocked).collect();
+    if !blocked.is_empty() {
+        println!(
+            "BLOCKED - the compiler packs these through untouched, so translating them does nothing:"
+        );
+        println!(
+            "  {}",
+            blocked.iter().map(|r| r.scene.as_str()).collect::<Vec<_>>().join(", ")
+        );
+        println!();
+    }
+
+    let mut shown: Vec<&scene_tools::SceneStats> = if done {
+        finished.clone()
+    } else {
+        todo.iter().copied().filter(|r| !r.blocked).collect()
+    };
+    shown.sort_by_key(|r| (r.left, r.chars));
+    if !all {
+        shown.truncate(limit);
+    }
+
+    println!(
+        "{:<4} {:<10} {:>6} {:>6} {:>6} {:>7}  {}",
+        "#", "scene", "slots", "real", "left", "chars", "next English line"
+    );
+    for (n, r) in shown.iter().enumerate() {
+        let first: String = r.first_english.chars().take(42).collect();
+        println!(
+            "{:<4} {:<10} {:>6} {:>6} {:>6} {:>7}  {first}",
+            n + 1,
+            r.scene,
+            r.slots,
+            r.real,
+            r.left,
+            r.chars
+        );
+    }
+
+    if let Some(path) = json {
+        let table: Vec<serde_json::Value> = rows
+            .iter()
+            .map(|r| {
+                serde_json::json!({
+                    "scene": r.scene,
+                    "slots": r.slots,
+                    "thai": r.thai,
+                    "symbolic": r.symbolic,
+                    "blank": r.blank,
+                    "real": r.real,
+                    "left": r.left,
+                    "chars": r.chars,
+                    "kept_english": r.kept_english,
+                    "blocked": r.blocked,
+                    "translated": r.translated(),
+                    "first": r.first_english,
+                })
+            })
+            .collect();
+        fs::write(&path, serde_json::to_string_pretty(&table)?)?;
+        println!("\nwrote {}", path.display());
+    }
+    Ok(())
+}
+
 fn run_resource_audit(
     root: &Path,
     scene: Option<String>,

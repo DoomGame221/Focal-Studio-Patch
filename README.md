@@ -23,7 +23,7 @@
 เล่นเลยช่วงนั้นไปเนื้อเรื่องจะกลับเป็นภาษาอังกฤษ ดูคิวงานที่เหลือได้ด้วย
 
 ```
-python scene_queue.py
+./clannad-thai-tool-rs.exe queue
 ```
 
 ---
@@ -66,7 +66,7 @@ RealLive ซึ่งเป็นเอนจินของเกมไม่�
 ### สิ่งที่ต้องมี
 
 - [Rust](https://rustup.rs/) (stable) สำหรับ `Rust-Tool`
-- Python 3.9 ขึ้นไป สำหรับสคริปต์ช่วยงาน
+- Python 3.9 ขึ้นไป เฉพาะถ้าจะรัน `sync_to_patch.py` (การ build ไม่ต้องใช้ Python)
 - [Inno Setup 6](https://jrsoftware.org/isdl.php) ถ้าจะสร้างตัวติดตั้ง
 
 ### build แพตช์
@@ -90,8 +90,9 @@ cd ..
 | `clannad-thai-tool-rs.exe compile-all` | คอมไพล์ทุกฉากที่มีภาษาไทย |
 | `clannad-thai-tool-rs.exe audit` | ตรวจว่าช่องบทพูดยังตรงกับสคริปต์ต้นฉบับ |
 | `clannad-thai-tool-rs.exe stats UTF/decompiled_go` | หาคลัสเตอร์ไทยที่ยังไม่มีในตาราง (`--fix` เพื่อเพิ่ม) |
-| `python scene_queue.py` | เรียงฉากที่เหลือจากเล็กไปใหญ่ |
-| `python sync_to_patch.py` | ซิงก์จาก Lab มาที่ repo นี้ (ค่าเริ่มต้นเป็นแค่การทดลองรัน) |
+| `clannad-thai-tool-rs.exe queue` | เรียงฉากที่เหลือจากเล็กไปใหญ่ |
+| `clannad-thai-tool-rs.exe regen-org --apply SEEN####` | สร้าง `.org` ใหม่ให้มี `#line` — ต้องทำก่อนคอมไพล์ฉากใหม่ทุกครั้ง |
+| `python sync_to_patch.py` | ซิงก์จาก Lab มาที่ repo นี้ (ค่าเริ่มต้นเป็นแค่การทดลองรัน) — สคริปต์ Python ตัวเดียวที่เหลือ ใช้เฉพาะฝั่งผู้พัฒนา |
 
 ### ตัวแปรสภาพแวดล้อม
 
@@ -117,7 +118,7 @@ docs/                  เอกสารและบันทึกการแ
 
 ### แปลฉากใหม่
 
-1. รัน `python scene_queue.py` แล้วเลือกฉากที่เล็กที่สุด
+1. รัน `./clannad-thai-tool-rs.exe queue` แล้วเลือกฉากที่เล็กที่สุด
 2. แก้ `UTF/decompiled_go/SEEN####.utf` **เท่านั้น** เทียบกับ `UTF-Original/SEEN####.utf`
 3. อย่าแตะแท็กผู้พูด `\{...}` — เอนจินแปลงมันเป็นชื่อบนป้ายเองผ่าน `#NAMAE` ใน `Gameexe.ini`
 4. ช่องว่างท้ายบรรทัดมีความหมาย ตรงนั้นคือจุดที่เกมแทรกชื่อผู้เล่นเข้ามา
@@ -126,10 +127,10 @@ docs/                  เอกสารและบันทึกการแ
 ⚠️ **ฉากที่แปลเป็นครั้งแรกจะถูกคอมไพล์เป็นครั้งแรกด้วย** ถ้า `.org` ของมันไม่มี `#line` directives ตัว `rlc` จะไล่เลข line marker เอง ทำให้ตัวนับบรรทัดของ VM เพี้ยน เกมจะค้างหรือขึ้นตัว `i` โดดๆ เครื่องมือจะ **ปฏิเสธไม่ยอมคอมไพล์** ให้สร้าง `.org` ใหม่ก่อน
 
 ```
-python regen_org.py --apply SEEN####
+./clannad-thai-tool-rs.exe regen-org --apply SEEN####
 ```
 
-⚠️ มีเจ็ดฉากที่คอมไพเลอร์ไม่ยอม build ใหม่ (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) เพราะทำให้เกมค้าง แปลไปก็ไม่มีผล `scene_queue.py` จะขึ้นให้เห็นเป็น BLOCKED
+⚠️ มีเจ็ดฉากที่คอมไพเลอร์ไม่ยอม build ใหม่ (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) เพราะทำให้เกมค้าง แปลไปก็ไม่มีผล คำสั่ง `queue` จะขึ้นให้เห็นเป็น BLOCKED
 
 ---
 
