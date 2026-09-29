@@ -492,7 +492,20 @@ func (o *Output) emitSelectText(loc ast.Loc, raw string) {
 		if err != nil {
 			return
 		}
-		if hasUnsafeUnquotedByte(b) {
+		// QuoteResText frames `#res` dialogue text for the same reason a
+		// select option needs it, and a select option's text comes from the
+		// very same `#res<NNNN>` entries -- so it has to be honoured here
+		// too, not only in the dialogue path.
+		//
+		// It matters even when the text rlc sees is plain: a translation
+		// pipeline may substitute placeholder characters here and patch the
+		// real bytes in afterwards, so the gaiji this flag exists to protect
+		// against is not visible at compile time. That is exactly what broke
+		// CLANNAD SEEN0423 -- its Thai select options patched a 0x40 ('@')
+		// trail byte into an unquoted item and `kprl -d` then aborted with
+		// "readSelect/close: expected '}' (0x7d), got 0x20", losing all but
+		// 261 of the scene's 1,902 line markers.
+		if o.QuoteResText || hasUnsafeUnquotedByte(b) {
 			setQuotes(true)
 		}
 		if quoted {

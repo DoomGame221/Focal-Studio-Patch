@@ -290,6 +290,7 @@
     "จี้": "0xe3c3",
     "จี๊": "0xe419",
     "จึ": "0xe0f6",
+    "จึ๊": "0xe499",
     "จื": "0xE431",
     "จื่": "0xe417",
     "จุ": "0xe0a8",
@@ -1171,12 +1172,12 @@
   "meta": {
     "adv_scale_factor": 0.6,
     "font_size_pt": 256,
-    "pua_end": "0xe498",
+    "pua_end": "0xe499",
     "pua_start": "0xe000",
     "render_scale_factor": 1.45,
     "render_scale_x": 1.45,
     "render_scale_y": 1.25,
-    "total_clusters": 1167
+    "total_clusters": 1168
   },
   "pua_to_cluster": {
     "0xE01C": "ดุ่",
@@ -2345,6 +2346,7 @@
     "0xe495": "จู๊",
     "0xe496": "สู๊",
     "0xe497": "ซี๊",
-    "0xe498": "อึ๊"
+    "0xe498": "อึ๊",
+    "0xe499": "จึ๊"
   }
 }

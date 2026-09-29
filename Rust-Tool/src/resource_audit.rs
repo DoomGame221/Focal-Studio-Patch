@@ -130,9 +130,36 @@ pub fn find_name_insertion_sites(org_text: &str) -> Vec<NameInsertionSite> {
         None
     }
 
+    // The engine splices two kinds of text into the stream with no whitespace
+    // of its own: the player's name (`farcall (9820, 4X)`) and a literal word
+    // (`(9820, 3, special<1>('...'))`, in any of the three spellings the
+    // disassembler uses). Only the first was covered here, so a Thai slot
+    // butting against a WORD splice never got its space and shipped glued --
+    // CLANNAD SEEN0423 printed "Ikkokudouเหรอ?" and "kotatsuหรือไม่ก็..."
+    // in-game on 2026-09-29.
+    fn splices_text(trimmed: &str) -> bool {
+        if trimmed.starts_with("farcall (9820, 4") {
+            return true;
+        }
+        let Some(at) = trimmed.find("(9820,") else {
+            return false;
+        };
+        let head = trimmed[..at].trim_end();
+        if !(head == "farcall" || head == "farcall_with" || head.ends_with('>')) {
+            return false;
+        }
+        let args = trimmed[at + "(9820,".len()..].trim_start();
+        match args.split_once(',') {
+            Some((first, rest)) => {
+                first.trim() == "3" && rest.trim_start().starts_with("special<1>(")
+            }
+            None => false,
+        }
+    }
+
     let mut sites = Vec::new();
     for (i, line) in lines.iter().enumerate() {
-        if !line.trim().starts_with("farcall (9820, 4") {
+        if !splices_text(line.trim()) {
             continue;
         }
         let before = nearest_res_id(&lines, i, -1);

@@ -246,8 +246,13 @@ pub struct SceneStats {
 }
 
 impl SceneStats {
+    /// A BLOCKED scene is never counted as done however much Thai its `.utf`
+    /// holds, because the compiler packs the genuine bytecode through and the
+    /// player sees English. SEEN0423 is fully translated and still counts as
+    /// remaining, which is the honest number: progress here means what reaches
+    /// the player, not what has been typed.
     pub fn translated(&self) -> bool {
-        self.left == 0
+        self.left == 0 && !self.blocked
     }
 }
 

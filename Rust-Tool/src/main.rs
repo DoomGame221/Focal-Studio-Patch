@@ -22,6 +22,24 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 type Result<T> = std::result::Result<T, Box<dyn Error>>;
 
+/// Scenes whose genuine bytecode is packed through untouched, because letting
+/// `rlc` rebuild them produces something the VM (or the disassembler) cannot
+/// read. Thai written into their `.utf` has no effect until the cause is fixed.
+///
+/// `SEEN0423` was on this list for one day, 2026-09-29, until the cause was
+/// found and fixed in rlc: select option text was emitted unquoted, so the
+/// gaiji our byte-patcher writes into it afterwards desynced the block. See
+/// `emitSelectText` in rlc/pkg/codegen/codegen.go.
+///
+/// This list used to be written out three times -- in `compile-all`, in
+/// `compile_scene` and in the `--github` build -- and adding a scene to one of
+/// them silently did nothing, which is exactly what happened when SEEN0423 was
+/// first blocked. Keep it in step with `scene_tools::BLOCKED`.
+pub(crate) const PRESERVE_GENUINE_BYTECODE: [&str; 7] = [
+    "SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820",
+    "SEEN9999",
+];
+
 #[derive(Parser)]
 #[command(name = "clannad-thai-tool")]
 #[command(about = "Standalone CLANNAD Thai script compiler & rlbabel VWF toolchain")]
@@ -436,7 +454,15 @@ fn execute(cli: Cli) -> Result<()> {
             ui::say_ok(&format!("Pre-run backup saved to safe temp directory: {}", pre_run_backup.display()));
 
             let mut scenes = Vec::new();
-            let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+            // SEEN0423 joined this list on 2026-09-29 for a different reason
+            // than the rest: recompiling it produces a `select()` block the
+            // disassembler cannot read back ("readSelect/close: expected '}'
+            // (0x7d), got 0x20"), and only 261 of the genuine 1,902 line
+            // markers survive. **It fails identically when compiled from the
+            // pristine English**, so it is an rlc round-trip defect in this
+            // scene, not a translation problem -- its Thai is finished and
+            // waiting in the .utf for whenever the compiler is fixed.
+            let system_subroutines = PRESERVE_GENUINE_BYTECODE;
             for entry in fs::read_dir(&options.decompiled)? {
                 let path = entry?.path();
                 let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
@@ -1208,7 +1234,7 @@ fn compile_scene(opt: &CompileOptions, supplied: &str) -> Result<()> {
         .replace(".TXT", "")
         .replace(".RL", "");
 
-    let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+    let system_subroutines = PRESERVE_GENUINE_BYTECODE;
     if system_subroutines.contains(&scene.as_str()) {
         println!("{scene}: Preserved genuine system subroutine bytecode (skipping text recompiler to prevent crash/freeze).");
         let final_txt = opt.decompiled.join(format!("{scene}.TXT"));
@@ -3360,7 +3386,7 @@ pub fn run_github_ci_build(root: &Path) -> Result<()> {
     };
 
     let mut scenes = Vec::new();
-    let system_subroutines = ["SEEN0001", "SEEN9032", "SEEN9033", "SEEN9034", "SEEN9075", "SEEN9820", "SEEN9999"];
+    let system_subroutines = PRESERVE_GENUINE_BYTECODE;
     for entry in fs::read_dir(&opt.decompiled)? {
         let path = entry?.path();
         let stem = path.file_stem().and_then(OsStr::to_str).unwrap_or_default();
