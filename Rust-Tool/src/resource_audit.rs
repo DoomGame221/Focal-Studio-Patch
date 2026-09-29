@@ -189,7 +189,12 @@ pub fn find_name_insertion_sites(org_text: &str) -> Vec<NameInsertionSite> {
 /// and the unnamed `op<0:Jmp:00018, 0>` disassembly of the same call, because
 /// they all concatenate onto the same display line -- `SEEN0419` splices the
 /// word "kotatsu" with `farcall_with (9820, 3, special<1>('kotatsu'))`.
-pub fn find_name_interpolation_openers(org_text: &str) -> BTreeSet<u32> {
+/// Maps each opener's resource id to the width the splice will occupy, in
+/// display cells: `None` for a player-name call, whose text is not in the
+/// script, and `Some(cells)` for a literal, whose spelling is right there in
+/// the opcode. Reserving a flat guess for a literal was wrong in both
+/// directions -- 'Dango' is 2.5 cells, 'Bomb a Head' is 5.5.
+pub fn find_name_interpolation_openers(org_text: &str) -> BTreeMap<u32, Option<f64>> {
     // Not every call into 9820 puts text on the line. `(9820, 4,
     // special<0>(N))` sits directly after a resource and is followed by
     // `pause`: it closes the line rather than continuing it, and counting it
@@ -199,31 +204,53 @@ pub fn find_name_interpolation_openers(org_text: &str) -> BTreeSet<u32> {
     //     player-name calls (41, 42, 45, 46, 47).
     //   * `(9820, 3, special<1>('word'))` -- subroutine 3 splices a literal,
     //     e.g. 'Anpan' in SEEN0415 or 'kotatsu' in SEEN0419.
-    fn interpolates(args: &str) -> bool {
+    /// `None` when the call does not interpolate at all; otherwise the width
+    /// to reserve, which is unknown (`None`) for a player name.
+    fn interpolates(args: &str) -> Option<Option<f64>> {
         let args = args.trim();
         match args.split_once(',') {
-            None => args.trim_end_matches(')').trim().parse::<u32>().is_ok(),
+            None => args
+                .trim_end_matches(')')
+                .trim()
+                .parse::<u32>()
+                .ok()
+                .map(|_| None),
             Some((first, rest)) => {
-                first.trim() == "3" && rest.trim_start().starts_with("special<1>(")
+                if first.trim() != "3" {
+                    return None;
+                }
+                let rest = rest.trim_start().strip_prefix("special<1>(")?;
+                // The literal is quoted; anything else is a form we do not
+                // know how to measure, so fall back to the name reservation.
+                let word = rest
+                    .trim_start()
+                    .strip_prefix('\'')
+                    .and_then(|w| w.split_once('\'').map(|(w, _)| w));
+                // Every character the engine splices in here is ASCII, and the
+                // compiler charges ASCII half a cell.
+                Some(word.map(|w| w.chars().count() as f64 * 0.5))
             }
         }
     }
 
     let lines: Vec<&str> = org_text.lines().collect();
-    let mut openers = BTreeSet::new();
+    let mut openers = BTreeMap::new();
     for (i, line) in lines.iter().enumerate() {
         let trimmed = line.trim();
-        let calls_9820 = match trimmed.find("(9820,") {
+        let reserve = match trimmed.find("(9820,") {
             Some(at) => {
                 let head = trimmed[..at].trim_end();
-                (head == "farcall" || head == "farcall_with" || head.ends_with('>'))
-                    && interpolates(&trimmed[at + "(9820,".len()..])
+                if head == "farcall" || head == "farcall_with" || head.ends_with('>') {
+                    interpolates(&trimmed[at + "(9820,".len()..])
+                } else {
+                    None
+                }
             }
-            None => false,
+            None => None,
         };
-        if !calls_9820 {
+        let Some(reserve) = reserve else {
             continue;
-        }
+        };
         // `nearest_res_id` walks back over the `{- kidoku -}` comment that sits
         // between a `#res<>` and the opcode consuming it.
         let mut j = i as isize;
@@ -236,7 +263,7 @@ pub fn find_name_interpolation_openers(org_text: &str) -> BTreeSet<u32> {
             if let Some(rest) = prev.strip_prefix("#res<") {
                 if let Some(close) = rest.find('>') {
                     if let Ok(id) = rest[..close].parse::<u32>() {
-                        openers.insert(id);
+                        openers.insert(id, reserve);
                     }
                 }
                 break;
@@ -244,6 +271,35 @@ pub fn find_name_interpolation_openers(org_text: &str) -> BTreeSet<u32> {
             if !prev.starts_with("{- kidoku") {
                 break;
             }
+        }
+    }
+
+    // A resource followed by `timeExC` and then straight into the NEXT resource
+    // -- no `pause` between them -- also keeps printing on the same display
+    // line; the opcode is only a timed wait sized to the voice clip. SEEN0424
+    // is full of them ("...despite how I might look... " / "and a toilet seat
+    // cover."). Nothing is spliced in, so the reservation is zero width, but
+    // the opener's used width still has to carry, or the continuation starts
+    // counting from column 0 and runs off the line.
+    for (i, line) in lines.iter().enumerate() {
+        let Some(rest) = line.trim().strip_prefix("#res<") else {
+            continue;
+        };
+        let Some(id) = rest.find('>').and_then(|c| rest[..c].parse::<u32>().ok()) else {
+            continue;
+        };
+        if !lines
+            .get(i + 1)
+            .is_some_and(|l| l.trim().starts_with("timeExC"))
+        {
+            continue;
+        }
+        let continues = lines[i + 2..]
+            .iter()
+            .find(|l| !l.trim().starts_with("{- kidoku"))
+            .is_some_and(|l| l.trim().starts_with("#res<"));
+        if continues {
+            openers.entry(id).or_insert(Some(0.0));
         }
     }
     openers
@@ -1228,6 +1284,26 @@ pub fn read_resource(path: &Path) -> std::io::Result<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn interpolation_openers_measure_the_literal_they_splice() {
+        let org = "#res<0012>\r\n\
+            farcall (9820, 41)\r\n\
+            #res<0034>\r\n\
+            op<0:Jmp:00018, 0> (9820, 3, special<1>('Dango'))\r\n\
+            #res<0056>\r\n\
+            op<0:Jmp:00018, 0> (9820, 3, special<1>('Bomb a Head'))\r\n\
+            #res<0078>\r\n\
+            op<0:Jmp:00018, 0> (9820, 4, special<0>(18))\r\n";
+        let openers = find_name_interpolation_openers(org);
+        // A player-name call carries no spelling, so no width.
+        assert_eq!(openers.get(&12), Some(&None));
+        // ASCII is half a cell each: 5 and 11 characters.
+        assert_eq!(openers.get(&34), Some(&Some(2.5)));
+        assert_eq!(openers.get(&56), Some(&Some(5.5)));
+        // `(9820, 4, special<0>(N))` closes a line; it is not an opener.
+        assert!(!openers.contains_key(&78));
+    }
 
     const REFERENCE: &str = "// Resources for SEEN6416.TXT\r\n\
         \r\n\

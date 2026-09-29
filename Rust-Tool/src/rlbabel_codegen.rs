@@ -92,8 +92,15 @@ impl ThaiDictionary {
     }
 
     /// Inserts a word into the Trie.
+    ///
+    /// The key is stored with sara am decomposed, because the wrapper runs
+    /// `decompose_sara_am` over the display text before segmenting it. A word
+    /// list entry spelled with the composed U+0E33 would never match, so every
+    /// word containing it was invisible to the segmenter and got broken
+    /// mid-word at the line end.
     pub fn insert(&mut self, word: &str) {
-        let trimmed = word.trim();
+        let decomposed = decompose_sara_am(word);
+        let trimmed = decomposed.trim();
         if trimmed.is_empty() {
             return;
         }
@@ -107,10 +114,12 @@ impl ThaiDictionary {
         }
     }
 
-    /// Checks if a word exists in the Trie.
+    /// Checks if a word exists in the Trie. Decomposes sara am first so a
+    /// composed spelling finds the key [`Self::insert`] stored.
     pub fn contains(&self, word: &str) -> bool {
+        let decomposed = decompose_sara_am(word);
         let mut node = &self.root;
-        for c in word.chars() {
+        for c in decomposed.chars() {
             match node.children.get(&c) {
                 Some(next) => node = next,
                 None => return false,
@@ -348,6 +357,42 @@ fn next_thai_cluster_len(chars: &[char], start: usize) -> usize {
 }
 
 /// Check if character is an assigned Thai Unicode code point.
+/// Rewrites sara am (U+0E33) as nikhahit + sara aa, moving any tone mark
+/// between them, so text and dictionary keys are spelled the same way. Mirrors
+/// the identical pass the compiler runs over display text before wrapping.
+pub fn decompose_sara_am(text: &str) -> String {
+    const SARA_AM: char = '\u{0E33}';
+    const NIKHAHIT: char = '\u{0E4D}';
+    const SARA_AA: char = '\u{0E32}';
+    let chars: Vec<char> = text.chars().collect();
+    let mut out = String::with_capacity(text.len() + 8);
+    let mut i = 0;
+    while i < chars.len() {
+        if is_consonant(chars[i]) && i + 1 < chars.len() {
+            // Consonant + tone + am, and consonant + am + tone, both land as
+            // consonant + nikhahit + tone + sara aa.
+            if is_tone(chars[i + 1]) && i + 2 < chars.len() && chars[i + 2] == SARA_AM {
+                out.extend([chars[i], NIKHAHIT, chars[i + 1], SARA_AA]);
+                i += 3;
+                continue;
+            }
+            if chars[i + 1] == SARA_AM && i + 2 < chars.len() && is_tone(chars[i + 2]) {
+                out.extend([chars[i], NIKHAHIT, chars[i + 2], SARA_AA]);
+                i += 3;
+                continue;
+            }
+            if chars[i + 1] == SARA_AM {
+                out.extend([chars[i], NIKHAHIT, SARA_AA]);
+                i += 2;
+                continue;
+            }
+        }
+        out.push(chars[i]);
+        i += 1;
+    }
+    out
+}
+
 pub fn is_thai(c: char) -> bool {
     matches!(c, '\u{0E01}'..='\u{0E3A}' | '\u{0E3F}'..='\u{0E5B}')
 }

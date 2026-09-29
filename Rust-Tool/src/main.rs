@@ -11,7 +11,7 @@ pub mod ui;
 use clap::{Parser, Subcommand};
 use encoding_rs::SHIFT_JIS;
 use serde::Deserialize;
-use std::collections::{BTreeSet, HashMap, HashSet};
+use std::collections::{BTreeMap, HashMap, HashSet};
 use std::error::Error;
 use std::ffi::OsStr;
 use std::fs;
@@ -1797,7 +1797,7 @@ fn wrap_cells() -> Option<f64> {
 fn replace_thai_dialogue(
     input: &str,
     map: &Mapping,
-    interpolation_openers: &BTreeSet<u32>,
+    interpolation_openers: &BTreeMap<u32, Option<f64>>,
 ) -> Result<(String, HashMap<Vec<u8>, Vec<u8>>, usize)> {
     let mut counter = 0usize;
     let mut placeholders = HashMap::new();
@@ -1825,14 +1825,17 @@ fn replace_thai_dialogue(
     // The engine splices the protagonist's name between the two and renders
     // the whole run as one line, so the continuation has to keep counting from
     // where the opener left off rather than starting over at zero.
-    let mut carried_cells: Option<f64> = None;
+    // (width the opener's last line already used, width the splice will add).
+    let mut carried_cells: Option<(f64, f64)> = None;
 
     for raw in input.lines() {
         if let Some((prefix, text)) = dialog_line(raw) {
             // Test the RAW line: `dialog_line` trims trailing whitespace, and
             // that trailing space is the whole signal that a name gets spliced
             // in after this resource.
-            let opens_interpolation = {
+            // `Some(cells)` when a splice follows this resource, carrying the
+            // width it will occupy on the line.
+            let opens_interpolation: Option<f64> = {
                 // Test the RAW line: `dialog_line` trims trailing whitespace,
                 // and that trailing space is how the English writes an opener
                 // that a name gets spliced onto.
@@ -1854,16 +1857,25 @@ fn replace_thai_dialogue(
                 // without a trailing space -- but it moves the wrap on ~20
                 // lines across scenes that are already shipped, so that is a
                 // separate change that needs its own play-test.
-                let confirmed_by_script = prefix
+                let scripted_reserve = prefix
                     .trim_start_matches('<')
                     .trim_end_matches('>')
                     .parse::<u32>()
-                    .is_ok_and(|id| interpolation_openers.contains(&id));
+                    .ok()
+                    .and_then(|id| interpolation_openers.get(&id).copied());
+                let confirmed_by_script = scripted_reserve.is_some();
                 // A resource holding a speaker tag and NOTHING else is an
                 // opener regardless: it has no text of its own, so carrying
                 // its zero width forward cannot push anything off the line.
-                (body.len() > trimmed.len() && confirmed_by_script)
-                    || speaker_tag_only(text.trim())
+                if body.len() > trimmed.len() && confirmed_by_script {
+                    // `None` inside means a player name, whose spelling the
+                    // script does not hold.
+                    Some(scripted_reserve.flatten().unwrap_or_else(name_cells))
+                } else if speaker_tag_only(text.trim()) {
+                    Some(name_cells())
+                } else {
+                    None
+                }
             };
             if contains_thai(text) {
                 let mut line = String::new();
@@ -1872,17 +1884,13 @@ fn replace_thai_dialogue(
                 ));
                 let mut ended_at = 0.0f64;
                 if let (Some(max), Some(dict)) = (wrap_at, dictionary.as_ref()) {
-                    let reserved = carried_cells.map_or(0.0, |c| c + name_cells());
+                    let reserved = carried_cells.map_or(0.0, |(used, splice)| used + splice);
                     let (wrapped, used) =
                         wrap_thai_for_display(&processed, map, dict, max, reserved);
                     processed = wrapped;
                     ended_at = used;
                 }
-                carried_cells = if opens_interpolation {
-                    Some(ended_at)
-                } else {
-                    None
-                };
+                carried_cells = opens_interpolation.map(|splice| (ended_at, splice));
                 // `CLANNAD_TH_WRAP_DEBUG=1` shows what the wrapper decided:
                 // each resource's display lines with their cell widths, so a
                 // break that looks wrong in-game can be traced to the line
@@ -1935,7 +1943,7 @@ fn replace_thai_dialogue(
                 lines += 1;
                 continue;
             }
-            carried_cells = if opens_interpolation { Some(0.0) } else { None };
+            carried_cells = opens_interpolation.map(|splice| (0.0, splice));
         } else {
             carried_cells = None;
         }
