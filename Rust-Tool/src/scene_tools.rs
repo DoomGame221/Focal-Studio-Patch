@@ -220,7 +220,11 @@ pub const BLOCKED: &[&str] = &[
 /// `You Are Die!` frames are an arcade game-over card whose joke IS the broken
 /// English, they arrive one English word at a time, and the slide is made out of
 /// the leading ideographic spaces.
-pub const KEPT_ENGLISH: &[(&str, usize)] = &[("SEEN9074", 40)];
+/// SEEN0422 keeps three: Sunohara showing off his English ("I, am, pretty,
+/// dog." / "It's miracle!!"). The joke IS that the English is broken, and
+/// Tomoya's next line says there is too much wrong with it to know where to
+/// start -- rendering it in Thai would leave that line answering nothing.
+pub const KEPT_ENGLISH: &[(&str, usize)] = &[("SEEN9074", 40), ("SEEN0422", 3)];
 
 pub struct SceneStats {
     pub scene: String,

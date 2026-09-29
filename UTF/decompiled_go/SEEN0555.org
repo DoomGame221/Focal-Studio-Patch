@@ -3,7 +3,12 @@
 #file 'SEEN0555.TXT'
 #resource 'SEEN0555.utf'
 
+#line 2
+#line 3
 #entrypoint 000
+#line 4
+#line 5
+#line 6
 goto_unless (!0) @1
 strS[1000] = 'KURO'
 goto @3
@@ -34,155 +39,223 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 7
+#line 8
 
   @4
+#line 9
+#line 10
 bgmFadeOut (3000)
-{- kidoku 001 line 12 -}
+#line 11
+#line 12
+{- kidoku 001 -}
 #res<0000>
-intA[1000] = 20 * 115
+#line 13
+intA[1000] = 27 * 115
 intA[1001] = intA[1000] / 100
 goto_unless (50 <= (intA[1000] % 100)) @5
 intA[1001] += 1
 
   @5
 \size{intA[1001]}
-{- kidoku 002 line 13 -}
+{- kidoku 002 -}
 #res<0001>
 pause
+#line 14
+#line 15
 bgmLoop ('BGM09A')
 intZ[317] = 1
-{- kidoku 003 line 17 -}
+#line 16
+#line 17
+{- kidoku 003 -}
 #res<0002>
-{- kidoku 004 line 17 -}
+{- kidoku 004 -}
 #res<0003>
 pause
-{- kidoku 005 line 18 -}
+#line 18
+{- kidoku 005 -}
 #res<0004>
 pause
-{- kidoku 006 line 19 -}
+#line 19
+{- kidoku 006 -}
 select(#res<0005>, #res<0006>)
 intF[1089] = store
+#line 23
 goto_unless (!intF[1089]) @6
+#line 24
 bgmFadeOut (2000)
-{- kidoku 007 line 26 -}
+#line 25
+#line 26
+{- kidoku 007 -}
 #res<0007>
-{- kidoku 008 line 26 -}
+{- kidoku 008 -}
 #res<0008>
-{- kidoku 009 line 26 -}
+{- kidoku 009 -}
 #res<0009>
 wavPlay ('END')
 pause
+#line 27
 goto @27
+#line 28
 goto @7
+#line 29
 
   @6
 goto_unless (intF[1089] == 1) @7
+#line 30
+#line 31
+#line 32
 
   @7
-{- kidoku 010 line 32 -}
+{- kidoku 010 -}
 #res<0010>
 pause
-{- kidoku 011 line 34 -}
+#line 33
+#line 34
+{- kidoku 011 -}
 select(#res<0011>, #res<0012>)
 intF[1089] = store
+#line 38
 goto_unless (!intF[1089]) @8
+#line 39
 bgmFadeOut (2000)
-{- kidoku 012 line 41 -}
+#line 40
+#line 41
+{- kidoku 012 -}
 #res<0013>
-{- kidoku 013 line 41 -}
+{- kidoku 013 -}
 #res<0014>
-{- kidoku 014 line 41 -}
+{- kidoku 014 -}
 #res<0015>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 42
 goto @27
+#line 43
 goto @9
+#line 44
 
   @8
 goto_unless (intF[1089] == 1) @9
+#line 45
+#line 46
+#line 47
 
   @9
-{- kidoku 015 line 47 -}
+{- kidoku 015 -}
 #res<0016>
 pause
-{- kidoku 016 line 48 -}
+#line 48
+{- kidoku 016 -}
 select(#res<0017>, #res<0018>)
 intF[1089] = store
+#line 52
 goto_unless (!intF[1089]) @10
+#line 53
+#line 54
 goto @11
+#line 55
 
   @10
 goto_unless (intF[1089] == 1) @11
+#line 56
 bgmFadeOut (2000)
-{- kidoku 017 line 57 -}
+#line 57
+{- kidoku 017 -}
 #res<0019>
 pause
+#line 58
 bgmLoop ('BGM16A')
 intZ[324] = 1
-{- kidoku 018 line 60 -}
+#line 59
+#line 60
+{- kidoku 018 -}
 #res<0020>
-{- kidoku 019 line 60 -}
+{- kidoku 019 -}
 #res<0021>
 pause
-{- kidoku 020 line 61 -}
+#line 61
+{- kidoku 020 -}
 #res<0022>
-{- kidoku 021 line 61 -}
+{- kidoku 021 -}
 #res<0023>
 pause
+#line 62
 bgmFadeOut (2000)
-{- kidoku 022 line 63 -}
+#line 63
+{- kidoku 022 -}
 #res<0024>
-{- kidoku 023 line 63 -}
+{- kidoku 023 -}
 #res<0025>
-{- kidoku 024 line 63 -}
+{- kidoku 024 -}
 #res<0026>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 64
 goto @27
+#line 65
+#line 66
+#line 67
 
   @11
 bgmFadeOut (2000)
-{- kidoku 025 line 69 -}
+#line 68
+#line 69
+{- kidoku 025 -}
 #res<0027>
-{- kidoku 026 line 69 -}
+{- kidoku 026 -}
 #res<0028>
 pause
-{- kidoku 027 line 71 -}
+#line 70
+#line 71
+{- kidoku 027 -}
 #res<0029>
 wavPlay ('GABU')
-{- kidoku 028 line 71 -}
+{- kidoku 028 -}
 #res<0030>
-{- kidoku 029 line 71 -}
+{- kidoku 029 -}
 #res<0031>
 pause
-{- kidoku 030 line 73 -}
+#line 72
+#line 73
+{- kidoku 030 -}
 select(#res<0032>, #res<0033>)
 intF[1089] = store
+#line 77
 goto_unless (!intF[1089]) @12
+#line 78
 goto @13
+#line 79
 
   @12
 goto_unless (intF[1089] == 1) @13
-{- kidoku 031 line 80 -}
+#line 80
+{- kidoku 031 -}
 #res<0034>
-{- kidoku 032 line 80 -}
+{- kidoku 032 -}
 #res<0035>
-{- kidoku 033 line 80 -}
+{- kidoku 033 -}
 #res<0036>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 81
 goto @27
+#line 82
+#line 83
+#line 84
 
   @13
 bgmLoop ('BGM28')
 intZ[327] = 1
-{- kidoku 034 line 85 -}
+#line 85
+{- kidoku 034 -}
 #res<0037>
 pause
-{- kidoku 035 line 86 -}
+#line 86
+{- kidoku 035 -}
 #res<0038>
 wavPlay ('BUNG')
 \wait{200}
@@ -190,210 +263,299 @@ wavPlay ('BUNG')
 \wait{200}
 wavPlay ('BUNG')
 pause
-{- kidoku 036 line 88 -}
+#line 87
+#line 88
+{- kidoku 036 -}
 #res<0039>
-{- kidoku 037 line 88 -}
+{- kidoku 037 -}
 #res<0040>
-{- kidoku 038 line 88 -}
+{- kidoku 038 -}
 #res<0041>
 pause
-{- kidoku 039 line 90 -}
+#line 89
+#line 90
+{- kidoku 039 -}
 #res<0042>
 pause
-{- kidoku 040 line 91 -}
+#line 91
+{- kidoku 040 -}
 select(#res<0043>, #res<0044>)
 intF[1089] = store
+#line 95
 goto_unless (!intF[1089]) @14
+#line 96
 goto @15
+#line 97
 
   @14
 goto_unless (intF[1089] == 1) @15
+#line 98
 bgmFadeOut (2000)
-{- kidoku 041 line 99 -}
+#line 99
+{- kidoku 041 -}
 #res<0045>
-{- kidoku 042 line 99 -}
+{- kidoku 042 -}
 #res<0046>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 100
 goto @27
+#line 101
+#line 102
+#line 103
 
   @15
 bgmFadeOut (2000)
-{- kidoku 043 line 104 -}
+#line 104
+{- kidoku 043 -}
 #res<0047>
 wavPlay ('NAKAMA')
 \wait{1500}
 pause
+#line 105
 bgmLoop ('BGM28')
 intZ[327] = 1
-{- kidoku 044 line 106 -}
+#line 106
+{- kidoku 044 -}
 #res<0048>
 pause
-{- kidoku 045 line 107 -}
+#line 107
+{- kidoku 045 -}
 #res<0049>
 pause
-{- kidoku 046 line 109 -}
+#line 108
+#line 109
+{- kidoku 046 -}
 select(#res<0050>, #res<0051>)
 intF[1089] = store
+#line 113
 goto_unless (!intF[1089]) @16
+#line 114
 bgmFadeOut (2000)
-{- kidoku 047 line 116 -}
+#line 115
+#line 116
+{- kidoku 047 -}
 #res<0052>
-{- kidoku 048 line 116 -}
+{- kidoku 048 -}
 #res<0053>
-{- kidoku 049 line 116 -}
+{- kidoku 049 -}
 #res<0054>
 pause
-{- kidoku 050 line 117 -}
+#line 117
+{- kidoku 050 -}
 #res<0055>
-{- kidoku 051 line 117 -}
+{- kidoku 051 -}
 #res<0056>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 118
 goto @27
+#line 119
 goto @17
+#line 120
 
   @16
 goto_unless (intF[1089] == 1) @17
+#line 121
+#line 122
+#line 123
+#line 124
 
   @17
-{- kidoku 052 line 124 -}
+{- kidoku 052 -}
 #res<0057>
 pause
-{- kidoku 053 line 125 -}
+#line 125
+{- kidoku 053 -}
 #res<0058>
 pause
-{- kidoku 054 line 126 -}
+#line 126
+{- kidoku 054 -}
 #res<0059>
 pause
-{- kidoku 055 line 128 -}
+#line 127
+#line 128
+{- kidoku 055 -}
 #res<0060>
-{- kidoku 056 line 128 -}
+{- kidoku 056 -}
 #res<0061>
-{- kidoku 057 line 128 -}
+{- kidoku 057 -}
 #res<0062>
 pause
-{- kidoku 058 line 129 -}
+#line 129
+{- kidoku 058 -}
 #res<0063>
 pause
-{- kidoku 059 line 130 -}
+#line 130
+{- kidoku 059 -}
 #res<0064>
 pause
-{- kidoku 060 line 131 -}
+#line 131
+{- kidoku 060 -}
 select(#res<0065>, #res<0066>)
 intF[1089] = store
+#line 135
 goto_unless (!intF[1089]) @18
+#line 136
+#line 137
 goto @21
+#line 138
 
   @18
 goto_unless (intF[1089] == 1) @21
-{- kidoku 061 line 139 -}
+#line 139
+{- kidoku 061 -}
 #res<0067>
 pause
-{- kidoku 062 line 140 -}
+#line 140
+{- kidoku 062 -}
 select(#res<0068>, #res<0069>, #res<0070>)
 intF[1089] = store
+#line 145
 goto_unless (!intF[1089]) @19
+#line 146
 bgmFadeOut (2000)
-{- kidoku 063 line 147 -}
+#line 147
+{- kidoku 063 -}
 #res<0071>
-{- kidoku 064 line 147 -}
+{- kidoku 064 -}
 #res<0072>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 148
 goto @27
+#line 149
 goto @21
+#line 150
 
   @19
 goto_unless (intF[1089] == 1) @20
-{- kidoku 065 line 151 -}
+#line 151
+{- kidoku 065 -}
 #res<0073>
 pause
+#line 152
 bgmFadeOut (2000)
-{- kidoku 066 line 153 -}
+#line 153
+{- kidoku 066 -}
 #res<0074>
-{- kidoku 067 line 155 -}
+#line 154
+#line 155
+{- kidoku 067 -}
 #res<0075>
-{- kidoku 068 line 155 -}
+{- kidoku 068 -}
 #res<0076>
 wavPlay ('NAKAMA')
 \wait{1500}
 pause
+#line 156
 goto @27
+#line 157
 goto @21
+#line 158
 
   @20
 goto_unless (intF[1089] == 2) @21
+#line 159
 bgmFadeOut (2000)
-{- kidoku 069 line 160 -}
+#line 160
+{- kidoku 069 -}
 #res<0077>
-{- kidoku 070 line 160 -}
+{- kidoku 070 -}
 #res<0078>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 161
 goto @27
+#line 162
+#line 163
+#line 164
+#line 165
+#line 166
 
   @21
 bgmFadeOut (2000)
-{- kidoku 071 line 167 -}
+#line 167
+{- kidoku 071 -}
 #res<0079>
 wavPlay ('UOO')
 \wait{2000}
 \r
-{- kidoku 072 line 169 -}
+#line 168
+#line 169
+{- kidoku 072 -}
 #res<0080>
-{- kidoku 073 line 169 -}
+{- kidoku 073 -}
 #res<0081>
 wavPlay ('SHOURI')
 \wait{1500}
 pause
-{- kidoku 074 line 170 -}
+#line 170
+{- kidoku 074 -}
 #res<0082>
 pause
-{- kidoku 075 line 171 -}
+#line 171
+{- kidoku 075 -}
 #res<0083>
 wavPlay ('NAKAMA')
 \wait{1500}
 pause
+#line 172
 bgmLoop ('BGM15')
 intZ[320] = 1
-{- kidoku 076 line 174 -}
+#line 173
+#line 174
+{- kidoku 076 -}
 #res<0084>
-{- kidoku 077 line 174 -}
+{- kidoku 077 -}
 #res<0085>
 pause
-{- kidoku 078 line 176 -}
+#line 175
+#line 176
+{- kidoku 078 -}
 select(#res<0086>, #res<0087>)
 intF[1089] = store
+#line 180
 goto_unless (!intF[1089]) @22
+#line 181
 bgmFadeOut (2000)
-{- kidoku 079 line 183 -}
+#line 182
+#line 183
+{- kidoku 079 -}
 #res<0088>
-{- kidoku 080 line 183 -}
+{- kidoku 080 -}
 #res<0089>
-{- kidoku 081 line 183 -}
+{- kidoku 081 -}
 #res<0090>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 184
 goto @27
+#line 185
 goto @23
+#line 186
 
   @22
 goto_unless (intF[1089] == 1) @23
+#line 187
+#line 188
 
   @23
 bgmFadeOut (2000)
-{- kidoku 082 line 189 -}
+#line 189
+{- kidoku 082 -}
 #res<0091>
 pause
+#line 190
 bgmLoop ('BGM28')
 intZ[327] = 1
-{- kidoku 083 line 191 -}
+#line 191
+{- kidoku 083 -}
 #res<0092>
 wavPlay ('BUNG')
 \wait{200}
@@ -401,49 +563,67 @@ wavPlay ('BUNG')
 \wait{200}
 wavPlay ('BUNG')
 pause
-{- kidoku 084 line 193 -}
+#line 192
+#line 193
+{- kidoku 084 -}
 #res<0093>
-{- kidoku 085 line 193 -}
+{- kidoku 085 -}
 #res<0094>
-{- kidoku 086 line 193 -}
+{- kidoku 086 -}
 #res<0095>
 pause
-{- kidoku 087 line 195 -}
+#line 194
+#line 195
+{- kidoku 087 -}
 #res<0096>
 pause
-{- kidoku 088 line 196 -}
+#line 196
+{- kidoku 088 -}
 select(#res<0097>, #res<0098>)
 intF[1089] = store
+#line 200
 goto_unless (!intF[1089]) @24
+#line 201
 bgmFadeOut (2000)
-{- kidoku 089 line 202 -}
+#line 202
+{- kidoku 089 -}
 #res<0099>
 wavPlay ('NAKAMA')
 \wait{1500}
 pause
-{- kidoku 090 line 204 -}
+#line 203
+#line 204
+{- kidoku 090 -}
 #res<0100>
-{- kidoku 091 line 204 -}
+{- kidoku 091 -}
 #res<0101>
-{- kidoku 092 line 204 -}
+{- kidoku 092 -}
 #res<0102>
 wavPlay ('END')
 \wait{1500}
 pause
+#line 205
 goto @27
+#line 206
 goto @25
+#line 207
 
   @24
 goto_unless (intF[1089] == 1) @25
+#line 208
+#line 209
 
   @25
 bgmFadeOut (2000)
-{- kidoku 093 line 210 -}
+#line 210
+{- kidoku 093 -}
 #res<0103>
 pause
+#line 211
 bgmLoop ('BGM28')
 intZ[327] = 1
-{- kidoku 094 line 212 -}
+#line 212
+{- kidoku 094 -}
 #res<0104>
 wavPlay ('BUNG')
 \wait{200}
@@ -451,19 +631,26 @@ wavPlay ('BUNG')
 \wait{200}
 wavPlay ('BUNG')
 pause
-{- kidoku 095 line 214 -}
+#line 213
+#line 214
+{- kidoku 095 -}
 #res<0105>
-{- kidoku 096 line 214 -}
+{- kidoku 096 -}
 #res<0106>
-{- kidoku 097 line 214 -}
+{- kidoku 097 -}
 #res<0107>
 pause
+#line 215
 bgmFadeOut (2000)
-{- kidoku 098 line 216 -}
+#line 216
+{- kidoku 098 -}
 #res<0108>
 wavPlay ('NAKAMA')
 \wait{1500}
+#line 217
 msgHide
+#line 218
+#line 219
 strS[1000] = 'BG046'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @26
@@ -473,6 +660,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 220
 intF[1101] = 0
 intF[1102] = 20
 intF[1103] = 0
@@ -487,14 +675,21 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 099 line 222 -}
+#line 221
+#line 222
+{- kidoku 099 -}
 #res<0109>
 pause
-{- kidoku 100 line 223 -}
+#line 223
+{- kidoku 100 -}
 #res<0110>
 pause
+#line 224
+#line 225
 bgmLoop ('BGM08B')
 intZ[313] = 1
+#line 226
+#line 227
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -509,13 +704,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(55500360), special<0>(7))
-{- kidoku 101 line 230 -}
+#line 228
+#line 229
+op<0:Jmp:00018, 0> (9600, 0, special<0>(55500360), special<0>(7))
+#line 230
+{- kidoku 101 -}
 #res<0111>
 pause
-{- kidoku 102 line 231 -}
+#line 231
+{- kidoku 102 -}
 #res<0112>
 pause
+#line 232
+#line 233
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -530,17 +731,25 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(55500380), special<0>(7))
-{- kidoku 103 line 236 -}
+#line 234
+#line 235
+op<0:Jmp:00018, 0> (9600, 0, special<0>(55500380), special<0>(7))
+#line 236
+{- kidoku 103 -}
 #res<0113>
 pause
-farcall_with (9600, 0, special<0>(55500400), special<0>(7))
-{- kidoku 104 line 238 -}
+#line 237
+op<0:Jmp:00018, 0> (9600, 0, special<0>(55500400), special<0>(7))
+#line 238
+{- kidoku 104 -}
 #res<0114>
 pause
-{- kidoku 105 line 239 -}
+#line 239
+{- kidoku 105 -}
 #res<0115>
 pause
+#line 240
+#line 241
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -555,19 +764,32 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9820, 1, special<1>('ACH_GAMEBOOK'), special<0>(20))
+#line 242
+op<0:Jmp:00018, 0> (9820, 1, special<1>('ACH_GAMEBOOK'), special<0>(20))
+#line 243
 rtl
+#line 244
+#line 245
 
   @27
-{- kidoku 106 line 247 -}
+#line 246
+#line 247
+{- kidoku 106 -}
 select(#res<0116>, #res<0117>)
 intF[1089] = store
+#line 251
 goto_unless (!intF[1089]) @28
+#line 252
 goto @4
+#line 253
+#line 254
 goto @30
+#line 255
 
   @28
 goto_unless (intF[1089] == 1) @30
+#line 256
+#line 257
 strS[1000] = 'BG046'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @29
@@ -577,6 +799,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 258
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -591,10 +814,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 107 line 260 -}
+#line 259
+#line 260
+{- kidoku 107 -}
 #res<0118>
 pause
+#line 261
+#line 262
 rtl
+#line 263
+#line 264
+#line 265
+#line 266
+#line 267
 
   @30
 eof
