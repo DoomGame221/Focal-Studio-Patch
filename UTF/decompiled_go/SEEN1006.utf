@@ -4,168 +4,168 @@
 #character '風子'
 #character '＊Ｂ'
 
-<0000> \{\l{A}}Is something wrong, Fu-chan?
-<0001> \l{A} asks as she lets go of Fuko.
-<0002> \{風子}Eh? What do you mean?
-<0003> \{\m{B}}Your reaction was totally different when I did it!
-<0004> \{風子}Yes?
-<0005> \{\l{A}}
-<0006> , don't you feel sorry for her yelling at her like that?
-<0007> \{\m{B}}...Fine. Do whatever you want.
-<0008> Well, gotta do something to warn her...
+<0000> \{\l{A}}เป็นอะไรไปเหรอจ๊ะ ฟูจัง?
+<0001> \l{A} ถามพลางปล่อยฟูโกะออกจากอ้อมกอด
+<0002> \{風子}เอ๊ะ? หมายความว่ายังไงคะ?
+<0003> \{\m{B}}ตอนฉันทำ ปฏิกิริยาเธอไม่เหมือนกันเลยนี่หว่า!
+<0004> \{風子}คะ?
+<0005> \{\l{A}}คุณ 
+<0006>  ไม่สงสารเธอบ้างเหรอคะ ที่ไปตะโกนใส่เธอแบบนั้น?
+<0007> \{\m{B}}...ก็ได้ ตามใจเธอแล้วกัน
+<0008> ก็นะ ต้องทำอะไรสักอย่างเพื่อเตือนเธอ...
 <0009> \s{strS[1011]}
 <0010> \s{strS[1012]}
 <0011> \s{strS[1013]}
 <0012> \s{strS[1014]}
-<0013> Just leave it
-<0014> \{\m{B}}(Making her drink juice with her nose is getting old... Let's try something else...)
-<0015> \{\m{B}}Just wait here for a minute.
-<0016> \{\l{A}}Huh? Ah, sure.
-<0017> Be in awe of my determination going all the way to buy the drinks like this.
-<0018> Upon returning, I immediately proceed to insert the straw into Fuko's nose.
-<0019> \{\l{A}}Er... What are you doing...
-<0020> I ignore \l{A}'s question to focus on making sure the straw goes in as deep as possible. 
-<0021> \{\m{B}}(Okay... I'm gonna do it...)
-<0022> \{\m{B}}Haah!
-<0023> I ready myself and clench the hand gripping the pack of juice.
-<0024> *Pew*
-<0025> \{風子}Mmm-!
-<0026> \{風子}Nose feels strange again!
-<0027> Fuko pushes \l{A} to the side and starts blowing her nose.
-<0028> \{風子}*Ppfffff* *Ppfffff*
-<0029> \{風子}Mmm, it feels kind of itchy, but nothing will come out.
-<0030> \{風子}And for some reason, Fuko's throat is wet.
-<0031> ...I did it\p
-<0032> ... I made her drink it!
-<0033> \{\l{A}}
-<0034> , you're so mean to Fu-chan.
-<0035> \{\m{B}}I'm just messing around. She and I are just this close.
-<0036> \{\m{B}}You just got to know her a few minutes ago, but I've been with her for quite some time.
-<0037> \{\l{A}}If you put it that way, I can't find any reason to object.
-<0038> \{\m{B}}Yep, that's how it is.
-<0039> \{\m{B}}Just wait here for a minute.
-<0040> \{\l{A}}Huh? Ah, sure.
-<0041> Be in awe of my determination going all the way to buy the drinks like this.
-<0042> Upon returning, I immediately proceed to insert the straw into Fuko's nose.
-<0043> \{\l{A}}Er... What are you doing...
-<0044> *Sschlurp*
-<0045> \{風子}Wah...
-<0046> I was too forceful...
-<0047> Having regained her senses, Fuko jumps a step back.
-<0048> \{\m{B}}(Damn... I failed...)
-<0049> \{風子}Nose... feels... strange!
-<0050> \{風子}*Ppfffff* *Ppfffff*
-<0051> \{\l{A}}
-<0052> , you're so mean to Fu-chan.
-<0053> There's a hint of anger in \l{A}'s voice as she watches Fuko desperately blowing her nose.
-<0054> \{\m{B}}I'm just messing around. She and I are just this close.
-<0055> \{\m{B}}You just got to know her a few minutes ago, but I've been with her for quite some time.
-<0056> \{\l{A}}If you put it that way, I can't find any reason to object.
-<0057> \{\m{B}}Yep, that's how it is.
-<0058> \{\m{B}}Just wait here, okay?
-<0059> \{\l{A}}Huh, what are you going to do?
-<0060> \{\m{B}}I have to do something to help her fix this bad habit of hers.
-<0061> I grab Fuko by the shoulders and pull her forward step by step.
-<0062> I take a turn at the corner and leave the tranced-out Fuko at the end of a narrow passageway. I then innocently return to my position in the corridor to wait for her.
+<0013> ช่างมันเถอะ
+<0014> \{\m{B}}(ให้เธอดื่มน้ำผลไม้ทางจมูกมันเริ่มเชยแล้ว... ลองอย่างอื่นดีกว่า...)
+<0015> \{\m{B}}รอตรงนี้แป๊บนึงนะ
+<0016> \{\l{A}}เอ๊ะ? อ๊ะ ค่ะ
+<0017> จงตื่นตะลึงกับความมุ่งมั่นของฉันที่อุตส่าห์เดินไปซื้อเครื่องดื่มถึงขนาดนี้
+<0018> พอกลับมาถึง ฉันก็จัดการเสียบหลอดเข้ารูจมูกของฟูโกะทันที
+<0019> \{\l{A}}เอ่อ... ทำอะไรของคุณคะ...
+<0020> ฉันไม่สนใจคำถามของ \l{A} แล้วตั้งใจดันหลอดให้ลึกที่สุดเท่าที่จะทำได้ 
+<0021> \{\m{B}}(เอาล่ะ... ฉันจะทำแล้วนะ...)
+<0022> \{\m{B}}ฮึบ!
+<0023> ฉันตั้งท่าแล้วบีบมือที่กำกล่องน้ำผลไม้อยู่
+<0024> *ฟิ้ว*
+<0025> \{風子}อื้อออ—!
+<0026> \{風子}จมูกรู้สึกแปลกๆ อีกแล้วค่ะ!
+<0027> ฟูโกะผลัก \l{A} ไปด้านข้างแล้วเริ่มสั่งน้ำมูก
+<0028> \{風子}*ฟืดดด* *ฟืดดด*
+<0029> \{風子}อืมม รู้สึกคันๆ จัง แต่ไม่มีอะไรไหลออกมาเลยค่ะ
+<0030> \{風子}แถมไม่รู้ทำไม... คอของฟูโกะถึงรู้สึกชุ่มชื่นแปลกๆ ด้วยค่ะ
+<0031> ...สำเร็จ\p
+<0032> ... ฉันทำให้เธอดื่มมันได้แล้ว!
+<0033> \{\l{A}}คุณ 
+<0034>  ใจร้ายกับฟูจังจังเลยนะคะ
+<0035> \{\m{B}}ฉันแค่เล่นสนุกน่ะ ฉันกับเธอสนิทกันขนาดนี้เลยนะ
+<0036> \{\m{B}}เธอเพิ่งรู้จักฟูโกะเมื่อไม่กี่นาทีก่อน แต่ฉันอยู่กับเธอมานานพอสมควรแล้ว
+<0037> \{\l{A}}ถ้าพูดแบบนั้น ฉันก็หาเหตุผลมาค้านไม่ได้เลยค่ะ
+<0038> \{\m{B}}อือ มันเป็นแบบนั้นแหละ
+<0039> \{\m{B}}รอตรงนี้แป๊บนึงนะ
+<0040> \{\l{A}}เอ๊ะ? อ๊ะ ค่ะ
+<0041> จงตื่นตะลึงกับความมุ่งมั่นของฉันที่อุตส่าห์เดินไปซื้อเครื่องดื่มถึงขนาดนี้
+<0042> พอกลับมาถึง ฉันก็จัดการเสียบหลอดเข้ารูจมูกของฟูโกะทันที
+<0043> \{\l{A}}เอ่อ... ทำอะไรของคุณคะ...
+<0044> *ฉึบ*
+<0045> \{風子}ว้า...
+<0046> ฉันแรงเกินไป...
+<0047> พอได้สติ ฟูโกะก็กระโดดถอยหลังไปหนึ่งก้าว
+<0048> \{\m{B}}(บ้าเอ๊ย... พลาดแล้ว...)
+<0049> \{風子}จมูก... รู้สึก... แปลกๆ ค่ะ!
+<0050> \{風子}*ฟืดดด* *ฟืดดด*
+<0051> \{\l{A}}คุณ 
+<0052>  ใจร้ายกับฟูจังจังเลยนะคะ
+<0053> มีความโกรธเจืออยู่ในน้ำเสียงของ \l{A} ขณะที่เธอมองฟูโกะสั่งน้ำมูกอย่างสิ้นหวัง
+<0054> \{\m{B}}ฉันแค่เล่นสนุกน่ะ ฉันกับเธอสนิทกันขนาดนี้เลยนะ
+<0055> \{\m{B}}เธอเพิ่งรู้จักฟูโกะเมื่อไม่กี่นาทีก่อน แต่ฉันอยู่กับเธอมานานพอสมควรแล้ว
+<0056> \{\l{A}}ถ้าพูดแบบนั้น ฉันก็หาเหตุผลมาค้านไม่ได้เลยค่ะ
+<0057> \{\m{B}}อือ มันเป็นแบบนั้นแหละ
+<0058> \{\m{B}}รอตรงนี้นะ โอเคไหม?
+<0059> \{\l{A}}เอ๊ะ จะไปทำอะไรเหรอคะ?
+<0060> \{\m{B}}ฉันต้องทำอะไรสักอย่างเพื่อช่วยแก้นิสัยเสียของเธอ
+<0061> ฉันจับไหล่ฟูโกะแล้วดันเธอไปข้างหน้าทีละก้าว
+<0062> ฉันเลี้ยวตรงมุม แล้วทิ้งฟูโกะที่กำลังเหม่อไว้ที่ปลายทางเดินแคบๆ จากนั้นก็กลับมายืนที่เดิมในทางเดินอย่างไม่รู้ไม่ชี้เพื่อรอเธอ
 <0063> \{\m{B}}...
-<0064> \{\m{B}}(It's taking some time...)
-<0065> \{風子}Wah!
-<0066> With her wits once again about her, Fuko runs out of the passageway.
-<0067> \{風子}Fuko was in some strange place just now!
-<0068> \{風子}There was a line of many weirdly-shaped toilet bowls!
-<0069> \{\m{B}}Excellent. You have learned something new. The place you just described is called the male washroom.
-<0070> \{風子}Why was Fuko in such a place?!
-<0071> \{\m{B}}Maybe you just wandered in there without realizing it.
-<0072> \{風子}So that's what happened... Please intervene before something like that happens again.
-<0073> \{\m{B}}How about you stop spacing out instead?
-<0074> \{\l{A}}Did something happen?
-<0075> \{風子}Fuko got really surprised!
-<0076> \{\l{A}}I see. You two seem to be even closer than I expected.
-<0077> \{\m{B}}You got that right.
-<0078> I reply half-assedly just to assure her.
-<0079> \{\m{B}}Just wait here, okay?
-<0080> \{\l{A}}Huh, what are you going to do?
-<0081> \{\m{B}}I have to do something to help her fix this bad habit of hers.
-<0082> I grab Fuko by the shoulders and pull her forward step by step.
-<0083> I knock on the door of one of the rooms on the first floor.
-<0084> No reply. That means no one is inside.
-<0085> After slipping inside the room, I leave Fuko sitting on the innermost chair and go back to the corridor.
-<0086> Everything is ready. I stand in the distance and wait.
-<0087> \{\m{B}}(As usual, she's taking forever...)
-<0088> I notice a teacher descending the staircase. He heads straight to the room where I put Fuko, and enters.
-<0089> I keep on waiting.
+<0064> \{\m{B}}(ใช้เวลานานแฮะ...)
+<0065> \{風子}ว้า!
+<0066> พอได้สติกลับมา ฟูโกะก็วิ่งออกมาจากทางเดินนั้น
+<0067> \{風子}เมื่อกี้ฟูโกะอยู่ในที่แปลกๆ ค่ะ!
+<0068> \{風子}มีโถส้วมรูปร่างประหลาดเรียงกันเป็นแถวเลยค่ะ!
+<0069> \{\m{B}}ยอดเยี่ยม เธอได้เรียนรู้อะไรใหม่แล้ว ที่ที่เธอเพิ่งอธิบายมาเรียกว่าห้องน้ำชาย
+<0070> \{風子}ทำไมฟูโกะถึงไปอยู่ในที่แบบนั้นล่ะคะ?!
+<0071> \{\m{B}}เธออาจจะเดินหลงเข้าไปเองโดยไม่รู้ตัวก็ได้
+<0072> \{風子}อ๋อ เป็นแบบนั้นนี่เอง... ครั้งหน้าช่วยห้ามก่อนที่จะเกิดเรื่องแบบนั้นอีกนะคะ
+<0073> \{\m{B}}เลิกเหม่อลอยก่อนดีไหมล่ะ?
+<0074> \{\l{A}}เกิดอะไรขึ้นเหรอคะ?
+<0075> \{風子}ฟูโกะตกใจมากเลยค่ะ!
+<0076> \{\l{A}}อ๋อค่ะ ดูเหมือนสองคนจะสนิทกันยิ่งกว่าที่ฉันคิดไว้อีกนะคะ
+<0077> \{\m{B}}ถูกของเธอเลย
+<0078> ฉันตอบไปแบบขอไปทีเพื่อให้เธอสบายใจ
+<0079> \{\m{B}}รอตรงนี้นะ โอเคไหม?
+<0080> \{\l{A}}เอ๊ะ จะไปทำอะไรเหรอคะ?
+<0081> \{\m{B}}ฉันต้องทำอะไรสักอย่างเพื่อช่วยแก้นิสัยเสียของเธอ
+<0082> ฉันจับไหล่ฟูโกะแล้วดันเธอไปข้างหน้าทีละก้าว
+<0083> ฉันเคาะประตูห้องหนึ่งที่ชั้นล่าง
+<0084> ไม่มีเสียงตอบ แปลว่าไม่มีใครอยู่ข้างใน
+<0085> หลังจากแอบเข้าไปในห้อง ฉันก็ปล่อยฟูโกะให้นั่งบนเก้าอี้ตัวในสุด แล้วกลับออกมาที่ทางเดิน
+<0086> ทุกอย่างพร้อมแล้ว ฉันยืนรออยู่ห่างๆ
+<0087> \{\m{B}}(เหมือนเคย เธอใช้เวลานานชะมัด...)
+<0088> ฉันสังเกตเห็นอาจารย์คนหนึ่งเดินลงบันไดมา เขาเดินตรงไปที่ห้องที่ฉันเอาฟูโกะไปไว้ แล้วก็เข้าไป
+<0089> ฉันรอต่อไป
 <0090> ......
-<0091> \{風子}Wah!
-<0092> She's coming out.
-<0093> \{\m{B}}What's wrong, Fuko?
-<0094> \{風子}Fuko was in some strange place again!
-<0095> \{風子}Fuko was sitting on a really big soft chair with arm rests!
-<0096> \{風子}It was so comfy, but suddenly there was a bearded old man standing right beside Fuko and smiling!
-<0097> \{風子}It was really creepy!
-<0098> \{\m{B}}Excellent. You have learned something new. That person you just described is the most important individual in this school.
-<0099> \{風子}Huh?
-<0100> \{\m{B}}He's the school principal. And the place you were in is the principal's office.
-<0101> \{風子}Wah... but Fuko used this to hit his head as hard as possible...
-<0102> Sounds like that'd hurt like hell. 
-<0103> \{風子}Seriously though, why was Fuko in such a place...
-<0104> \{\m{B}}Really. Such a mystery.
-<0105> \{風子}So mysterious.
-<0106> \{風子}It's unsettling to think that Fuko may have some weird habit.
-<0107> \{\m{B}}Which you do.
-<0108> \{風子}But Fuko always pays attention to her surroundings, so that's not possible.
-<0109> Listen to what people say, will you?
-<0110> \{\m{B}}I've never met anyone as full of openings as you.
-<0111> \{風子}Impossible. Fuko was born with a cautious instinct.
-<0112> \{\m{B}}Is that so...
-<0113> \{\l{A}}Did something happen?
-<0114> \{風子}Fuko got really surprised!
-<0115> \{\l{A}}I see. You two seem to be even closer than I expected.
-<0116> \{\m{B}}You got that right.
-<0117> I reply half-assedly just to assure her.
-<0118> \{\m{B}}Just wait here, okay?
-<0119> \{\l{A}}Huh, what are you going to do?
-<0120> \{\m{B}}I have to do something to help her fix this bad habit of hers.
-<0121> I grab Fuko by the shoulders and pull her forward step by step.
-<0122> Then I take her to a certain room.
+<0091> \{風子}ว้า!
+<0092> เธอออกมาแล้ว
+<0093> \{\m{B}}เป็นอะไรไปฟูโกะ?
+<0094> \{風子}ฟูโกะไปอยู่ในที่แปลกๆ อีกแล้วค่ะ!
+<0095> \{風子}ฟูโกะนั่งอยู่บนเก้าอี้นุ่มๆ ตัวใหญ่มากที่มีที่เท้าแขนด้วยค่ะ!
+<0096> \{風子}มันสบายมากเลย แต่จู่ๆ ก็มีลุงมีเคราคนหนึ่งมายืนอยู่ข้างๆ ฟูโกะแล้วยิ้มด้วยค่ะ!
+<0097> \{風子}น่าขนลุกมากเลยค่ะ!
+<0098> \{\m{B}}ยอดเยี่ยม เธอได้เรียนรู้อะไรใหม่แล้ว คนที่เธอเพิ่งอธิบายมาคือบุคคลสำคัญที่สุดในโรงเรียนนี้
+<0099> \{風子}เอ๊ะคะ?
+<0100> \{\m{B}}เขาคือผู้อำนวยการโรงเรียน ส่วนที่ที่เธอไปอยู่คือห้องผู้อำนวยการ
+<0101> \{風子}ว้า... แต่ฟูโกะเอาอันนี้ฟาดหัวเขาไปเต็มแรงเลยค่ะ...
+<0102> ฟังดูแล้วน่าจะเจ็บน่าดู 
+<0103> \{風子}แต่เอาจริงๆ ทำไมฟูโกะถึงไปอยู่ในที่แบบนั้นนะคะ...
+<0104> \{\m{B}}จริงด้วย ปริศนาจริงๆ
+<0105> \{風子}ลึกลับมากเลยค่ะ
+<0106> \{風子}คิดแล้วก็ไม่สบายใจเลย ว่าฟูโกะอาจจะมีนิสัยแปลกๆ อยู่
+<0107> \{\m{B}}ซึ่งเธอมี
+<0108> \{風子}แต่ฟูโกะใส่ใจสิ่งรอบตัวตลอดเวลานะคะ เพราะงั้นเป็นไปไม่ได้ค่ะ
+<0109> ฟังที่คนอื่นพูดบ้างสิ
+<0110> \{\m{B}}ฉันไม่เคยเจอใครที่เผลอเรอเท่าเธอมาก่อนเลย
+<0111> \{風子}เป็นไปไม่ได้ค่ะ ฟูโกะเกิดมาพร้อมสัญชาตญาณระแวดระวัง
+<0112> \{\m{B}}อย่างนั้นเหรอ...
+<0113> \{\l{A}}เกิดอะไรขึ้นเหรอคะ?
+<0114> \{風子}ฟูโกะตกใจมากเลยค่ะ!
+<0115> \{\l{A}}อ๋อค่ะ ดูเหมือนสองคนจะสนิทกันยิ่งกว่าที่ฉันคิดไว้อีกนะคะ
+<0116> \{\m{B}}ถูกของเธอเลย
+<0117> ฉันตอบไปแบบขอไปทีเพื่อให้เธอสบายใจ
+<0118> \{\m{B}}รอตรงนี้นะ โอเคไหม?
+<0119> \{\l{A}}เอ๊ะ จะไปทำอะไรเหรอคะ?
+<0120> \{\m{B}}ฉันต้องทำอะไรสักอย่างเพื่อช่วยแก้นิสัยเสียของเธอ
+<0121> ฉันจับไหล่ฟูโกะแล้วดันเธอไปข้างหน้าทีละก้าว
+<0122> แล้วก็พาเธอไปที่ห้องห้องหนึ่ง
 <0123> ......
 <0124> ......
 <0125> ......
-<0126> It's taking quite a long time...
-<0127> \{風子}Mmm!
-<0128> She's finally coming out.
-<0129> \{\m{B}}What's wrong, Fuko?
-<0130> \{風子}Fuko was in some strange place again!
-<0131> \{風子}There were a lot of old books all around the place!
-<0132> \{\m{B}}I see. That place is called the reference room.
-<0133> \{風子}Suddenly a cup of coffee appeared in front of Fuko!
-<0134> \{風子}Then there was this girl. The top of her head looked like the antenna of a demon detector. She was looking and smiling at Fuko!
-<0135> \{風子}When Fuko told her Fuko could only drink really sweet coffee, she put a lot of sugar into the cup.
-<0136> \{風子}Then she kept on watching as Fuko drank the coffee.
-<0137> \{風子}Then it felt really comfy there! Nothing else seemed to matter anymore!
-<0138> \{風子}Just a few more minutes and Fuko would have become a person without any purpose or goal in life!
-<0139> \{風子}Haa...haa... That was so scary...
-<0140> \{風子}It was such a dangerous place! Too relaxing!
-<0141> \{\m{B}}My goodness, that sounds terrible.
-<0142> \{風子}Seriously though, since when did Fuko start doing things like the 
-<0143> ?
-<0144> \{風子}Fuko's become quite a reckless adventurer.
-<0145> \{\m{B}}Totally.
-<0146> \{\l{A}}Did something happen?
-<0147> \{風子}Fuko was adventuring in some really dangerous place!
-<0148> \{\l{A}}I see. You two seem to be even closer than I expected.
-<0149> \{\m{B}}You got that right.
-<0150> I reply half-assedly just to assure her.
-<0151> \{\m{B}}(This is overdone already... Let's try something else...)
-<0152> I would need \l{A}'s help to do this. Too much bother...
-<0153> Let's try something else.
-<0154> I already said it's impossible!
-<0155> It's not possible since she doesn't have the carving in her hands.
-<0156> I already said she's not holding anything!
-<0157> \{\l{A}}Is something wrong, Fu-chan?
-<0158> Fuko's stillness makes \l{A} let go of her and ask.
-<0159> \{風子}Not really.
-<0160> \{\m{B}}Your reaction was totally different when I did it!
-<0161> \{風子}Yes?
-<0162> \{\l{A}}
-<0163> , don't you feel sorry for her, yelling at her like that?
-<0164> \{\m{B}}...Fine. Do whatever you want.
+<0126> ใช้เวลานานพอสมควรเลยแฮะ...
+<0127> \{風子}อื้อ!
+<0128> ในที่สุดเธอก็ออกมา
+<0129> \{\m{B}}เป็นอะไรไปฟูโกะ?
+<0130> \{風子}ฟูโกะไปอยู่ในที่แปลกๆ อีกแล้วค่ะ!
+<0131> \{風子}มีหนังสือเก่าๆ เต็มไปหมดทั่วห้องเลยค่ะ!
+<0132> \{\m{B}}อ๋อ ที่นั่นเรียกว่าห้องเอกสารอ้างอิง
+<0133> \{風子}จู่ๆ ก็มีกาแฟถ้วยหนึ่งโผล่มาตรงหน้าฟูโกะค่ะ!
+<0134> \{風子}แล้วก็มีผู้หญิงคนหนึ่ง ผมบนหัวเธอดูเหมือนเสาอากาศเครื่องตรวจจับปีศาจ เธอมองฟูโกะแล้วยิ้มด้วยค่ะ!
+<0135> \{風子}พอฟูโกะบอกว่าดื่มได้แค่กาแฟหวานมากๆ เธอก็ใส่น้ำตาลลงไปในถ้วยเยอะมากเลยค่ะ
+<0136> \{風子}แล้วเธอก็เฝ้ามองฟูโกะดื่มกาแฟจนหมด
+<0137> \{風子}แล้วตรงนั้นก็รู้สึกสบายมากเลยค่ะ! เหมือนไม่มีอะไรสำคัญอีกต่อไปแล้ว!
+<0138> \{風子}อีกแค่ไม่กี่นาที ฟูโกะคงกลายเป็นคนที่ไม่มีจุดหมายหรือเป้าหมายในชีวิตไปแล้วค่ะ!
+<0139> \{風子}ฮะ...ฮะ... น่ากลัวมากเลยค่ะ...
+<0140> \{風子}เป็นที่ที่อันตรายมากเลยค่ะ! ผ่อนคลายเกินไป!
+<0141> \{\m{B}}โอ้โห ฟังดูแย่จริงๆ
+<0142> \{風子}แต่เอาจริงๆ ฟูโกะเริ่มทำอะไรแบบ 
+<0143>  ตั้งแต่เมื่อไหร่กันคะ?
+<0144> \{風子}ฟูโกะกลายเป็นนักผจญภัยที่บ้าบิ่นไปแล้วค่ะ
+<0145> \{\m{B}}เห็นด้วยสุดๆ
+<0146> \{\l{A}}เกิดอะไรขึ้นเหรอคะ?
+<0147> \{風子}ฟูโกะไปผจญภัยในที่ที่อันตรายมากมาค่ะ!
+<0148> \{\l{A}}อ๋อค่ะ ดูเหมือนสองคนจะสนิทกันยิ่งกว่าที่ฉันคิดไว้อีกนะคะ
+<0149> \{\m{B}}ถูกของเธอเลย
+<0150> ฉันตอบไปแบบขอไปทีเพื่อให้เธอสบายใจ
+<0151> \{\m{B}}(อันนี้ก็เล่นจนเบื่อแล้ว... ลองอย่างอื่นดีกว่า...)
+<0152> เรื่องนี้ฉันต้องขอความช่วยเหลือจาก \l{A} ด้วย ยุ่งยากเกินไป...
+<0153> ลองอย่างอื่นดีกว่า
+<0154> ก็บอกแล้วไงว่าเป็นไปไม่ได้!
+<0155> เป็นไปไม่ได้เพราะเธอไม่ได้ถืองานแกะสลักอยู่ในมือ
+<0156> ก็บอกแล้วไงว่าเธอไม่ได้ถืออะไรอยู่!
+<0157> \{\l{A}}เป็นอะไรไปเหรอจ๊ะ ฟูจัง?
+<0158> ความนิ่งของฟูโกะทำให้ \l{A} ปล่อยเธอออกแล้วถาม
+<0159> \{風子}เปล่าค่ะ
+<0160> \{\m{B}}ตอนฉันทำ ปฏิกิริยาเธอไม่เหมือนกันเลยนี่หว่า!
+<0161> \{風子}คะ?
+<0162> \{\l{A}}คุณ 
+<0163>  ไม่สงสารเธอบ้างเหรอคะ ที่ไปตะโกนใส่เธอแบบนั้น?
+<0164> \{\m{B}}...ก็ได้ ตามใจเธอแล้วกัน

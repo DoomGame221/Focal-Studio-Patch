@@ -9,169 +9,169 @@
 #character '風子'
 
 <0000> ......
-<0001> What's this feeling...
-<0002> I feel like I've been having a long dream.
-<0003> But what kind of dream was it?
-<0004> The only things that remain are vague sensations.
-<0005> Something warm... \p
-<0006> tranquil... \p
-<0007> and ever so delightful...
-<0008> And yet, it's aching deep inside my heart...
-<0009> It's that kind of dream.
-<0010> In the dream... I was together with someone.
-<0011> Does that mean... I'm all alone now that I've awakened?
-<0012> No...
-<0013> \{\m{B}}(I still have \l{A}...)
-<0014> That's right, I have to go see her.
-<0015> As long as I'm with her, I can find peace.
-<0016> I'm going to tell her about my long dream.
-<0017> And then, she's going to put me at ease... again.
-<0018> \{\m{B}}'Sup.
-<0019> \{早苗}Oh, dear, aren't you early today.
-<0020> \{\m{B}}Well... I stayed at school overnight... My body is aching all over now...
-<0021> \{早苗}If you had told me, I could have let you sleep here.
-<0022> \{\m{B}}Just a part of the delinquent life.
-<0023> \{早苗}It must be quite a hard life.
-<0024> \{\m{B}}Yeah.
-<0025> \{\m{B}}Is \l{A} up yet?
-<0026> \{早苗}Yes, she's about to finish her breakfast.
-<0027> \l{A} isn't lying down like yesterday.
-<0028> She's getting better. That's a relief.
+<0001> ความรู้สึกนี้มันอะไรกันนะ...
+<0002> ฉันรู้สึกเหมือนเพิ่งฝันยาวๆ ไป
+<0003> แต่มันเป็นฝันแบบไหนกันนะ?
+<0004> สิ่งเดียวที่เหลืออยู่คือความรู้สึกเลือนราง
+<0005> อะไรบางอย่างที่อบอุ่น... \p
+<0006> สงบ... \p
+<0007> และน่ารื่นรมย์เหลือเกิน...
+<0008> แต่ถึงอย่างนั้น มันก็ปวดร้าวอยู่ลึกๆ ในใจ...
+<0009> เป็นความฝันแบบนั้นแหละ
+<0010> ในความฝันนั้น... ฉันอยู่กับใครบางคน
+<0011> แปลว่า... ตอนตื่นขึ้นมาฉันอยู่ตัวคนเดียวแล้วเหรอ?
+<0012> ไม่สิ...
+<0013> \{\m{B}}(ฉันยังมี \l{A} อยู่...)
+<0014> ใช่แล้ว ฉันต้องไปหาเธอ
+<0015> ตราบใดที่อยู่กับเธอ ฉันก็สงบใจได้
+<0016> ฉันจะเล่าเรื่องความฝันยาวๆ ของฉันให้เธอฟัง
+<0017> แล้วเธอก็จะทำให้ฉันสบายใจ... อีกครั้ง
+<0018> \{\m{B}}หวัดดีครับ
+<0019> \{早苗}อ้าว วันนี้มาเช้าจังเลยนะคะ
+<0020> \{\m{B}}เอ่อ... ผมนอนค้างที่โรงเรียนน่ะครับ... ตอนนี้ปวดเมื่อยไปทั้งตัวเลย
+<0021> \{早苗}ถ้าบอกกันไว้ก่อน ก็ให้นอนที่นี่ได้นะคะ
+<0022> \{\m{B}}ก็เป็นส่วนหนึ่งของชีวิตเด็กเกเรน่ะครับ
+<0023> \{早苗}คงเป็นชีวิตที่ลำบากน่าดูเลยนะคะ
+<0024> \{\m{B}}ครับ
+<0025> \{\m{B}}\l{A} ตื่นหรือยังครับ?
+<0026> \{早苗}ค่ะ กำลังจะทานข้าวเช้าเสร็จพอดี
+<0027> \l{A} ไม่ได้นอนอยู่เหมือนเมื่อวาน
+<0028> เธอดีขึ้นแล้ว โล่งอกไปที
 <0029> \{\m{B}}\l{A}...
 <0030> \{\l{A}}
 <0031> ...
-<0032> \{\m{B}}How do you feel?
-<0033> \{\l{A}}Better than usual.
-<0034> \{\m{B}}I see... That's good to hear.
-<0035> \l{A} is holding something in her hands.
-<0036> \{\m{B}}What is that?
-<0037> \{\l{A}}What do you think it is?
-<0038> It's... something made of wood.
-<0039> I must have seen it somewhere before.
-<0040> \{\l{A}}I feel so at ease just by looking at it.
-<0041> \{\l{A}}I feel so relaxed.
-<0042> \{\m{B}}Then it must be some sort of a charm.
-<0043> \{\l{A}}Yeah.
-<0044> \{\m{B}}So, where did you find it?
-<0045> \{\l{A}}It was next to my pillow.
-<0046> \{\l{A}}Maybe it's a present from someone.
-<0047> \{\m{B}}Well, that 'someone' must be either Sanae-san or the old man.
-<0048> \{\l{A}}No, they both said it wasn't them.
-<0049> \{\l{A}}And Mom and Dad each have one, too.
-<0050> \{\m{B}}Hmph...
-<0051> \{\l{A}}It's so cute... Ehehe.
-<0052> \l{A} embraces the thing.
-<0053> For some reason, it makes me feel so peaceful.
-<0054> And I don't know since when, but...
-<0055> \l{A} and I are grasping each other's hand.
-<0056> \{\l{A}}We are... holding hands.
-<0057> \{\m{B}}Looks like that...
-<0058> \{古河}I'm sorry... I wonder when they became like this.
-<0059> \{渚}I wonder when they became like this...
-<0060> \{\l{A}}So mysterious...
-<0061> \{\m{B}}Yeah...
-<0062> \{\l{A}}Can we stay like this just a bit more...
-<0063> \{\m{B}}Yeah.
+<0032> \{\m{B}}รู้สึกยังไงบ้าง?
+<0033> \{\l{A}}ดีกว่าปกติเลยล่ะค่ะ
+<0034> \{\m{B}}อ๋อ... ดีใจที่ได้ยินแบบนั้น
+<0035> \l{A} ถืออะไรบางอย่างอยู่ในมือ
+<0036> \{\m{B}}นั่นอะไรน่ะ?
+<0037> \{\l{A}}คิดว่ามันคืออะไรคะ?
+<0038> มันคือ... อะไรบางอย่างที่ทำจากไม้
+<0039> ฉันต้องเคยเห็นมันที่ไหนสักแห่งแน่ๆ
+<0040> \{\l{A}}แค่มองมันฉันก็รู้สึกสบายใจมากเลยค่ะ
+<0041> \{\l{A}}รู้สึกผ่อนคลายมากเลย
+<0042> \{\m{B}}งั้นมันคงเป็นเครื่องรางอะไรสักอย่าง
+<0043> \{\l{A}}ค่ะ
+<0044> \{\m{B}}แล้วไปเจอมันที่ไหนล่ะ?
+<0045> \{\l{A}}มันอยู่ข้างหมอนฉันค่ะ
+<0046> \{\l{A}}อาจจะเป็นของขวัญจากใครสักคนก็ได้นะคะ
+<0047> \{\m{B}}ก็ "ใครสักคน" นั่นต้องเป็นคุณซานาเอะไม่ก็ลุงแกแน่ๆ
+<0048> \{\l{A}}ไม่ใช่ค่ะ ทั้งสองคนบอกว่าไม่ใช่ฝีมือตัวเอง
+<0049> \{\l{A}}แล้วพ่อกับแม่ก็มีคนละอันด้วยค่ะ
+<0050> \{\m{B}}หืม...
+<0051> \{\l{A}}น่ารักจังเลย... เอเฮเฮ
+<0052> \l{A} กอดเจ้าสิ่งนั้นไว้
+<0053> ไม่รู้ทำไม มันทำให้ฉันรู้สึกสงบมากเลย
+<0054> แล้วก็ไม่รู้ตั้งแต่เมื่อไหร่ แต่ว่า...
+<0055> \l{A} กับฉันกำลังจับมือกันอยู่
+<0056> \{\l{A}}เรา... จับมือกันอยู่นะคะ
+<0057> \{\m{B}}ดูเหมือนจะอย่างนั้น...
+<0058> \{古河}ขอโทษค่ะ... ไม่รู้ว่าเป็นแบบนี้ตั้งแต่เมื่อไหร่นะคะ
+<0059> \{渚}ไม่รู้ว่าเป็นแบบนี้ตั้งแต่เมื่อไหร่เลยนะคะ...
+<0060> \{\l{A}}ลึกลับจังเลย...
+<0061> \{\m{B}}อือ...
+<0062> \{\l{A}}อยู่แบบนี้ต่ออีกสักหน่อยได้ไหมคะ...
+<0063> \{\m{B}}อือ
 <0064> \{\m{B}}...
-<0065> Suddenly, I feel like I just heard someone talking.
-<0066> \{\m{B}}...Hm?
-<0067> \{\m{B}}Did you just say something?
-<0068> \{\l{A}}Not really.
-<0069> \{\m{B}}I see.
+<0065> จู่ๆ ฉันก็รู้สึกเหมือนเพิ่งได้ยินใครบางคนพูด
+<0066> \{\m{B}}...หือ?
+<0067> \{\m{B}}เมื่อกี้พูดอะไรหรือเปล่า?
+<0068> \{\l{A}}เปล่านะคะ
+<0069> \{\m{B}}อ๋อ
 <0070> ......
-<0071> I think the voice said...
-<0072> "Thank you very much..."\wait{600}
-<0073> \ and that's it.
-<0074> With our hands still together, I keep gazing at the wooden sculpture \l{A} is embracing.
-<0075> I climb the slope to school alone.
-<0076> As I get closer to school, the increasing number of students makes my steps feel duller and duller.
-<0077> I vacantly look down at the courtyard from the corridor.
-<0078> A teacher is there.
-<0079> ...It's Koumura.
-<0080> He's working on something all by himself.
-<0081> The boredom makes me turn my feet around and swim against the flow of students. 
-<0082> As I come closer, Koumura stands up and starts stretching his waist.
-<0083> \{\m{B}}Yo. Grandpop, what are you doing there? 
-<0084> \{幸村}Can't you tell just by looking...?
-<0085> A long white cloth lies on the ground next to him. It's a drop banner.
-<0086> The words on the banner must have been what he was working on. It says "Congratulations on your wedding"...
-<0087> ...in excellent penmanship.
-<0088> \{\m{B}}Heh. So someone is getting married?
-<0089> \{幸村}What a strange thing to ask...
-<0090> \{幸村}Or are you already going senile at such a young age?
-<0091> \{\m{B}}That sure hurts, coming from you.
-<0092> \{幸村}Hmm, then try to remember.
-<0093> I fix my eyes on the banner.
+<0071> ฉันคิดว่าเสียงนั้นพูดว่า...
+<0072> "ขอบคุณมากค่ะ..."\wait{600}
+<0073> \ แค่นั้นแหละ
+<0074> มือเรายังจับกันอยู่ ฉันเฝ้ามองงานแกะสลักไม้ที่ \l{A} กอดไว้ต่อไป
+<0075> ฉันเดินขึ้นเนินไปโรงเรียนคนเดียว
+<0076> ยิ่งเข้าใกล้โรงเรียน จำนวนนักเรียนที่มากขึ้นก็ยิ่งทำให้ก้าวเท้าของฉันหนักอึ้งขึ้นเรื่อยๆ
+<0077> ฉันมองลงไปที่ลานกลางโรงเรียนจากทางเดินอย่างเหม่อลอย
+<0078> มีอาจารย์คนหนึ่งอยู่ตรงนั้น
+<0079> ...เป็นโคมุระ
+<0080> เขากำลังทำอะไรบางอย่างอยู่คนเดียว
+<0081> ความเบื่อทำให้ฉันหันเท้ากลับแล้วเดินสวนกระแสนักเรียน 
+<0082> พอเข้าไปใกล้ โคมุระก็ลุกขึ้นยืนแล้วเริ่มยืดเอว
+<0083> \{\m{B}}หวัดดีครับ คุณปู่ มาทำอะไรอยู่ตรงนั้นน่ะครับ? 
+<0084> \{幸村}มองก็รู้แล้วไม่ใช่หรือ...?
+<0085> ผ้าขาวผืนยาววางอยู่บนพื้นข้างๆ เขา เป็นป้ายผ้า
+<0086> ตัวหนังสือบนป้ายคงเป็นสิ่งที่เขากำลังทำอยู่ เขียนว่า "ขอแสดงความยินดีในพิธีสมรส"...
+<0087> ...ด้วยลายมือที่งดงามมาก
+<0088> \{\m{B}}เฮอะ มีใครจะแต่งงานเหรอครับ?
+<0089> \{幸村}ถามอะไรแปลกๆ นะ...
+<0090> \{幸村}หรือว่าอายุยังน้อยแต่ความจำเสื่อมเสียแล้ว?
+<0091> \{\m{B}}โดนคุณปู่ว่าแบบนั้นมันเจ็บนะครับ
+<0092> \{幸村}อืม งั้นก็ลองนึกดูสิ
+<0093> ฉันเพ่งสายตาไปที่ป้ายผ้า
 <0094> \{\m{B}}...
-<0095> Suddenly... a woman's name floats up in my mind.
-<0096> \{\m{B}}...Kouko-san.
-<0097> \{幸村}Hm, that's right.
-<0098> That's it...
-<0099> Yeah, that's it.
-<0100> Tomorrow is Kouko-san's wedding.
-<0101> We have been making preparations for it to be held in this school.
-<0102> How could I forget something so important?
-<0103> I really like her. I should congratulate her properly.
-<0104> \{\m{B}}Still, I don't understand.
-<0105> \{幸村}Hm... About what?
-<0106> \{\m{B}}Why am I so determined to congratulate her?
-<0107> \{幸村}You sure like to ask strange things...
-<0108> \{幸村}I thought you were close to her...?
-<0109> In the first place...
-<0110> How did I come to know Kouko-san...?
-<0111> Right... \l{A} introduced her to me.
-<0112> She's the teacher \l{A} respects most.
-<0113> But there should be...
-<0114> Someone else there...
-<0115> \l{A}, me, Kouko-san...
-<0116> There weren't just the three of us.
-<0117> \{\m{B}}There was... another person.
-<0118> \{幸村}Hmm...
+<0095> จู่ๆ... ชื่อของผู้หญิงคนหนึ่งก็ลอยขึ้นมาในหัว
+<0096> \{\m{B}}...คุณโคโกะ
+<0097> \{幸村}อืม ถูกต้อง
+<0098> ใช่แล้ว...
+<0099> ใช่ ถูกต้องแล้ว
+<0100> พรุ่งนี้คือพิธีแต่งงานของคุณโคโกะ
+<0101> เราเตรียมงานกันมาเพื่อให้จัดขึ้นในโรงเรียนนี้
+<0102> ฉันลืมเรื่องสำคัญขนาดนี้ไปได้ยังไง?
+<0103> ฉันชอบเธอมากเลยนะ ต้องไปแสดงความยินดีให้ดีๆ สิ
+<0104> \{\m{B}}แต่ผมก็ยังไม่เข้าใจอยู่ดีครับ
+<0105> \{幸村}อืม... เรื่องอะไรหรือ?
+<0106> \{\m{B}}ทำไมผมถึงตั้งใจจะไปแสดงความยินดีกับเธอขนาดนี้ล่ะครับ?
+<0107> \{幸村}เธอชอบถามอะไรแปลกๆ จริงๆ นะ...
+<0108> \{幸村}ครูนึกว่าเธอสนิทกับเขาเสียอีกนะ...?
+<0109> ตั้งแต่แรกเลย...
+<0110> ฉันมารู้จักคุณโคโกะได้ยังไงนะ...?
+<0111> ใช่แล้ว... \l{A} เป็นคนแนะนำให้รู้จัก
+<0112> เธอเป็นครูที่ \l{A} เคารพมากที่สุด
+<0113> แต่มันน่าจะมี...
+<0114> อีกคนหนึ่งอยู่ตรงนั้น...
+<0115> \l{A} ฉัน คุณโคโกะ...
+<0116> มันไม่ได้มีแค่สามคน
+<0117> \{\m{B}}มี... อีกคนหนึ่งด้วย
+<0118> \{幸村}อืม...
 <0119> \{幸村}...
-<0120> \{幸村}Shouldn't that be...
-<0121> \{幸村}Her little sister?
-<0122> Koumura responds, still looking down at the banner he's finished writing on.
-<0123> \{幸村}Hmm... Not bad.
-<0124> Satisfied with his own work, he starts to clean up the tools lying on the ground.
-<0125> Finally, he folds up the banner and stands up.
-<0126> \{幸村}...I'll be going now.
-<0127> I just stand there in silence as he turns around, about to head back to the building.
-<0128> \{\m{B}}Wait a minute!
-<0129> I call out to him.
-<0130> \{\m{B}}Do you know what her little sister's name is?
-<0131> My voice manages to stop him.
-<0132> \{幸村}The name...
-<0133> \{幸村}Hmm... I think it was...
-<0134> \{幸村}...Fuko.
-<0135> With that said, he finally walks away.
-<0136> Ahh...
-<0137> How could I have forgotten even that...
-<0138> So much for all the resolve I'd had to not forget her.
-<0139> Anyway, the memory is returning to me...
-<0140> ...There was a small party hat.
-<0141> And right next to me...
-<0142> \{\m{B}}Fuko...
+<0120> \{幸村}น่าจะเป็น...
+<0121> \{幸村}น้องสาวของเขาหรือเปล่า?
+<0122> โคมุระตอบขณะที่ยังก้มมองป้ายผ้าที่เขียนเสร็จแล้ว
+<0123> \{幸村}อืม... ไม่เลวนะ
+<0124> พอใจกับผลงานตัวเองแล้ว เขาก็เริ่มเก็บอุปกรณ์ที่วางอยู่บนพื้น
+<0125> สุดท้ายเขาก็พับป้ายผ้าแล้วลุกขึ้นยืน
+<0126> \{幸村}...ครูไปก่อนนะ
+<0127> ฉันได้แต่ยืนเงียบอยู่ตรงนั้นขณะที่เขาหันหลังเตรียมจะกลับเข้าตึก
+<0128> \{\m{B}}เดี๋ยวก่อนครับ!
+<0129> ฉันเรียกเขาไว้
+<0130> \{\m{B}}คุณปู่รู้ไหมครับว่าน้องสาวของเธอชื่ออะไร?
+<0131> เสียงฉันหยุดเขาไว้ได้
+<0132> \{幸村}ชื่อน่ะหรือ...
+<0133> \{幸村}อืม... ครูคิดว่ามันคือ...
+<0134> \{幸村}...ฟูโกะ
+<0135> พูดจบเขาก็เดินจากไปเสียที
+<0136> อาา...
+<0137> ฉันลืมแม้กระทั่งเรื่องนั้นไปได้ยังไง...
+<0138> ความตั้งใจทั้งหมดที่จะไม่ลืมเธอมันหายไปไหนหมด
+<0139> ยังไงก็เถอะ ความทรงจำกำลังกลับมาหาฉัน...
+<0140> ...มีหมวกปาร์ตี้ใบเล็กๆ ใบหนึ่ง
+<0141> แล้วก็ตรงข้างๆ ฉัน...
+<0142> \{\m{B}}ฟูโกะ...
 <0143> \{風子}...
-<0144> \{\m{B}}So... you've always been by my side...
-<0145> \{風子}...Yes. Always.
-<0146> \{\m{B}}I really am the worst, ain't I?
-<0147> \{\m{B}}To have forgotten about someone so close to me...
-<0148> \{風子}No, you are not the worst.
-<0149> \{風子}...It's just a natural thing to do.
-<0150> \{\m{B}}Don't say...
-<0151> \{\m{B}}...such a sad thing.
-<0152> \{\m{B}}I want to... be with you, always...
-<0153> \{風子}...Thank you very much.
-<0154> \{\m{B}}So don't connect just my hand and \l{A}'s...
-<0155> \{\m{B}}Put your hand in ours, too...
+<0144> \{\m{B}}งั้น... เธออยู่ข้างๆ ฉันมาตลอดเลยสินะ...
+<0145> \{風子}...ค่ะ ตลอดเลยค่ะ
+<0146> \{\m{B}}ฉันนี่มันแย่ที่สุดเลยใช่ไหม?
+<0147> \{\m{B}}ลืมคนที่อยู่ใกล้ตัวขนาดนั้นไปได้...
+<0148> \{風子}ไม่หรอกค่ะ คุณไม่ได้แย่ที่สุด
+<0149> \{風子}...มันเป็นเรื่องธรรมดาเท่านั้นเองค่ะ
+<0150> \{\m{B}}อย่าพูด...
+<0151> \{\m{B}}...อะไรเศร้าๆ แบบนั้นสิ
+<0152> \{\m{B}}ฉันอยาก... อยู่กับเธอ ตลอดไป...
+<0153> \{風子}...ขอบคุณมากค่ะ
+<0154> \{\m{B}}เพราะงั้นอย่าต่อแค่มือฉันกับมือของ \l{A} สิ...
+<0155> \{\m{B}}เอามือเธอมาต่อกับเราด้วย...
 <0156> \{風子}...
-<0157> \{風子}Then, please... hold out your hand.
-<0158> She takes my hand into hers and grasps strongly.
-<0159> \{風子}Fuko... won't let go of your hand.
-<0160> \{\m{B}}Yes, neither will I...
-<0161> There's no starfish standing in our way anymore. Fuko is leaning against me.
-<0162> Everything has come to an end.
-<0163> The days when she had to work so hard with her small body.
-<0164> She really, really tried so hard.
-<0165> All that's left is the waiting.
-<0166> The same as we've been doing for forever: waiting for Kouko-san's wedding ceremony.
+<0157> \{風子}งั้น... ช่วยยื่นมือมาด้วยค่ะ
+<0158> เธอจับมือฉันไว้ในมือเธอแล้วกำแน่น
+<0159> \{風子}ฟูโกะ... จะไม่ปล่อยมือคุณค่ะ
+<0160> \{\m{B}}อือ ฉันก็เหมือนกัน...
+<0161> ไม่มีปลาดาวมาขวางระหว่างเราอีกแล้ว ฟูโกะซบอยู่กับฉัน
+<0162> ทุกอย่างจบลงแล้ว
+<0163> วันเวลาที่เธอต้องพยายามอย่างหนักด้วยร่างเล็กๆ ของเธอ
+<0164> เธอพยายามมากจริงๆ มากเลย
+<0165> ที่เหลือก็แค่การรอคอย
+<0166> เหมือนที่เราทำกันมาตลอด คือรอพิธีแต่งงานของคุณโคโกะ
