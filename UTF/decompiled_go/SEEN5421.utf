@@ -4,194 +4,194 @@
 #character '春原'
 #character '宮沢'
 
-<0000> \{\m{B}}Speaking of which, have you been to the reference room lately?
-<0001> Still walking, I direct the question toward Sunohara as if it just suddenly resurfaced in my mind.
-<0002> \{\m{B}}Speaking of which, have you been to the reference room lately?
-<0003> I direct the question toward Sunohara as if it just suddenly resurfaced in my mind.
-<0004> Being Sunohara, he may know something about that female student.
-<0005> \{春原}The reference room?
-<0006> \{\m{B}}Yeah, the remains of the library in the old school building. It's known as the reference room now.
-<0007> \{春原}Ah, that place. I haven't been there recently, though.
-<0008> \{\m{B}}I see... Never mind, then.
+<0000> \{\m{B}}ว่าแต่ ช่วงนี้นายไปห้องเอกสารอ้างอิงบ้างไหม?
+<0001> ฉันถามสึโนฮาระไปทั้งที่ยังเดินอยู่ ราวกับเรื่องนั้นเพิ่งผุดขึ้นมาในหัว
+<0002> \{\m{B}}ว่าแต่ ช่วงนี้นายไปห้องเอกสารอ้างอิงบ้างไหม?
+<0003> ฉันถามสึโนฮาระไปราวกับเรื่องนั้นเพิ่งผุดขึ้นมาในหัว
+<0004> เป็นสึโนฮาระ มันอาจจะรู้อะไรบางอย่างเกี่ยวกับนักเรียนหญิงคนนั้น
+<0005> \{春原}ห้องเอกสารอ้างอิงเหรอ?
+<0006> \{\m{B}}อือ ซากห้องสมุดในตึกเรียนเก่า ตอนนี้เรียกกันว่าห้องเอกสารอ้างอิง
+<0007> \{春原}อ้อ ที่นั่นเหรอ ช่วงนี้ฉันไม่ได้ไปเลยนะ
+<0008> \{\m{B}}อ๋อ... งั้นช่างเถอะ
 <0009> \{春原}...
-<0010> \{春原}Come on, don't leave it at that!
-<0011> \{\m{B}}There's nothing else to say.
-<0012> \{春原}Hmph... There must be something going on.
-<0013> \{春原}Is it something interesting?
-<0014> \{\m{B}}There's nothing at all.
-<0015> \{春原}Haha, the more you deny it, the more suspicious it gets.
-<0016> \{春原}Just tell me already. What's in the reference room?
-<0017> \{春原}Are you hiding a girl there?
-<0018> \{\m{B}}Why should I hide something like that?
-<0019> \{春原}Hm~
-<0020> \{春原}Very well. Guess I'll go there to see for myself.
-<0021> It was already too late the moment I struck up the conversation... He will stick his nose in whatever he thinks could help him kill some free time.
-<0022> \{春原}We're going there, 
+<0010> \{春原}เฮ้ย อย่าทิ้งไว้แค่นั้นสิ!
+<0011> \{\m{B}}ไม่มีอะไรจะพูดแล้ว
+<0012> \{春原}ฮึ่ม... ต้องมีอะไรเกิดขึ้นแน่ๆ
+<0013> \{春原}เป็นเรื่องน่าสนใจหรือเปล่า?
+<0014> \{\m{B}}ไม่มีอะไรเลยสักนิด
+<0015> \{春原}ฮ่าๆ ยิ่งปฏิเสธก็ยิ่งน่าสงสัยนะ
+<0016> \{春原}บอกมาเถอะน่า ในห้องเอกสารอ้างอิงมีอะไร?
+<0017> \{春原}นายซ่อนผู้หญิงไว้ที่นั่นเหรอ?
+<0018> \{\m{B}}ฉันจะซ่อนอะไรแบบนั้นทำไมวะ?
+<0019> \{春原}หืมมม~
+<0020> \{春原}ก็ดี งั้นฉันไปดูเองเลยแล้วกัน
+<0021> มันสายเกินไปตั้งแต่วินาทีที่ฉันเปิดเรื่องนี้ขึ้นมาแล้ว... มันจะเอาจมูกไปยุ่งกับทุกอย่างที่คิดว่าจะช่วยฆ่าเวลาว่างได้
+<0022> \{春原}เราจะไปที่นั่นกัน 
 <0023> !
-<0024> There is no one who can stop him now.
-<0025> \{\m{B}}Just so you know, even if there's a girl there, she's not mine, okay?
-<0026> \{春原}Hahaha, you can't get any fishier than that.
-<0027> \{春原}This has gotta be something interesting.
-<0028> Oh God, please let Miyazawa NOT be there.
-<0029> The idiot and I are standing before the door to the reference room.
-<0030> \{春原}Let's go!
-<0031> \{\m{B}}Okay...
-<0032> We enter the room.
-<0033> \{宮沢}Ah, 
-<0034> -san! You're back again today. Welcome.
-<0035> \{宮沢}I'll make some coffee. Or do you want tea today?
-<0036> Thank you for the utterly misleading greeting.
-<0037> \{春原}So that's how it is... Finally, I'm holding 
-<0038> 's weakness in the palm of my hand.
-<0039> \{\m{B}}Yeah, I must admit, your misunderstanding is inevitable.
-<0040> \{宮沢}Huh? Is he your friend?
-<0041> \{春原}Yep. I'm his friend. The name's Sunohara.
-<0042> \{宮沢}So you're Sunohara-san.
-<0043> \{宮沢}I must have heard your name somewhere before.
-<0044> \{春原}Well, I'm his best buddy.
-<0045> \{春原}If you two talk enough, my name is bound to come up at least once or twice.
-<0046> \{\m{B}}Just so you know, this is like the third time I've seen her.
-<0047> \{\m{B}}Just so you know, this is like the second time I've seen her.
-<0048> \{春原}Here he goes again. A lie like that's gonna hurt her, you know?
-<0049> \{\m{B}}Nope, it's the truth, so she'll be just fine.
-<0050> \{春原}Eh? Really?
-<0051> \{宮沢}Yes.
+<0024> ตอนนี้ไม่มีใครหยุดมันได้แล้ว
+<0025> \{\m{B}}บอกไว้ก่อนนะ ต่อให้มีผู้หญิงอยู่ที่นั่นจริง เธอก็ไม่ใช่ของฉัน โอเคไหม?
+<0026> \{春原}ฮ่าๆๆ พูดแบบนี้ยิ่งพิรุธหนักเข้าไปใหญ่
+<0027> \{春原}เรื่องนี้ต้องน่าสนใจแน่ๆ
+<0028> ขอพระเจ้าโปรดอย่าให้มิยาซาวะอยู่ที่นั่นเลย
+<0029> ฉันกับไอ้โง่ยืนอยู่หน้าประตูห้องเอกสารอ้างอิง
+<0030> \{春原}ไปกันเลย!
+<0031> \{\m{B}}โอเค...
+<0032> เราเข้าไปในห้อง
+<0033> \{宮沢}อ๊ะ 
+<0034> -ซัง! วันนี้มาอีกแล้วนะคะ ยินดีต้อนรับค่ะ
+<0035> \{宮沢}เดี๋ยวชงกาแฟให้นะคะ หรือว่าวันนี้อยากได้ชาคะ?
+<0036> ขอบคุณสำหรับคำทักทายที่ชวนให้เข้าใจผิดสุดๆ นะ
+<0037> \{春原}อ๋อ แบบนี้นี่เอง... ในที่สุดจุดอ่อนของ 
+<0038>  ก็มาอยู่ในกำมือฉันแล้ว
+<0039> \{\m{B}}อือ ต้องยอมรับว่าที่นายเข้าใจผิดมันก็เลี่ยงไม่ได้
+<0040> \{宮沢}เอ๊ะคะ? เขาเป็นเพื่อนคุณเหรอคะ?
+<0041> \{春原}ใช่ ผมเป็นเพื่อนเขา ชื่อสึโนฮาระครับ
+<0042> \{宮沢}อ๋อ คุณคือสึโนฮาระซังนี่เอง
+<0043> \{宮沢}ฉันน่าจะเคยได้ยินชื่อคุณที่ไหนสักแห่งนะคะ
+<0044> \{春原}ก็ผมเป็นเพื่อนซี้เขานี่ครับ
+<0045> \{春原}ถ้าคุยกันมากพอ ชื่อผมก็ต้องโผล่มาสักครั้งสองครั้งแน่นอน
+<0046> \{\m{B}}บอกไว้ก่อนนะ นี่เป็นครั้งที่สามที่ฉันเจอเธอ
+<0047> \{\m{B}}บอกไว้ก่อนนะ นี่เป็นครั้งที่สองที่ฉันเจอเธอ
+<0048> \{春原}มาอีกแล้ว โกหกแบบนั้นมันทำร้ายจิตใจเธอนะรู้ไหม?
+<0049> \{\m{B}}เปล่า มันเป็นเรื่องจริง เธอเลยไม่เป็นไรหรอก
+<0050> \{春原}เอ๊ะ? จริงเหรอ?
+<0051> \{宮沢}ค่ะ
 <0052> \{春原}...
 <0053> \{春原}
-<0054> ... You're unbelievable.
-<0055> What are you talking about...
+<0054> ... นายนี่ไม่น่าเชื่อเลย
+<0055> นายพูดอะไรของนาย...
 <0056> \{春原}
-<0057> ... You're unbelievable!
-<0058> \{\m{B}}You just repeated the same line!
-<0059> \{春原}That's just how shocked I am... To think that you could be such a...
-<0060> \{春原}After a single day... Just what kind of technique did you use...
-<0061> \{春原}After only two days... Just what kind of technique did you use...
-<0062> \{春原}Just imagining it makes me... Goddammit... It must be the evil... It's the devil's work...
-<0063> \{\m{B}}Get out of the way.
-<0064> \{宮沢}Yes.
-<0065> As Sunohara's still sinking into the sea of delusion, I take his hand and pull him over to the electric kettle.
-<0066> Then I set his hand under its spout and emotionlessly push the button.
-<0067> *Burble* *Burble*
-<0068> \{春原}Eh?
-<0069> \{春原}Wha-GAHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH────!!
+<0057> ... นายนี่ไม่น่าเชื่อเลยจริงๆ!
+<0058> \{\m{B}}นายเพิ่งพูดประโยคเดิมซ้ำนี่หว่า!
+<0059> \{春原}ก็ฉันช็อกขนาดนั้นไง... คิดไม่ถึงว่านายจะเป็นคนแบบ...
+<0060> \{春原}แค่วันเดียว... นายใช้เทคนิคอะไรกันวะ...
+<0061> \{春原}แค่สองวัน... นายใช้เทคนิคอะไรกันวะ...
+<0062> \{春原}แค่คิดก็... บ้าเอ๊ย... มันต้องเป็นปีศาจ... ฝีมือของซาตานแน่ๆ...
+<0063> \{\m{B}}หลบไป
+<0064> \{宮沢}ค่ะ
+<0065> ขณะที่สึโนฮาระยังจมอยู่ในทะเลแห่งความเพ้อเจ้อ ฉันก็จับมือมันแล้วลากไปที่กาต้มน้ำไฟฟ้า
+<0066> จากนั้นก็เอามือมันไปวางไว้ใต้พวยกา แล้วกดปุ่มอย่างไร้อารมณ์
+<0067> *ปุดๆ* *ปุดๆ*
+<0068> \{春原}เอ๊ะ?
+<0069> \{春原}อะ-อ๊าาาาาาาาาาาาาาาาาาาาา────!!
 <0070> \{春原}...
-<0071> Sunohara spends some time cooling his burn with cold water before returning to me.
-<0072> \{春原}Say... 
-<0073> .
-<0074> \{\m{B}}I know, my bad.
-<0075> \{春原}YOU THINK I'M LETTING YOU OFF WITH JUST AN APOLOGY?!
-<0076> \{春原}You totally did it on purpose! ON PURPOSE!
-<0077> \{春原}If the victim wasn't me, they would have been dead!
-<0078> \{\m{B}}Yep yep, they would have been dead, totally. Sunohara-kun is such a superman.
-<0079> \{春原}I... want... to kill him.
-<0080> \{宮沢}Now, now, please calm down. Everyone makes mistakes. The important thing is to forgive them.
-<0081> \{春原}So it was just a mistake he committed?!
-<0082> \{\m{B}}I mistook your hand for the coffee cup.
-<0083> \{春原}THEY ARE TOTALLY DIFFERENT!
-<0084> \{\m{B}}Not really. Think about how they both are rarely used. The same, right?
-<0085> \{春原}You dug up one hell of a slippery argument, didn't you?
-<0086> \{宮沢}Please show me your hand.
-<0087> Miyazawa wraps Sunohara's hand with a wet handkerchief.
-<0088> \{宮沢}Sunohara-san, you want some coffee too, right?
-<0089> She looks up and asks.
-<0090> \{宮沢}Right?
-<0091> \{春原}Y-Yeah...
-<0092> Even the enraged Sunohara is powerless against her smile.
-<0093> We two guys are now sitting on opposite ends of the table enjoying our coffee.
-<0094> Sunohara has completely calmed down.
-<0095> \{\m{B}}(It should be named Miyazawa Magic... Look at this idiot's calmness after all that ruckus... It's incredible.)
-<0096> Let's test out something.
-<0097> \{\m{B}}Sunohara is a dumbass.
-<0098> \{春原}Haha, geez, is that all you know how to say?
-<0099> ...Look at him. Not the slightest hint of anger.
-<0100> \{\m{B}}Sunohara is the dumbest ass in school.
-<0101> \{春原}Hahah, well, it's that kind of school after all. But you didn't have to say that out loud, did you?
-<0102> ...How about now? I can even sense some maturity coming from his words.
-<0103> \{\m{B}}Sunohara is the dumbest ass in the universe.
-<0104> \{春原}Hahah, so I'm the dumbest ass in the universe? In a sense, I should be proud of that.
-<0105> ...Now he's reached the state of selflessness.
-<0106> \{宮沢}Your conversation is so amusingly strange.
-<0107> \{\m{B}}Well, sure. We're just your typical idiots...
-<0108> \{春原}WHAT DO YOU MEAN BY "IDIOT," BASTAAAARD!?
-<0109> \{\m{B}}I think you snapped at the wrong thing...
-<0110> Looking at the two of us, Miyazawa keeps on giggling.
-<0111> Her smile makes me feel like there's meaning in just fooling around.
-<0112> \{春原}Seriously though, what are you doing here, Miyazawa?
-<0113> As we've run out of things to scream or laugh at, Sunohara picks up the conversation.
-<0114> \{宮沢}I usually just read books.
-<0115> \{春原}Doesn't that bore you?
-<0116> \{宮沢}Please look at the amount of books here.
-<0117> \{宮沢}I can never get tired of them no matter how long I stay.
-<0118> \{春原}No, not the quantity, it's the quality I'm talking about.
-<0119> \{春原}Everything around here is books no one wants to read, right?
-<0120> \{宮沢}That's exactly why.
-<0121> \{宮沢}That's why they're all so interesting to me.
-<0122> Miyazawa stands up and looks around the shelf.
-<0123> \{宮沢}Take this, for example.
-<0124> \{宮沢}An encyclopedia of spells for all occasions.
-<0125> \{春原}Huh.
-<0126> \{宮沢}It says here, "With this, today will mark your new life as a lucky girl!"
-<0127> \{春原}Well, technically we are "boys."
-<0128> Miyazawa opens the book.
-<0129> \{宮沢}Let's try one of them.
-<0130> \{春原}She's not listening at all.
-<0131> \{宮沢}First, cross your arms. Now move your right index finger to slightly push your left temple; the same for your left index finger and right temple.
+<0071> สึโนฮาระใช้เวลาพักหนึ่งแช่แผลไหม้ด้วยน้ำเย็นก่อนจะกลับมาหาฉัน
+<0072> \{春原}นี่... 
+<0073>  นะ
+<0074> \{\m{B}}รู้แล้ว ฉันผิดเอง
+<0075> \{春原}คิดว่าขอโทษคำเดียวแล้วฉันจะปล่อยไปเหรอวะ?!
+<0076> \{春原}นายตั้งใจชัดๆ! ตั้งใจ!
+<0077> \{春原}ถ้าเหยื่อไม่ใช่ฉันล่ะก็ ตายไปแล้วนะเว้ย!
+<0078> \{\m{B}}เออๆ ตายไปแล้วแน่นอน สึโนฮาระคุงนี่ช่างเป็นยอดมนุษย์จริงๆ
+<0079> \{春原}ฉัน... อยาก... ฆ่ามัน
+<0080> \{宮沢}เอาน่าๆ ใจเย็นก่อนนะคะ ใครๆ ก็ทำผิดพลาดกันได้ สิ่งสำคัญคือการให้อภัยค่ะ
+<0081> \{春原}แปลว่าที่มันทำเป็นแค่ความผิดพลาดเหรอ?!
+<0082> \{\m{B}}ฉันเข้าใจผิดคิดว่ามือนายเป็นถ้วยกาแฟ
+<0083> \{春原}มันคนละอย่างกันเลยนะเว้ย!
+<0084> \{\m{B}}ก็ไม่เชิง ลองคิดดูสิว่าทั้งสองอย่างแทบไม่ได้ถูกใช้เหมือนกัน เหมือนกันใช่ไหมล่ะ?
+<0085> \{春原}นายไปขุดตรรกะลื่นๆ แบบนั้นมาจากไหนวะเนี่ย?
+<0086> \{宮沢}ขอดูมือหน่อยนะคะ
+<0087> มิยาซาวะพันมือสึโนฮาระด้วยผ้าเช็ดหน้าเปียกๆ
+<0088> \{宮沢}สึโนฮาระซังก็อยากได้กาแฟด้วยใช่ไหมคะ?
+<0089> เธอเงยหน้าขึ้นถาม
+<0090> \{宮沢}ใช่ไหมคะ?
+<0091> \{春原}อ-อือ...
+<0092> ขนาดสึโนฮาระที่กำลังเดือดยังไร้พลังต่อหน้ารอยยิ้มของเธอ
+<0093> ตอนนี้เราสองคนนั่งอยู่คนละฝั่งของโต๊ะ จิบกาแฟกันอย่างเพลิดเพลิน
+<0094> สึโนฮาระสงบลงอย่างสมบูรณ์
+<0095> \{\m{B}}(น่าจะตั้งชื่อว่ามนตร์มิยาซาวะ... ดูความสงบของไอ้โง่นี่หลังจากเรื่องวุ่นวายทั้งหมดสิ... เหลือเชื่อเลย)
+<0096> ลองทดสอบอะไรสักอย่างดีกว่า
+<0097> \{\m{B}}สึโนฮาระเป็นไอ้โง่
+<0098> \{春原}ฮ่าๆ ให้ตาย นายพูดเป็นอยู่แค่นั้นเหรอ?
+<0099> ...ดูมันสิ ไม่มีวี่แววความโกรธแม้แต่นิดเดียว
+<0100> \{\m{B}}สึโนฮาระเป็นไอ้โง่ที่สุดในโรงเรียน
+<0101> \{春原}ฮ่าๆ ก็มันเป็นโรงเรียนแบบนั้นนี่นา แต่ไม่ต้องพูดออกมาดังๆ ก็ได้มั้ง?
+<0102> ...แล้วตอนนี้ล่ะ? ฉันสัมผัสได้ถึงความเป็นผู้ใหญ่จากคำพูดมันด้วยซ้ำ
+<0103> \{\m{B}}สึโนฮาระเป็นไอ้โง่ที่สุดในจักรวาล
+<0104> \{春原}ฮ่าๆ ฉันเป็นไอ้โง่ที่สุดในจักรวาลเหรอ? ในแง่หนึ่งฉันก็น่าจะภูมิใจนะ
+<0105> ...ตอนนี้มันเข้าสู่สภาวะไร้ตัวตนแล้ว
+<0106> \{宮沢}บทสนทนาของพวกคุณแปลกน่าขำจังเลยนะคะ
+<0107> \{\m{B}}ก็แหงสิ เราก็แค่ไอ้โง่ทั่วไป...
+<0108> \{春原}"ไอ้โง่" หมายความว่าไงวะไอ้ชั่ววววว!?
+<0109> \{\m{B}}ฉันว่านายหัวเสียผิดจุดแล้วนะ...
+<0110> มิยาซาวะมองเราสองคนแล้วก็หัวเราะคิกคักไม่หยุด
+<0111> รอยยิ้มของเธอทำให้ฉันรู้สึกว่าการเล่นบ้าๆ กันมันมีความหมายอยู่
+<0112> \{春原}ว่าแต่เอาจริงๆ เธอมาทำอะไรที่นี่เหรอมิยาซาวะ?
+<0113> พอเราหมดเรื่องให้ตะโกนหรือหัวเราะใส่กัน สึโนฮาระก็หยิบบทสนทนาขึ้นมา
+<0114> \{宮沢}ปกติฉันก็แค่อ่านหนังสือค่ะ
+<0115> \{春原}ไม่เบื่อเหรอ?
+<0116> \{宮沢}ลองดูจำนวนหนังสือที่นี่สิคะ
+<0117> \{宮沢}ต่อให้อยู่นานแค่ไหนฉันก็ไม่มีวันเบื่อมันได้เลยค่ะ
+<0118> \{春原}ไม่ใช่ปริมาณ ฉันหมายถึงคุณภาพต่างหาก
+<0119> \{春原}ทุกเล่มแถวนี้เป็นหนังสือที่ไม่มีใครอยากอ่านทั้งนั้นไม่ใช่เหรอ?
+<0120> \{宮沢}นั่นแหละค่ะเหตุผล
+<0121> \{宮沢}เพราะแบบนั้นมันถึงน่าสนใจสำหรับฉันไงคะ
+<0122> มิยาซาวะลุกขึ้นยืนแล้วกวาดตามองไปตามชั้นหนังสือ
+<0123> \{宮沢}อย่างเล่มนี้ค่ะ
+<0124> \{宮沢}สารานุกรมคาถาสำหรับทุกโอกาส
+<0125> \{春原}เหรอ
+<0126> \{宮沢}ตรงนี้เขียนว่า "ด้วยเล่มนี้ วันนี้จะเป็นจุดเริ่มต้นชีวิตใหม่ในฐานะสาวน้อยผู้โชคดี!"
+<0127> \{春原}เอ่อ พูดตามหลักแล้วพวกเราเป็น "หนุ่ม" นะ
+<0128> มิยาซาวะเปิดหนังสือ
+<0129> \{宮沢}ลองสักอันหนึ่งกันเถอะค่ะ
+<0130> \{春原}เธอไม่ฟังเลยสักนิด
+<0131> \{宮沢}อย่างแรก ไขว้แขนก่อนค่ะ ทีนี้เอานิ้วชี้ขวาไปกดขมับซ้ายเบาๆ แล้วนิ้วชี้ซ้ายกดขมับขวาค่ะ
 <0132> \{春原}...
-<0133> \{宮沢}Please push with your finger.
-<0134> \{春原}Huh, me?
-<0135> \{宮沢}Yes.
-<0136> Sunohara does as he's told.
-<0137> \{春原}Like this...?
-<0138> \{宮沢}Yes, that's good enough.
-<0139> \{宮沢}Now, please close your eyes and chant...
-<0140> \{宮沢}"I'M ALWAYS NEXT TO YOU WATCHING, I'M ALWAYS NEXT TO YOU WATCHING, I'M ALWAYS NEXT TO YOU WATCHING..."
-<0141> \{宮沢}...three times in your mind.
-<0142> \{春原}Huh...
+<0133> \{宮沢}กดด้วยนิ้วค่ะ
+<0134> \{春原}เอ๊ะ ฉันเหรอ?
+<0135> \{宮沢}ค่ะ
+<0136> สึโนฮาระทำตามที่ถูกบอก
+<0137> \{春原}แบบนี้เหรอ...?
+<0138> \{宮沢}ค่ะ แค่นั้นก็พอแล้ว
+<0139> \{宮沢}ทีนี้หลับตาแล้วท่องว่า...
+<0140> \{宮沢}"ฉันอยู่ข้างๆ เธอเฝ้ามองเสมอ ฉันอยู่ข้างๆ เธอเฝ้ามองเสมอ ฉันอยู่ข้างๆ เธอเฝ้ามองเสมอ..."
+<0141> \{宮沢}...สามครั้งในใจค่ะ
+<0142> \{春原}เอ่อ...
 <0143> \{春原}...
-<0144> Sunohara closes his eyes and moves his lips without making any sounds.
-<0145> I keep staring at him from the side.
-<0146> \{宮沢}Yes, that's enough.
-<0147> \{春原}What does this do?
-<0148> \{宮沢}Let's see...
-<0149> She flips to the next page.
-<0150> \{宮沢}It will help you and the person sitting next to you in class fall in love with each other!
-<0151> Face to face, words to words.
-<0152> \{宮沢}The spell really works. You two fit together perfectly.
-<0153> The timing is too perfect again.
-<0154> \{\m{B}}Aghhh, I don't even want to consider that this could be the spell's doing.
-<0155> \{\m{B}}Anyway, I have to punch you to show how bad our relationship is. Haa. 
-<0156> I warm my fist with my breath.
-<0157> \{春原}Don't punch people for such an idiotic reason!
-<0158> \{\m{B}}Nope, it's a matter of life and death.
-<0159> \{宮沢}How was it? Interesting, right?
-<0160> \{\m{B}}I think you're the only person here who would find it interesting...
-<0161> \{宮沢}Is that so? Haha...
-<0162> \{宮沢}In other words, what I wanted to say is...
-<0163> \{宮沢}Unlike the books in the main library, which are only used for studying,
-<0164> \{宮沢}...most of the books here can be read for relaxation.
-<0165> \{宮沢}If you look at it that way, don't you think this is a wonderful place?
-<0166> \{\m{B}}Yeah, it's kind of strange to find a book about spells here in this school...
-<0167> \{宮沢}Someone must have brought it in.
-<0168> \{宮沢}It seems that lost or confiscated books are stored in here as well.
-<0169> \{\m{B}}Yeah, right... The books confiscated from students are shoved in here, too.
-<0170> \{宮沢}Yes. This spell book must have belonged to a student.
-<0171> \{春原}Heh, I wonder if there's any porn in here.
-<0172> The remark makes Miyazawa laugh.
-<0173> \{宮沢}Maybe there is!
-<0174> ...Nah, there shouldn't be any, right...?
-<0175> \{春原}Excellent. I think I'm starting to like this place.
-<0176> \{\m{B}}You pervert.
-<0177> \{春原}Keep saying that. I won't show you, even if I find any!
-<0178> \{\m{B}}Fine. Whatever.
-<0179> \{春原}Dude, she was such a fine girl.
-<0180> \{春原}Relaxing, right? It was so peaceful in there.
-<0181> \{春原}I can totally understand why you were trying to keep her for yourself.
-<0182> \{\m{B}}I wasn't...
-<0183> \{春原}Call me along the next time you go there, okay?
-<0184> \{\m{B}}Just go there by yourself...
-<0185> \{春原}No, man. "Do nothing sneaky" is the motto of our friendship, right?
-<0186> \{\m{B}}Well, you know, I don't mind if we break it up.
-<0187> \{春原}Don't talk so lightly about it!
-<0188> \{\m{B}}So are we going to the game arcade now?
-<0189> \{春原}Yeah, why not? It's still early.
-<0190> \{春原}Let's go find some underclassman and have him treat us.
+<0144> สึโนฮาระหลับตาแล้วขยับริมฝีปากโดยไม่มีเสียงออกมา
+<0145> ฉันจ้องมันจากข้างๆ ไม่วางตา
+<0146> \{宮沢}ค่ะ พอแล้วค่ะ
+<0147> \{春原}แล้วไอ้นี่มันทำอะไรได้?
+<0148> \{宮沢}ดูซิคะ...
+<0149> เธอพลิกไปหน้าถัดไป
+<0150> \{宮沢}มันจะช่วยให้คุณกับคนที่นั่งข้างๆ ในห้องเรียนตกหลุมรักกันค่ะ!
+<0151> หน้าประจันหน้า คำต่อคำ
+<0152> \{宮沢}คาถานี้ได้ผลจริงนะคะ พวกคุณสองคนเข้ากันได้ดีมากเลย
+<0153> จังหวะมันเหมาะเจาะเกินไปอีกแล้ว
+<0154> \{\m{B}}อ๊าก ฉันไม่อยากคิดด้วยซ้ำว่านี่อาจจะเป็นฝีมือของคาถานั่น
+<0155> \{\m{B}}ยังไงก็เถอะ ฉันต้องต่อยนายเพื่อแสดงให้เห็นว่าความสัมพันธ์ของเราแย่แค่ไหน เฮ้อ 
+<0156> ฉันเป่าลมอุ่นๆ ใส่กำปั้นตัวเอง
+<0157> \{春原}อย่ามาต่อยคนด้วยเหตุผลงี่เง่าแบบนั้นสิวะ!
+<0158> \{\m{B}}ไม่ได้ นี่มันเรื่องเป็นเรื่องตาย
+<0159> \{宮沢}เป็นยังไงบ้างคะ? น่าสนใจใช่ไหมคะ?
+<0160> \{\m{B}}ฉันว่าเธอเป็นคนเดียวที่นี่ที่จะรู้สึกว่ามันน่าสนใจนะ...
+<0161> \{宮沢}เหรอคะ? ฮ่าๆ...
+<0162> \{宮沢}พูดอีกอย่าง สิ่งที่ฉันอยากบอกก็คือ...
+<0163> \{宮沢}ไม่เหมือนหนังสือในห้องสมุดหลักที่มีไว้ใช้เรียนอย่างเดียว
+<0164> \{宮沢}...หนังสือส่วนใหญ่ที่นี่อ่านเพื่อผ่อนคลายได้ค่ะ
+<0165> \{宮沢}ถ้ามองแบบนั้น ไม่คิดเหรอคะว่าที่นี่เป็นที่ที่วิเศษมาก?
+<0166> \{\m{B}}อือ มันแปลกอยู่นะที่เจอหนังสือคาถาในโรงเรียนแบบนี้...
+<0167> \{宮沢}ต้องมีใครสักคนเอามันเข้ามาค่ะ
+<0168> \{宮沢}ดูเหมือนหนังสือที่หายหรือโดนยึดก็ถูกเก็บไว้ที่นี่ด้วยค่ะ
+<0169> \{\m{B}}อือ จริงด้วย... หนังสือที่ยึดมาจากนักเรียนก็ถูกยัดมาไว้ที่นี่เหมือนกัน
+<0170> \{宮沢}ค่ะ หนังสือคาถาเล่มนี้ต้องเคยเป็นของนักเรียนคนหนึ่งแน่นอนค่ะ
+<0171> \{春原}เฮอะ สงสัยว่าจะมีหนังสือโป๊อยู่ในนี้ไหมนะ
+<0172> คำพูดนั้นทำให้มิยาซาวะหัวเราะ
+<0173> \{宮沢}อาจจะมีก็ได้นะคะ!
+<0174> ...ไม่หรอก ไม่น่าจะมีใช่ไหม...?
+<0175> \{春原}ยอดเยี่ยม ฉันชักจะชอบที่นี่แล้วสิ
+<0176> \{\m{B}}ไอ้โรคจิต
+<0177> \{春原}ว่าไปเถอะ ต่อให้เจอฉันก็ไม่ให้นายดูหรอก!
+<0178> \{\m{B}}ก็ได้ ตามใจ
+<0179> \{春原}เฮ้ย เธอเป็นผู้หญิงที่ดีมากเลยนะ
+<0180> \{春原}ผ่อนคลายใช่ไหมล่ะ? ในนั้นมันสงบมากเลย
+<0181> \{春原}ฉันเข้าใจเลยว่าทำไมนายถึงพยายามเก็บเธอไว้คนเดียว
+<0182> \{\m{B}}ฉันเปล่าสักหน่อย...
+<0183> \{春原}คราวหน้าไปที่นั่นเรียกฉันด้วยนะ
+<0184> \{\m{B}}ไปเองสิ...
+<0185> \{春原}ไม่ได้เว้ย "ไม่ทำอะไรลับหลังกัน" คือคติมิตรภาพของเราไม่ใช่เหรอ?
+<0186> \{\m{B}}ก็นะ ฉันไม่ว่าอะไรถ้าเราจะเลิกคบกัน
+<0187> \{春原}อย่าพูดเรื่องแบบนั้นเบาๆ สิ!
+<0188> \{\m{B}}งั้นไปตู้เกมกันเลยไหม?
+<0189> \{春原}เออ ทำไมจะไม่ล่ะ? ยังเช้าอยู่
+<0190> \{春原}ไปหารุ่นน้องสักคนมาเลี้ยงเรากันเถอะ
