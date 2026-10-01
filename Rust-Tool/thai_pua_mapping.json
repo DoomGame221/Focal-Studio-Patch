@@ -343,6 +343,7 @@
     "ชี่": "0xe3e8",
     "ชี้": "0xe16a",
     "ชี๊": "0xe3c5",
+    "ชึ": "0xe49f",
     "ชื": "0xe3a8",
     "ชื่": "0xe06b",
     "ชื้": "0xe383",
@@ -959,6 +960,7 @@
     "วี่": "0xe18a",
     "วี้": "0xe3ca",
     "วื": "0xe3fd",
+    "วื้": "0xe4a0",
     "วุ": "0xe3cf",
     "วุ่": "0xe363",
     "วุ้": "0xe362",
@@ -1177,12 +1179,12 @@
   "meta": {
     "adv_scale_factor": 0.6,
     "font_size_pt": 256,
-    "pua_end": "0xe49e",
+    "pua_end": "0xe4a0",
     "pua_start": "0xe000",
     "render_scale_factor": 1.45,
     "render_scale_x": 1.45,
     "render_scale_y": 1.25,
-    "total_clusters": 1173
+    "total_clusters": 1175
   },
   "pua_to_cluster": {
     "0xE01C": "ดุ่",
@@ -2357,6 +2359,8 @@
     "0xe49b": "นู่",
     "0xe49c": "ฟู้",
     "0xe49d": "ขู",
-    "0xe49e": "ซุ้"
+    "0xe49e": "ซุ้",
+    "0xe49f": "ชึ",
+    "0xe4a0": "วื้"
   }
 }
