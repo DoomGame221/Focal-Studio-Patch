@@ -13,10 +13,10 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **44 of 204** |
-| Dialogue translated | **9,660 of 106,228 slots (9.1%)** |
+| Scenes translated | **74 of 204** |
+| Dialogue translated | **15,885 of 106,228 slots (15.0%)** |
 
-**April 14–23 is complete and unbroken** — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
+**April 14–24 is complete and unbroken** — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
 
 **The Illusionary World arc is complete** — the boy and the girl in the world that already ended, the thread that surfaces between chapters all the way through the game. All 1,031 lines of `SEEN6900`, from the prologue you see at first launch to the scene it turns out to have been.
 
@@ -25,6 +25,23 @@ Past that point the story reverts to English. To see what is left:
 ```
 ./clannad-thai-tool-rs.exe queue
 ```
+
+### Coverage by route
+
+| Route | Scenes translated |
+|---|---|
+| Common (April 14–24) | 14 / 19 |
+| Fuko | 17 / 34 |
+| Tomoyo | 12 / 26 |
+| Nagisa | 10 / 39 |
+| Kotomi | 8 / 31 |
+| Kyou / Ryou | 7 / 29 |
+| Yukine | 3 / 10 |
+| System / menus | 3 / 9 |
+
+No heroine's route is finished yet, so once you pick one you will meet English
+scenes along the way.
+
 
 ---
 
@@ -46,14 +63,14 @@ More detail in [`docs/INSTALL_THAI.txt`](docs/INSTALL_THAI.txt) (Thai).
 
 RealLive, the game's engine, has no notion of Thai: no Thai codepage, and none of the shaping Thai needs. The patch works around that rather than through it:
 
-1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,167** of them today.
+1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,173** of them today.
 2. **The font is rebuilt.** Each cluster's glyph is composed ahead of time into `DFRule71.ttf`, so nothing has to be shaped at runtime.
 3. **Text is transformed at compile time.** Thai text is swapped for placeholders, `rlc` compiles the scene, and the placeholders are byte-patched back into gaiji afterwards.
 4. **`dsound.dll` maps it back at runtime.** A small shim reads `thai_pua_mapping.json` and remaps the codepoints to what the font provides.
 
 ### Thai line breaking
 
-The text box is **38 cells wide by 3 lines** (`#WINDOW.000.MOJI_CNT`). The engine will break anywhere once a line is full, which for Thai — written without spaces between words — means breaking mid-word. The tool therefore breaks the lines first, using a **26,383-word ICU dictionary**, under three rules:
+The text box is **38 cells wide by 3 lines** (`#WINDOW.000.MOJI_CNT`). The engine will break anywhere once a line is full, which for Thai — written without spaces between words — means breaking mid-word. The tool therefore breaks the lines first, using a **26,394-word ICU dictionary**, under three rules:
 
 - A line must never reach all 38 cells. The engine wraps by itself at that point, and our own break landing on top of it shows up in-game as an extra blank line.
 - A break may never land inside a cluster. Greedy longest matching strands vowels otherwise — `เก็บแกมาได้` segments as `เก็บ|แกม|า|ได้` because `แกม` is a real word, leaving a bare vowel to open the next line.
@@ -131,6 +148,22 @@ docs/                  Documentation and bug-hunt notes
 ```
 
 ⚠️ Seven scenes are never rebuilt by the compiler (`SEEN0001`, `SEEN9032`–`SEEN9034`, `SEEN9075`, `SEEN9820`, `SEEN9999`) because recompiling them freezes the game. Translating them has no effect; the `queue` command reports them as BLOCKED.
+
+---
+
+---
+
+## Known limitations
+
+- **No heroine's route is finished**, so past April 24 you will meet English
+  scenes along the way.
+- **Menu buttons are still English artwork** — the labels are graphics, not
+  text, so they have to be redrawn.
+- **`SEEN6900` is missing one line of dialogue** — one line of the Dango song
+  renders blank. This is a pre-existing `rlc` compiler bug, not a translation
+  error: compiling the untouched English source loses the same line. No other
+  scene is affected.
+- **Seven scenes cannot be recompiled** — run `queue` and see the BLOCKED list.
 
 ---
 
