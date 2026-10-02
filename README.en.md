@@ -13,10 +13,10 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **78 of 204** |
-| Dialogue translated | **17,256 of 106,228 slots (16.2%)** |
+| Scenes translated | **81 of 204** |
+| Dialogue translated | **19,744 of 106,228 slots (18.6%)** |
 
-**April 14–25 is complete and unbroken** — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
+**April 14–29 is complete and unbroken, and the common route is finished** — every scene in it that can be recompiled is translated — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
 
 **The Illusionary World arc is complete** — the boy and the girl in the world that already ended, the thread that surfaces between chapters all the way through the game. All 1,031 lines of `SEEN6900`, from the prologue you see at first launch to the scene it turns out to have been.
 
@@ -30,7 +30,7 @@ Past that point the story reverts to English. To see what is left:
 
 | Route | Scenes translated |
 |---|---|
-| Common (April 14–25) | 15 / 19 |
+| Common (April 14–29) | **18 / 19 — done** |
 | Fuko | 18 / 34 |
 | Tomoyo | 12 / 26 |
 | Nagisa | 12 / 39 |
@@ -39,8 +39,9 @@ Past that point the story reverts to English. To see what is left:
 | Yukine | 3 / 10 |
 | System / menus | 3 / 9 |
 
-No heroine's route is finished yet, so once you pick one you will meet English
-scenes along the way.
+The common route is finished (only `SEEN0001`, which cannot be recompiled, is
+left). No heroine's route is finished yet, so past April 29 you will meet
+English scenes along the way.
 
 
 ---
@@ -63,7 +64,7 @@ More detail in [`docs/INSTALL_THAI.txt`](docs/INSTALL_THAI.txt) (Thai).
 
 RealLive, the game's engine, has no notion of Thai: no Thai codepage, and none of the shaping Thai needs. The patch works around that rather than through it:
 
-1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,175** of them today.
+1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,180** of them today.
 2. **The font is rebuilt.** Each cluster's glyph is composed ahead of time into `DFRule71.ttf`, so nothing has to be shaped at runtime.
 3. **Text is transformed at compile time.** Thai text is swapped for placeholders, `rlc` compiles the scene, and the placeholders are byte-patched back into gaiji afterwards.
 4. **`dsound.dll` maps it back at runtime.** A small shim reads `thai_pua_mapping.json` and remaps the codepoints to what the font provides.
