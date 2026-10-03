@@ -13,8 +13,8 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **81 of 204** |
-| Dialogue translated | **19,744 of 106,228 slots (18.6%)** |
+| Scenes translated | **84 of 204** |
+| Dialogue translated | **20,595 of 106,228 slots (19.4%)** |
 
 **April 14–29 is complete and unbroken, and the common route is finished** — every scene in it that can be recompiled is translated — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
 
@@ -36,7 +36,7 @@ Past that point the story reverts to English. To see what is left:
 | Nagisa | 12 / 39 |
 | Kotomi | 8 / 31 |
 | Kyou / Ryou | 7 / 29 |
-| Yukine | 3 / 10 |
+| Yukine | 6 / 10 |
 | System / menus | 3 / 9 |
 
 The common route is finished (only `SEEN0001`, which cannot be recompiled, is
