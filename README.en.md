@@ -13,8 +13,8 @@ By **Focal Studio** (Focalors Tsubasa)
 | | |
 |---|---|
 | Latest version | **V10.1** |
-| Scenes translated | **85 of 204** |
-| Dialogue translated | **21,511 of 106,228 slots (20.2%)** |
+| Scenes translated | **86 of 204** |
+| Dialogue translated | **21,882 of 106,228 slots (20.6%)** |
 
 **April 14–29 is complete and unbroken, and the common route is finished** — every scene in it that can be recompiled is translated — a new player gets Thai from the moment the game starts through most of the first in-game week. April 15 is finished in all three of its branches (Ryou / Tomoyo / Kotomi), so it reads in Thai whichever girl you meet.
 
@@ -36,7 +36,7 @@ Past that point the story reverts to English. To see what is left:
 | Nagisa | 12 / 39 |
 | Kotomi | 8 / 31 |
 | Kyou / Ryou | 7 / 29 |
-| Yukine | 7 / 10 |
+| Yukine | 8 / 10 |
 | System / menus | 3 / 9 |
 
 The common route is finished (only `SEEN0001`, which cannot be recompiled, is
@@ -64,7 +64,7 @@ More detail in [`docs/INSTALL_THAI.txt`](docs/INSTALL_THAI.txt) (Thai).
 
 RealLive, the game's engine, has no notion of Thai: no Thai codepage, and none of the shaping Thai needs. The patch works around that rather than through it:
 
-1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,182** of them today.
+1. **Thai clusters are mapped to PUA codepoints.** A consonant with its stacked vowels and tone marks is treated as one cluster and assigned a Private Use Area codepoint. There are **1,183** of them today.
 2. **The font is rebuilt.** Each cluster's glyph is composed ahead of time into `DFRule71.ttf`, so nothing has to be shaped at runtime.
 3. **Text is transformed at compile time.** Thai text is swapped for placeholders, `rlc` compiles the scene, and the placeholders are byte-patched back into gaiji afterwards.
 4. **`dsound.dll` maps it back at runtime.** A small shim reads `thai_pua_mapping.json` and remaps the codepoints to what the font provides.

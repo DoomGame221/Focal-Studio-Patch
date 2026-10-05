@@ -643,6 +643,7 @@
     "บี่": "0xe391",
     "บี้": "0xe0fb",
     "บี๊": "0xe3c7",
+    "บี๋": "0xe4a8",
     "บึ": "0xE449",
     "บึ้": "0xe38d",
     "บื": "0xe1b2",
@@ -1186,12 +1187,12 @@
   "meta": {
     "adv_scale_factor": 0.6,
     "font_size_pt": 256,
-    "pua_end": "0xe4a7",
+    "pua_end": "0xe4a8",
     "pua_start": "0xe000",
     "render_scale_factor": 1.45,
     "render_scale_x": 1.45,
     "render_scale_y": 1.25,
-    "total_clusters": 1182
+    "total_clusters": 1183
   },
   "pua_to_cluster": {
     "0xE01C": "ดุ่",
@@ -2375,6 +2376,7 @@
     "0xe4a4": "งํ",
     "0xe4a5": "ผึ่",
     "0xe4a6": "บุ่",
-    "0xe4a7": "ทุ้"
+    "0xe4a7": "ทุ้",
+    "0xe4a8": "บี๋"
   }
 }
