@@ -8,361 +8,361 @@
 #character '女子主将'
 #character '男子主将'
 
-<0000> Sunohara comes to school right when first period ends.
-<0001> \{\m{B}}Hey, morning. You're early today too, huh?
-<0002> \{春原}Of course. I can't just let it end like this...
-<0003> He puts down his bag...
-<0004> \{春原}Let's go and get reebenge!!
-<0005> He nimbly turns around.
-<0006> \{\m{B}}You can't beat her, you know. And like I said, "revenge" is revenge.
-<0007> \{春原}That's only if I fight her directly.
-<0008> \{春原}It's not like I plan to have an honest fight.
-<0009> \{春原}There are many different ways to win, if you just use your head.
-<0010> ...Why don't you use your head for studying instead?
-<0011> \{春原}Well, just hear me out. I've got a great idea. Walk with me and I'll explain.
-<0012> Sunohara says, as he walks out of the classroom.
+<0000> สึโนฮาระมาถึงโรงเรียนตอนที่คาบแรกจบลงพอดี
+<0001> \{\m{B}}ไง อรุณสวัสดิ์ วันนี้ก็มาเช้าตามเคยเลยนะ
+<0002> \{春原}ก็ต้องมาสิ ฉันจะปล่อยให้มันจบลงแบบนี้ไม่ได้หรอก...
+<0003> เขาวางกระเป๋าลง...
+<0004> \{春原}ไปเอาคืนกันเถอะ! รีเบ้นจ์!!
+<0005> เขาหมุนตัวกลับอย่างคล่องแคล่ว
+<0006> \{\m{B}}นายชนะเธอไม่ได้หรอก และอย่างที่บอกไปแล้ว "รีเวนจ์" มันอ่านว่ารีเวนจ์
+<0007> \{春原}นั่นมันก็เฉพาะตอนที่ฉันสู้กับมันตรงๆ ไง
+<0008> \{春原}ฉันไม่ได้คิดจะสู้กันอย่างตรงไปตรงมาซะหน่อย
+<0009> \{春原}ถ้ารู้จักใช้สมองหน่อย วิธีชนะมันมีอยู่เยอะแยะไปเว้ย
+<0010> ...ทำไมไม่เอาสมองไปใช้กับการเรียนบ้างล่ะ
+<0011> \{春原}เอาน่า ฟังฉันก่อน ฉันมีไอเดียเจ๋งๆ เดินไปด้วยกันแล้วฉันจะอธิบายให้ฟัง
+<0012> สึโนฮาระพูด พร้อมกับเดินออกไปจากห้องเรียน
 <0013> .........
 <0014> ......
 <0015> ...
-<0016> \{春原}Come with me, man!
-<0017> He came back.
-<0018> \{\m{B}}What now? I'm getting tired of you...
-<0019> \{春原}Well, just hear me out. I've got a great idea. Walk with me and I'll explain.
-<0020> \{\m{B}}Quit repeating yourself.
-<0021> \{春原}My plan is... psychological warfare.
-<0022> \{\m{B}}Don't try so hard to use complicated words.
-<0023> \{春原}They're not complicated at all!
-<0024> \{春原}Listen carefully, all right, 
+<0016> \{春原}มาด้วยกันหน่อยน่า!
+<0017> เขากลับมาแล้ว
+<0018> \{\m{B}}อะไรอีกล่ะ ฉันเริ่มเบื่อนายแล้วนะ...
+<0019> \{春原}เอาน่า ฟังฉันก่อน ฉันมีไอเดียเจ๋งๆ เดินไปด้วยกันแล้วฉันจะอธิบายให้ฟัง
+<0020> \{\m{B}}เลิกพูดซ้ำซากได้แล้ว
+<0021> \{春原}แผนของฉันก็คือ... สงครามจิตวิทยา
+<0022> \{\m{B}}ไม่ต้องดัดจริตใช้คำยากๆ หรอก
+<0023> \{春原}มันไม่ได้ยากเลยนะเว้ย!
+<0024> \{春原}ฟังให้ดีนะ 
 <0025> ?
-<0026> He grips my shoulder firmly, urging me.
-<0027> \{\m{B}}A-All right... I'll listen. So lemme go... You're creeping me out...
-<0028> \{春原}Why is she so serious to begin with? That's what I've been thinking about.
-<0029> Once again, he starts walking.
-<0030> \{\m{B}}And what was your conclusion?
-<0031> \{春原}It's a man.
-<0032> \{\m{B}}What?
-<0033> \{春原}In the end, she's just another girl. She must have started showing some interest in the opposite sex, since she's that age.
-<0034> \{春原}In other words, she came to this school in order to find a wonderful boyfriend.
-<0035> \{\m{B}}Couldn't she just find one at her old school?
-<0036> \{春原}Maybe, but wouldn't she prefer one who's intelligent and has good prospects for the future?
-<0037> \{\m{B}}She's already thinking about the future, huh...?
-<0038> \{春原}And so males are all she can think about. Meaning that those are her weak point.
-<0039> \{\m{B}}So, concretely, what're you going to do?
-<0040> \{春原}Seduce her.
-<0041> \{春原}I'll just butter her up and have her dance in the palm of my hand. With that, she'll be in a weakened state and she won't be able to fight anymore!
-<0042> \{\m{B}}You're an idiot, aren't you?
-<0043> \{春原}Why? Isn't that a great plan?
-<0044> \{\m{B}}Well, you can do what you want, I guess.
-<0045> \{春原}No, that just won't do.
-<0046> \{春原}...Because this is where you come in.
-<0047> \{\m{B}}What?
-<0048> \{春原}Aren't you two pretty close?
-<0049> \{\m{B}}Compared to you, at least.
-<0050> \{春原}In that case, give me some hints on how I can woo her and make her weak.
-<0051> ...Yeah, this guy really is an idiot.
-<0052> Anyone would be able to get a girlfriend without any trouble if that was actually attainable knowledge.
-<0053> Accept
-<0054> Refuse
-<0055> \{\m{B}}Why would I care about any of this?
-<0056> I turn on my heel and head back to the classroom.
-<0057> \{春原}Why?! Come on, help me, man!
-<0058> \{\m{B}}It's not a matter of helping you or not. It's that I don't care. Capisce?
-<0059> \{春原}No, no! Catfish!
-<0060> \{\m{B}}Yeah, you go get a catfish!
-<0061> \{春原}Why?!
-<0062> \{\m{B}}You're the one who said it!
-<0063> \{春原}Come on! Lend me a hand here, 
+<0026> เขาบีบไหล่ฉันแน่น เป็นการเร่งเร้า
+<0027> \{\m{B}}เอ-เออ... ฉันฟังก็ได้ ปล่อยฉันก่อนเถอะ... นายทำฉันขนลุกแล้วนะ...
+<0028> \{春原}ตั้งแต่แรกเลยนะ ทำไมยัยนั่นต้องจริงจังขนาดนั้น ฉันคิดเรื่องนี้มาตลอด
+<0029> เขาเริ่มเดินต่ออีกครั้ง
+<0030> \{\m{B}}แล้วนายสรุปได้ว่าอะไร
+<0031> \{春原}ก็เพราะผู้ชายไงล่ะ
+<0032> \{\m{B}}อะไรนะ?
+<0033> \{春原}สุดท้ายแล้วมันก็เป็นผู้หญิงคนหนึ่ง อายุขนาดนั้นก็ต้องเริ่มสนใจเพศตรงข้ามแล้วล่ะ
+<0034> \{春原}พูดอีกอย่างก็คือ มันมาโรงเรียนนี้เพื่อหาแฟนดีๆ สักคนไงล่ะ
+<0035> \{\m{B}}หาที่โรงเรียนเก่าไม่ได้หรือไง
+<0036> \{春原}ก็อาจจะได้ แต่มันก็ต้องอยากได้คนที่ฉลาดและมีอนาคตไกลมากกว่าสิ
+<0037> \{\m{B}}คิดไปถึงอนาคตแล้วเหรอเนี่ย...?
+<0038> \{春原}เพราะงั้นในหัวมันก็มีแต่เรื่องผู้ชาย ซึ่งหมายความว่านั่นคือจุดอ่อนของมันไงล่ะ
+<0039> \{\m{B}}ว่ากันให้ชัดๆ นายจะทำอะไร
+<0040> \{春原}จีบมันไงล่ะ
+<0041> \{春原}ฉันจะป้อยอมันให้เคลิ้ม แล้วเชิดมันอยู่ในกำมือ แค่นั้นมันก็จะอ่อนแอจนสู้ไม่ได้อีกเลย!
+<0042> \{\m{B}}นายโง่ใช่มั้ย
+<0043> \{春原}ทำไมล่ะ แผนนี้มันไม่เจ๋งเหรอ?
+<0044> \{\m{B}}ก็เอาเถอะ นายอยากทำอะไรก็ทำ
+<0045> \{春原}ไม่ แบบนั้นไม่ได้
+<0046> \{春原}...เพราะนี่แหละที่นายต้องเข้ามาช่วย
+<0047> \{\m{B}}อะไรนะ?
+<0048> \{春原}นายกับมันก็สนิทกันดีไม่ใช่เหรอ?
+<0049> \{\m{B}}ถ้าเทียบกับนายก็ใช่
+<0050> \{春原}งั้นก็บอกเคล็ดลับให้ฉันหน่อยสิ ว่าจะจีบมันให้ใจอ่อนได้ยังไง
+<0051> ...เออ ไอ้นี่มันโง่จริงๆ
+<0052> ถ้าความรู้แบบนั้นมันหาได้จริง ใครก็มีแฟนได้ง่ายๆ ไปแล้ว
+<0053> ตอบรับ
+<0054> ปฏิเสธ
+<0055> \{\m{B}}ฉันจะไปสนเรื่องแบบนี้ทำไม
+<0056> ฉันหมุนตัวกลับแล้วเดินกลับเข้าห้องเรียน
+<0057> \{春原}ทำไมล่ะ!? ไม่เอาน่า ช่วยฉันหน่อยเว้ย!
+<0058> \{\m{B}}มันไม่ใช่เรื่องจะช่วยหรือไม่ช่วย แต่ฉันไม่สนใจ คาปิเช่?
+<0059> \{春原}ไม่ๆ! กะปิ!
+<0060> \{\m{B}}เออ งั้นนายไปซื้อกะปิมาเลย!
+<0061> \{春原}ทำไมล่ะ!?
+<0062> \{\m{B}}นายเป็นคนพูดเองนี่!
+<0063> \{春原}ไม่เอาน่า! ช่วยฉันหน่อยสิ 
 <0064> !
-<0065> \{\m{B}}Nope.
-<0066> \{春原}Tch... In that case, I'll have to revise my plan...
-<0067> \{\m{B}}So you're not confident you can land her by yourself, eh?
-<0068> \{春原}That's a nice thing for you to say...
-<0069> \{春原}If she were a normal girl, I'd be confident that I could seduce her in seconds.
-<0070> \{春原}But just think about who we're talking about.
-<0071> \{春原}Our values are just too different.
-<0072> \{\m{B}}That's true.
-<0073> \{\m{B}}Anyone with values similar to yours would have to be a monster.
-<0074> \{春原}I'm not talking about me!
-<0075> \{\m{B}}I'll introduce you to a guy with a beak for a mouth sometime.
-<0076> \{春原}Why, you sure know some amazing people!!
-<0077> However, it sounded like it would be fun, so I accepted.
-<0078> \{\m{B}}Well, if you insist, then I guess I have no choice.
-<0079> \{春原}Yeah, please do. Make sure it goes well, all right? And be serious about it.
-<0080> We end up in front of classroom 2-B.
-<0081> Sunohara stops a girl who's trying to enter the classroom and asks her to go get Tomoyo.
-<0082> And after a short while...
+<0065> \{\m{B}}ไม่
+<0066> \{春原}ชิ... งั้นฉันก็ต้องแก้แผนใหม่แล้วสิ...
+<0067> \{\m{B}}ไม่มั่นใจว่าจะจีบติดด้วยตัวเองสินะ
+<0068> \{春原}พูดได้สวยนี่หว่า...
+<0069> \{春原}ถ้ามันเป็นผู้หญิงธรรมดา ฉันมั่นใจว่าจีบติดได้ในไม่กี่วินาที
+<0070> \{春原}แต่ลองคิดดูสิว่าเรากำลังพูดถึงใคร
+<0071> \{春原}ค่านิยมของเรามันต่างกันเกินไป
+<0072> \{\m{B}}ก็จริง
+<0073> \{\m{B}}คนที่มีค่านิยมเหมือนนายได้ ก็ต้องเป็นสัตว์ประหลาดแล้ว
+<0074> \{春原}ฉันไม่ได้พูดถึงตัวเองนะเว้ย!
+<0075> \{\m{B}}วันหลังฉันจะแนะนำคนที่มีปากเป็นจงอยให้นายรู้จัก
+<0076> \{春原}โอ้โฮ นายรู้จักคนพิเศษจริงๆ ด้วยนะเนี่ย!!
+<0077> แต่มันก็ฟังดูน่าสนุก ฉันจึงตอบรับไป
+<0078> \{\m{B}}ก็เอาเถอะ ถ้านายจะยืนยันแบบนั้น ฉันก็ไม่มีทางเลือก
+<0079> \{春原}เออ ช่วยหน่อยนะ ทำให้มันออกมาดีๆ ด้วย แล้วก็จริงจังหน่อย
+<0080> เราลงเอยที่หน้าห้อง 2-B
+<0081> สึโนฮาระเรียกผู้หญิงที่กำลังจะเข้าห้องไว้ แล้วขอให้ไปตามโทโมโยะมา
+<0082> และอีกไม่นาน...
 <0083> \{智代}...
-<0084> Tomoyo shows up.
-<0085> \{智代}What? You again...?
-<0086> \{智代}Haven't you had enough already...?
-<0087> She looks at Sunohara with narrowed eyes.
-<0088> \{春原}No, today's different. The way I view you has completely changed.
-<0089> \{智代}What do you mean?
-<0090> \{\m{B}}(First, say something nice about how she's dressed.)
-<0091> I look the other way, whispering something to Sunohara so only he can hear it.
-<0092> \{春原}That thing you have on your head looks nice on you.
-<0093> \{智代}Oh, really? Thank you.
-<0094> \{\m{B}}(Next, compliment how she looks in her uniform.)
-<0095> \{春原}And your uniform looks really good on you, too.
-<0096> \{智代}Oh, really? Thank you.
-<0097> \{智代}...But actually... you're creeping me out here.
-<0098> \{\m{B}}(She's feeling embarrassed... Things are looking good. You just gained 30 affection points!)
-<0099> \{春原}(What kind of number is that even supposed to be?)
-<0100> \{\m{B}}(All right, next up...)
-<0101> \{\m{B}}(Stretch your arms and say, "Ahhh, you must be quite popular with all the boys since you're so beautiful!" Make it sound natural.)
-<0102> \{春原}(That's not natural at all!)
-<0103> \{\m{B}}(Just say it if you can!)
-<0104> \{春原}Dammit all...
-<0105> \{智代}Hm? What's wrong?
-<0106> \{春原}No... Just mumbling to myself.
-<0107> Sunohara takes a deep breath. It looks like he actually plans on saying it.
-<0108> \{春原}*Yawn*
-<0109> He starts stretching out.
-<0110> \{春原}Ahhh, you must be quite popular with all the boys since you're so beautiful!!
+<0084> โทโมโยะปรากฏตัวขึ้น
+<0085> \{智代}อะไร นายอีกแล้วเหรอ...?
+<0086> \{智代}ยังไม่พอใจอีกเหรอ...?
+<0087> เธอหยีตามองสึโนฮาระ
+<0088> \{春原}ไม่ วันนี้ไม่เหมือนเดิม มุมมองที่ฉันมีต่อเธอเปลี่ยนไปหมดแล้ว
+<0089> \{智代}หมายความว่าอะไร
+<0090> \{\m{B}}(ขั้นแรก ชมเรื่องการแต่งตัวของเธอก่อน)
+<0091> ฉันหันหน้าไปทางอื่น กระซิบบอกสึโนฮาระให้เขาได้ยินคนเดียว
+<0092> \{春原}ของที่เธอติดอยู่บนหัวน่ะ เข้ากับเธอดีนะ
+<0093> \{智代}งั้นเหรอ ขอบใจ
+<0094> \{\m{B}}(ต่อไป ชมว่าเธอใส่ชุดนักเรียนดูดี)
+<0095> \{春原}แล้วชุดนักเรียนก็เข้ากับเธอมากเลยนะ
+<0096> \{智代}งั้นเหรอ ขอบใจ
+<0097> \{智代}...แต่เอาจริงๆ... นายทำให้ฉันขนลุกนะ
+<0098> \{\m{B}}(เธอเริ่มเขินแล้ว... ท่าทางไปได้สวย นายได้ค่าความรักเพิ่ม 30 แต้ม!)
+<0099> \{春原}(ตัวเลขนั้นมันหมายความว่าอะไรกันเนี่ย?)
+<0100> \{\m{B}}(เอาละ ต่อไป...)
+<0101> \{\m{B}}(ยืดแขนแล้วพูดว่า "อาห์ สวยขนาดนี้ต้องมีผู้ชายติดเยอะเลยสินะ!" ทำให้ดูเป็นธรรมชาติด้วย)
+<0102> \{春原}(มันไม่เป็นธรรมชาติเลยนะเว้ย!)
+<0103> \{\m{B}}(ถ้าพูดได้ก็พูดไปสิ!)
+<0104> \{春原}ให้ตายสิ...
+<0105> \{智代}หือ? เป็นอะไรไป
+<0106> \{春原}ไม่... พึมพำกับตัวเองเฉยๆ
+<0107> สึโนฮาระสูดลมหายใจลึก ท่าทางเขาจะพูดจริงๆ
+<0108> \{春原}*หาววว*
+<0109> เขาเริ่มยืดเส้นยืดสาย
+<0110> \{春原}อาห์ เธอสวยขนาดนี้ต้องมีผู้ชายติดเยอะเลยสินะ!!
 <0111> \{智代}...
-<0112> \{智代}Just what is all of this...  I don't know whether you're honestly complimenting me, or whether you're just ridiculing me.
-<0113> \{\m{B}}(I don't know how, but the results are even better than one could imagine.)
-<0114> \{春原}(Seriously...?)
-<0115> \{\m{B}}(Next up, while doing Hindu squats, say, "Ahhh, I'm actually, kinda desperately seeking a girlfriend right now!" Make it natural.)
-<0116> \{春原}(Isn't it completely unnatural to be saying that while doing a Hindu squat?!)
-<0117> \{\m{B}}(For Tomoyo, that's completely natural.)
-<0118> \{春原}Seriously?!
-<0119> \{智代}What are you talking about?
-<0120> \{春原}Nothing... Just mumbling to myself.
-<0121> Sunohara takes a deep breath. He's seriously going to do it.
-<0122> *Whoosh* *Whoosh*
-<0123> He starts vigorously doing Hindu squats.
-<0124> \{春原}Ahhh, actually I'm... kinda desperately... seeking a girlfriend right now!
-<0125> \{春原}No, wait! Doesn't that line sound totally weird?!
-<0126> \{\m{B}}Just say it!
-<0127> \{春原}And don't you think that sentence itself was strange?!
-<0128> \{\m{B}}Don't sweat such small stuff!
+<0112> \{智代}นี่มันอะไรกัน... ฉันไม่รู้ว่านายชมฉันจริงใจ หรือแค่กำลังล้อเลียนฉันเล่น
+<0113> \{\m{B}}(ไม่รู้ทำไม แต่ผลลัพธ์ดีกว่าที่คิดไว้เยอะเลย)
+<0114> \{春原}(จริงดิ...?)
+<0115> \{\m{B}}(ต่อไป ระหว่างย่อสควอทฮินดู ให้พูดว่า "อาห์ จริงๆ แล้วตอนนี้ฉันแบบว่า อยากมีแฟนมากเลยนะ!" ให้ดูเป็นธรรมชาติ)
+<0116> \{春原}(พูดแบบนั้นระหว่างย่อสควอทฮินดูมันไม่เป็นธรรมชาติสุดๆ เหรอเว้ย?!)
+<0117> \{\m{B}}(สำหรับโทโมโยะ มันเป็นธรรมชาติสุดๆ แล้ว)
+<0118> \{春原}จริงดิ?!
+<0119> \{智代}พวกนายคุยอะไรกันอยู่
+<0120> \{春原}ไม่มีอะไร... พึมพำกับตัวเองเฉยๆ
+<0121> สึโนฮาระสูดลมหายใจลึก เขาจะทำจริงๆ แล้ว
+<0122> *ฮึบ* *ฮึบ*
+<0123> เขาเริ่มย่อสควอทฮินดูอย่างเอาจริงเอาจัง
+<0124> \{春原}อาห์ จริงๆ แล้วตอนนี้ฉัน... แบบว่า... อยากมีแฟนมากเลยนะ!
+<0125> \{春原}ไม่ เดี๋ยวก่อน! ประโยคนี้มันฟังดูแปลกสุดๆ เลยไม่ใช่เหรอ?!
+<0126> \{\m{B}}พูดไปเลยน่า!
+<0127> \{春原}แล้วนายไม่คิดว่าตัวประโยคมันแปลกเหรอ?!
+<0128> \{\m{B}}เรื่องเล็กๆ แบบนั้นไม่ต้องไปคิดมาก!
 <0129> \{智代}...
-<0130> \{\m{B}}(Because of you, it had no effect at all!)
-<0131> \{春原}(So it's my fault?!)
-<0132> \{智代}If you have no business with me, I'm leaving.
-<0133> \{\m{B}}(Not good... This is the critical moment: Take off your pants in order to lure her back!)
-<0134> \{春原}All right!
-<0135> \{春原}Wait, no way am I doing that!
-<0136> \{智代}You two're quite the strange ones, aren't you...
-<0137> \{\m{B}}(Okay, let's use the killer pickup-line, then.)
-<0138> \{春原}(Ahh, I've been waiting for this!)
-<0139> \{\m{B}}(Say "Tomoyo-san... From now on, please make me breakfast every morning!" while striking a bowling pose.)
-<0140> \{春原}(All right!)
-<0141> Sunohara mimes holding a bowling ball to his chest.
-<0142> He then strides forward for a few steps, and throws the ball in beautiful form.
-<0143> \{春原}Tomoyo-san... From now on, please make me breakfast every morning!
-<0144> \{春原}Wait! Is there even any meaning to this pose?!
-<0145> \{\m{B}}No, not really.
-<0146> \{春原}Then don't make me do it!!
-<0147> \{智代}What...
-<0148> \{智代}So you really were just ridiculing me.
-<0149> \{春原}She knows. Guess it can't be helped... First one to strike wins!
-<0150> Sunohara dashes toward her.
-<0151> \{春原}UUURRRYAAAAAAA───!!
-<0152> \{智代}Hah...!
-<0153> Sunohara comes flying toward me due to the force of Tomoyo's kicks.
-<0154> Kick him back
-<0155> Dodge
-<0156> \{\m{B}}Hah!
-<0157> I kick him back toward Tomoyo.
-<0158> *BAM*
-<0159> \{智代}Huh?!
-<0160> \{春原}I almost died there!
-<0161> \{智代}Sorry... I just couldn't stop kicking you after he kicked you back to me...
-<0162> I casually move out of the way.
-<0163> *Sliiiiiiiiiiide* \p
-<0164> *CRASH*\shake{2}
-<0165> He slides across the corridor and crashes head-first into the wall.
-<0166> He immediately gets back up and double-times it back over here.
-<0167> \{春原}I almost died there!
-<0168> \{\m{B}}Wow, you're actually fine.
-<0169> \{女生徒}Hey, you.
-<0170> A girl starts to approach Tomoyo.
-<0171> \{智代}...Me?
-<0172> \{女生徒}Yes, you. Are you in a club yet?
-<0173> \{智代}No... I'm not.
-<0174> \{女生徒}Yes! Why don't you join the judo club, then? How about it?
-<0175> It appears that she noticed Tomoyo's reflexes, and now she's trying to recruit her.
-<0176> \{女生徒}If we have you, we might even be able to go for the championship!
-<0177> \{女生徒}...Mmm, you have such exceptional talent!
-<0178> \{智代}No thanks.
-<0179> She answers coldly and tries to leave.
-<0180> \{女生徒}Don't say that! Wait up!
-<0181> \{智代}I told you I'm not joining.
-<0182> \{女生徒}I'm not telling you to join immediately, just...
-<0183> \{智代}Quit being so persistent...
-<0184> The two walk down the corridor as they quarrel.
-<0185> \{春原}That conceited bitch...
-<0186> \{\m{B}}To me it looked like you were just causing her trouble again, though.
-<0187> \{春原}What she's doing is called showing off.
-<0188> \{春原}You're gonna regret this... next time we meet!!
-<0189> \{\m{B}}She can't hear you, you know.
-<0190> Across the hallway, a number of students are making a high-pitched racket.
-<0191> \{\m{B}}Man, shut up already...
-<0192> I try to walk past them, when...
-<0193> Someone grabs my arm.
-<0194> \{智代}Hey, can you help me out here?
-<0195> It's Tomoyo.
-<0196> Two students are grabbing her other arm.
-<0197> \{女生徒}Come on, join the judo club!
-<0198> \{男子生徒}As the captain of the men's judo club, I'd also like to ask you to join.
-<0199> She's being enticed into the judo club again. Moreover, they've increased in numbers.
-<0200> \{智代}These guys are really persistent.
-<0201> Help her
-<0202> Shake off her hand
-<0203> I shake my arm with all my might to try to get her to let go.
-<0204> ...But she doesn't budge. Tomoyo is still clinging onto my arm.
-<0205> *SHAKE*
-<0206> ...*SHAKE*
-<0207> ......*SHAKE*
-<0208> \{智代}What're you doing?
-<0209> \{\m{B}}Trying to shake myself free.
-<0210> \{智代}Ah, is that so...
-<0211> \{智代}So that means, what, you won't help me?
-<0212> \{\m{B}}Yeah. You shouldn't rely on others. You can handle this yourself one way or another...
-<0213> \{智代}These are the captains of the men's and women's judo clubs, you know.
-<0214> \{\m{B}}In that case, you will be just fine.
-<0215> \{\m{B}}So... let me go, okay?
-<0216> \{智代}I think you are misunderstanding me here.
-<0217> No, it's just that you just don't have any self-awareness.
-<0218> Of course I don't actually say this out loud.
-<0219> \{女子主将}It's fine if you just visit us first for a bit, just to see how you'd like it!
-<0220> When I step back, they immediately 
-<0221> \ their coercions.
-<0222> \{男子主将}Just try it for one day. That's all we're asking for!
-<0223> \{智代}You're telling the truth, right...?
-<0224> And just like that, they take her away.
-<0225> I wonder if she's going to be in the judo club starting tomorrow...
-<0226> \{\m{B}}You guys need to shut up already.
+<0130> \{\m{B}}(เพราะนายนั่นแหละ มันเลยไม่ได้ผลเลย!)
+<0131> \{春原}(กลายเป็นความผิดฉันเหรอ?!)
+<0132> \{智代}ถ้าไม่มีอะไรกับฉันแล้ว ฉันไปนะ
+<0133> \{\m{B}}(ไม่ดีแล้ว... นี่คือช่วงหัวเลี้ยวหัวต่อ ถอดกางเกงเพื่อดึงเธอกลับมา!)
+<0134> \{春原}ได้เลย!
+<0135> \{春原}เดี๋ยว ฉันไม่ทำแบบนั้นหรอกนะ!
+<0136> \{智代}พวกนายสองคนนี่แปลกจริงๆ เลยนะ...
+<0137> \{\m{B}}(เอาละ งั้นก็ใช้มุกจีบไม้ตายเลย)
+<0138> \{春原}(อ๋า รอตรงนี้อยู่เลย!)
+<0139> \{\m{B}}(พูดว่า "โทโมโยะซัง... จากนี้ไปทำอาหารเช้าให้ฉันทุกเช้านะ!" พร้อมกับทำท่าโยนลูกโบว์ลิ่ง)
+<0140> \{春原}(ได้เลย!)
+<0141> สึโนฮาระทำท่าอุ้มลูกโบว์ลิ่งแนบอก
+<0142> แล้วก้าวไปข้างหน้าสองสามก้าว โยนลูกออกไปด้วยฟอร์มสวยงาม
+<0143> \{春原}โทโมโยะซัง... จากนี้ไปทำอาหารเช้าให้ฉันทุกเช้านะ!
+<0144> \{春原}เดี๋ยว! ท่านี้มันมีความหมายอะไรด้วยเหรอ?!
+<0145> \{\m{B}}ไม่ ไม่มีหรอก
+<0146> \{春原}งั้นก็อย่าให้ฉันทำสิ!!
+<0147> \{智代}อะไร...
+<0148> \{智代}งั้นนายก็กำลังล้อเลียนฉันจริงๆ สินะ
+<0149> \{春原}รู้ทันแล้วสินะ ก็ช่วยไม่ได้... ใครลงมือก่อนคนนั้นชนะ!
+<0150> สึโนฮาระพุ่งเข้าหาเธอ
+<0151> \{春原}อุรรรยาาาาาา───!!
+<0152> \{智代}ฮะ...!
+<0153> สึโนฮาระลอยมาทางฉันด้วยแรงเตะของโทโมโยะ
+<0154> เตะกลับไป
+<0155> หลบ
+<0156> \{\m{B}}ฮะ!
+<0157> ฉันเตะเขากลับไปทางโทโมโยะ
+<0158> *ปั้ก*
+<0159> \{智代}เอ๊ะ?!
+<0160> \{春原}เกือบตายเลยนะเว้ย!
+<0161> \{智代}ขอโทษนะ... พอนายถูกเตะกลับมาทางฉัน ฉันก็หยุดเตะไม่ได้...
+<0162> ฉันหลีกออกไปอย่างไม่ใส่ใจ
+<0163> *ไถลลลลลลลลลล* \p
+<0164> *โครมมม*\shake{2}
+<0165> เขาไถลไปตามทางเดินแล้วหัวพุ่งชนกำแพง
+<0166> เขาลุกขึ้นทันทีแล้ววิ่งกลับมาทางนี้
+<0167> \{春原}เกือบตายเลยนะเว้ย!
+<0168> \{\m{B}}โอ้ ไม่เป็นไรจริงๆ ด้วย
+<0169> \{女生徒}นี่ เธอ
+<0170> ผู้หญิงคนหนึ่งเริ่มเดินเข้ามาหาโทโมโยะ
+<0171> \{智代}...ฉันเหรอ
+<0172> \{女生徒}ใช่ เธอนั่นแหละ เข้าชมรมแล้วหรือยัง?
+<0173> \{智代}ยัง... ยังไม่ได้เข้า
+<0174> \{女生徒}ดีเลย! งั้นมาเข้าชมรมยูโดกันไหม? ว่าไง?
+<0175> ดูเหมือนเธอจะเห็นปฏิกิริยาของโทโมโยะ แล้วตอนนี้กำลังพยายามชวนเข้าชมรม
+<0176> \{女生徒}ถ้ามีเธออยู่ด้วย เราอาจจะไปถึงแชมป์ได้เลยนะ!
+<0177> \{女生徒}...อืม เธอมีพรสวรรค์ที่ยอดเยี่ยมมากเลย!
+<0178> \{智代}ไม่สนใจ
+<0179> เธอตอบอย่างเย็นชาแล้วพยายามจะเดินจากไป
+<0180> \{女生徒}อย่าพูดแบบนั้นสิ! เดี๋ยวก่อน!
+<0181> \{智代}บอกแล้วว่าไม่เข้า
+<0182> \{女生徒}ฉันไม่ได้บอกให้เข้าเลยทันทีนะ แค่...
+<0183> \{智代}เลิกตื๊อได้แล้ว...
+<0184> ทั้งสองเดินไปตามทางเดินพร้อมกับเถียงกัน
+<0185> \{春原}ยัยนั่นหยิ่งจริงๆ...
+<0186> \{\m{B}}แต่ในสายตาฉัน มันดูเหมือนนายไปก่อความเดือดร้อนให้เธออีกแล้วนะ
+<0187> \{春原}ที่มันทำอยู่นั่นเรียกว่าการโอ้อวด
+<0188> \{春原}เธอจะต้องเสียใจ... คราวหน้าที่เจอกัน!!
+<0189> \{\m{B}}เธอไม่ได้ยินนายหรอกนะ
+<0190> อีกฟากของทางเดิน นักเรียนกลุ่มหนึ่งกำลังส่งเสียงเจี๊ยวจ๊าว
+<0191> \{\m{B}}เงียบๆ หน่อยได้มั้ยเนี่ย...
+<0192> ฉันพยายามเดินผ่านพวกเขาไป แต่แล้ว...
+<0193> มีคนคว้าแขนฉันไว้
+<0194> \{智代}นี่ ช่วยฉันหน่อยได้มั้ย
+<0195> เป็นโทโมโยะ
+<0196> นักเรียนสองคนกำลังคว้าแขนอีกข้างของเธออยู่
+<0197> \{女生徒}เอาน่า เข้าชมรมยูโดเถอะ!
+<0198> \{男子生徒}ในฐานะหัวหน้าชมรมยูโดชาย ผมก็อยากขอให้คุณเข้าชมรมด้วย
+<0199> เธอถูกชวนเข้าชมรมยูโดอีกแล้ว แล้วคราวนี้คนก็เพิ่มขึ้นด้วย
+<0200> \{智代}พวกนี้ตื๊อไม่เลิกจริงๆ
+<0201> ช่วยเธอ
+<0202> สะบัดมือเธอออก
+<0203> ฉันสะบัดแขนสุดแรงเพื่อให้เธอปล่อย
+<0204> ...แต่เธอไม่ขยับเลย โทโมโยะยังเกาะแขนฉันอยู่
+<0205> *สะบัด*
+<0206> ...*สะบัด*
+<0207> ......*สะบัด*
+<0208> \{智代}นายทำอะไรอยู่
+<0209> \{\m{B}}พยายามสะบัดให้หลุด
+<0210> \{智代}อ๋อ อย่างนั้นเหรอ...
+<0211> \{智代}แปลว่าอะไร นายจะไม่ช่วยฉันงั้นเหรอ
+<0212> \{\m{B}}เออ เธอไม่ควรพึ่งคนอื่น เรื่องนี้เธอจัดการเองได้อยู่แล้ว...
+<0213> \{智代}นี่คือหัวหน้าชมรมยูโดชายกับหญิงเลยนะ
+<0214> \{\m{B}}งั้นเธอก็ไม่มีปัญหาหรอก
+<0215> \{\m{B}}เพราะงั้น... ปล่อยฉันได้แล้วนะ
+<0216> \{智代}ฉันคิดว่านายเข้าใจฉันผิดไปนะ
+<0217> ไม่ใช่ เธอแค่ไม่รู้ตัวเองเลยต่างหาก
+<0218> ฉันไม่ได้พูดออกไปดังๆ อยู่แล้ว
+<0219> \{女子主将}แค่มาลองดูก่อนสักหน่อยก็ได้ ลองดูว่าชอบไหม!
+<0220> พอฉันถอยออกมา พวกเขาก็ 
+<0221> \ การกดดันอีกครั้งทันที
+<0222> \{男子主将}ลองแค่วันเดียวก็ได้ เราขอแค่เท่านี้!
+<0223> \{智代}พูดจริงนะ...?
+<0224> แล้วพวกเขาก็พาเธอไปแบบนั้นเลย
+<0225> ไม่รู้ว่าพรุ่งนี้เธอจะกลายเป็นสมาชิกชมรมยูโดไปแล้วหรือเปล่า...
+<0226> \{\m{B}}พวกนายเงียบๆ หน่อยได้แล้ว
 <0227> \{男子生徒}...
-<0228> The guy looks me in the face.
-<0229> I stand there, glaring steadily at him.
-<0230> The moment he gives in and averts his gaze...
-<0231> \{男子生徒}Sakagami-san, let's head somewhere else.
-<0232> He tries to grab Tomoyo and leave.
-<0233> \{\m{B}}Let's go, Tomoyo.
-<0234> I call out to her from behind.
-<0235> He stops.
-<0236> \{\m{B}}Let's go, \p
-<0237> Tomoyo.
-<0238> I slowly repeat it once more.
-<0239> \{智代}Ah...
-<0240> \{智代}All right.
-<0241> Tomoyo nods and...
-<0242> the male student's hand that had been holding on to her falls down faintly.
-<0243> I turn my back on them and start walking.
-<0244> Tomoyo quickly runs up to me and follows.
-<0245> \{智代}Nicely done!
-<0246> \{智代}When you need to get something done, you get it done.
-<0247> \{智代}You were talking to the captain of the judo club, you know?
-<0248> \{\m{B}}Even so, I'm still his upperclassman.
-<0249> \{智代}Oh, yeah, I forgot.
-<0250> \{\m{B}}I'm your upperclassman too, by the way.
-<0251> \{智代}Yeah, I guess so.
-<0252> She's not acting reserved at all.
-<0253> \{\m{B}}Though... you'd better clear up this misunderstanding later.
-<0254> \{智代}Hm? The misunderstanding about what?
-<0255> \{\m{B}}You should probably have a rough idea of how those people misinterpreted our relationship.
-<0256> \{智代}You say this NOW?
-<0257> \{智代}Don't we always see each other during break, too?
-<0258> \{\m{B}}Sunohara is with us during break.
-<0259> \{\m{B}}Right now it's just the two of us, and even worse, it looks like we're about to go out somewhere.
-<0260> \{智代}Ah, I see.
-<0261> \{智代}So what you're trying to say is that it looks right now as if we're dating, right?
-<0262> ...You're really slow, aren't you.
-<0263> \{智代}Does that bother you?
-<0264> \{\m{B}}Huh? Me?
-<0265> \{智代}Yeah.
-<0266> \{\m{B}}I'm not really dating anyone right now, so it doesn't really matter. But like I said before, isn't your situation different?
-<0267> \{智代}Actually, I'm not seeing anyone, either.
-<0268> \{\m{B}}No, what I mean is, aren't you aiming to join the student council?
-<0269> \{智代}Yeah.
-<0270> \{\m{B}}In that case, you wouldn't want to have strange rumors circulating around you right now, right?
-<0271> \{智代}Why would such rumors even matter?
-<0272> \{\m{B}}I see. Well, if that's what you think, you go do whatever you want.
-<0273> \{智代}Why do you say that so coldly?
-<0274> \{智代}It really does bother you, doesn't it?
-<0275> \{智代}If that's the case, I'll go back and tell them it's not like that.
-<0276> She stops walking and turns around.
-<0277> \{\m{B}}I'm telling you, it doesn't matter to me!
-<0278> \{\m{B}}Even if rumors spread, they'll go away soon enough, anyway.
-<0279> \{智代}...You really think so?
-<0280> She asks, turning only her head.
-<0281> \{\m{B}}I really do.
-<0282> \{智代}I see.
-<0283> Finally satisfied, she turns back toward me.
-<0284> \{智代}I think so too. If you keep worrying about every tiny little thing, you'll only wear yourself out.
-<0285> \{智代}We get along quite well.
-<0286> \{\m{B}}(Do we...?)
-<0287> We start walking again.
-<0288> \{\m{B}}So, how far do you plan on following me?
-<0289> \{智代}You're going home, right?
-<0290> \{\m{B}}I still have some business somewhere.
-<0291> \{智代}Oh, really? Here I thought you were about to head home.
-<0292> \{智代}What's your business?
-<0293> \{\m{B}}I don't really need to tell you, do I?
-<0294> \{智代}Yeah, that's true. You don't have to.
-<0295> \{智代}It's just...
-<0296> \{智代}Those guys from before might appear again the moment you're gone, is all.
-<0297> \{智代}I just figured we could walk home together.
-<0298> \{智代}Please protect me while looking incredibly cool, just like before.
-<0299> \{\m{B}}Yeah, that doesn't sound too... \p
-<0300> Wait a second.
-<0301> \{\m{B}}Wouldn't that mean I'd have to be near you all the time from now on?
-<0302> \{智代}Don't you always come visit me every day during lunchtime, anyway? It'll be the same thing.
-<0303> \{\m{B}}That was something Sunohara decided all on his own. And I don't know when he's going to stop doing it.
-<0304> \{智代}Ah... So that's how it was?
-<0305> \{智代}I'll try to shake them off by myself, then.
-<0306> \{\m{B}}Though, I do think that guy's been enough of a pain for you already.
-<0307> \{智代}You mean that idiot?
-<0308> \{\m{B}}Yeah.
-<0309> It would be pretty hypocritical of me if I just idly stood by while Sunohara tries to put the moves on her, while saying I'm worried that rumors about us would sabotage Tomoyo's chance of joining the student council.
-<0310> \{\m{B}}I guess it's about time for me to make him stop.
-<0311> \{智代}You...
-<0312> \{智代}You really were just tagging along the entire time, weren't you?
-<0313> She says, dumbfounded.
-<0314> \{智代}You're really not as bad a person as you claim to be, are you?
-<0315> \{\m{B}}What I said about myself was just what people see me as.
-<0316> \{智代}I see.
-<0317> \{智代}So you're not a bad guy, after all.
-<0318> \{\m{B}}That being said, that doesn't necessarily mean I'm a good guy, either.
-<0319> \{智代}Yeah, I guess so.
-<0320> \{智代}Well, then, I'm heading home.
-<0321> \{\m{B}}Is it all right if we don't walk home together?
-<0322> \{智代}Yes, don't worry. I'll just run home.
-<0323> \{\m{B}}Okay, well, see you later. Do your best.
-<0324> \{智代}Yes. Thanks for today.
-<0325> \{\m{B}}Yeah.
-<0326> \{\m{B}}So, how far do you plan on following me?
-<0327> \{智代}You're going home, right?
-<0328> \{\m{B}}Yeah.
-<0329> \{智代}Me too. You wouldn't mind if we walked together on the way back?
-<0330> \{智代}Those guys from before might appear again the moment you're gone, after all.
-<0331> \{\m{B}}Right...
-<0332> \{智代}Please protect me while looking incredibly cool, just like before.
-<0333> \{\m{B}}Yeah, that doesn't sound too... \p
-<0334> Wait a second.
-<0335> \{\m{B}}Wouldn't that mean I'd have to be near you all the time from now on?
-<0336> \{智代}Don't you always come visit me every day during lunchtime, anyway? It'll be the same thing.
-<0337> \{\m{B}}That was something Sunohara decided all on his own. And I don't know when he's going to stop doing it.
-<0338> \{智代}Ah... So that's how it was?
-<0339> \{智代}I'll try to shake them off by myself, then.
-<0340> \{\m{B}}Though, I do think that guy's been enough of a pain for you already.
-<0341> \{智代}You mean that idiot?
-<0342> \{\m{B}}Yeah.
-<0343> It would be pretty hypocritical of me if I just idly stood by while Sunohara tries to put the moves on her, while saying I'm worried that rumors about us would sabotage Tomoyo's chance of joining the student council.
-<0344> \{\m{B}}I guess it's about time for me to make him stop.
-<0345> \{智代}You...
-<0346> \{智代}You really were just tagging along the entire time, weren't you?
-<0347> She says, dumbfounded.
-<0348> \{智代}You're really not as bad a person as you claim to be, are you?
-<0349> \{\m{B}}What I said about myself was just what people see me as.
-<0350> \{智代}I see.
-<0351> \{智代}So you're not a bad guy, after all.
-<0352> \{\m{B}}That being said, that doesn't necessarily mean I'm a good guy, either.
-<0353> \{智代}Yeah, I guess so.
-<0354> \{智代}I'll be going that way.
-<0355> \{\m{B}}Ah, all right. Well, then...
-<0356> \{智代}Yes. Thanks for today.
-<0357> \{\m{B}}Yeah.
+<0228> เขามองมาที่หน้าฉัน
+<0229> ฉันยืนจ้องเขาอย่างไม่ลดละ
+<0230> วินาทีที่เขายอมแพ้แล้วหลบตา...
+<0231> \{男子生徒}คุณซากากามิ เราไปที่อื่นกันเถอะ
+<0232> เขาพยายามคว้าโทโมโยะแล้วเดินออกไป
+<0233> \{\m{B}}ไปกันเถอะ โทโมโยะ
+<0234> ฉันเรียกเธอจากข้างหลัง
+<0235> เขาหยุด
+<0236> \{\m{B}}ไปกันเถอะ \p
+<0237> โทโมโยะ
+<0238> ฉันพูดซ้ำอีกครั้งอย่างช้าๆ
+<0239> \{智代}อ่า...
+<0240> \{智代}ได้
+<0241> โทโมโยะพยักหน้า แล้ว...
+<0242> มือของนักเรียนชายที่เคยจับเธออยู่ก็ตกลงไปอย่างอ่อนแรง
+<0243> ฉันหันหลังให้พวกเขาแล้วเริ่มเดิน
+<0244> โทโมโยะรีบวิ่งมาตามฉันทันที
+<0245> \{智代}ทำได้ดีมาก!
+<0246> \{智代}ตอนที่ต้องทำอะไรให้ได้ นายก็ทำได้นี่
+<0247> \{智代}นายกำลังพูดกับหัวหน้าชมรมยูโดอยู่นะ รู้ตัวมั้ย
+<0248> \{\m{B}}ก็ยังไงฉันก็เป็นรุ่นพี่เขาอยู่ดี
+<0249> \{智代}อ๋อ จริงด้วย ฉันลืมไป
+<0250> \{\m{B}}อีกอย่าง ฉันก็เป็นรุ่นพี่เธอเหมือนกันนะ
+<0251> \{智代}เออ ก็คงใช่
+<0252> เธอไม่ได้เกรงใจเลยแม้แต่น้อย
+<0253> \{\m{B}}แต่ว่า... เธอควรไปแก้ความเข้าใจผิดนี้ทีหลังนะ
+<0254> \{智代}หือ? ความเข้าใจผิดเรื่องอะไร
+<0255> \{\m{B}}เธอก็คงพอเดาได้ว่าพวกนั้นเข้าใจความสัมพันธ์ของเราผิดไปแบบไหน
+<0256> \{智代}มาพูดตอนนี้เนี่ยนะ?
+<0257> \{智代}เราก็เจอกันตอนพักเที่ยงอยู่ทุกวันไม่ใช่เหรอ
+<0258> \{\m{B}}ตอนพักเที่ยงมีสึโนฮาระอยู่ด้วย
+<0259> \{\m{B}}ตอนนี้มีแค่เราสองคน แล้วที่แย่กว่านั้นคือมันดูเหมือนเรากำลังจะไปไหนกันด้วย
+<0260> \{智代}อ๋อ เข้าใจแล้ว
+<0261> \{智代}ที่นายจะบอกก็คือ ตอนนี้มันดูเหมือนเรากำลังคบกันอยู่สินะ
+<0262> ...เธอนี่ช้าจริงๆ เลยนะ
+<0263> \{智代}นายรู้สึกไม่ดีเหรอ
+<0264> \{\m{B}}หา? ฉันเหรอ
+<0265> \{智代}เออ
+<0266> \{\m{B}}ตอนนี้ฉันไม่ได้คบกับใคร มันก็ไม่สำคัญหรอก แต่อย่างที่บอกไปแล้ว ของเธอมันต่างกันไม่ใช่เหรอ
+<0267> \{智代}เอาจริงๆ ฉันก็ไม่ได้คบกับใครเหมือนกัน
+<0268> \{\m{B}}ไม่ใช่ ที่ฉันหมายถึงคือ เธอตั้งใจจะเข้าสภานักเรียนไม่ใช่เหรอ
+<0269> \{智代}เออ
+<0270> \{\m{B}}งั้นตอนนี้เธอก็ไม่น่าอยากให้มีข่าวลือแปลกๆ เรื่องตัวเองไม่ใช่เหรอ
+<0271> \{智代}ข่าวลือแบบนั้นมันจะสำคัญอะไร
+<0272> \{\m{B}}เข้าใจแล้ว ถ้าเธอคิดแบบนั้นก็ทำตามใจเลย
+<0273> \{智代}ทำไมพูดเย็นชาแบบนั้นล่ะ
+<0274> \{智代}นายรู้สึกไม่ดีจริงๆ ใช่ไหม
+<0275> \{智代}ถ้าเป็นอย่างนั้น ฉันจะกลับไปบอกพวกเขาว่ามันไม่ใช่แบบนั้น
+<0276> เธอหยุดเดินแล้วหันกลับ
+<0277> \{\m{B}}บอกแล้วไงว่าฉันไม่สนใจ!
+<0278> \{\m{B}}ถึงข่าวลือจะแพร่ออกไป เดี๋ยวมันก็หายไปเองแหละ
+<0279> \{智代}...นายคิดอย่างนั้นจริงๆ เหรอ
+<0280> เธอถาม พร้อมกับหันแค่ศีรษะมา
+<0281> \{\m{B}}จริงสิ
+<0282> \{智代}เข้าใจแล้ว
+<0283> เธอพอใจในที่สุด แล้วหันกลับมาทางฉัน
+<0284> \{智代}ฉันก็คิดแบบนั้น ถ้าเอาแต่กังวลเรื่องเล็กๆ น้อยๆ ทุกอย่าง ก็มีแต่จะเหนื่อยเปล่า
+<0285> \{智代}เราเข้ากันได้ดีเลยนะ
+<0286> \{\m{B}}(งั้นเหรอ...?)
+<0287> เราเริ่มเดินต่อ
+<0288> \{\m{B}}แล้วเธอจะตามฉันไปถึงไหน
+<0289> \{智代}นายจะกลับบ้านใช่มั้ย
+<0290> \{\m{B}}ฉันยังมีเรื่องต้องไปทำอยู่
+<0291> \{智代}งั้นเหรอ ฉันคิดว่านายกำลังจะกลับบ้านซะอีก
+<0292> \{智代}เรื่องอะไรเหรอ
+<0293> \{\m{B}}ฉันไม่จำเป็นต้องบอกเธอหรอกนี่
+<0294> \{智代}เออ ก็จริง ไม่ต้องบอกก็ได้
+<0295> \{智代}แค่ว่า...
+<0296> \{智代}พวกเมื่อกี้อาจจะโผล่มาอีกทันทีที่นายไป แค่นั้นแหละ
+<0297> \{智代}ฉันแค่คิดว่าเราเดินกลับบ้านด้วยกันได้
+<0298> \{智代}ช่วยปกป้องฉันแบบดูเท่สุดๆ เหมือนเมื่อกี้อีกทีนะ
+<0299> \{\m{B}}เออ นั่นก็ฟังดูไม่... \p
+<0300> เดี๋ยวนะ
+<0301> \{\m{B}}แบบนั้นไม่ได้แปลว่าจากนี้ฉันต้องอยู่ใกล้เธอตลอดเวลาเหรอ
+<0302> \{智代}นายก็มาหาฉันทุกวันตอนพักเที่ยงอยู่แล้วไม่ใช่เหรอ ก็เหมือนกันนั่นแหละ
+<0303> \{\m{B}}นั่นสึโนฮาระตัดสินใจเองคนเดียว แล้วฉันก็ไม่รู้ว่าเขาจะเลิกทำเมื่อไหร่
+<0304> \{智代}อ่า... มันเป็นอย่างนั้นเหรอ
+<0305> \{智代}งั้นฉันจะลองสะบัดพวกนั้นด้วยตัวเอง
+<0306> \{\m{B}}แต่ฉันก็คิดว่าไอ้นั่นก่อความรำคาญให้เธอมามากพอแล้ว
+<0307> \{智代}หมายถึงไอ้โง่นั่นเหรอ
+<0308> \{\m{B}}เออ
+<0309> ฉันบอกว่าห่วงว่าข่าวลือจะทำให้โทโมโยะไม่ได้เข้าสภานักเรียน แต่กลับยืนดูเฉยๆ ตอนสึโนฮาระพยายามจีบเธอ มันก็ปากว่าตาขยิบเกินไป
+<0310> \{\m{B}}คงถึงเวลาที่ฉันต้องทำให้เขาเลิกแล้ว
+<0311> \{智代}นาย...
+<0312> \{智代}ที่ผ่านมานายแค่คอยตามเขาไปเรื่อยๆ จริงๆ สินะ
+<0313> เธอพูดอย่างตะลึง
+<0314> \{智代}นายไม่ได้เป็นคนแย่อย่างที่ตัวเองบอกเลยใช่ไหม
+<0315> \{\m{B}}ที่ฉันพูดถึงตัวเองน่ะ ก็แค่สิ่งที่คนอื่นมองฉัน
+<0316> \{智代}เข้าใจแล้ว
+<0317> \{智代}สรุปแล้วนายก็ไม่ใช่คนแย่นี่
+<0318> \{\m{B}}ก็ใช่ แต่นั่นก็ไม่ได้แปลว่าฉันเป็นคนดีเหมือนกัน
+<0319> \{智代}เออ ก็คงใช่
+<0320> \{智代}งั้น ฉันกลับบ้านนะ
+<0321> \{\m{B}}ไม่เดินกลับด้วยกันก็ได้เหรอ
+<0322> \{智代}ได้ ไม่ต้องห่วง ฉันจะวิ่งกลับบ้านเอง
+<0323> \{\m{B}}เออ งั้นไว้เจอกัน สู้ๆ นะ
+<0324> \{智代}อืม ขอบใจสำหรับวันนี้
+<0325> \{\m{B}}เออ
+<0326> \{\m{B}}แล้วเธอจะตามฉันไปถึงไหน
+<0327> \{智代}นายจะกลับบ้านใช่มั้ย
+<0328> \{\m{B}}เออ
+<0329> \{智代}ฉันก็เหมือนกัน เดินกลับด้วยกันได้ไหม
+<0330> \{智代}เพราะพวกเมื่อกี้อาจจะโผล่มาอีกทันทีที่นายไป
+<0331> \{\m{B}}เออ...
+<0332> \{智代}ช่วยปกป้องฉันแบบดูเท่สุดๆ เหมือนเมื่อกี้อีกทีนะ
+<0333> \{\m{B}}เออ นั่นก็ฟังดูไม่... \p
+<0334> เดี๋ยวนะ
+<0335> \{\m{B}}แบบนั้นไม่ได้แปลว่าจากนี้ฉันต้องอยู่ใกล้เธอตลอดเวลาเหรอ
+<0336> \{智代}นายก็มาหาฉันทุกวันตอนพักเที่ยงอยู่แล้วไม่ใช่เหรอ ก็เหมือนกันนั่นแหละ
+<0337> \{\m{B}}นั่นสึโนฮาระตัดสินใจเองคนเดียว แล้วฉันก็ไม่รู้ว่าเขาจะเลิกทำเมื่อไหร่
+<0338> \{智代}อ่า... มันเป็นอย่างนั้นเหรอ
+<0339> \{智代}งั้นฉันจะลองสะบัดพวกนั้นด้วยตัวเอง
+<0340> \{\m{B}}แต่ฉันก็คิดว่าไอ้นั่นก่อความรำคาญให้เธอมามากพอแล้ว
+<0341> \{智代}หมายถึงไอ้โง่นั่นเหรอ
+<0342> \{\m{B}}เออ
+<0343> ฉันบอกว่าห่วงว่าข่าวลือจะทำให้โทโมโยะไม่ได้เข้าสภานักเรียน แต่กลับยืนดูเฉยๆ ตอนสึโนฮาระพยายามจีบเธอ มันก็ปากว่าตาขยิบเกินไป
+<0344> \{\m{B}}คงถึงเวลาที่ฉันต้องทำให้เขาเลิกแล้ว
+<0345> \{智代}นาย...
+<0346> \{智代}ที่ผ่านมานายแค่คอยตามเขาไปเรื่อยๆ จริงๆ สินะ
+<0347> เธอพูดอย่างตะลึง
+<0348> \{智代}นายไม่ได้เป็นคนแย่อย่างที่ตัวเองบอกเลยใช่ไหม
+<0349> \{\m{B}}ที่ฉันพูดถึงตัวเองน่ะ ก็แค่สิ่งที่คนอื่นมองฉัน
+<0350> \{智代}เข้าใจแล้ว
+<0351> \{智代}สรุปแล้วนายก็ไม่ใช่คนแย่นี่
+<0352> \{\m{B}}ก็ใช่ แต่นั่นก็ไม่ได้แปลว่าฉันเป็นคนดีเหมือนกัน
+<0353> \{智代}เออ ก็คงใช่
+<0354> \{智代}ฉันไปทางนั้นนะ
+<0355> \{\m{B}}อ่า เออ งั้น...
+<0356> \{智代}อืม ขอบใจสำหรับวันนี้
+<0357> \{\m{B}}เออ
