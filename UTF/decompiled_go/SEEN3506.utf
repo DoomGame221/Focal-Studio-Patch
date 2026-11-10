@@ -7,513 +7,514 @@
 #character '女生徒'
 #character '男子生徒'
 
-<0000> May 6 (Tue.)
-<0001> I am walking in the hallway after second period.
-<0002> Strolling past all the other classrooms, I am on my way to the restroom.
+<0000> 6 พฤษภาคม (อังคาร)
+<0001> ผมกำลังเดินอยู่ตรงระเบียงทางเดินหลังหมดคาบสอง
+<0002> เดินผ่านห้องเรียนห้องอื่นเพื่อมุ่งหน้าไปยังห้องน้ำ
 <0003> \{\m{B}}...?
-<0004> I feel pretty bothered by all people staring at me.
-<0005> I get the feeling that lots of people are trying to get a glimpse of me through the windows.
-<0006> It's true that I am rarely here this early...
-<0007> But, no, I've been getting here during the morning lately.
-<0008> It really bugs me...
-<0009> After taking care of my business in the restroom, I can still feel everyone looking at me on my way back to the classroom.
-<0010> It feels like as if people are talking behind my back.
-<0011> When I take a closer look, I notice it is both guys and girls staring at me.
-<0012> \{\m{B}}Hm?
-<0013> Then, when I look straight ahead, I see Kyou by chance.
-<0014> Right as she's heading into her classroom.
-<0015> \{\m{B}}Yo.
+<0004> รู้สึกอึดอัดกับสายตาของผู้คนที่จ้องมองมายังไงชอบกล
+<0005> มีความรู้สึกเหมือนว่าผู้คนจำนวนมากกำลังแอบมองผมผ่านหน้าต่างห้องเรียนอยู่
+<0006> จริงอยู่ที่ว่าปกติผมแทบไม่เคยมาเช้าขนาดนี้เลย...
+<0007> แต่ช่วงนี้ผมก็มาโรงเรียนตั้งแต่เช้าเป็นประจำอยู่แล้วนี่นา
+<0008> มันกวนใจชะมัด...
+<0009> หลังจากเสร็จธุระในห้องน้ำ ระหว่างทางเดินกลับห้องเรียน ผมก็ยังรู้สึกได้ถึงสายตาของทุกคนที่จับจ้องมา
+<0010> รู้สึกเหมือนกับว่ามีคนกำลังซุบซิบนินทาผมอยู่ลับหลัง
+<0011> พอลองสังเกตดูดีๆ ก็เห็นทั้งพวกผู้ชายและผู้หญิงต่างพากันมองมาที่ผม
+<0012> \{\m{B}}หืม?
+<0013> แล้วพอผมมองตรงไปข้างหน้า ก็บังเอิญเห็นเคียวเข้าพอดี
+<0014> ในจังหวะที่เธอกำลังจะเดินเข้าห้องเรียนของเธอ
+<0015> \{\m{B}}โย่ว
 <0016> \{杏}...?
-<0017> Hearing my voice, Kyou turns around.
-<0018> Though only for an instant.
-<0019> She frowns slightly, then turns her back on me and walks into her classroom.
-<0020> I stop dead in my tracks at the unexpected reaction.
-<0021> It feels as if the number of people staring at me just increased exponentially.
+<0017> เมื่อได้ยินเสียงผม เคียวก็หันขวับกลับมา
+<0018> แต่เพียงแค่ชั่วพริบตาเดียวเท่านั้น
+<0019> เธอขมวดคิ้วเล็กน้อย ก่อนจะหันหลังให้ผมแล้วเดินเข้าห้องเรียนไปเฉยเลย
+<0020> ผมหยุดชะงักอยู่กับที่ด้วยปฏิกิริยาที่คาดไม่ถึงนั้น
+<0021> รู้สึกราวกับว่าจำนวนคนที่จ้องมองผมอยู่เพิ่มขึ้นอย่างก้าวกระโดดทันที
 <0022> \{\m{B}}...?
-<0023> What's this awkward feeling...?
-<0024> It makes me feel strangely uncomfortable.
-<0025> When I look around, everyone averts their eyes.
-<0026> I tilt my head to the side, and return to my classroom.
-<0027> Then, during lunch─
-<0028> \{\m{B}}Now then...
-<0029> I stand up from my seat, and head toward Fujibayashi.
-<0030> \{\m{B}}Fujibayashi, let's go have lunch.
-<0031> \{椋}Ah...
-<0032> She shudders and look at me.
-<0033> \{\m{B}}Hm? What's wrong?
-<0034> \{椋}Um... Onee-chan... well... didn't make us a lunch box today...
-<0035> \{\m{B}}Oh, is that so? Let's go to the cafeteria, then.
-<0036> \{椋}Um... err...
+<0023> ความรู้สึกกระอักกระอ่วนนี่มันอะไรกันนะ...?
+<0024> มันทำให้ผมรู้สึกอึดอัดพิกล
+<0025> พอกวาดสายตามองไปรอบๆ ทุกคนก็รีบหลบตาทันที
+<0026> ผมเอียงคอด้วยความสงสัย แล้วเดินกลับห้องเรียนของตัวเอง
+<0027> จากนั้น ในช่วงพักเที่ยง─
+<0028> \{\m{B}}เอาล่ะ...
+<0029> ผมลุกขึ้นจากที่นั่ง แล้วเดินตรงไปหาฟูจิบายาชิ
+<0030> \{\m{B}}ฟูจิบายาชิ ไปกินข้าวกลางวันกันเถอะ
+<0031> \{椋}อา...
+<0032> เธอสะดุ้งตัวสั่นเบาๆ แล้วเงยหน้ามองผม
+<0033> \{\m{B}}หืม? เป็นอะไรไปเหรอ?
+<0034> \{椋}เอ่อคือ... วันนี้... พี่สาวไม่ได้... ทำข้าวกล่องมาให้น่ะค่ะ...
+<0035> \{\m{B}}อ้าว งั้นเหรอ? งั้นไปกินที่โรงอาหารกันเถอะ
+<0036> \{椋}เอ่อ... คือว่า...
 <0037> \{\m{B}}...?
-<0038> Fujibayashi's eyes darts around as if she's nervous about something.
-<0039> Then, she peeks at the classroom's door.
-<0040> \{椋}Um... I-I'm sorry... today... well...
-<0041> Taking a second look, I find about three girls from our class standing at the door looking this way.
-<0042> The look in their eyes tells me they are somewhat worried.
-<0043> \{\m{B}}Oh, you having lunch with them?
-<0044> \{椋}Y-Yes... I'm sorry...
-<0045> \{\m{B}}Nah, I don't mind. I sometimes have lunch with Sunohara too.
-<0046> \{椋}I'm really sorry...
-<0047> Fujibayashi apologizes and bows her head repeatedly.
-<0048> \{\m{B}}It's fine. Now hurry up and go. They're waiting, right?
-<0049> \{椋}Y-Yes.
-<0050> Fujibayashi bows one last time, stands up, and quickly trots toward the door to meet her friends.
-<0051> \{\m{B}}Hm?
-<0052> At the door, the girls say something to her and Fujibayashi shakes her head horizontally.
-<0053> Perhaps they're asking if it's okay that we don't spend lunch time together.
+<0038> สายตาของฟูจิบายาชิกวาดมองไปมาราวกับกำลังกระวนกระวายใจอะไรบางอย่าง
+<0039> แล้วเธอก็แอบชำเลืองมองไปทางประตูห้องเรียน
+<0040> \{椋}คือว่า... ข-ขอโทษด้วยนะคะ... วันนี้... คือ...
+<0041> พอมองตามไปอีกครั้ง ผมก็เห็นเพื่อนผู้หญิงในห้องประมาณสามคนยืนเกาะประตูมองมาทางนี้
+<0042> แววตาของพวกเธอบอกชัดว่ากำลังเป็นห่วงอยู่กลายๆ
+<0043> \{\m{B}}อ๋อ จะไปกินข้าวกับพวกนั้นเหรอ?
+<0044> \{椋}ค-ค่ะ... ขอโทษจริงๆ นะคะ...
+<0045> \{\m{B}}ไม่เป็นไรหรอก ฉันไม่ถือสา บางทีฉันก็ไปกินข้าวกับสึโนฮาระเหมือนกัน
+<0046> \{椋}ขอโทษจริงๆ นะคะ...
+<0047> ฟูจิบายาชิกล่าวขอโทษพร้อมกับก้มหัวปลกๆ ซ้ำไปซ้ำมา
+<0048> \{\m{B}}ไม่เป็นไรหรอก รีบไปเถอะ พวกนั้นเขารออยู่นะไม่ใช่เหรอ?
+<0049> \{椋}ค-ค่ะ
+<0050> ฟูจิบายาชิก้มหัวให้อีกครั้ง ก่อนจะลุกขึ้นแล้วรีบซอยเท้าตรงไปหาเพื่อนๆ ที่หน้าประตู
+<0051> \{\m{B}}หืม?
+<0052> ตรงหน้าประตู พวกผู้หญิงพูดอะไรบางอย่างกับเธอ แล้วฟูจิบายาชิก็ส่ายหน้าปฏิเสธ
+<0053> คงจะกำลังถามว่าไม่กินข้าวกับผมจะเป็นไรไหมอยู่ล่ะมั้ง
 <0054> \{春原}
-<0055> , let's go get food.
-<0056> \{\m{B}}Hm? Yeah, sure.
-<0057> The moment Sunohara calls out for me, my attention slips away from the door briefly.
-<0058> By the time I look at the door once again, Fujibayashi is nowhere to be found.
-<0059> \{春原}Man, you know, I've had it quite bad the last half of last week.
-<0060> \{\m{B}}What happened?
-<0061> \{春原}It seems I'm being targeted.
-<0062> \{\m{B}}You're being targeted?
-<0063> \{春原}Yeah, I've been getting locked in the stalls whenever I go to the bathroom during lunch break.
-<0064> \{\m{B}}I see...
-<0065> \{春原}I bet they did it because they are jealous of my cute baby face.
-<0066> \{春原}Though it seems it was a slapdash job.
-<0067> *Bonk*\shake{1}
-<0068> \{春原}Ow! What was that for?!
-<0069> \{\m{B}}That's because there's Sunohara on your head.
-<0070> \{春原}Oh, then of course you would. Thanks.
-<0071> \{春原}Hey, heck no! And what the hell does it mean that I'm on myself?!
-<0072> \{\m{B}}Never mind.
-<0073> \{春原}I mind!
-<0074> \{春原}...Ah... that reminds me... I only ever get locked up when you go to the restroom with me.
-<0075> \{春原}Do you know who has been doing it?
-<0076> \{春原}Rather... since you always leave by yourself even though we go to the restroom together, I think you're the primary suspect here.
-<0077> \{\m{B}}Hey, come on now, I save you every time. Don't you think it's a bit disrespectful to doubt your savior?
-<0078> \{春原}Well, you're right about that. Nobody's stupid enough to lock someone up then save them.
-<0079> *Bonk*\shake{1}
-<0080> \{春原}Ow! What? There's something on me again?
-<0081> \{\m{B}}Yeah, mitochondria.
-<0082> \{春原}What the hell? You can actually see that?!
-<0083> \{\m{B}}Who knows?
-<0084> I shrug as I dodge the question.
-<0085> We buy some bread and then return to the classroom.
-<0086> During the trip... I once again felt those glares I had felt during recess.
-<0087> \{\m{B}}These glares are making me uneasy...
-<0088> I murmur as I sip my coffee milk pack.
-<0089> Hearing that, Sunohara looks at me dumbfounded as he chews his curry bun.
-<0090> \{春原}*Munch* *Gulp* What're you not feeling comfortable about again?
-<0091> \{\m{B}}As I said, the glares.
-<0092> \{\m{B}}It feels like a lot of people have been looking at me for some reason.
-<0093> \{春原}Hmm...
-<0094> Sunohara does not seem to be at all concerned by that fact, and sips his orange juice.
-<0095> He swallows the chunk of bread in his mouth, takes a small breath, and looks at me.
-<0096> \{春原}That's probably because of the rumors, no?
-<0097> \{\m{B}}...Rumors?
-<0098> \{春原}Yeah, it's spreading all over town.
-<0099> \{\m{B}}Wait, rumors? This has to do with me?
-<0100> \{春原}Well, it does feel like you've been acting pretty strange lately.
-<0101> \{春原}It felt almost as if you were trying to hide something from me.
-<0102> \{\m{B}}What do you mean?
-<0103> \{春原}You are going out with somebody, aren't you?
-<0104> \{\m{B}}Eh...?
-<0105> \{春原}Come on, you don't have to hide it. I'm not that dull, you know.
-<0106> \{春原}I kind of figured.
-<0107> \{\m{B}}I-I see...
-<0108> Well... it would be weirder if nobody knew...
-<0109> We go home together, and we have lunch together...
-<0110> Feeling uncomfortable from having hid it from Sunohara, I take another sip of my coffee milk to calm myself down.
-<0111> \{春原}Well, I thought it couldn't be, but I kind of figured.
-<0112> \{\m{B}}...Is that so?
-<0113> \{春原}You're going out with Kyou Fujibayashi, right?
-<0114> *Spit*\shake{2}\size{}
-<0115> \{春原}Urgh! That's gross!
-<0116> \{\m{B}}Wh-What... What did you say just now...?
-<0117> \{春原}Urgh man... this isn't funny... that's coffee... this is going to leave a stain...
-<0118> \{\m{B}}Who gives a crap about that?!
-<0119> \{\m{B}}What is the rumor about?!
-<0120> \{春原}Huh? I told you. Rumor is you're going out with Kyou Fujibayashi.
-<0121> \{春原}What? You aren't?
+<0055> , ไปหาอะไรกินกันเถอะ
+<0056> \{\m{B}}หืม? เออ เอาสิ
+<0057> จังหวะที่สึโนฮาระส่งเสียงเรียก ความสนใจของผมก็ละออกจากตรงประตูไปครู่หนึ่ง
+<0058> พอหันกลับไปมองที่ประตูอีกที ฟูจิบายาชิก็ไม่อยู่ตรงนั้นแล้ว
+<0059> \{春原}ให้ตายสิ นายรู้ไหม ครึ่งหลังของสัปดาห์ที่แล้วฉันเจอเรื่องซวยชะมัด
+<0060> \{\m{B}}เจอเรื่องอะไรมาล่ะ?
+<0061> \{春原}ดูเหมือนว่าฉันจะตกเป็นเป้าหมายซะแล้วสิ
+<0062> \{\m{B}}ตกเป็นเป้าหมาย?
+<0063> \{春原}ใช่แล้ว เวลาฉันไปเข้าห้องน้ำตอนพักเที่ยงทีไร เป็นต้องโดนขังไว้ในห้องส้วมทุกทีเลย
+<0064> \{\m{B}}งั้นเหรอ...
+<0065> \{春原}พนันได้เลยว่าพวกนั้นต้องอิจฉาใบหน้าอันน่ารักน่าเอ็นดูเหมือนเด็กของฉันแน่ๆ
+<0066> \{春原}ถึงฝีมือจะดูเผาไปหน่อยก็เถอะ
+<0067> *โป๊ก*\shake{1}
+<0068> \{春原}โอ๊ย! ตีทำไมเนี่ย?!
+<0069> \{\m{B}}ก็มันมีสึโนฮาระติดอยู่บนหัวนายนี่หว่า
+<0070> \{春原}อ๋อ งั้นก็สมควรตีแล้วล่ะ ขอบใจนะ
+<0071> \{春原}เฮ้ย ไม่ใช่โว้ย! แล้วไอ้ที่มีตัวฉันติดอยู่บนตัวเองมันหมายความว่าไงฟะ?!
+<0072> \{\m{B}}ช่างมันเถอะน่า
+<0073> \{春原}ไม่ช่างโว้ย!
+<0074> \{春原}...อ๊ะ... จะว่าไป... ฉันโดนขังเฉพาะตอนที่นายไปด้วยกันเท่านั้นนี่หว่า
+<0075> \{春原}นายรู้หรือเปล่าว่าใครเป็นคนทำ?
+<0076> \{春原}หรือจะพูดให้ถูก... ทั้งที่ไปด้วยกัน แต่นายกลับออกมาคนเดียวตลอด ฉันว่านายนี่แหละผู้ต้องสงสัยอันดับหนึ่งเลย
+<0077> \{\m{B}}เฮ้ย อย่ามาพูดเพ้อเจ้อ ฉันเป็นคนช่วยนายออกมาทุกครั้งนะ สงสัยผู้มีพระคุณแบบนี้มันไม่เสียมารยาทไปหน่อยเหรอ?
+<0078> \{春原}เออ มันก็จริงของนาย ใครจะไปโง่ขังคนอื่นแล้วกลับมาช่วยเองวะ
+<0079> *โป๊ก*\shake{1}
+<0080> \{春原}โอ๊ย! อะไรอีกล่ะ? มีอะไรติดอยู่อีกเหรอ?!
+<0081> \{\m{B}}เออ ไมโทคอนเดรีย
+<0082> \{春原}บ้าอะไรวะเนี่ย?! นากล้าพูดว่ามองเห็นไอ้นั่นด้วยเรอะ?!
+<0083> \{\m{B}}ใครจะไปรู้ล่ะ?
+<0084> ผมยักไหล่พลางบ่ายเบี่ยงคำถาม
+<0085> พวกเราซื้อขนมปังแล้วเดินกลับมาที่ห้องเรียน
+<0086> ระหว่างทาง... ผมก็สัมผัสได้ถึงสายตาเหล่านั้นที่จ้องมองมาเหมือนตอนพักคาบอีกครั้ง
+<0087> \{\m{B}}สายตาพวกนี้มันทำให้รู้สึกไม่สบายใจเลยแฮะ...
+<0088> ผมพึมพำพลางดูดนมรสกาแฟในกล่อง
+<0089> พอได้ยินอย่างนั้น สึโนฮาระที่กำลังเคี้ยวขนมปังแกงกะหรี่ตุ้ยๆ ก็มองมาที่ผมด้วยสีหน้างุนงง
+<0090> \{春原}*ง่ำ* *อึก* นายบอกว่ารู้สึกไม่สบายใจเรื่องอะไรนะ?
+<0091> \{\m{B}}ก็สายตาพวกนั้นไง
+<0092> \{\m{B}}รู้สึกเหมือนมีคนมองมาที่ฉันเยอะแยะไปหมดเพราะอะไรบางอย่าง
+<0093> \{春原}หืม...
+<0094> สึโนฮาระดูไม่ได้ใส่ใจกับเรื่องนั้นเลยแม้แต่น้อย พลางดูดน้ำส้มของเขาต่อ
+<0095> เขากลืนขนมปังก้อนโตในปากลงคอ ถอนหายใจเบาๆ แล้วหันมามองผม
+<0096> \{春原}คงเป็นเพราะข่าวลือนั่นล่ะมั้ง?
+<0097> \{\m{B}}...ข่าวลือ?
+<0098> \{春原}ใช่ แพร่สะพัดไปทั่วเมืองเลยล่ะ
+<0099> \{\m{B}}เดี๋ยวสิ ข่าวลือเหรอ? เกี่ยวอะไรกับฉันด้วยล่ะ?
+<0100> \{春原}ก็นะ ช่วงนี้นายทำตัวแปลกๆ ไปจริงๆ นี่นา
+<0101> \{春原}รู้สึกเหมือนนายกำลังปิดบังอะไรบางอย่างกับฉันอยู่เลย
+<0102> \{\m{B}}หมายความว่าไงของนาย?
+<0103> \{春原}นายกำลังคบกับใครอยู่ใช่ไหมล่ะ?
+<0104> \{\m{B}}เอ๊ะ...?
+<0105> \{春原}เอาน่า ไม่ต้องมาซ่อนหรอก ฉันไม่ได้บื้อขนาดนั้นนะเฟ้ย
+<0106> \{春原}ฉันพอจะเดาออกอยู่แล้ว
+<0107> \{\m{B}}ง-งั้นเหรอ...
+<0108> ก็นะ... ถ้าไม่มีใครรู้เลยสิถึงจะแปลก...
+<0109> ทั้งเดินกลับบ้านด้วยกัน ทั้งกินข้าวกลางวันด้วยกัน...
+<0110> ด้วยความที่รู้สึกผิดที่ปิดบังสึโนฮาระไว้ ผมจึงดูดนมรสกาแฟอีกอึกเพื่อสงบสติอารมณ์
+<0111> \{春原}ตอนแรกฉันก็นึกว่าไม่น่าใช่ แต่ก็แอบคิดไว้อยู่แล้วล่ะ
+<0112> \{\m{B}}...งั้นเหรอ?
+<0113> \{春原}นายกำลังคบกับฟูจิบายาชิ เคียว อยู่ใช่ไหมล่ะ?
+<0114> *พรูด*\shake{2}\size{}
+<0115> \{春原}เหวอออ! น่าขยะแขยงชะมัด!
+<0116> \{\m{B}}ม-เมื่อกี้... เมื่อกี้แกพูดว่าอะไรนะ...?!
+<0117> \{春原}แหวะ ไม่ตลกเลยนะเว้ย... นี่มันกาแฟนะ... เปื้อนเป็นคราบแน่ๆ เลยเนี่ย...
+<0118> \{\m{B}}ใครจะไปสนเรื่องนั้นฟะ?!
+<0119> \{\m{B}}ข่าวลือนั่นมันเรื่องอะไรกันแน่?!
+<0120> \{春原}หา? ก็บอกไปแล้วไงล่ะ ข่าวลือว่านายกำลังคบกับฟูจิบายาชิ เคียว อยู่น่ะ
+<0121> \{春原}อ้าว? ไม่ใช่หรอกเรอะ?
 <0122> \{\m{B}}...
-<0123> H-How did this happen...??
-<0124> Kyou... and me?
-<0125> Did people make a mistake because they're twins?
-<0126> Wait, of course not. Their hair length is different, so there's no way you can confuse the two of them.
-<0127> \{春原}You two kissed already, didn't you?
-<0128> \{\m{B}}We haven't! The one who I kissed was─
-<0129> \{春原}Was...?
+<0123> ม-มันกลายเป็นแบบนี้ไปได้ยังไงกัน...?!
+<0124> เคียว... กับผมเนี่ยนะ?
+<0125> คนอื่นเข้าใจผิดเพราะเป็นฝาแฝดกันงั้นเหรอ?
+<0126> เดี๋ยวสิ ไม่ใช่แน่นอน ความยาวของผมก็ต่างกัน ไม่มีทางจำสลับกันได้หรอก
+<0127> \{春原}พวกนายสองคนจูบกันไปแล้วใช่ไหมล่ะ?
+<0128> \{\m{B}}ยังไม่ได้ทำเฟ้ย! คนที่ฉันจูบด้วยน่ะคือ─
+<0129> \{春原}คือ...?
 <0130> \{\m{B}}...
-<0131> At an unexpected loss for words, I shift my eyes from side to side.
+<0131> ด้วยความที่เผลอพูดหลุดปากไปจนพูดไม่ออก ผมจึงได้แต่กลอกตาไปมา
 <0132> \{春原}...
-<0133> \{春原}Don't tell me... you...
-<0134> \{\m{B}}We haven't kissed yet!
-<0135> \{春原}Yet...?
-<0136> \{春原}So that means you are actually going out with someone?
+<0133> \{春原}อย่าบอกนะว่า... นาย...
+<0134> \{\m{B}}ยังไม่ได้จูบกันสักหน่อย!
+<0135> \{春原}ยัง... งั้นเรอะ?
+<0136> \{春原}ก็แปลว่านายกำลังคบกับใครบางคนอยู่จริงๆ สินะ?
 <0137> \{\m{B}}...
-<0138> \{春原}And it's not Kyou Fujibayashi... right?
+<0138> \{春原}แล้วก็ไม่ใช่ฟูจิบายาชิ เคียว ด้วย... ใช่ไหมล่ะ?
 <0139> \{\m{B}}...
-<0140> \{春原}Don't tell me... you're going out with...
-<0141> Sunohara glances at a certain spot.
-<0142> There is no one there, but indeed he is glancing at the one seat that I don't want him to.
-<0143> Why is this guy only ever so sharp at times like this...?
-<0144> \{春原}...For real?
-<0145> \{\m{B}}...What do you mean...?
-<0146> \{春原}You're two-timing the twins? Well, if it's their faces that you like, I can understand why...
-<0147> \{\m{B}}Heck no, that's what you think of me? I'm going out with just the younger one!
-<0148> I say, then quickly hold my hands to my mouth.
-<0149> Crap...
-<0150> Timidly, I look at Sunohara...
+<0140> \{春原}อย่าบอกนะว่า... คนที่นายคบอยู่คือ...
+<0141> สึโนฮาระเหลือบมองไปยังที่นั่งตัวหนึ่ง
+<0142> ตรงนั้นไม่มีใครนั่งอยู่ แต่เขากำลังมองไปยังที่นั่งตัวเดียวที่ผมไม่อยากให้เขามองที่สุด
+<0143> ทำไมไอ้หมอนี่มันถึงชอบมาตาไวเอาเฉพาะตอนแบบนี้กันนะ...?
+<0144> \{春原}...จริงดิ?
+<0145> \{\m{B}}...หมายความว่าไง...
+<0146> \{春原}นายควบสองแฝดพี่น้องเลยเหรอ? แหม ถ้าชอบหน้าตาก็พอเข้าใจได้อยู่หรอก...
+<0147> \{\m{B}}บ้าสิ แกเห็นฉันเป็นคนยังไงวะ?! ฉันคบกับคนน้องคนเดียวต่างหาก!
+<0148> ผมโพล่งออกไป ก่อนจะรีบเอามือตะปบปากตัวเองแทบไม่ทัน
+<0149> ชิบหายแล้ว...
+<0150> ผมค่อยๆ หันไปมองหน้าสึโนฮาระด้วยความหวั่นใจ...
 <0151> \{春原}...
-<0152> He fixes his eyes on me, as if he just heard something unbelievable...
-<0153> \{\m{B}}...S-Sunohara...?
+<0152> เขาจ้องตาค้างมาที่ผม ราวกับเพิ่งได้ยินเรื่องที่ไม่น่าเชื่อที่สุดในชีวิต...
+<0153> \{\m{B}}...ส-สึโนฮาระ...?
 <0154> \{春原}...
-<0155> \{\m{B}}...Sunohara...?
+<0155> \{\m{B}}...สึโนฮาระ...?
 <0156> \{春原}...
-<0157> \{\m{B}}Youhei-kuuuun?
+<0157> \{\m{B}}โยเฮคุ๊งงง?
 <0158> \{春原}...
 <0159> \{\m{B}}...
-<0160> *Poke*\shake{1}
-<0161> \{春原}Owwww!
-<0162> I tried poking him in the eye with a straw.
-<0163> \{\m{B}}You awake?
-<0164> \{春原}Y-You do some unbelievable things sometimes!
-<0165> \{\m{B}}Well, you weren't moving, so I just for some reason did it.
-<0166> \{春原}You almost "for some reason" took away my vision!
-<0167> \{春原}Hey, hold on... that aside, you're going out with Ryou Fujibayashi?!
-<0168> *Poke* \shake{1}
+<0160> *จิ้ม*\shake{1}
+<0161> \{春原}โอ๊ยยยยย!
+<0162> ผมลองเอาหลอดดูดจิ้มเข้าที่ตาของเขาดู
+<0163> \{\m{B}}ตื่นยัง?
+<0164> \{春原}น-นายบางทีก็ทำอะไรที่เหลือเชื่อเกินไปแล้วนะเว้ย!
+<0165> \{\m{B}}ก็นายยืนแข็งทื่อไม่ขยับ ฉันก็เลยเผลอมือไปเอง
+<0166> \{春原}ไอ้การเผลอมือนั่นเกือบจะพรากการมองเห็นของฉันไปแล้วนะเฟ้ย!
+<0167> \{春原}เฮ้ย เดี๋ยวสิ... เรื่องนั้นช่างมันก่อน แต่นี่นายกำลังคบกับฟูจิบายาชิ เรียว อยู่เนี่ยนะ?!
+<0168> *จิ้ม* \shake{1}
 <0169> \ \wait{100}
-<0170> \ *Poke*\shake{1}
-<0171> \{春原}Urrooogh! My eyes!
-<0172> \{\m{B}}You're being loud...
-<0173> \{春原}B-B-But like! You two have nothing in common!
-<0174> \{春原}If it was Kyou Fujibayashi, I could understand!
-<0175> \{春原}Hell, nobody would accept that it's not her you're going out with!
-<0176> \{春原}She's about the only girl who didn't mind talking to us during our second year!
-<0177> \{\m{B}}The older sister is the one who got us together.
-<0178> \{春原}What does that mean?
-<0179> \{\m{B}}Exactly what I said.
+<0170> \ *จิ้ม*\shake{1}
+<0171> \{春原}อ๊ากกกกกก! ตาช้านนน!
+<0172> \{\m{B}}เสียงดังเกินไปแล้ว...
+<0173> \{春原}ต-ต-แต่มันแบบว่า! พวกนายสองคนไม่มีอะไรเข้ากันได้เลยสักนิดนะ!
+<0174> \{春原}ถ้าเป็นฟูจิบายาชิ เคียว ฉันยังพอเข้าใจได้อยู่หรอก!
+<0175> \{春原}ให้ตายสิ ไม่มีใครยอมรับหรอกว่านายไม่ได้คบกับยัยนั่นน่ะ!
+<0176> \{春原}ยัยนั่นเป็นผู้หญิงแทบจะคนเดียวที่ไม่รังเกียจที่จะคุยกับพวกเราตอนอยู่ปีสองเลยนะเว้ย!
+<0177> \{\m{B}}คนพี่นั่นแหละเป็นคนจับคู่ให้พวกเรา
+<0178> \{春原}หมายความว่าไงน่ะ?
+<0179> \{\m{B}}ก็ตามที่พูดนั่นแหละ
 <0180> \{春原}...
-<0181> \{春原}So...?
-<0182> \{\m{B}}Hm?
-<0183> \{春原}...Do you like her?
-<0184> \{\m{B}}Eh?
-<0185> \{春原}Well, like, since you're going out with her, you like Ryou Fujibayashi, right?
+<0181> \{春原}แล้ว...?
+<0182> \{\m{B}}หืม?
+<0183> \{春原}...นายชอบยัยนั่นเหรอ?
+<0184> \{\m{B}}เอ๊ะ?
+<0185> \{春原}ก็แบบว่า ในเมื่อตกลงคบกัน นายก็ต้องชอบฟูจิบายาชิ เรียว ใช่ไหมล่ะ?
 <0186> \{\m{B}}...
-<0187> Like...?
-<0188> When I hear Sunohara say that, I feel that something is wrong.
-<0189> Do I like her...?
-<0190> When two people go out, that means... yeah, that's right...
-<0191> They like each other... acknowledge that and go out...
-<0192> It's true that Fujibayashi did tell me she loves me.
-<0193> ...Huh...?
-<0194> What about me, then...?
-<0195> Indeed, we are going out.
-<0196> I am happy when I see her smile.
-<0197> I feel calm when we are together, and we've fallen into a comfortable routine.
-<0198> But...
-<0199> Back then, what was I thinking when I told her, "Let's give it a try"?
-<0200> *Slide*
-<0201> The classroom's door slides open, and several girls in our class walk in.
-<0202> Fujibayashi is among them.
-<0203> She notices me, and lightly bows her head.
-<0204> Of course, Sunohara catches it.
+<0187> ชอบ... งั้นเหรอ?
+<0188> พอได้ยินสึโนฮาระพูดแบบนั้น ผมก็รู้สึกว่ามีบางอย่างที่ผิดแปลกไป
+<0189> ผมชอบเธอหรือเปล่า...?
+<0190> การที่คนสองคนตกลงคบกัน นั่นหมายความว่า... ใช่แล้ว...
+<0191> ต่างฝ่ายต่างชอบกัน... ยอมรับความรู้สึกนั้นแล้วจึงคบกัน...
+<0192> จริงอยู่ที่ว่าฟูจิบายาชิเคยสารภาพรักกับผม
+<0193> ...เอ๊ะ...?
+<0194> แล้วสำหรับผมล่ะ...?
+<0195> แน่นอนว่าพวกเรากำลังคบกันอยู่
+<0196> ผมมีความสุขเวลาที่เห็นรอยยิ้มของเธอ
+<0197> รู้สึกสบายใจเวลาที่ได้อยู่ด้วยกัน และคุ้นเคยกับความสัมพันธ์ที่ราบรื่นนี้ไปแล้ว
+<0198> แต่ว่า...
+<0199> ตอนนั้น ผมคิดอะไรอยู่กันแน่นะ ถึงได้พูดออกไปว่า "ลองมาคบกันดูไหม"?
+<0200> *ครืด*
+<0201> ประตูห้องเรียนเลื่อนเปิดออก พร้อมกับเพื่อนผู้หญิงในห้องหลายคนเดินเข้ามา
+<0202> ฟูจิบายาชิก็อยู่ในกลุ่มนั้นด้วย
+<0203> เธอสังเกตเห็นผม แล้วก้มศีรษะทักทายเบาๆ
+<0204> แน่นอนว่าสึโนฮาระจับสังเกตได้ทันที
 <0205> \{春原}...
-<0206> \{\m{B}}Geez, what's with that look...?
-<0207> \{春原}Nah... I was just thinking that... you two really are going out.
-<0208> \{\m{B}}Why would I lie...?
-<0209> \{春原}Well, you've been hiding it from me.
+<0206> \{\m{B}}ให้ตายสิ ทำสายตาแบบนั้นหมายความว่าไง...?
+<0207> \{春原}เปล่าหรอก... แค่กำลังคิดว่า... พวกนายสองคนคบกันจริงๆ สินะ
+<0208> \{\m{B}}แล้วฉันจะโกหกไปทำไมเล่า...?
+<0209> \{春原}ก็นายปิดบังฉันนี่หว่า
 <0210> \{\m{B}}...
-<0211> Well, I can't say anything to that.
-<0212> \{春原}But you know... if you're going out with Ryou Fujibayashi, then wouldn't that rumor be kind of bad?
-<0213> \{\m{B}}Eh?
-<0214> \{春原}I mean the rumor about how you and Kyou Fujibayashi are going out.
-<0215> \{\m{B}}...Yeah, yeah... guess it is kind of bad.
-<0216> \{\m{B}}But how should I go about denying it?
-<0217> \{春原}How about you use the campus-wide PA, and tell everyone what's really up?
-<0218> \{\m{B}}Ahahaha, that's an excellent idea.
-<0219> \{春原}Ahahaha, I'm amazing, no? Amazing, right? Praise me more!
-<0220> \{\m{B}}Ahahahaha!
-<0221> \{春原}Ahahahaha!
-<0222> *Poke*\shake{1}
+<0211> เรื่องนั้นผมเถียงไม่ออกจริงๆ
+<0212> \{春原}แต่จะว่าไปนะ... ถ้านายคบกับฟูจิบายาชิ เรียว อยู่ แล้วไอ้ข่าวลือนั่นมันจะไม่แย่เอาเรอะ?
+<0213> \{\m{B}}เอ๊ะ?
+<0214> \{春原}ก็ข่าวลือที่ว่านายคบกับฟูจิบายาชิ เคียว อยู่น่ะสิ
+<0215> \{\m{B}}...อืม นั่นสิ... คงจะแย่อยู่เหมือนกัน
+<0216> \{\m{B}}แต่จะให้ปฏิเสธยังไงดีล่ะ?
+<0217> \{春原}ทำไมไม่ใช้เสียงตามสายของโรงเรียน ประกาศบอกความจริงให้ทุกคนรู้ไปเลยล่ะ?
+<0218> \{\m{B}}ฮะๆๆๆ ความคิดยอดเยี่ยมไปเลยนี่
+<0219> \{春原}ฮะๆๆๆ ฉันนี่สุดยอดไปเลยใช่ไหมล่ะ? สุดยอดใช่ไหม? ชมฉันอีกสิ!
+<0220> \{\m{B}}ฮะๆๆๆๆ!
+<0221> \{春原}ฮะๆๆๆๆ!
+<0222> *จิ้ม*\shake{1}
 <0223> \ \wait{100}
-<0224> *Poke* \shake{1}\wait{100}
-<0225> *Poke*\shake{1}
-<0226> \{春原}Gyaooooooo!!
-<0227> \{\m{B}}If I do that, I won't be able to come to school anymore!
-<0228> \{春原}What? You're only worried about not coming to school now?
-<0229> \{\m{B}}Not just me, Fujibayashi too.
-<0230> \{春原}Oh, oh? Worried about your girlfriend, huh? That's so cool, dude. I don't have anybody like that, dude.
-<0231> \{\m{B}}You bastard... are you picking a fight or are you actually jealous?
-<0232> \{春原}Tch, morons with girlfriends can't understand how lonely I feel!
-<0233> I don't really think I want to...
-<0234> \{\m{B}}Well... I am sure Kyou will do something about that rumor.
-<0235> \{\m{B}}People would actually believe her denial more than mine.
-<0236> \{春原}Don't you think she's more likely to use the PA?
-<0237> \{春原}She would go like, "I'm not like that!"
+<0224> *จิ้ม* \shake{1}\wait{100}
+<0225> *จิ้ม*\shake{1}
+<0226> \{春原}แว๊กกกกกกกกก!!
+<0227> \{\m{B}}ถ้าทำแบบนั้น ฉันก็ไม่ต้องมาโรงเรียนกันพอดีสิวะ!
+<0228> \{春原}อะไรกัน? เพิ่งจะมาห่วงเรื่องไม่ได้มาโรงเรียนเอาป่านนี้เนี่ยนะ?
+<0229> \{\m{B}}ไม่ใช่แค่ฉัน แต่ฟูจิบายาชิก็ด้วย
+<0230> \{春原}โอ้โห เป็นห่วงแฟนซะด้วย เท่ชะมัดเลยเพื่อน ฉันไม่มีใครให้เป็นห่วงแบบนั้นบ้างเลยว่ะ
+<0231> \{\m{B}}ไอ้บ้านี่... แกหาเรื่องหรือว่ากำลังอิจฉากันแน่ฟะ?
+<0232> \{春原}ชิ คนมีแฟนอย่างแกไม่มีวันเข้าใจความเหงาของฉันหรอกโว้ย!
+<0233> ผมก็ไม่ได้คิดอยากจะเข้าใจอยู่แล้วด้วยสิ...
+<0234> \{\m{B}}เอาเถอะ... ฉันมั่นใจว่าเคียวต้องทำอะไรสักอย่างกับข่าวลือนั่นแน่
+<0235> \{\m{B}}ถ้าเธอเป็นคนปฏิเสธ คนอื่นน่าจะเชื่อมากกว่าฉันพูดเองเยอะ
+<0236> \{春原}นายไม่คิดว่ายัยนั่นมีโอกาสใช้เสียงตามสายมากกว่าเรอะ?
+<0237> \{春原}ยัยนั่นคงจะแหกปากประมาณว่า "ฉันไม่ได้เป็นแบบนั้นย่ะ!"
 <0238> \{\m{B}}...
-<0239> Crap... that doesn't sound like a joke.
-<0240> \{春原}Even so...
-<0241> \{\m{B}}Hm?
-<0242> \{春原}Oh, well you see, if you aren't going out with Kyou, then I wonder why that rumor is so specific.
-<0243> \{\m{B}}...Specific...?
-<0244> \{春原}Yeah, the rumor says you two kissed at an empty lot just outside the shopping district.
-<0245> \{\m{B}}An empty lot outside the shopping district...
+<0239> เวรล่ะ... ฟังดูไม่เหมือนเรื่องล้อเล่นเลยแฮะ
+<0240> \{春原}แต่ถึงอย่างนั้นก็เถอะ...
+<0241> \{\m{B}}หืม?
+<0242> \{春原}คือว่านะ ถ้านายไม่ได้คบกับเคียว ฉันก็สงสัยว่าทำไมข่าวลือนั่นถึงได้มีรายละเอียดเจาะจงขนาดนั้น
+<0243> \{\m{B}}...เจาะจง...?
+<0244> \{春原}เออ ข่าวลือเขาบอกว่าพวกนายจูบกันตรงลานว่างนอกย่านการค้าน่ะ
+<0245> \{\m{B}}ลานว่างนอกย่านการค้า...
 <0246> \{\m{B}}...
-<0247> \{杏}"Th-Think of me... as Ryou..."
-<0248> \{\m{B}}"Yeah..."
-<0249> \{杏}"Come closer..."
-<0250> \{杏}"Close enough so that you can't see how long my hair is... okay?"
-<0251> \{杏}"I look just like Ryou, right...?"
+<0247> \{杏}"ค-คิดซะว่าฉัน... เป็นเรียวสิ..."
+<0248> \{\m{B}}"อื้ม..."
+<0249> \{杏}"เข้ามาใกล้ๆ สิ..."
+<0250> \{杏}"ใกล้พอจนมองไม่เห็นความยาวของผมฉัน... เข้าใจไหม?"
+<0251> \{杏}"ฉันเหมือนเรียวใช่ไหมล่ะ...?"
 <0252> \{\m{B}}...!
-<0253> Could it be... that...?
-<0254> Did somebody see us there...?
-<0255> If that's the case, then no wonder there's a rumor.
-<0256> Rather... that makes it pretty bad...
+<0253> หรือว่า... เรื่องนั้น...?
+<0254> มีใครเห็นพวกเราตอนนั้นงั้นเหรอ...?
+<0255> ถ้าเป็นแบบนั้นจริง ก็ไม่แปลกใจเลยว่าทำไมถึงมีข่าวลือออกมา
+<0256> หรือจะพูดให้ถูก... แบบนี้มันเข้าขั้นวิกฤตเลยไม่ใช่เหรอเนี่ย...
 <0257> \{春原}
-<0258> , what's wrong? You don't look very good.
-<0259> *Poke*\shake{1}
-<0260> \{春原}Fuooohh!!
-<0261> \{\m{B}}At the very least, I am better off than you.
-<0262> The bell rings, signaling the end of the day's lessons.
-<0263> The students all take their bags and start heading for their clubs or for home.
-<0264> I stand up from my seat as well, and start heading to the exit.
-<0265> However, my feet come to a stop.
-<0266> A crowd of people has formed over at Fujibayashi's seat.
-<0267> \{女生徒}Hey, Fujibayashi-san, tell me my fortune next.
-<0268> \{椋}Eh... Ah, yes.
-<0269> \{女生徒}I'm next, okay?
+<0258> , เป็นอะไรไปน่ะ? สีหน้าดูไม่ดีเลยนะ
+<0259> *จิ้ม*\shake{1}
+<0260> \{春原}ฟู่อ๊ากกกก!!
+<0261> \{\m{B}}อย่างน้อยสภาพฉันก็ยังดีกว่าแกเยอะล่ะวะ
+<0262> เสียงกริ่งดังขึ้น ส่งสัญญาณว่าคาบเรียนของวันนี้ได้สิ้นสุดลงแล้ว
+<0263> เหล่านักเรียนต่างพากันหยิบกระเป๋าแล้วมุ่งหน้าไปทำกิจกรรมชมรมหรือไม่ก็กลับบ้าน
+<0264> ผมเองก็ลุกขึ้นจากที่นั่ง แล้วเดินตรงไปยังทางออกเช่นกัน
+<0265> ทว่า ฝีเท้าของผมกลับต้องชะงักลง
+<0266> มีกลุ่มคนจำนวนมากมารุมล้อมอยู่ที่โต๊ะของฟูจิบายาชิ
+<0267> \{女生徒}นี่ ฟูจิบายาชิซัง ช่วยดูดวงให้ฉันต่อหน่อยสิ
+<0268> \{椋}เอ๊ะ... อ่า ค่ะ
+<0269> \{女生徒}ต่อไปตาฉันนะ เข้าใจไหม?
 <0270> \{\m{B}}...?
-<0271> Fortune telling...?
-<0272> \{\m{B}}Hey, you.
-<0273> I grab a classmate who's trying to walk past me.
-<0274> \{男子生徒}Woah... w-what? I have to get home quickly.
-<0275> \{\m{B}}What's with that crowd over there?
-<0276> \{男子生徒}Eh? That? Has to be the class pres' fortune telling, no?
-<0277> \{男子生徒}I heard she's powered up or something.
-<0278> \{\m{B}}Powered up?
-<0279> \{男子生徒}Y-Yeah... the girls were saying that she switched from playing cards to tarot cards.
-<0280> \{男子生徒}So she's supposed to be more accurate now... or I guess in her case less accurate.  Hahaha.
-<0281> \{\m{B}}Haah?!
-<0282> \{男子生徒}Eek! D-Did I say something I shouldn't have...?!
-<0283> \{\m{B}}...Nah... it's nothing. Sorry for holding you up.
-<0284> Once I let go, he immediately flees the classroom.
-<0285> I look at the wall of people that are gathered around Fujibayashi, and let out a sigh.
-<0286> Guess I'll go home by myself today...
-<0287> Just when I start to turn around, something falls next to my foot.
-<0288> \{\m{B}}Hm...?
-<0289> I pick it up, and find that it's a tarot card.
-<0290> VI The Lovers...?
-<0291> \{椋}Ah, I'm sorry.
-<0292> In a fluster, Fujibayashi rushes toward me.
-<0293> It seems she had dropped a card, which had then fluttered toward me.
-<0294> \{\m{B}}Here.
-<0295> \{椋}Th-Thank you.
-<0296> As I hand Fujibayashi the card, I whisper to her.
-<0297> \{\m{B}}(Looks like this is going to take some time.)
-<0298> \{椋}(Eh...)
-<0299> \{\m{B}}(I'm gonna head home first.)
-<0300> \{椋}(Ah... uhh... well...)
-<0301> She takes a glance at the crowd of people.
-<0302> \{椋}(...I-I'm sorry...)
-<0303> \{\m{B}}(Don't worry about it.)
-<0304> Fujibayashi grabs the card, and bows lightly.
-<0305> *Slide*
-<0306> \{\m{B}}Hm?
-<0307> \{杏}Ah...
-<0308> \{\m{B}}What? You're heading home now as well?
+<0271> ดูดวงงั้นเหรอ...?
+<0272> \{\m{B}}นี่ นายน่ะ
+<0273> ผมคว้าตัวเพื่อนร่วมห้องคนหนึ่งที่กำลังจะเดินผ่านไป
+<0274> \{男子生徒}เหวอ... อ-อะไรเหรอ? ฉันต้องรีบกลับบ้านนะ
+<0275> \{\m{B}}คนมุงอะไรกันตรงนั้นน่ะ?
+<0276> \{男子生徒}เอ๊ะ? นั่นน่ะเหรอ? ก็คงเป็นการดูดวงของหัวหน้าห้องไม่ใช่เหรอ?
+<0277> \{男子生徒}ได้ยินว่าเธออัปเกรดพลังมาใหม่ด้วยล่ะ
+<0278> \{\m{B}}อัปเกรดพลัง?
+<0279> \{男子生徒}ช-ใช่แล้ว... พวกผู้หญิงบอกว่าเธอเปลี่ยนจากไพ่ป๊อกมาใช้ไพ่ทาโรต์แล้วน่ะ
+<0280> \{男子生徒}เห็นว่าแม่นขึ้นกว่าเดิมเยอะเลย... หรือในกรณีของเธอต้องเรียกว่าทายไม่แม่นขึ้นกว่าเดิมดีนะ ฮะๆๆ
+<0281> \{\m{B}}หาาา?!
+<0282> \{男子生徒}เจี๊ยก! ฉ-ฉันพูดอะไรผิดไปงั้นเหรอ...?!
+<0283> \{\m{B}}...เปล่าหรอก... ไม่มีอะไร โทษทีที่รั้งตัวไว้
+<0284> พอผมปล่อยมือ เขาก็รีบใส่เกียร์หมาเผ่นออกจากห้องเรียนไปทันที
+<0285> ผมมองกำแพงมนุษย์ที่ยืนล้อมรอบฟูจิบายาชิ แล้วลอบถอนหายใจออกมาเบาๆ
+<0286> วันนี้คงต้องกลับบ้านคนเดียวซะแล้วสิเรา...
+<0287> ในจังหวะที่ผมกำลังจะหันหลังกลับ ก็มีอะไรบางอย่างตกลงมาข้างเท้าของผม
+<0288> \{\m{B}}หืม...?
+<0289> ผมก้มลงเก็บขึ้นมาดู แล้วพบว่ามันคือไพ่ทาโรต์ใบหนึ่ง
+<0290> VI The Lovers (คู่รัก)...?
+<0291> \{椋}อา ขอโทษด้วยนะคะ
+<0292> ฟูจิบายาชิวิ่งกระหืดกระหอบตรงมาหาผมด้วยท่าทางลุกลี้ลุกลน
+<0293> ดูเหมือนว่าเธอจะทำไพ่หลุดมือ แล้วมันก็ปลิวร่อนมาทางผม
+<0294> \{\m{B}}อ่ะ นี่
+<0295> \{椋}ข-ขอบคุณมากนะคะ
+<0296> ขณะที่ยื่นไพ่คืนให้ฟูจิบายาชิ ผมก็กระซิบเบาๆ กับเธอ
+<0297> \{\m{B}}(ดูท่าทางคงจะอีกนานเลยนะ)
+<0298> \{椋}(เอ๊ะ...)
+<0299> \{\m{B}}(ฉันขอตัวกลับบ้านก่อนนะ)
+<0300> \{椋}(อา... เอ่อ... คือว่า...)
+<0301> เธอชำเลืองมองไปยังฝูงชนที่รออยู่
+<0302> \{椋}(...ข-ขอโทษด้วยนะคะ...)
+<0303> \{\m{B}}(อย่าคิดมากเลยน่า)
+<0304> ฟูจิบายาชิรับไพ่ไป แล้วก้มหัวให้ผมเบาๆ
+<0305> *ครืด*
+<0306> \{\m{B}}หืม?
+<0307> \{杏}อา...
+<0308> \{\m{B}}อ้าว? เธอก็กำลังจะกลับบ้านตอนนี้เหมือนกันเหรอ?
 <0309> \{杏}...
-<0310> Ignoring what I said with an expressionless face, Kyou turns her eyes away from me and walks away.
+<0310> เคียวเมินคำพูดของผมด้วยสีหน้าไร้อารมณ์ ก่อนจะหลบสายตาแล้วเดินผ่านไป
 <0311> \{\m{B}}...?
-<0312> She seems like she's in a pretty bad mood...
-<0313> In any case, since we're headed in the same direction, I walk behind her.
+<0312> ดูเหมือนว่าเธอจะอารมณ์เสียสุดๆ เลยแฮะ...
+<0313> ยังไงซะทางกลับบ้านก็ทางเดียวกัน ผมก็เลยเดินตามหลังเธอไป
 <0314> \{杏}...
 <0315> \{\m{B}}...
-<0316> Somehow... the feeling she is giving off makes her very hard to talk to.
-<0317> I wonder if something happened...
-<0318> That reminds me, I think she was in a bad mood this morning as well...
-<0319> And so without having said a thing to each other, we end up walking in parallel, with an awkward distance between us.
+<0316> ไม่รู้ทำไม... บรรยากาศที่เธอแผ่ออกมาทำให้รู้สึกว่าคุยด้วยยากชะมัด
+<0317> เกิดอะไรขึ้นหรือเปล่านะ...
+<0318> จะว่าไป เมื่อเช้านี้เธอก็ดูอารมณ์ไม่ดีเหมือนกันนี่นา...
+<0319> และแล้วโดยที่ไม่มีใครพูดอะไรสักคำ พวกเราก็เดินเคียงกันไปโดยมีระยะห่างอันน่าอึดอัดคั่นกลาง
 <0320> \{\m{B}}...
-<0321> \{\m{B}}Hey, Kyou.
-<0322> \{杏}...What?
-<0323> \{\m{B}}Why are you so mad?
-<0324> \{杏}Nothing. I'm not even mad.
-<0325> \{\m{B}}That's not very convincing when you have that look on your face...
+<0321> \{\m{B}}นี่ เคียว
+<0322> \{杏}...อะไร?
+<0323> \{\m{B}}ทำไมถึงได้โกรธขนาดนั้นล่ะ?
+<0324> \{杏}เปล่านี่ ฉันไม่ได้โกรธซะหน่อย
+<0325> \{\m{B}}ทำหน้าตาแบบนั้นมันไม่ค่อยน่าเชื่อถือเท่าไหร่เลยนะ...
 <0326> \{杏}...
-<0327> \{杏}I should ask you instead. What are you doing?
-<0328> \{\m{B}}What am I doing? I'm going home...
-<0329> \{杏}...And Ryou?
-<0330> \{\m{B}}Fujibayashi's fortune telling shop is open for business in our classroom.
-<0331> \{\m{B}}Oh, she was really happy about the tarot cards. Thanks.
-<0332> \{杏}...So? Why are you heading home first?
-<0333> \{\m{B}}...Huh?
-<0334> \{杏}You're her boyfriend. You need to wait for her.
-<0335> \{\m{B}}Wait for her...? There's no telling when that'll be over.
-<0336> \{杏}That's what a boyfriend should do.
-<0337> ...Is that so...?
-<0338> \{杏}Besides... stop getting... so close to me...
-<0339> \{\m{B}}...Eh?
+<0327> \{杏}ฉันต่างหากที่ต้องถามนาย นายกำลังทำบ้าอะไรอยู่?
+<0328> \{\m{B}}ทำอะไรเหรอ? ก็กำลังจะกลับบ้านไง...
+<0329> \{杏}...แล้วเรียวล่ะ?
+<0330> \{\m{B}}ซุ้มดูดวงของฟูจิบายาชิกำลังเปิดทำการอย่างคึกคักอยู่ในห้องเรียนน่ะสิ
+<0331> \{\m{B}}อ้อ เธอดูดีใจมากเลยนะเรื่องไพ่ทาโรต์น่ะ ขอบใจด้วยล่ะ
+<0332> \{杏}...แล้วไง? ทำไมนายถึงกลับบ้านก่อนล่ะ?
+<0333> \{\m{B}}...หา?
+<0334> \{杏}นายเป็นแฟนนี่นา นายต้องรอเธอสิ
+<0335> \{\m{B}}รอเหรอ...? ไม่รู้ว่าจะเสร็จเมื่อไหร่ด้วยซ้ำนะ
+<0336> \{杏}นั่นคือสิ่งที่แฟนควรจะทำไม่ใช่หรือไง
+<0337> ...งั้นเหรอ...?
+<0338> \{杏}อีกอย่างนะ... เลิกเข้ามาเดิน... ใกล้ๆ ฉันสักที...
+<0339> \{\m{B}}...เอ๊ะ?
 <0340> \{杏}...
-<0341> \{\m{B}}...Don't tell me it's about the rumor?
-<0342> \{杏}...So you know about it too...
-<0343> \{\m{B}}Well... I only learned about it today...
-<0344> \{杏}...Same here...
-<0345> \{\m{B}}Rumors sure are a pain. If they had asked us, we could've just denied it outright.
-<0346> \{杏}...Yeah, I guess...
-<0347> \{\m{B}}Well, they say that a wonder lasts but nine days. If we leave it alone, they'll forget about it.
-<0348> \{杏}That's... if we keep our distance from each other.
-<0349> In a voice that sounds somewhat tired, Kyou says with a sigh.
-<0350> \{\m{B}}...Kyou...?
-<0351> \{杏}If we hang around each other, it'll just add more fuel to the fire now, no?
-<0352> \{杏}That's why you need to stay behind and wait for Ryou.
-<0353> \{\m{B}}Wait for her...? But I'm going home.
-<0354> \{杏}You're going to continue to stick around and head home with me?
-<0355> \{\m{B}}Well... at the very least, until we get to the school gate.
-<0356> \{杏}That's where the greatest amount of people are likely to see us.
-<0357> \{杏}Let's not spread the stupid rumor any further now.
+<0341> \{\m{B}}...อย่าบอกนะว่าเรื่องข่าวลือนั่นน่ะ?
+<0342> \{杏}...นายก็รู้เรื่องนั้นแล้วเหมือนกันสินะ...
+<0343> \{\m{B}}ก็นะ... ฉันเพิ่งจะมารู้เรื่องวันนี้เอง...
+<0344> \{杏}...ฉันก็เหมือนกัน...
+<0345> \{\m{B}}ข่าวลือนี่มันน่ารำคาญชะมัด ถ้ามาถามพวกเราตรงๆ ก็ปฏิเสธไปง่ายๆ แล้วแท้ๆ
+<0346> \{杏}...อืม นั่นสินะ...
+<0347> \{\m{B}}ก็นะ เขาว่ากันว่าเรื่องลืออยู่ได้ไม่เกินเก้าวันหรอก ปล่อยๆ ไปเดี๋ยวคนก็ลืมกันเองแหละ
+<0348> \{杏}นั่นมัน... ในกรณีที่เราอยู่ห่างๆ กันต่างหากล่ะ
+<0349> เคียวพูดพร้อมกับถอนหายใจด้วยน้ำเสียงที่ฟังดูเหนื่อยล้า
+<0350> \{\m{B}}...เคียว...?
+<0351> \{杏}ถ้าเรายังมาเดินป้วนเปี้ยนใกล้ๆ กันอยู่แบบนี้ มันก็ยิ่งราดน้ำมันเข้ากองไฟไม่ใช่เหรอ?
+<0352> \{杏}เพราะงั้นนายถึงควรจะอยู่รอเรียวไงล่ะ
+<0353> \{\m{B}}อยู่รอเหรอ...? แต่ฉันจะกลับบ้านนี่นา
+<0354> \{杏}แล้วนายจะยังตามติดเดินกลับบ้านไปพร้อมกับฉันเนี่ยนะ?
+<0355> \{\m{B}}ก็... อย่างน้อยก็เดินไปจนถึงหน้าประตูโรงเรียนไง
+<0356> \{杏}ตรงนั้นแหละคือที่ที่คนจะเห็นพวกเราเยอะที่สุดเลย
+<0357> \{杏}อย่าทำให้ข่าวลืองี่เง่านั่นมันแพร่ไปไกลกว่านี้เลยน่า
 <0358> \{\m{B}}...
-<0359> Kyou says as she glares sharply at me, causing me to gasp.
-<0360> We even end up trying to say the same thing:
+<0359> เคียวพูดพลางตวัดสายตามองผมอย่างดุดัน จนผมเผลอกลืนน้ำลายเอื๊อก
+<0360> แถมพวกเรายังใจตรงกันจนเกือบจะพูดคำเดียวกันออกมาอีก:
 <0361> \{杏}...
-<0362> Seemingly wanting to say something more, Kyou looks at me, but then she stares at the ground instead with a painful expression.
-<0363> After that, she takes a deep breath as if forcing herself to calm down, and again looks at me.
-<0364> And then...
-<0365> \{杏}Well, then. Bye-bye.
-<0366> She says quietly, and turns away from me...
-<0367> I let out a sigh and watch her walk away.
-<0368> A rumor... huh...
-<0369> It's true that it's not wise to give further credence to the rumors by hanging around Kyou.
-<0370> I look at Kyou's back, which is already rather distant.
-<0371> \{\m{B}}Guess I'll wait for Fujibayashi...
-<0372> Feeling listless, I let out a sigh, and lean against the wall with my arms crossed.
-<0373> \{椋}...Ah...
-<0374> I wonder how long I waited.
-<0375> A familiar voice reaches my ear while I was zoned out.
-<0376> \{\m{B}}Yo, the fortune telling store's closing for the day already?
-<0377> \{椋}Eh... um... 
-<0378> -kun...?
-<0379> \{\m{B}}Who else would I be?
-<0380> \{椋}B-But... you said you would head home first.
-<0381> \{\m{B}}Well, that's what I thought at first, but then I thought maybe we should go home together after all.
-<0382> \{椋}Eh... eh... eh... then... could it be that you've been waiting here the whole time...?
-<0383> \{\m{B}}Yeah, something like that.
-<0384> \{椋}Ah... wah... y-you shouldn't have... if you had told me, I would've come right out...
-<0385> \{\m{B}}I would feel bad bothering you, and it would be kind of awkward to leave the classroom and then go back.
-<0386> \{椋}Y-You shouldn't have... rather than telling fortunes, going home with you is more important.
-<0387> \{椋}Ah...
-<0388> Not expecting Fujibayashi to say that, my eyes widen.
-<0389> She probably said it impulsively. Fujibayashi's eyes widen and covers her mouth, as if she's surprised herself.
-<0390> \{椋}Ah... umm... what I said just now was... well...
-<0391> \{\m{B}}Th-Thanks.
-<0392> \{椋}N-No... I-I really think... that...
-<0393> With her face red and pointed downward, she says softly.
-<0394> Soon after, the two of us walk out of the school next to each other.
-<0395> I wonder how others view us.
-<0396> Do we look like lovers?
-<0397> If we held hands, that would be a telltale sign that we are lovers...
-<0398> Well, at the very least, I don't think how we act right now gives off the impression that we are just friends.
-<0399> ...That makes me wonder... does Fujibayashi know about the rumor too?
-<0400> \{椋}...What's the matter?
-<0401> \{\m{B}}Eh?
-<0402> \{椋}Uh, y-you... look a little... moody.
-<0403> \{\m{B}}Ahh... yeah, I'm thinking about something.
-<0404> \{椋}Thinking about something... is it...?
-<0405> Perplexed, Fujibayashi looks at me.
-<0406> Then, as if she's thinking something herself, her finger covers her mouth.
-<0407> Thanks to her staring at the ground, her pace slows down a little.
-<0408> \{椋}Um...
-<0409> \{\m{B}}Hm?
-<0410> I look toward her in response, and find that Fujibayashi is looking intently at me while her face is blushing red.
-<0411> \{椋}Um... I-I'm your girlfriend, 
-<0412> -kun.
-<0413> \{\m{B}}Y-Yeah... and...?
-<0414> \{椋}And so... well...
-<0415> \{椋}If there's... anything that's troubling you... anything on your mind... perhaps we can think it through together.
+<0362> เคียวมองมาที่ผมเหมือนอยากจะพูดอะไรต่อ แต่แล้วเธอก็ก้มมองพื้นด้วยสีหน้าเจ็บปวดแทน
+<0363> หลังจากนั้น เธอก็สูดหายใจเข้าลึกๆ ราวกับพยายามบังคับตัวเองให้สงบลง แล้วเงยหน้ามองผมอีกครั้ง
+<0364> และแล้ว...
+<0365> \{杏}งั้นก็ บายบายนะ
+<0366> เธอพูดด้วยเสียงแผ่วเบา แล้วหันหลังเดินจากผมไป...
+<0367> ผมถอนหายใจออกมาพลางยืนมองแผ่นหลังของเธอค่อยๆ ไกลออกไป
+<0368> ข่าวลือสินะ
+<0369> จริงอยู่ที่ว่าการไปเดินป้วนเปี้ยนใกล้ๆ เคียว มีแต่จะทำให้คนยิ่งปักใจเชื่อข่าวลือมากขึ้น
+<0370> ผมมองแผ่นหลังของเคียวที่ตอนนี้อยู่ห่างออกไปค่อนข้างไกลแล้ว
+<0371> \{\m{B}}รอฟูจิบายาชิดีกว่ามั้ง...
+<0372> ด้วยความรู้สึกหมดอาลัยตายอยาก ผมจึงถอนหายใจอีกรอบ แล้วยืนกอดอกพิงกำแพงรอ
+<0373> \{椋}...อา...
+<0374> ไม่รู้ว่าผมยืนรอไปนานแค่ไหนแล้ว
+<0375> จู่ๆ เสียงที่คุ้นเคยก็แว่วเข้ามาในหูขณะที่ผมกำลังยืนเหม่อลอยอยู่
+<0376> \{\m{B}}โย่ว ซุ้มดูดวงปิดทำการของวันแล้วเหรอ?
+<0377> \{椋}เอ๊ะ... เอ่อ... 
+<0378> คุง...?
+<0379> \{\m{B}}แล้วจะเป็นใครไปได้อีกล่ะ?
+<0380> \{椋}ต-แต่ว่า... เธอบอกว่าจะกลับบ้านก่อนนี่คะ
+<0381> \{\m{B}}ตอนแรกก็คิดแบบนั้นแหละ แต่สุดท้ายก็คิดว่าเดินกลับบ้านด้วยกันน่าจะดีกว่าน่ะ
+<0382> \{椋}เอ๊ะ... เอ๋... เอ๋... ถ้างั้น... หรือว่าเธอยืนรออยู่ตรงนี้มาตลอดเลยเหรอคะ...?
+<0383> \{\m{B}}อืม ประมาณนั้นแหละ
+<0384> \{椋}อา... หวาว... ม-ไม่น่าเลย... ถ้าเธอบอกฉันสักคำ ฉันคงรีบออกมาแล้วแท้ๆ...
+<0385> \{\m{B}}ฉันไม่อยากรบกวนเธอนี่นา แล้วถ้าจะให้เดินออกจากห้องเรียนแล้วเดินกลับเข้าไปใหม่มันก็น่าอึดอัดพิกลด้วย
+<0386> \{椋}ม-ไม่น่าเลยจริงๆ นะคะ... เทียบกับการดูดวงแล้ว การได้เดินกลับบ้านกับเธอสำคัญกว่าตั้งเยอะ
+<0387> \{椋}อา...
+<0388> ด้วยความที่ไม่คิดว่าฟูจิบายาชิจะพูดแบบนั้นออกมา ผมจึงเบิกตากว้างด้วยความประหลาดใจ
+<0389> คงเพราะพูดออกไปโดยไม่ทันคิด ฟูจิบายาชิเองก็เบิกตากว้างแล้วรีบเอามือปิดปากด้วยความตกใจตัวเองเช่นกัน
+<0390> \{椋}อา... คือว่า... ที่ฉันพูดเมื่อกี้... คือว่า...
+<0391> \{\m{B}}ข-ขอบใจนะ
+<0392> \{椋}ม-ไม่เป็นไรค่ะ... ฉันคิดแบบนั้น... จริงๆ นะคะ...
+<0393> เธอกล่าวเสียงแผ่วเบาพลางก้มหน้างุดจนใบหน้าแดงก่ำ
+<0394> หลังจากนั้นไม่นาน พวกเราสองคนก็เดินเคียงข้างกันออกจากโรงเรียน
+<0395> ไม่รู้ว่าในสายตาคนอื่นจะมองพวกเรายังไงนะ
+<0396> พวกเราดูเหมือนคู่รักกันหรือเปล่านะ?
+<0397> ถ้าจับมือกันอยู่ มันก็คงเป็นหลักฐานที่ชัดเจนว่าพวกเราเป็นแฟนกัน...
+<0398> แต่อย่างน้อย ท่าทางของพวกเราในตอนนี้ก็คงไม่ทำให้คนอื่นคิดว่าเป็นแค่เพื่อนธรรมดาหรอก
+<0399> ...จะว่าไปแล้ว... ฟูจิบายาชิจะรู้เรื่องข่าวลือนั่นด้วยหรือเปล่านะ?
+<0400> \{椋}...เป็นอะไรไปเหรอคะ?
+<0401> \{\m{B}}เอ๊ะ?
+<0402> \{椋}เอ่อ ค-คือว่า... เธอดู... เครียดๆ ชอบกลค่ะ
+<0403> \{\m{B}}อ๋อ... พอดีกำลังคิดอะไรเพลินๆ อยู่น่ะ
+<0404> \{椋}คิดอะไรอยู่... เหรอคะ...?
+<0405> ฟูจิบายาชิมองมาที่ผมด้วยความสงสัย
+<0406> จากนั้น เธอก็เอานิ้วแตะที่ริมฝีปากเหมือนกำลังครุ่นคิดอะไรบางอย่างอยู่เช่นกัน
+<0407> และเพราะเอาจ้องมองแต่พื้น ฝีเท้าของเธอจึงชะลอช้าลงเล็กน้อย
+<0408> \{椋}คือว่า...
+<0409> \{\m{B}}หืม?
+<0410> ผมหันไปมองเธอ และพบว่าฟูจิบายาชิกำลังจ้องมองผมตาแป๋วขณะที่ใบหน้าของเธอแดงแจ๋
+<0411> \{椋}คือว่า... หนูน่ะ เป็นแฟนของ
+<0412> คุง นะคะ
+<0413> \{\m{B}}อ-อื้ม... แล้วมีอะไรเหรอ...?
+<0414> \{椋}เพราะงั้น... คือว่า...
+<0415> \{椋}ถ้ามีเรื่องอะไรที่ทำให้เธอกลุ้มใจอยู่ หรือมีเรื่องอะไรที่ค้างคาใจ บางทีพวกเราอาจช่วยกันคิดหาทางออกได้นะคะ
 <0416> \{\m{B}}...?
-<0417> Reflexively, I stop walking.
-<0418> Fujibayashi also freezes. Then, with her face still red and her hands flapping about in a panic, she continues,
-<0419> \{椋}Ah... which means... how should I say this...
-<0420> \{椋}I-If... you are having a hard time with something... p-please don't hesitate to talk to me.
-<0421> \{\m{B}}Fujibayashi...
-<0422> \{椋}I-I'm sorry for being so meddlesome...
-<0423> \{椋}But... well... I think rather than just thinking about something alone, two people might be able to come up with a solution sooner... so...
+<0417> ผมหยุดเดินโดยสัญชาตญาณ
+<0418> ฟูจิบายาชิเองก็พลอยหยุดชะงักตามไปด้วย จากนั้น ขณะที่หน้ายังคงแดงแจ๋และมือไม้โบกพัลวันด้วยความลนลาน เธอก็พูดต่อว่า
+<0419> \{椋}อา... หมายความว่า... จะพูดยังไงดีล่ะ...
+<0420> \{椋}ถ-ถ้า... เธอกำลังเจอปัญหาอะไรที่ยากลำบากอยู่... ก-ก็อย่าลังเลที่จะคุยกับฉันนะคะ
+<0421> \{\m{B}}ฟูจิบายาชิ...
+<0422> \{椋}ข-ขอโทษด้วยนะคะที่เข้ามายุ่งไม่เข้าเรื่อง...
+<0423> \{椋}แต่ว่า... คือ... ฉันคิดว่าแทนที่จะนั่งคิดคนเดียว ถ้ามีสองคนช่วยกันคิดอาจจะหาคำตอบได้เร็วกว่า... ก็เลย...
 <0424> \{\m{B}}...
-<0425> \{椋}Ah... uhh... umm... I'm sorr─
-<0426> I place my hand on her head.
-<0427> \{椋}...Eh...?
-<0428> \{\m{B}}...You're such a good girl...
-<0429> I say, and lightly pat her head.
-<0430> \{椋}...Ah... wawah...
-<0431> \{\m{B}}It's almost like you're too good for me.
-<0432> \{椋}Eh...
-<0433> In an instant, her face changes from a surprised expression to that of a sad one.
-<0434> \{椋}Um... you're a nice person, 
-<0435> -kun.
-<0436> \{\m{B}}...I am?
-<0437> \{椋}You are really rough, but you're delicate. You're very blunt, and yet really kind...
-<0438> \{椋}You always take action only after you consider its impact on others.
-<0439> \{\m{B}}...This is the first time anyone's told me that...
-<0440> \{椋}Um... when I say it like that... well... I think you're a little like Onee-chan.
-<0441> \{\m{B}}...That something I should be surprised about...?
-<0442> \{椋}Eh...? Why is that?
-<0443> \{\m{B}}Nah, never mind.
-<0444> I turn around to dodge the question.
-<0445> \{\m{B}}Well, it's not really something that I'm killing myself over.
-<0446> \{椋}Is... that so...?
+<0425> \{椋}อา... เอ่อ... คือว่า... ขอโท─
+<0426> ผมวางมือลงบนศีรษะของเธอ
+<0427> \{椋}...เอ๊ะ...?
+<0428> \{\m{B}}...เธอนี่เป็นเด็กดีจังเลยนะ...
+<0429> ผมพูดพลางลูบศีรษะของเธอเบาๆ
+<0430> \{椋}...อา... วาวา...
+<0431> \{\m{B}}ดีเกินไปจนรู้สึกว่าไม่คู่ควรกับฉันเลยจริงๆ
+<0432> \{椋}เอ๊ะ...
+<0433> ในพริบตาเดียว สีหน้าของเธอก็เปลี่ยนจากความประหลาดใจกลายเป็นสีหน้าเศร้าสร้อย
+<0434> \{椋}คือว่า... เธอน่ะเป็นคนดีมากเลยนะ 
+<0435>  -คุง
+<0436> \{\m{B}}...ฉันเนี่ยนะ?
+<0437> \{椋}ถึงท่าทางจะดูกระด้าง แต่เธอก็มีความละเอียดอ่อน ถึงคำพูดจะห้วนๆ แต่เธอก็ใจดีมากจริงๆ...
+<0438> \{椋}เธอจะลงมือทำอะไร ก็ต่อเมื่อนึกถึงผลกระทบที่จะเกิดขึ้นกับคนอื่นก่อนเสมอ
+<0439> \{\m{B}}...นี่เป็นครั้งแรกเลยนะที่มีคนพูดกับฉันแบบนี้...
+<0440> \{椋}คือว่า... พอพูดแบบนี้แล้ว... เอ่อ... ฉันว่าเธอมีส่วนที่คล้ายกับพี่สาวอยู่เหมือนกันนะคะ
+<0441> \{\m{B}}...นั่นเป็นเรื่องที่ฉันควรจะประหลาดใจหรือเปล่านะ...?
+<0442> \{椋}เอ๊ะ...? ทำไมถึงคิดแบบนั้นล่ะคะ?
+<0443> \{\m{B}}เปล่าหรอก ช่างมันเถอะ
+<0444> ผมหันหน้าหนีเพื่อบ่ายเบี่ยงคำถาม
+<0445> \{\m{B}}เอาเป็นว่า มันไม่ได้มีเรื่องคอขาดบาดตายอะไรให้ฉันต้องเครียดขนาดนั้นหรอกน่า
+<0446> \{椋}ง-งั้น... เหรอคะ...?
 <0447> \{\m{B}}...
-<0448> \{\m{B}}That reminds me. How many people do you think there are that know we're going out?
-<0449> \{椋}Eh... I-I wonder... about that...
-<0450> \{椋}I haven't really told that many people...
-<0451> \{\m{B}}Do you want to just announce it to the world?
-<0452> \{椋}N-No way...! That's too embarrassing!
-<0453> \{\m{B}}I-Is that so...?
-<0454> \{椋}A-After all... if we did that... everyone will definitely ask us a lot of questions.
-<0455> \{\m{B}}What do you mean?
-<0456> \{椋}W-Well... um...
-<0457> She blushes and looks at the ground once again.
-<0458> Even her ear, which I can sometimes see through the gaps in her strands of her hair, looks pretty hot.
-<0459> \{\m{B}}Haha, well, it'd be quite strange to go out of our way announce that.
-<0460> As I keep laughing, Fujibayashi nods strongly to my answer.
-<0461> Yeah, that's right. I don't really need to make such a fuss about the rumor, and there's no need to go out of our way to deny it.
-<0462> Just by being with Fujibayashi like this, we can prove that the rumor about me being with Kyou is false, and in turn start one that's more accurate...
-<0463> ...That Fujibayashi and I are dating each other.
-<0464> If I vigorously deny it, it'll just make it even more suspicious.
-<0465> We continue walking as we chat aimlessly.
-<0466> And finally, we reach the path where we part ways...
-<0467> \{椋}U-Um... thank you very much for today.
-<0468> \{\m{B}}Eh? Why...?
-<0469> \{椋}Um... you were waiting for me for so long...
-<0470> \{\m{B}}Don't worry about it. I was going to just head home at first anyway.
-<0471> \{椋}Even so, you did wait for me.
-<0472> \{椋}It just makes me... um... happy somehow.
-<0473> \{\m{B}}You think so?
-<0474> \{椋}Yes.
-<0475> \{椋}W-Well... see you again tomorrow.
-<0476> Bashfully, Fujibayashi lightly bows.
-<0477> \{\m{B}}...Fujibayashi.
-<0478> \{椋}Yes?
-<0479> She looks back up when I call out her name.
-<0480> Then, I bring my face toward her,
-<0481> and our lips come together.
+<0448> \{\m{B}}จะว่าไป เธอคิดว่ามีกี่คนที่รู้เรื่องที่พวกเราคบกันอยู่เหรอ?
+<0449> \{椋}เอ๊ะ... น-นั่นสินะคะ... เรื่องนั้น...
+<0450> \{椋}ฉันเองก็ไม่ได้บอกใครเยอะขนาดนั้นเท่าไหร่...
+<0451> \{\m{B}}อยากลองประกาศบอกให้โลกรู้ไปเลยไหมล่ะ?
+<0452> \{椋}ม-ไม่มีทางเด็ดขาดค่ะ...! แบบนั้นมันน่าอายเกินไปแล้ว!
+<0453> \{\m{B}}ง-งั้นเหรอ...?
+<0454> \{椋}ก-ก็... ถ้าทำแบบนั้น... ทุกคนจะต้องแห่กันมารุมถามคำถามตั้งมากมายแน่ๆ เลยค่ะ
+<0455> \{\m{B}}หมายความว่าไงเหรอ?
+<0456> \{椋}ค-คือว่า... เอ่อ...
+<0457> เธอหน้าแดงแจ๋แล้วก้มมองพื้นอีกครั้ง
+<0458> แม้กระทั่งใบหูของเธอที่พอมองเห็นได้ผ่านไรผม ก็ยังแดงก่ำจนดูร้อนผ่าว
+<0459> \{\m{B}}ฮะๆ ก็นะ การจะจงใจไปป่าวประกาศเรื่องแบบนั้นมันก็คงแปลกพิลึกอยู่เหมือนกัน
+<0460> ขณะที่ผมหัวเราะ ฟูจิบายาชิก็พยักหน้ารับอย่างหนักแน่นกับคำตอบของผม
+<0461> ใช่แล้ว ถูกต้องแล้วล่ะ ผมไม่จำเป็นต้องไปเต้นตามข่าวลือนั่นเลย และไม่จำเป็นต้องดิ้นรนไปแก้ต่างให้เหนื่อยแรงด้วย
+<0462> แค่ได้อยู่เคียงข้างฟูจิบายาชิแบบนี้ เราก็สามารถพิสูจน์ได้แล้วว่าข่าวลือเรื่องผมกับเคียวมันไร้สาระ และในขณะเดียวกันก็จะเป็นการเริ่มสร้างข่าวลือเรื่องใหม่ที่ถูกต้องกว่าแทน...
+<0463> ...นั่นคือเรื่องที่ฟูจิบายาชิกับผมกำลังคบหาดูใจกันอยู่
+<0464> ถ้าผมยิ่งออกตัวปฏิเสธอย่างเอาเป็นเอาตาย มันก็ยิ่งมีแต่จะทำให้คนอื่นสงสัยหนักเข้าไปอีก
+<0465> พวกเราเดินคุยสัพเพเหระกันต่อไปเรื่อยๆ
+<0466> และในที่สุด เราก็เดินมาถึงทางแยกที่จะต้องแยกย้ายกันกลับบ้าน...
+<0467> \{椋}ค-คือว่า... วันนี้ขอบคุณมากๆ เลยนะคะ
+<0468> \{\m{B}}เอ๊ะ? เรื่องอะไรเหรอ...?
+<0469> \{椋}ก็... เธออุตส่าห์ยืนรอฉันตั้งนานนี่คะ...
+<0470> \{\m{B}}อย่าคิดมากเลย ตอนแรกฉันเองก็กะว่าจะกลับบ้านก่อนเหมือนกันนั่นแหละ
+<0471> \{椋}ถึงอย่างนั้น เธอก็ยังรอฉันอยู่ดีนี่คะ
+<0472> \{椋}มันทำให้ฉัน... เอ่อ... มีความสุขยังไงไม่รู้ค่ะ
+<0473> \{\m{B}}คิดแบบนั้นเหรอ?
+<0474> \{椋}ค่ะ
+<0475> \{椋}ง-งั้น... ไว้เจอกันใหม่พรุ่งนี้นะคะ
+<0476> ฟูจิบายาชิก้มศีรษะลงเบาๆ ด้วยความเอียงอาย
+<0477> \{\m{B}}...ฟูจิบายาชิ
+<0478> \{椋}คะ?
+<0479> เธอเงยหน้าขึ้นมาเมื่อได้ยินผมเรียกชื่อของเธอ
+<0480> จากนั้น ผมก็โน้มใบหน้าเข้าไปใกล้เธอ
+<0481> แล้วริมฝีปากของพวกเราก็ประกบเข้าหากัน
 <0482> \{椋}...
-<0483> Fujibayashi looks dazed, as if she has not yet comprehended what just happened.
-<0484> I take my lips off hers, and she stays zoned out for a moment.
-<0485> Then, the very next moment, she twitches as if struck by lightning, and covers her mouth.
+<0483> ฟูจิบายาชิดูเหม่อลอย ราวกับยังไม่เข้าใจว่าเกิดอะไรขึ้นเมื่อครู่นี้
+<0484> ผมถอนริมฝีปากออกมา เธอก็ยังคงยืนนิ่งอึ้งอยู่อีกชั่วขณะ
+<0485> แล้วในวินาทีถัดมา เธอก็สะดุ้งสุดตัวราวกับถูกฟ้าผ่า แล้วรีบยกมือขึ้นมาปิดปากตัวเองทันที
 <0486> \{椋}~~~...
-<0487> Then, her face flushing completely red, she glances around her.
-<0488> \{\m{B}}It's okay. Nobody's here.
-<0489> \{椋}B-But... But... We did it so suddenly... in a place like this...
-<0490> \{\m{B}}Was that bad after all?
-<0491> \{椋}N-No... not really... but... if somebody sees us...
-<0492> Watery-eyed, she's still worried about her surroundings.
-<0493> \{\m{B}}We're going out, so it's fine, right?
-<0494> \{椋}But... I-It's embarrassing...
-<0495> \{\m{B}}Then, you think it's better if we don't do it anymore?
-<0496> \{椋}No! I don't want that!
-<0497> She declares without hesitation. Her eyes widen.
-<0498> She then once again covers her mouth.
-<0499> \{椋}Ah... um... just now... err... I-I...
-<0500> \{椋}I-I'm really happy... happy... that we k-kissed... I'm happy, but...
-<0501> \{椋}But...
-<0502> Almost breaking down in tears, she looks at me, then around us, and then back at me again.
-<0503> I put my hand on her head.
-<0504> \{椋}Ah...
-<0505> \{\m{B}}Next time, I'll think about where we do it.
-<0506> \{椋}Ah... b-but... well... if you really want to do it, 
-<0507> -kun... um... we can any time...
-<0508> \{椋}Ah... but... but... it'd be a problem if there are a lot of people around us.
-<0509> She says with a frantic look on her blushing face.
+<0487> จากนั้น ขณะที่ใบหน้าแดงก่ำไปจนถึงใบหู เธอก็กวาดสายตามองไปรอบๆ ด้วยความตื่นตระหนก
+<0488> \{\m{B}}ไม่เป็นไรหรอก ไม่มีใครอยู่แถวนี้เลย
+<0489> \{椋}ต-แต่ว่า... แต่ว่า... จู่ๆ ก็ทำแบบนี้... ในที่แบบนี้เนี่ยนะคะ...
+<0490> \{\m{B}}เมื่อกี้มันแย่ขนาดนั้นเลยเหรอ?
+<0491> \{椋}ม-ไม่ใช่นะคะ... ไม่ได้แย่หรอกค่ะ... แต่ว่า... ถ้าเกิดมีใครมาเห็นเข้าล่ะก็...
+<0492> ดวงตาของเธอคลอไปด้วยน้ำตา ขณะที่ยังคงพะวงกับสิ่งรอบข้างไม่หาย
+<0493> \{\m{B}}พวกเราคบกันอยู่นี่นา ไม่เห็นเป็นไรเลยใช่ไหมล่ะ?
+<0494> \{椋}แต่ว่า... ม-มันน่าอายนี่คะ...
+<0495> \{\m{B}}งั้น แปลว่าหลังจากนี้ไม่ทำอีกแล้วจะดีกว่าเหรอ?
+<0496> \{椋}ไม่เอานะคะ! ไม่เอาแบบนั้นหรอกค่ะ!
+<0497> เธอปฏิเสธออกมาทันควันโดยไม่ลังเลแม้แต่น้อย ดวงตาของเธอเบิกกว้าง
+<0498> จากนั้น เธอก็รีบยกมือขึ้นมาปิดปากตัวเองอีกรอบ
+<0499> \{椋}อา... คือว่า... เมื่อกี้... เอ่อ... ฉ-ฉัน...
+<0500> \{椋}ฉ-ฉันดีใจจริงๆ นะคะ.. ดีใจมาก... ที่พวกเราได้จ-จูบกัน... ดีใจจริงๆ นะคะ แต่ว่า...
+<0501> \{椋}แต่ว่า...
+<0502> เธอทำหน้าราวกับจะร้องไห้ มองมาที่ผม เหลือบมองไปรอบๆ แล้วหันกลับมามองผมอีกครั้ง
+<0503> ผมวางมือลงบนศีรษะของเธอ
+<0504> \{椋}อา...
+<0505> \{\m{B}}คราวหน้า ฉันจะเลือกสถานที่ให้ดีกว่านี้ก็แล้วกันนะ
+<0506> \{椋}อ่ะ... ต-แต่ว่า... คือ... ถ้าเธออยากทำจริงๆ ล่ะก็ 
+<0507> คุง... เอ่อ... จะเมื่อไหร่ก็ได้ทั้งนั้นแหละค่ะ...
+<0508> \{椋}อา... แต่ว่า... แต่ว่า... ถ้ามีคนอยู่เยอะๆ มันก็จะลำบากใจนะคะ
+<0509> เธอพูดด้วยสีหน้ากระวนกระวายใจขณะที่ใบหน้ายังคงแดงแจ๋\n
+

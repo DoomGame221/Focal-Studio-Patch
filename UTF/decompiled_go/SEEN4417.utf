@@ -4,397 +4,397 @@
 #character '少女'
 #character 'ことみ'
 
-<0000> \{\m{B}}(I'm going to play hooky.)
-<0001> I stand up and quickly leave the classroom.
-<0002> I spend the first five minutes of class in the restroom.
-<0003> After that, I head to the old building.
-<0004> I quietly walk through the hallways.
-<0005> In the classrooms, everyone is listening to boring lectures.
-<0006> It's as if this side of the space belongs entirely to me.
-<0007> No one else would be walking here right now.
-<0008> It feels good.
-<0009> \{\m{B}}Hey.
-<0010> I feel so good that I give a friendly hello to the female student who shouldn't be here.
-<0011> \{\m{B}}Hey, wait!
-<0012> Realizing that I shouted, I quickly drop the volume of my voice.
-<0013> \{\m{B}}What are you doing here?
+<0000> \{\m{B}}(โดดเรียนดีกว่า)
+<0001> ผมลุกขึ้นแล้วรีบเดินออกจากห้องเรียนไป
+<0002> ผมใช้เวลาห้านาทีแรกของชั่วโมงเรียนอยู่ในห้องน้ำ
+<0003> หลังจากนั้น ผมก็มุ่งหน้าไปยังอาคารเรียนหลังเก่า
+<0004> ผมเดินลัดเลาะไปตามทางเดินอย่างเงียบเชียบ
+<0005> ภายในห้องเรียน ทุกคนกำลังนั่งฟังบทเรียนอันแสนน่าเบื่อ
+<0006> ราวกับว่าพื้นที่ตรงนี้กลายเป็นของผมแต่เพียงผู้เดียว
+<0007> เวลานี้คงไม่มีใครคนอื่นมาเดินเพ่นพ่านแถวนี้แน่
+<0008> รู้สึกดีชะมัด
+<0009> \{\m{B}}ไง
+<0010> ผมอารมณ์ดีมากจนเผลอร้องทักนักเรียนหญิงที่ไม่น่าจะมาอยู่ที่นี่อย่างเป็นกันเอง
+<0011> \{\m{B}}เฮ้ เดี๋ยวก่อนสิ!
+<0012> พอรู้ตัวว่าเผลอส่งเสียงดัง ผมจึงรีบลดระดับเสียงลงทันที
+<0013> \{\m{B}}เธอมาทำอะไรอยู่ตรงนี้เนี่ย?
 <0014> \{少女}???
 <0015> \{少女}??
 <0016> \{少女}?
 <0017> \{少女}...
-<0018> It seems that she's lost in deep philosophical thought.
-<0019> \{\m{B}}I guess that was a bad question.
-<0020> \{\m{B}}Let me ask something more normal.
-<0021> She nods.
-<0022> \{\m{B}}Do you always go truant like this?
-<0023> She nods.
-<0024> Quite the shameless one.
-<0025> She's carrying a stack of hardcover books like she'd carry a pile of bricks.
-<0026> \{少女}Let's go.
-<0027> She says that as if we had promised to meet up.
-<0028> Follow her
-<0029> Wander around alone
-<0030> \{\m{B}}No, I have something to do.
-<0031> I don't know what I have to do, but I say that and turn her down.
-<0032> It's more fun being truant alone, and she should feel the same.
-<0033> \{少女}Um...
-<0034> \{少女}Is it important?
-<0035> She says that with a serious face.
-<0036> \{\m{B}}Yeah, it's important.
-<0037> \{少女}Very important?
-<0038> \{\m{B}}Yeah, it's very important.
-<0039> I answer while hoping that she doesn't dig deeper into the matter.
-<0040> \{少女}I see...
-<0041> She says that with a hint of sadness.
-<0042> \{\m{B}}See ya.
-<0043> \{少女}Okay.
-<0044> \{少女}See you tomorrow.
-<0045> She trots off with her books in hand.
-<0046> \{\m{B}}What a weirdo...
-<0047> Something about her puts me off.
-<0048> After she's out of sight, I continue on.
-<0049> I guess I'll be going to an empty classroom in the old building. Again.
+<0018> ดูเหมือนเธอกำลังจมดิ่งอยู่ในห้วงความคิดเชิงปรัชญาอันลึกซึ้ง
+<0019> \{\m{B}}สงสัยจะถามคำถามยากไปแฮะ
+<0020> \{\m{B}}งั้นขอถามอะไรที่ธรรมดากว่านี้หน่อยแล้วกัน
+<0021> เธอพยักหน้า
+<0022> \{\m{B}}เธอโดดเรียนแบบนี้เป็นประจำเลยเหรอ?
+<0023> เธอพยักหน้า
+<0024> ตอบหน้าตาเฉยเลยแฮะ
+<0025> เธออุ้มหนังสือกองโตเข้ากับตัวราวกับกำลังขนกองอิฐ
+<0026> \{少女}ไปด้วยกันสิคะ
+<0027> เธอพูดออกมาหน้าระรื่นเหมือนพวกเรานัดเจอกันไว้ล่วงหน้ายังไงยังงั้น
+<0028> ตามเธอไป
+<0029> เดินเตร็ดเตร่คนเดียว
+<0030> \{\m{B}}ไม่อ่ะ พอดีฉันมีธุระต้องทำน่ะ
+<0031> ผมเองก็ไม่รู้หรอกว่ามีธุระอะไร แต่ก็พูดปฏิเสธเธอไปแบบนั้น
+<0032> การโดดเรียนคนเดียวมันสนุกกว่าเยอะ และเธอก็น่าจะคิดแบบนั้นเหมือนกัน
+<0033> \{少女}เอ่อคือ...
+<0034> \{少女}ธุระสำคัญเหรอคะ?
+<0035> เธอเอ่ยถามด้วยสีหน้าจริงจัง
+<0036> \{\m{B}}อือ สำคัญสิ
+<0037> \{少女}สำคัญมากเลยเหรอคะ?
+<0038> \{\m{B}}อือ สำคัญมากเลยล่ะ
+<0039> ผมตอบไปพลางภาวนาไม่ให้เธอซักไซ้ต่อ
+<0040> \{少女}งั้นเหรอคะ...
+<0041> เธอพูดพลางส่งสายตาละห้อยนิด ๆ
+<0042> \{\m{B}}ไปล่ะนะ
+<0043> \{少女}ค่ะ
+<0044> \{少女}ไว้เจอกันพรุ่งนี้นะคะ
+<0045> เธอวิ่งเหยาะ ๆ จากไปพร้อมกับกองหนังสือในอ้อมแขน
+<0046> \{\m{B}}ยัยคนแปลกคนเอ๊ย...
+<0047> มีบางอย่างในตัวเธอที่ทำให้ผมรู้สึกแปลกใจ
+<0048> หลังจากเธอเดินลับสายตาไป ผมก็ก้าวเท้าเดินต่อ
+<0049> สงสัยคงต้องไปสิงอยู่ในห้องเรียนว่าง ๆ บนอาคารเก่าอีกตามเคย
 <0050> .........
 <0051> ......
 <0052> ...
-<0053> I stay in the empty classroom until fourth period ends.
-<0054> It's no fun wandering around alone. I decide to go with her.
-<0055> Not minding me one bit, she continues walking.
-<0056> She doesn't seem to be fazed by the weight of the books stacked against her chest.
-<0057> She doesn't even try to hide from the classes in session.
-<0058> She's so open about it that it doesn't even seem like she's being truant.
-<0059> We arrive in front of the library.
-<0060> The sign that reads "Closed" is hung on the door.
-<0061> Naturally, it's not open.
-<0062> On a whim, I try opening the door. It slides right open.
-<0063> \{少女}Huh?
-<0064> \{\m{B}}Why are you surprised?
-<0065> \{少女}Um...
-<0066> \{少女}Very mysterious.
-<0067> \{\m{B}}This is kind of...
-<0068> The conversation feels off, just like when I first met her.
-<0069> She passes by me and goes inside.
-<0070> I follow her in.
-<0071> Unchanged, the bookshelves are still lined up systematically.
-<0072> She gazes at them as if meeting old friends.
-<0073> She must like them a lot. I, on the other hand, have nothing to do.
-<0074> \{\m{B}}Whatever.
-<0075> When I mumble that, she turns and smiles softly.
-<0076> Possibly because we're both truants, she seems oddly friendly to me.
-<0077> She really seems a bit too... unworldly.
-<0078> I look around the library.
-<0079> Naturally, there's no one here but us.
-<0080> \{\m{B}}Do you always come here at this time?
-<0081> \{少女}Mostly.
-<0082> \{少女}I come later in the day if there's a class I have to go to in the morning.
-<0083> The fact that she calls them classes she "has to go to" instead of classes she "needs to take" makes it amazing.
-<0084> Just like Sunohara and me, she only thinks about attendance requirements.
-<0085> But something feels off.
-<0086> She doesn't have the smell of idiocy like Sunohara and me.
-<0087> Smell of idiocy?
-<0088> I try smelling myself.
-<0089> Good. At the very least, I can't tell.
-<0090> It's probably the same principle of how your own socks don't smell to you.
-<0091> In other words, what I just did was entirely unnecessary.
+<0053> ผมนั่งแกร่วอยู่ในห้องเรียนว่างจนกระทั่งหมดคาบที่สี่
+<0054> เดินเตร็ดเตร่คนเดียวมันไม่เห็นสนุกตรงไหนเลย ผมเลยตัดสินใจตามเธอไปดีกว่า
+<0055> เธอเดินต่อไปข้างหน้าโดยไม่สนใจผมแม้แต่น้อย
+<0056> ดูเหมือนเธอจะไม่สะทกสะท้านกับน้ำหนักของหนังสือกองโตที่อุ้มแนบอกอยู่เลย
+<0057> แถมยังไม่มีท่าทีจะหลบซ่อนจากห้องเรียนที่กำลังสอนอยู่เลยสักนิด
+<0058> เธอทำตัวเปิดเผยผ่าเผยเสียจนดูไม่ออกเลยว่ากำลังโดดเรียนอยู่
+<0059> พวกเรามาหยุดอยู่หน้าห้องสมุด
+<0060> มีป้ายเขียนว่า "ปิดทำการ" แขวนอยู่ที่ประตู
+<0061> แน่นอนว่ามันไม่ได้เปิดอยู่
+<0062> ผมลองเลื่อนเปิดประตูดูเล่น ๆ ปรากฏว่ามันเลื่อนเปิดออกอย่างง่ายดาย
+<0063> \{少女}เอ๊ะ?
+<0064> \{\m{B}}จะตกใจทำไมเนี่ย?
+<0065> \{少女}เอ่อคือ...
+<0066> \{少女}น่าพิศวงมากเลยค่ะ
+<0067> \{\m{B}}ไอ้แบบนี้มัน...
+<0068> บทสนทนามันดูแปลกแปร่ง เหมือนตอนที่ผมเพิ่งเจอเธอครั้งแรกไม่มีผิด
+<0069> เธอเดินสวนผมเข้าไปข้างใน
+<0070> ผมจึงเดินตามเข้าไป
+<0071> ชั้นวางหนังสือยังคงตั้งเรียงรายเป็นระเบียบเหมือนเคย
+<0072> เธอจ้องมองพวกมันราวกับได้พบเพื่อนเก่า
+<0073> เธอคงชอบมันมากเลยสินะ ตัดภาพมาที่ผม ไม่มีอะไรให้ทำเลยสักอย่าง
+<0074> \{\m{B}}ช่างเถอะ
+<0075> พอผมพึมพำออกไป เธอก็หันมายิ้มให้อย่างอ่อนโยน
+<0076> อาจเป็นเพราะพวกเราต่างเป็นเด็กโดดเรียนเหมือนกัน เธอถึงดูเป็นมิตรกับผมอย่างน่าประหลาด
+<0077> เธอดูไร้เดียงสาเกินไปหน่อย... ไม่ทันโลกเอาซะเลย
+<0078> ผมมองไปรอบ ๆ ห้องสมุด
+<0079> แน่นอนว่าที่นี่ไม่มีใครอยู่อีกแล้วนอกจากพวกเรา
+<0080> \{\m{B}}เธอมาที่นี่เวลานี้ประจำเลยเหรอ?
+<0081> \{少女}เกือบทุกวันค่ะ
+<0082> \{少女}ถ้ามีคาบที่ต้องเข้าช่วงเช้า หนูก็จะแวะมาช่วงสาย ๆ แทนค่ะ
+<0083> การที่เธอเรียกว่าคาบที่ "ต้องเข้า" แทนที่จะเป็นคาบที่ "ต้องเรียน" เนี่ย มันสุดยอดไปเลยแฮะ
+<0084> เหมือนกับผมและซึโนฮาระเป๊ะ คิดถึงแค่วันเช็คชื่อเพื่อไม่ให้หมดสิทธิ์สอบ
+<0085> แต่มีบางอย่างที่ต่างออกไป
+<0086> เธอไม่มีกลิ่นอายของความโง่ทึ่มเหมือนอย่างผมกับซึโนฮาระเลย
+<0087> กลิ่นอายของคนโง่ทึ่มงั้นเหรอ?
+<0088> ผมลองดมกลิ่นตัวเองดู
+<0089> รอดตัวไป อย่างน้อยผมก็ไม่ได้กลิ่นอะไร
+<0090> คงเป็นหลักการเดียวกับที่คนเรามักไม่ได้กลิ่นถุงเท้าของตัวเองล่ะมั้ง
+<0091> พูดง่าย ๆ ก็คือ สิ่งที่ผมเพิ่งทำไปเมื่อกี้มันเปล่าประโยชน์สิ้นดี
 <0092> \{少女}?
-<0093> She looks at me mysteriously.
-<0094> \{\m{B}}Don't worry about an idiot like me. Do what you want.
-<0095> I don't care anymore, so I say that.
-<0096> She then puts her belongings on top of the desk.
-<0097> \{少女}Wait just a second.
-<0098> She trots over to the windows.
-<0099> She opens a few windows to let in some fresh air.
-<0100> Then she goes behind the librarian's desk and opens a locker with cleaning supplies.
-<0101> She returns with a mop.
-<0102> Before my eyes, she starts cleaning.
-<0103> \{少女}There we go. There we go...
-<0104> She tries her best to mop the floorboards with those thin arms of hers.
-<0105> She told me to wait, so I stand by with nothing to do.
-<0106> I feel like an annoying customer who walked into a store before business hours.
-<0107> I wonder if I'll get something for waiting.
-<0108> \{\m{B}}Hot coffee.
-<0109> I try ordering.
+<0093> เธอมองมาที่ผมด้วยแววตาสงสัยใคร่รู้
+<0094> \{\m{B}}อย่าไปใส่ใจคนบ้าอย่างฉันเลย อยากทำอะไรก็ทำเถอะ
+<0095> ผมเริ่มไม่แคร์อะไรแล้ว เลยพูดปัดไปแบบนั้น
+<0096> จากนั้นเธอก็วางข้าวของลงบนโต๊ะ
+<0097> \{少女}รอเดี๋ยวนะคะ
+<0098> เธอวิ่งเหยาะ ๆ ไปที่หน้าต่าง
+<0099> เธอเปิดหน้าต่างสองสามบานเพื่อให้อากาศบริสุทธิ์ถ่ายเทเข้ามา
+<0100> จากนั้นก็เดินไปหลังโต๊ะบรรณารักษ์ แล้วเปิดล็อกเกอร์เก็บอุปกรณ์ทำความสะอาด
+<0101> เธอกลับมาพร้อมกับไม้ถูพื้น
+<0102> แล้วเธอก็เริ่มทำความสะอาดต่อหน้าต่อตาผม
+<0103> \{少女}ฮึบ ฮึบ...
+<0104> เธอใช้แขนเรียวเล็กนั่นออกแรงถูพื้นไม้อย่างสุดความสามารถ
+<0105> เธอสั่งให้ผมรอ ผมเลยได้แต่ยืนเก้ ๆ กัง ๆ อยู่เฉย ๆ
+<0106> รู้สึกเหมือนตัวเองเป็นลูกค้ากวนประสาทที่เดินพรวดพราดเข้าร้านก่อนเวลาเปิดทำการยังไงชอบกล
+<0107> ถ้าอุตส่าห์ยืนรอขนาดนี้แล้ว จะมีอะไรตอบแทนให้บ้างไหมนะ
+<0108> \{\m{B}}ขอกาแฟร้อนแก้วนึง
+<0109> ผมลองสั่งดู
 <0110> \{少女}?
-<0111> She stops mopping and looks at me weirdly.
-<0112> It seems that they don't serve coffee here.
-<0113> \{\m{B}}How about a rice omelet?
-<0114> \{少女}T...
-<0115> \{少女}Tomato.
-<0116> \{\m{B}}Olive.
-<0117> \{少女}Eggs.
-<0118> \{\m{B}}S-Simian.
-<0119> \{少女}N'Djamena.
-<0120> \{\m{B}}Apple...
-<0121> \{\m{B}}Hey, wait. What the hell is N'Djamena?
-<0122> \{少女}The capital of Chad in Africa.
-<0123> \{少女}It's a city located about 100 km northeast of Lake Chad. The population is...
-<0124> \{\m{B}}You don't need to explain it...
+<0111> เธอหยุดมือจากการถูพื้น แล้วหันมามองผมด้วยสีหน้าประหลาดใจ
+<0112> ดูท่าที่นี่จะไม่มีกาแฟเสิร์ฟแฮะ
+<0113> \{\m{B}}งั้นรับข้าวห่อไข่ไหมล่ะ?
+<0114> \{少女}ท...
+<0115> \{少女}Tomato (โทเมโท)
+<0116> \{\m{B}}Olive (โอลีฟ)
+<0117> \{少女}Eggs (เอ้กส์)
+<0118> \{\m{B}}ส... Simian (ซิมเมียน)
+<0119> \{少女}N'Djamena (เอ็นจาเมนา)
+<0120> \{\m{B}}Apple (แอปเปิล)...
+<0121> \{\m{B}}เดี๋ยวสิเฮ้ย ไอ้ N'Djamena นี่มันคืออะไรกันฟะ?
+<0122> \{少女}เมืองหลวงของประเทศชาดในทวีปแอฟริกาค่ะ
+<0123> \{少女}เป็นเมืองที่ตั้งอยู่ทางตะวันออกเฉียงเหนือของทะเลสาบชาดราว 100 กิโลเมตร มีประชากร...
+<0124> \{\m{B}}ไม่ต้องลงลึกขนาดนั้นก็ได้...
 <0125> \{少女}??
-<0126> \{少女}Then what should I do...?
-<0127> That's what I want to know.
-<0128> \{\m{B}}Let's just say N'Djamena isn't allowed.
+<0126> \{少女}ถ้าอย่างนั้น หนูควรทำยังไงดีล่ะคะ...?
+<0127> ทางนี้ต่างหากที่อยากรู้
+<0128> \{\m{B}}เอาเป็นว่าห้ามใช้ N'Djamena แล้วกัน
 <0129> \{少女}...
-<0130> \{少女}Are you a bully?
-<0131> \{\m{B}}I'm not.
-<0132> \{少女}But I can't continue.
-<0133> \{\m{B}}We're done with the 
-<0134> . Just keep cleaning.
-<0135> *Nod*
-<0136> She nods and starts mopping again.
-<0137> \{\m{B}}Phew...
-<0138> I have nothing to do, so I sit down on a nearby chair.
-<0139> I rest my chin on my hand and continue to watch how she cleans.
-<0140> She keeps mopping the floor by the seats again and again.
-<0141> For someone skipping out on class to come to the library, she's pretty admirable.
-<0142> I suppose it's natural since she sits on the floor when she reads.
-<0143> I look up and see the books she brought, stacked on top of the desk.
-<0144> Like last time, they're all thick technical books with the library's stamp on them.
-<0145> Check for cut-up pages
-<0146> Leave it alone because I don't care
-<0147> I decide to check if any of the pages are cut.
-<0148> I grab the book closest to me.
-<0149> I look at the cover, but the title is worn away.
-<0150> I bet I wouldn't understand a single word.
-<0151> I open the book and look inside.
-<0152> \{\m{B}}Th-This is...
-<0153> My eyes widen.
-<0154> It's way beyond my petty worries about cut-up pages...
-<0155> I decide to leave it alone.
-<0156> I'd be the last person to sound convincing by telling her what to do.
-<0157> Still...
-<0158> I grab the book closest to me on a whim.
-<0159> I look at the cover, but the title is worn away.
-<0160> I bet I wouldn't understand a single word.
-<0161> I open the book and look inside.
-<0162> My eyes widen.
-<0163> The pages are printed in English.
-<0164> It's a technical book from overseas, apparently.
-<0165> \{\m{B}}Gah.
-<0166> I snap the book shut.
-<0167> Why would you even bring this to school?
-<0168> \{\m{B}}You can read English?
-<0169> She answers me with a nod, all the while still cleaning.
-<0170> \{少女}It's a little hard to write, but reading is easy.
-<0171> \{\m{B}}If you could write in English too, I'd be really surprised.
+<0130> \{少女}เป็นคนใจร้ายเหรอคะ?
+<0131> \{\m{B}}ไม่ใช่ซะหน่อย
+<0132> \{少女}แต่แบบนี้หนูก็ต่อไม่ได้แล้วสิคะ
+<0133> \{\m{B}}เลิกเล่น 
+<0134>  ได้แล้ว ทำความสะอาดต่อไปเถอะ
+<0135> *พยักหน้า*
+<0136> เธอพยักหน้ารับแล้วกลับไปถูพื้นต่อ
+<0137> \{\m{B}}เฮ้อ...
+<0138> ผมไม่มีอะไรทำ จึงนั่งลงบนเก้าอี้ใกล้ ๆ
+<0139> ผมเท้าคางมองดูเธอทำความสะอาดต่อไปเรื่อย ๆ
+<0140> เธอถูพื้นบริเวณแถวที่นั่งซ้ำแล้วซ้ำเล่า
+<0141> สำหรับคนที่โดดเรียนมาหมกตัวอยู่ในห้องสมุด ถือว่าน่ายกย่องเอาเรื่องเลยแฮะ
+<0142> แต่มันก็สมเหตุสมผลอยู่หรอก เพราะเวลาอ่านหนังสือเธอจะนั่งลงกับพื้นนี่นะ
+<0143> ผมเงยหน้ามองหนังสือกองโตที่เธอหอบมาวางไว้บนโต๊ะ
+<0144> เหมือนกับคราวก่อน เป็นหนังสือวิชาการเล่มหนาที่มีตราประทับของห้องสมุดทั้งนั้น
+<0145> ตรวจดูว่ามีหน้าที่ถูกตัดออกไปไหม
+<0146> ปล่อยไว้แบบนั้นแหละ ไม่ได้สนใจอยู่แล้ว
+<0147> ผมตัดสินใจเปิดดูว่ามีหน้าที่ถูกตัดไปหรือเปล่า
+<0148> ผมเอื้อมมือไปหยิบหนังสือเล่มที่อยู่ใกล้ที่สุด
+<0149> ผมมองหน้าปก แต่ชื่อเรื่องกลับซีดจางจนอ่านไม่ออก
+<0150> ถึงอ่านออก ผมก็คงไม่เข้าใจสักตัวอยู่ดี
+<0151> ผมเปิดหนังสือออกดูข้างใน
+<0152> \{\m{B}}น-นี่มัน...
+<0153> ตาผมเบิกกว้างด้วยความตกตะลึง
+<0154> มันเกินกว่าเรื่องขี้ประติ๋วอย่างการถูกตัดหน้ากระดาษไปไกลลิบ...
+<0155> ผมตัดสินใจปล่อยมันไว้อย่างนั้นแหละ
+<0156> คนอย่างผมคงเป็นคนสุดท้ายในโลกที่มีหน้าไปสั่งสอนคนอื่น
+<0157> แต่ถึงอย่างนั้นก็เถอะ...
+<0158> ผมเผลอเอื้อมมือไปหยิบหนังสือเล่มที่อยู่ใกล้ที่สุดขึ้นมาดูจนได้
+<0159> ผมมองหน้าปก แต่ชื่อเรื่องซีดจางจนแทบมองไม่เห็น
+<0160> ต่อให้อ่านออก ผมก็คงไม่เข้าใจสักกะผีกอยู่ดี
+<0161> ผมเปิดหนังสือออกดูเนื้อหาข้างใน
+<0162> ตาผมเบิกโพลงขึ้นมาทันที
+<0163> ตัวหนังสือบนหน้านี้พิมพ์เป็นภาษาอังกฤษล้วน ๆ
+<0164> ดูท่าจะเป็นหนังสือวิชาการนำเข้าจากต่างประเทศ
+<0165> \{\m{B}}อั่ก
+<0166> ผมรีบพับหนังสือปิดลงทันควัน
+<0167> ใครเขาแบกไอ้หนังสือพรรค์นี้มาโรงเรียนกันฟะ?
+<0168> \{\m{B}}เธออ่านภาษาอังกฤษออกด้วยเหรอ?
+<0169> เธอพยักหน้าตอบรับทั้งที่สองมือยังคงถูพื้นต่อไป
+<0170> \{少女}ถ้าให้เขียนจะค่อนข้างยากอยู่นิดหน่อย แต่อ่านออกสบายมากค่ะ
+<0171> \{\m{B}}ถ้าเขียนได้ด้วย ฉันคงช็อกตายไปแล้วล่ะ
 <0172> \{少女}??
-<0173> She's not bluffing.
-<0174> Then again, she wouldn't lug these heavy things around if she couldn't read them.
-<0175> Maybe she used to live overseas.
-<0176> \{少女}I'm done cleaning.
-<0177> \{少女}Neat and tidy.
-<0178> \{\m{B}}Oh. That's nice.
-<0179> \{少女}It feels great when things are clean and shiny.
-<0180> \{\m{B}}Yeah, I guess.
-<0181> \{少女}Sitting on a floor this clean won't get my skirt dirty.
-<0182> So that's why.
-<0183> \{少女}Wait just a little longer.
-<0184> She runs back to the librarian's desk.
-<0185> She puts the mop away in the locker and takes out a cushion in its place.
-<0186> Seems like she keeps that cushion behind the librarian's desk when she's not here.
-<0187> Considering how the library is unlocked during class, I have to wonder if the library assistant is even doing their job.
-<0188> \{少女}Hey.
-<0189> She drops the cushion onto the floor.
-<0190> Then she picks up the books she brought and lays them in a circle around the cushion.
-<0191> She probably wants to be surrounded by her favorite books. Literally.
-<0192> \{少女}Now it's perfect.
-<0193> She nods to herself in satisfaction before taking off her campus shoes.
-<0194> \{少女}Here we go...
-<0195> Then she takes each sock off while still standing.
-<0196> She's really treating the library like her own room.
-<0197> Before my eyes, she's become barefoot.
-<0198> \{少女}This feels better.
-<0199> She says that with an innocent smile.
-<0200> \{少女}It's cool, but also warm.
-<0201> Her words contradict each other, but I think I get what she means.
-<0202> This mysterious girl tries her best to make conversation with me even though we just met.
-<0203> Looking past her slender legs, books are lined up on the shelves, covered in dust.
-<0204> This sight seems unreal, yet feels eerily familiar.
-<0205> \{少女}Here we go...
-<0206> She sits down on the cushion.
-<0207> Wondering to myself about why she would sit in the corner, she looks up at me.
-<0208> \{少女}Here.
-<0209> She pats the half of the cushion she left empty.
-<0210> \{\m{B}}You want me to sit with you?
-<0211> She nods.
-<0212> Our bodies would have to make contact for me to sit there.
-<0213> \{\m{B}}I'll stick with the chair.
+<0173> เธอไม่ได้พูดอวดอ้างเกินจริงเลย
+<0174> ก็นั่นสินะ ถ้าอ่านไม่ออก เธอคงไม่ถ่อแบกหนังสือหนักอึ้งพวกนี้ไปไหนมาไหนหรอก
+<0175> หรือว่าเธอเคยไปใช้ชีวิตอยู่เมืองนอกมาก่อนนะ
+<0176> \{少女}ทำความสะอาดเสร็จแล้วค่ะ
+<0177> \{少女}สะอาดเอี่ยมอ่องเลย
+<0178> \{\m{B}}งั้นเหรอ ดีแล้วล่ะ
+<0179> \{少女}พอพื้นสะอาดวิบวับแล้วรู้สึกสดชื่นดีจังเลยค่ะ
+<0180> \{\m{B}}อ่า คงงั้นมั้ง
+<0181> \{少女}พอนั่งบนพื้นที่สะอาดแบบนี้ กระโปรงก็จะไม่เลอะค่ะ
+<0182> ที่แท้ก็เหตุผลนี้นี่เอง
+<0183> \{少女}รออีกแป๊บเดียวนะคะ
+<0184> เธอวิ่งกลับไปที่โต๊ะบรรณารักษ์อีกรอบ
+<0185> เธอเก็บไม้ถูพื้นเข้าตู้ แล้วหยิบเบาะรองนั่งออกมาแทน
+<0186> ดูเหมือนเธอจะแอบซุกเบาะรองนั่งไว้หลังโต๊ะบรรณารักษ์เวลาไม่ได้มาที่นี่
+<0187> แถมห้องสมุดยังไม่ได้ล็อกตอนมีเรียนอีก ชักสงสัยแล้วสิว่าเจ้าหน้าที่บรรณารักษ์ทำงานกันบ้างหรือเปล่าเนี่ย
+<0188> \{少女}ฮึบ
+<0189> เธอวางเบาะรองนั่งลงบนพื้น
+<0190> จากนั้นก็หยิบหนังสือกองโตที่หอบมา วางล้อมรอบเบาะเป็นวงกลม
+<0191> เธอคงอยากถูกโอบล้อมด้วยหนังสือเล่มโปรดจริง ๆ จัง ๆ สินะ
+<0192> \{少女}เท่านี้ก็เรียบร้อยค่ะ
+<0193> เธอพยักหน้าให้ตัวเองอย่างพึงพอใจ ก่อนจะถอดรองเท้าใส่ในอาคารออก
+<0194> \{少女}เอาล่ะ...
+<0195> แล้วเธอก็ถอดถุงเท้าออกทีละข้างขณะที่ยังยืนอยู่
+<0196> นี่กะจะเปลี่ยนห้องสมุดให้เป็นห้องนอนตัวเองจริง ๆ สินะ
+<0197> ต่อหน้าต่อตาผม เท้าคู่นั้นก็เปลือยเปล่าลงบนพื้น
+<0198> \{少女}แบบนี้รู้สึกดีกว่าเยอะเลยค่ะ
+<0199> เธอเอ่ยออกมาพร้อมรอยยิ้มไร้เดียงสา
+<0200> \{少女}ทั้งเย็นสบาย แต่ก็อบอุ่นด้วยค่ะ
+<0201> คำพูดมันดูขัดแย้งกันชอบกล แต่ผมก็พอจะเข้าใจสิ่งที่เธอสื่ออยู่หรอก
+<0202> เด็กสาวปริศนาคนนี้พยายามชวนผมคุยอย่างเต็มที่ ทั้งที่พวกเราเพิ่งรู้จักกันแท้ ๆ
+<0203> มองเลยเรียวขาเพรียวบางของเธอไป มีชั้นหนังสือเก่าฝุ่นเกรอะตั้งเรียงรายอยู่
+<0204> ภาพที่เห็นตรงหน้าดูไม่เหมือนความจริงเอาเสียเลย ทว่ากลับให้ความรู้สึกคุ้นเคยอย่างประหลาด
+<0205> \{少女}ฮึบ...
+<0206> เธอนั่งลงบนเบาะรองนั่ง
+<0207> ขณะที่ผมกำลังสงสัยว่าทำไมเธอถึงเลือกนั่งตรงมุมห้อง เธอก็แหงนหน้ามองขึ้นมา
+<0208> \{少女}ตรงนี้ค่ะ
+<0209> เธอใช้มือตบเบาะรองนั่งอีกครึ่งหนึ่งที่เว้นว่างไว้เบา ๆ
+<0210> \{\m{B}}จะให้นั่งด้วยกันเหรอ?
+<0211> เธอพยักหน้ารับ
+<0212> ถ้าให้นั่งตรงนั้น ตัวพวกเราคงได้เบียดชิดกันแน่ ๆ
+<0213> \{\m{B}}ฉันนั่งเก้าอี้ดีกว่า
 <0214> \{少女}...?
-<0215> She looks at me as if surprised.
-<0216> \{少女}You won't read with me?
-<0217> That's impossible in more ways than one.
-<0218> \{\m{B}}Unfortunately, you'll have to read on your own.
-<0219> \{\m{B}}Just assume I'm not here.
+<0215> เธอมองมาที่ผมด้วยแววตาประหลาดใจ
+<0216> \{少女}ไม่อ่านด้วยกันเหรอคะ?
+<0217> บอกเลยว่าเป็นไปไม่ได้ในหลาย ๆ ความหมาย
+<0218> \{\m{B}}เสียใจด้วยนะ คงต้องอ่านคนเดียวแล้วล่ะ
+<0219> \{\m{B}}คิดซะว่าฉันไม่ได้อยู่ตรงนี้ก็แล้วกัน
 <0220> \{少女}??
-<0221> She looks as if she's coming to a realization while looking at me.
-<0222> \{少女}Um...
-<0223> \{少女}Okay...
-<0224> She looks down as if depressed.
-<0225> \{\m{B}}I'll be right here looking at you.
-<0226> I add.
-<0227> Just saying that lights up her face.
-<0228> \{少女}Okay.
-<0229> \{少女}I only need you to... look at me.
-<0230> She seems really happy.
-<0231> Does she like being watched as she reads books that much?
-<0232> In a way, that's an amazing hobby.
-<0233> I decide to stick around and watch.
-<0234> She holds down the hem of her skirt while repositioning herself on the cushion.
-<0235> Looks like she found her best position.
-<0236> \{少女}I'll be reading now.
-<0237> \{\m{B}}Yeah. Read as much as you want.
-<0238> \{\m{B}}Oh yeah. You don't need to read out loud.
-<0239> I add that because hearing her read in English would seem weird.
-<0240> \{少女}Um...
-<0241> \{少女}Then I'll read this one.
-<0242> She holds up a nearby book and opens it on her lap.
-<0243> She flips through the pages to find where she last left off.
-<0244> Her hands stop and she begins reading.
-<0245> She's serious about this.
-<0246> Because the sentences go left to right, I can see her eyes moving in the same direction. It's funny.
-<0247> I get the feeling that her reading speed is abnormally fast.
-<0248> Oh, she's turning a page.
-<0249> Wow, she's on the second page already.
-<0250> \{\m{B}}Wait, am I really just going to sit here and watch?
-<0251> I blurt that out but get no response.
-<0252> The girl is immersed in her book.
-<0253> I'm left to my own devices.
-<0254> \{\m{B}}What to do now...
-<0255> I mumble that and look out the window.
-<0256> It's a bright and sunny day.
-<0257> The light reflecting off the curtains is blinding.
-<0258> They're probably playing a ball game in gym class. I hear cheers from time to time.
-<0259> And to my side is the sound of turning pages...
-<0260> What a peaceful day.
-<0261> The mid-April weather is gentle.
-<0262> Besides the book-loving girl and me, there's no one else in the library.
-<0263> There's only one thing to do.
-<0264> \{\m{B}}All right.
-<0265> \{\m{B}}I'm napping.
-<0266> I put my head down on the desk and slowly close my eyes...
-<0267> Where... am I?
-<0268> I hear a sound.
-<0269> A sound I've never heard before.
-<0270> But it's a familiar sound.
-<0271> I slowly open my eyes.
-<0272> Ding dong...
+<0221> เธอจ้องมองผมราวกับกำลังตระหนักถึงบางสิ่งขึ้นมาได้
+<0222> \{少女}เอ่อคือ...
+<0223> \{少女}เข้าใจแล้วค่ะ...
+<0224> เธอคอตก ก้มหน้าลงด้วยความหงอยเหงา
+<0225> \{\m{B}}ฉันจะนั่งมองเธออยู่ตรงนี้แหละ
+<0226> ผมพูดเสริมขึ้นมา
+<0227> แค่ประโยคนั้นเพียงประโยคเดียว ใบหน้าของเธอก็สว่างวาบขึ้นมาทันตาเห็น
+<0228> \{少女}ค่ะ
+<0229> \{少女}แค่... คอยมองหนูก็พอแล้วค่ะ
+<0230> เธอดูมีความสุขมากจริง ๆ
+<0231> ชอบให้คนอื่นนั่งมองตัวเองอ่านหนังสือขนาดนั้นเลยเหรอเนี่ย?
+<0232> จะว่าไป นั่นก็เป็นงานอดิเรกที่พิลึกดีแท้
+<0233> ผมเลยตัดสินใจว่าจะนั่งอยู่แถวนี้คอยดูเธอต่อไป
+<0234> เธอเอามือจับชายกระโปรงไว้พลางขยับตัวจัดท่านั่งบนเบาะใหม่
+<0235> ดูเหมือนเธอจะได้ท่านั่งที่สบายที่สุดแล้ว
+<0236> \{少女}หนูจะเริ่มอ่านแล้วนะคะ
+<0237> \{\m{B}}อือ อ่านตามสบายเลย
+<0238> \{\m{B}}จริงสิ ไม่ต้องอ่านออกเสียงก็ได้นะ
+<0239> ที่ผมพูดดักไว้ก่อน เพราะการได้ยินเธออ่านภาษาอังกฤษออกมาเป็นสำเนียงคงรู้สึกแปลกพิลึก
+<0240> \{少女}เอ่อคือ...
+<0241> \{少女}งั้นหนูจะอ่านเล่มนี้นะคะ
+<0242> เธอหยิบหนังสือเล่มข้างตัวขึ้นมากางเปิดบนตัก
+<0243> เธอเปิดไล่หน้าไปเรื่อย ๆ จนกระทั่งถึงจุดที่อ่านค้างไว้คราวก่อน
+<0244> มือคู่นั้นหยุดลง และเริ่มไล่สายตาอ่านทันที
+<0245> เธอจริงจังกับมันมาก
+<0246> เพราะตัวประโยคมันเขียนจากซ้ายไปขวา ผมเลยเห็นดวงตาของเธอขยับไปในทิศทางเดียวกัน ดูแล้วเพลินตาดีพิลึก
+<0247> ผมรู้สึกได้เลยว่าความเร็วในการอ่านของเธอนั้นเร็วจนผิดมนุษย์มนา
+<0248> อ้าว พลิกหน้าแล้วแฮะ
+<0249> โห ขึ้นหน้าที่สองแล้วเหรอเนี่ย ไวชะมัด
+<0250> \{\m{B}}เดี๋ยวสิ นี่ฉันจะมานั่งดูเฉย ๆ จริงเหรอเนี่ย?
+<0251> ผมโพล่งออกไปแบบนั้น แต่ไม่มีเสียงตอบรับกลับมาเลย
+<0252> เด็กสาวจมดิ่งเข้าสู่โลกของหนังสือไปเรียบร้อยแล้ว
+<0253> ผมโดนทิ้งให้อยู่กับตัวเองอีกจนได้
+<0254> \{\m{B}}เอาไงต่อดีล่ะเนี่ย...
+<0255> ผมพึมพำพลางทอดสายตามองออกไปนอกหน้าต่าง
+<0256> วันนี้ท้องฟ้าแจ่มใส แดดออกส่องสว่าง
+<0257> แสงแดดที่สะท้อนกับผ้าม่านสว่างจ้าจนแสบตา
+<0258> ในคาบพละคงกำลังเล่นกีฬาบอลกันอยู่ ผมถึงได้ยินเสียงโห่ร้องแว่วมาเป็นระยะ ๆ
+<0259> และข้างกายผมก็มีเพียงเสียงเปิดหน้ากระดาษแว่วผ่านหู...
+<0260> ช่างเป็นวันที่สงบสุขจริง ๆ
+<0261> สภาพอากาศช่วงกลางเดือนเมษายนช่างอ่อนโยนและอบอุ่น
+<0262> นอกจากเด็กสาวผู้รักการอ่านกับผมแล้ว ก็ไม่มีใครอื่นอยู่ในห้องสมุดแห่งนี้อีกเลย
+<0263> สิ่งที่ผมทำได้คงมีอยู่แค่อย่างเดียว
+<0264> \{\m{B}}เอาล่ะ
+<0265> \{\m{B}}ของีบหน่อยละกัน
+<0266> ผมฟุบหน้าลงกับโต๊ะ แล้วค่อย ๆ หลับตาลง...
+<0267> ที่นี่... ที่ไหนกันนะ?
+<0268> ผมได้ยินเสียงแว่วมา
+<0269> เป็นเสียงที่ผมไม่เคยได้ยินมาก่อน
+<0270> ทว่ากลับเป็นเสียงที่แสนจะคุ้นเคย
+<0271> ผมค่อย ๆ ลืมตาขึ้น
+<0272> กิ๊งก่อง...
 <0273> \{\m{B}}...
-<0274> It's the school bell.
-<0275> I raise my head and look around at my surroundings.
-<0276> It takes me a while to realize that I'm in the library and not a classroom.
-<0277> How long have I been asleep?
-<0278> The girl looks up from her book and peers at my face.
-<0279> \{少女}Are you awake?
-<0280> \{\m{B}}What time is it...?
-<0281> \{少女}Noon.
-<0282> \{\m{B}}Oh...
-<0283> It feels like I slept for much longer.
-<0284> \{少女}Did you sleep a lot?
-<0285> \{\m{B}}Yeah.
-<0286> \{少女}Oh.
-<0287> \{少女}That's good.
-<0288> \{\m{B}}Did you read a lot?
-<0289> She nods.
-<0290> \{少女}Yes. I read a lot.
-<0291> \{\m{B}}Oh. That's nice.
-<0292> \{少女}Um...
-<0293> \{少女}Do you want to eat lunch?
-<0294> \{\m{B}}Yeah. I'm hungry.
-<0295> The moment I say that, she partly closes her eyes and smiles.
-<0296> \{少女}Then let's do halfsies.
-<0297> I'm surprised to find that hearing her say that makes me happy.
-<0298> Was I always this outgoing?
-<0299> \{\m{B}}No, I'll pass.
-<0300> I doubt myself and change my attitude.
+<0274> นั่นเสียงระฆังโรงเรียนนี่นา
+<0275> ผมเงยหน้าขึ้นแล้วกวาดตามองไปรอบ ๆ
+<0276> ต้องใช้เวลาพักใหญ่กว่าผมจะนึกขึ้นได้ว่าตัวเองอยู่ในห้องสมุด ไม่ใช่ห้องเรียน
+<0277> นี่ผมเผลอหลับไปนานแค่ไหนแล้วเนี่ย?
+<0278> เด็กสาวละสายตาจากหนังสือแล้วชะโงกหน้าเข้ามามองผม
+<0279> \{少女}ตื่นแล้วเหรอคะ?
+<0280> \{\m{B}}กี่โมงแล้วเนี่ย...?
+<0281> \{少女}เที่ยงแล้วค่ะ
+<0282> \{\m{B}}งั้นเหรอ...
+<0283> รู้สึกเหมือนตัวเองหลับไปนานกว่านั้นเยอะเลยแฮะ
+<0284> \{少女}หลับสบายดีไหมคะ?
+<0285> \{\m{B}}อือ
+<0286> \{少女}อ๋อ
+<0287> \{少女}ดีจังเลยค่ะ
+<0288> \{\m{B}}อ่านไปเยอะไหม?
+<0289> เธอพยักหน้ารับ
+<0290> \{少女}ค่ะ อ่านไปได้เยอะเลย
+<0291> \{\m{B}}งั้นเหรอ ดีแล้วล่ะ
+<0292> \{少女}เอ่อคือ...
+<0293> \{少女}จะทานมื้อเที่ยงด้วยกันไหมคะ?
+<0294> \{\m{B}}อือ หิวพอดีเลยล่ะ
+<0295> ทันทีที่ผมตอบไป เธอก็หรี่ตาลงแล้วแย้มยิ้มออกมา
+<0296> \{少女}งั้นเรามาแบ่งกันคนละครึ่งนะคะ
+<0297> ผมแปลกใจตัวเองที่ได้ยินเธอพูดแบบนั้นแล้วรู้สึกมีความสุขขึ้นมา
+<0298> นี่ปกติผมเป็นคนเข้าสังคมง่ายขนาดนี้ตั้งแต่เมื่อไหร่กันนะ?
+<0299> \{\m{B}}ไม่ล่ะ ขอผ่านดีกว่า
+<0300> ผมเริ่มระแวงตัวเองเลยรีบเปลี่ยนท่าทีทันที
 <0301> \{少女}?
-<0302> She tips her head in confusion.
-<0303> Seeing that makes me want to laugh.
-<0304> A short time ago, I wouldn't have actively interacted with strangers like this.
-<0305> Eating bread with Furukawa would have been impossible.
-<0306> I've even promised to help her with her drama club.
-<0307> I think I'm changing.
-<0308> Am I really changing?
-<0309> \{少女}Um...
-<0310> \{少女}Are you actually full?
-<0311> She whispers that question while moving her eyes with reservation.
-<0312> \{\m{B}}It's not that.
-<0313> \{\m{B}}No, I'll pass.
-<0314> Following her glance, I notice that there are two pairs of chopsticks on the lid of the lunch box.
-<0315> One pair has a childish vermilion lacquer and the other is longer and has a black lacquer.
-<0316> \{\m{B}}Are those... for me?
-<0317> She nods again.
-<0318> To her, this act of kindness probably doesn't mean anything.
-<0319> \{\m{B}}Phew...
-<0320> I think of the hill in front of the school for some reason.
-<0321> Being deeply involved with someone is like shouldering unnecessary baggage.
-<0322> The slope you want to avoid will seem even steeper.
-<0323> Thinking this way, I guess I haven't changed at all.
-<0324> \{\m{B}}I'll pass.
-<0325> I know she wants to respond after I say that.
-<0326> \{\m{B}}See ya.
-<0327> I pay her no mind and leave the library.
-<0328> I'm about to answer, but then I notice her gaze.
-<0329> She had already taken her lunch box out of her bag.
-<0330> There are two pairs of chopsticks on top of the lid.
-<0331> One pair has a childish vermilion lacquer and the other is longer and has a black lacquer.
-<0332> \{\m{B}}Are those... for me?
-<0333> She nods again.
-<0334> \{\m{B}}Phew...
-<0335> To be honest, that makes me happy. But I don't understand why she'd go to such lengths.
-<0336> Is she this nice to everyone?
-<0337> She really doesn't seem to be the type.
-<0338> \{\m{B}}By the way, what's your name?
+<0302> เธอเอียงคอทำหน้างงงวย
+<0303> เห็นท่าทางแบบนั้นแล้วผมแทบจะหลุดขำออกมา
+<0304> ถ้าเป็นเมื่อก่อน ผมคงไม่มีทางเข้ามาสุงสิงกับคนแปลกหน้าแบบนี้แน่
+<0305> การได้นั่งกินขนมปังกับฟุรุคาวะก็คงเป็นเรื่องที่เป็นไปไม่ได้เหมือนกัน
+<0306> ยิ่งเรื่องที่ไปสัญญาว่าจะช่วยเธอก่อตั้งชมรมการละครยิ่งแล้วใหญ่
+<0307> ผมรู้สึกว่าตัวเองกำลังเปลี่ยนไป
+<0308> นี่ผมกำลังเปลี่ยนไปจริง ๆ งั้นเหรอ?
+<0309> \{少女}เอ่อคือ...
+<0310> \{少女}ความจริงแล้ว อิ่มอยู่แล้วเหรอคะ?
+<0311> เธอเอ่ยถามเสียงกระซิบพลางเหลือบมองด้วยความเกรงใจ
+<0312> \{\m{B}}ไม่ใช่แบบนั้นหรอก
+<0313> \{\m{B}}ไม่ล่ะ ขอผ่านดีกว่า
+<0314> ผมมองตามสายตาเธอไป ก็สังเกตเห็นว่าบนฝากล่องข้าวมีตะเกียบวางอยู่สองคู่
+<0315> คู่หนึ่งทาแล็กเกอร์สีแดงชาดดูน่ารักแบบเด็ก ๆ ส่วนอีกคู่มีความยาวกว่าและเคลือบด้วยแล็กเกอร์สีดำ
+<0316> \{\m{B}}นั่นมัน... ของฉันเหรอ?
+<0317> เธอพยักหน้ารับอีกครั้ง
+<0318> สำหรับเธอแล้ว ความมีน้ำใจนี้คงไม่ได้มีความหมายลึกซึ้งอะไรเป็นพิเศษหรอก
+<0319> \{\m{B}}เฮ้อ...
+<0320> ไม่รู้ทำไมผมถึงนึกไปถึงเนินเขาหน้าโรงเรียนขึ้นมาซะได้
+<0321> การเข้าไปพัวพันกับใครสักคนอย่างลึกซึ้ง ก็เหมือนกับการแบกสัมภาระที่ไม่จำเป็นไว้บนบ่า
+<0322> เนินเขาที่ไม่อยากก้าวเดินขึ้นไป ก็ยิ่งดูสูงชันขึ้นไปอีก
+<0323> พอคิดแบบนี้แล้ว ผมคงไม่ได้เปลี่ยนไปเลยสักนิดเดียว
+<0324> \{\m{B}}ขอผ่านดีกว่า
+<0325> ผมรู้ว่าเธออยากจะพูดอะไรบางอย่างหลังจากผมปฏิเสธไป
+<0326> \{\m{B}}ไปล่ะนะ
+<0327> ผมไม่สนใจเธอแล้วเดินออกจากห้องสมุดไป
+<0328> ผมกำลังจะอ้าปากตอบ แต่แล้วก็สังเกตเห็นสายตาของเธอ
+<0329> เธอหยิบกล่องข้าวกลางวันออกมาจากกระเป๋าเรียบร้อยแล้ว
+<0330> บนฝากล่องข้าวมีตะเกียบวางซ้อนกันอยู่สองคู่
+<0331> คู่หนึ่งเคลือบแล็กเกอร์สีแดงชาดดูสดใส ส่วนอีกคู่ยาวกว่าและเคลือบด้วยแล็กเกอร์สีดำ
+<0332> \{\m{B}}นั่นมัน... ของฉันเหรอ?
+<0333> เธอพยักหน้ารับอีกครั้ง
+<0334> \{\m{B}}เฮ้อ...
+<0335> เอาจริง ๆ มันก็ทำให้ผมรู้สึกดีใจอยู่หรอก แต่ไม่เข้าใจเลยว่าทำไมเธอถึงต้องเตรียมมาให้ขนาดนี้
+<0336> เธอใจดีแบบนี้กับทุกคนเลยเหรอ?
+<0337> ดูยังไงเธอก็ไม่น่าจะใช่คนประเภทนั้นสักนิด
+<0338> \{\m{B}}จะว่าไป เธอชื่ออะไรเหรอ?
 <0339> \{少女}???
-<0340> Don't be totally surprised at that.
-<0341> \{\m{B}}Your name. If you don't want to say, that's okay.
-<0342> \{少女}Um...
-<0343> After a while...
-<0344> \{少女}Kotomi.
-<0345> \{少女}Three hiragana letters, Kotomi.
-<0346> \{少女}Call me Kotomi-chan.
-<0347> Calling her with a "-chan" is highly inappropriate at our age.
-<0348> \{\m{B}}Can't I just call you by your name?
-<0349> After saying that, she gives her usual nod.
-<0350> \{\m{B}}I'm 
+<0340> ไม่ต้องทำหน้าเหวอขนาดนั้นก็ได้น่า
+<0341> \{\m{B}}ชื่อของเธอน่ะ ถ้าไม่อยากบอกก็ไม่เป็นไรหรอกนะ
+<0342> \{少女}เอ่อคือ...
+<0343> หลังจากเงียบไปครู่หนึ่ง...
+<0344> \{少女}โคโตมิค่ะ
+<0345> \{少女}ฮิรางานะสามตัว โค-โต-มิ
+<0346> \{少女}เรียกหนูว่าโคโตมิจังนะคะ
+<0347> โตป่านนี้แล้วจะให้มาเรียก "จัง" มันก็กระดากปากเกินไปนะ
+<0348> \{\m{B}}ขอเรียกแค่ชื่อเฉย ๆ ไม่ได้เหรอ?
+<0349> พอพูดไปแบบนั้น เธอก็พยักหน้าตามปกติ
+<0350> \{\m{B}}ฉันชื่อ 
 <0351> \ 
-<0352> .
-<0353> \{\m{B}}You can call me however you want.
-<0354> I stand up from my chair and stretch.
-<0355> She stands up, too.
-<0356> Then she stares straight at me.
+<0352>  นะ
+<0353> \{\m{B}}เธอจะเรียกฉันยังไงก็ได้ทั้งนั้นแหละ
+<0354> ผมลุกขึ้นจากเก้าอี้แล้วบิดขี้เกียจคลายเมื่อย
+<0355> เธอก็ลุกขึ้นยืนตามด้วยเหมือนกัน
+<0356> แล้วเธอก็จ้องตรงมาที่ผมเขม็ง
 <0357> \{ことみ}
-<0358> -kun.
-<0359> That's what she calls me.
+<0358>  คุง
+<0359> เธอเรียกผมแบบนั้น
 <0360> \{ことみ}
-<0361> -kun. 
-<0362> -kun. 
-<0363> -kun.
-<0364> Why are you repeating it?
+<0361>  คุง 
+<0362>  คุง 
+<0363>  คุง
+<0364> จะเรียกซ้ำทำไมน่ะ
 <0365> \{ことみ}
-<0366> -kun?
-<0367> Why are you making it a question?
+<0366>  คุง?
+<0367> ทำไมต้องทำเสียงสูงเป็นคำถามด้วยเล่า
 <0368> \{ことみ}
 <0369> ......
-<0370> -kun...
-<0371> She hesitates for no reason.
+<0370>  คุง...
+<0371> อยู่ดี ๆ ก็ลังเลขึ้นมาซะงั้น
 <0372> \{ことみ}...
 <0373> \{ことみ}
-<0374> -kun.
-<0375> As if confirming her words, she says it clearly once more.
-<0376> \{ことみ}It feels strange.
-<0377> After saying that, she smiles gently.
-<0378> No matter how you look at it, you're the strange one here.
-<0379> \{\m{B}}Whatever.
-<0380> I shouldn't be killing time here.
-<0381> \{\m{B}}See ya.
-<0382> I try to leave, but stop in my tracks.
-<0383> Why? Because she's looking at me as if trying to say something.
-<0384> \{\m{B}}Are you going to keep reading?
-<0385> I turn around and ask her.
-<0386> \{ことみ}I'll be here in the afternoon again.
-<0387> \{\m{B}}Don't cut up the pages today.
-<0388> After saying that, she seems to be at a loss for words.
-<0389> She gives an ambiguous smile.
-<0390> \{\m{B}}See ya.
-<0391> \{ことみ}Okay.
-<0392> \{ことみ}See you tomorrow.
-<0393> I leave the library.
+<0374>  คุง
+<0375> ราวกับต้องการยืนยันคำพูดของตัวเอง เธอจึงเอ่ยออกมาอย่างชัดถ้อยชัดคำอีกครั้ง
+<0376> \{ことみ}รู้สึกแปลก ๆ จังเลยค่ะ
+<0377> พอพูดจบ เธอก็ยิ้มออกมาบาง ๆ
+<0378> จะมองมุมไหน คนที่แปลกมันเธอนั่นแหละ
+<0379> \{\m{B}}ช่างเถอะ
+<0380> ผมไม่ควรมานั่งฆ่าเวลาอยู่ที่นี่เลย
+<0381> \{\m{B}}ไปล่ะนะ
+<0382> ผมตั้งท่าจะเดินออกไป แต่ก็ต้องชะงักฝีเท้าลง
+<0383> ทำไมน่ะเหรอ? ก็เพราะเธอกำลังมองมาที่ผมเหมือนอยากจะพูดอะไรบางอย่างน่ะสิ
+<0384> \{\m{B}}เธอจะอ่านต่อเหรอ?
+<0385> ผมหันกลับไปถามเธอ
+<0386> \{ことみ}ตอนบ่ายหนูก็จะมาอยู่ที่นี่อีกค่ะ
+<0387> \{\m{B}}วันนี้อย่าตัดกระดาษอีกล่ะ
+<0388> พอผมทักไปแบบนั้น เธอก็ดูเหมือนจะพูดอะไรไม่ออกไปชั่วขณะ
+<0389> แล้วก็ส่งยิ้มเจื่อน ๆ กลับมาให้
+<0390> \{\m{B}}ไปล่ะนะ
+<0391> \{ことみ}ค่ะ
+<0392> \{ことみ}ไว้เจอกันพรุ่งนี้นะคะ
+<0393> ผมก้าวเดินออกจากห้องสมุด

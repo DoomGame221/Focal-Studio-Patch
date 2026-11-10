@@ -6,386 +6,386 @@
 #character '椋'
 #character '女生徒'
 
-<0000> \{\m{B}}Hey.
-<0001> \{風子}Eh?
-<0002> Hearing my voice, Fuko stops and turns around.
-<0003> \{風子}What is it?
-<0004> \{\m{B}}So you really are scurrying around the school every day, aren't you?
-<0005> \{風子}Please don't make it sound like Fuko's a rodent or something.
-<0006> \{\m{B}}I must say though, the chance of meeting you is like super high.
-<0007> \{風子}That should not be the case at all.
-<0008> \{風子}If you have to put it into words... Fuko is a mysterious girl, with whom an encounter is an extraordinary event in itself.
-<0009> \{風子}It's 
-<0010> -san who is wobbling around the school too much.
-<0011> \{\m{B}}It's perfectly normal to me, though.
-<0012> \{風子}Ah, or perhaps...
-<0013> \{\m{B}}What are you trying to say?
-<0014> \{風子}Is 
-<0015> -san... going around to look for Fuko every day?
-<0016> \{\m{B}}Nope, not at all.
-<0017> \{風子}Such harsh words!
-<0018> \{\m{B}}What? Do you want me to go around looking for you every day?
-<0019> \{風子}That would be creepy!
-<0020> \{\m{B}}Then don't say it!
-<0021> \{風子}So could it be that this cute little thing has set your collector's soul on fire?
-<0022> \{\m{B}}What kind of collection should I put it in? "The most useless things ever created"?
-<0023> \{風子}There's no word to describe how wonderful they are when arranged on the ground! Try imagining it!
+<0000> \{\m{B}}ไง
+<0001> \{風子}เอ๊ะ?
+<0002>  เมื่อได้ยินเสียงของฉัน ฟูโกะก็หยุดเดินแล้วหันกลับมามอง
+<0003> \{風子}มีอะไรเหรอคะ?
+<0004> \{\m{B}}เธอนี่วิ่งวุ่นไปทั่วโรงเรียนทุกวันเลยสินะเนี่ย?
+<0005> \{風子}กรุณาอย่าพูดเหมือนฟูโกะเป็นพวกสัตว์ฟันแทะแบบนั้นสิคะ
+<0006> \{\m{B}}แต่จะว่าไป โอกาสที่ฉันจะบังเอิญเจอเธอนี่มันโคตรสูงเลยนะ
+<0007> \{風子}มันไม่ควรจะเป็นแบบนั้นเลยสักนิดค่ะ
+<0008> \{風子}ถ้าจะให้พูดล่ะก็... ฟูโกะเป็นเด็กสาวลึกลับที่การจะได้พบเจอนั้นถือเป็นเหตุการณ์สุดพิเศษในตัวมันเองเลยนะคะ
+<0009> \{風子}คุณ 
+<0010> \ ต่างหากล่ะคะที่เดินเตร็ดเตร่ไปทั่วโรงเรียนมากเกินไป
+<0011> \{\m{B}}แต่สำหรับฉัน มันก็เป็นเรื่องปกตินี่นา
+<0012> \{風子}อ๊ะ หรือว่า...
+<0013> \{\m{B}}เธอจะพูดอะไร?
+<0014> \{風子}หรือว่าคุณ 
+<0015> \ ...จะคอยเดินตามหาฟูโกะอยู่ทุกวันงั้นเหรอคะ?
+<0016> \{\m{B}}เปล่าเลยสักนิด ไม่คิดจะทำด้วย
+<0017> \{風子}พูดจาใจร้ายจังเลยค่ะ!
+<0018> \{\m{B}}อะไรของเธอ? อยากให้ฉันเดินตามหาเธอทุกวันหรือไง?
+<0019> \{風子}แบบนั้นมันน่าขนลุกออกค่ะ!
+<0020> \{\m{B}}งั้นก็อย่าพูดสิวะ!
+<0021> \{風子}หรือว่าเจ้าสิ่งเล็ก ๆ น่ารักสิ่งนี้ ได้จุดประกายจิตวิญญาณแห่งการเป็นนักสะสมของคุณขึ้นมาแล้วงั้นเหรอคะ?
+<0022> \{\m{B}}ถ้าจะเก็บสะสม ฉันควรจัดมันไว้ในหมวดไหนดีล่ะ? \"สิ่งของไร้ประโยชน์ที่สุดเท่าที่เคยสร้างมา\" ดีไหม?
+<0023> \{風子}ไม่มีคำไหนจะมาบรรยายความงดงามตอนที่พวกมันถูกนำมาเรียงกันบนพื้นได้หรอกนะคะ! ลองจินตนาการดูสิคะ!
 <0024> \{風子}...
-<0025> ...Why are you imagining it yourself?
-<0026> \{\m{B}}Oooi.
-<0027> I wave my hand before her eyes, but there's no reaction from her. She's gone into total tripping mode.
-<0028> \{\m{B}}Geez, you're such a burden...
-<0029> I return to the classroom to find a piece of paper. I write on it with a marker, then return to Fuko.
+<0025>  ...แล้วทำไมเธอถึงไปยืนจินตนาการฟินอยู่คนเดียวฟะ?
+<0026> \{\m{B}}เฮ้...
+<0027>  ฉันโบกมือไปมาตรงหน้าเธอ แต่ไร้ซึ่งปฏิกิริยาตอบรับใด ๆ เธอดำดิ่งเข้าสู่โหมดล่องลอยเต็มพิกัดไปเรียบร้อยแล้ว
+<0028> \{\m{B}}ให้ตายสิ เป็นภาระจริง ๆ เลยนะยัยนี่...
+<0029>  ฉันเดินกลับไปที่ห้องเรียนเพื่อหากระดาษสักแผ่น เขียนข้อความลงไปด้วยปากกาเมจิก แล้วเดินกลับมาหาฟูโกะ
 <0030> \{風子}...
-<0031> I put the paper to her forehead and stick it on with tape.
-<0032> "Endangered Species"
-<0033> \{\m{B}}That should keep anyone from touching her.
-<0034> \{\m{B}}Geez, show a little gratitude, would you?
-<0035> I leave the place behind.
-<0036> \{\m{B}}(Seriously, just how defenseless can she be...)
-<0037> \{\m{B}}(Well, gotta do something to warn her...)
+<0031>  ฉันเอากระดาษแผ่นนั้นแปะลงบนหน้าผากของเธอแล้วติดเทปกาวไว้อย่างแน่นหนา
+<0032>  "สิ่งมีชีวิตใกล้สูญพันธุ์"
+<0033> \{\m{B}}เท่านี้คงไม่มีใครกล้าแตะต้องตัวยัยนี่แล้วล่ะ
+<0034> \{\m{B}}ให้ตายสิ สำนึกบุญคุณกันบ้างเถอะนะ
+<0035>  ฉันเดินจากไป
+<0036> \{\m{B}}(เอาจริง ๆ ยัยนั่นจะไร้การป้องกันตัวเกินไปแล้วนะ...)
+<0037> \{\m{B}}(เอาเถอะ คงต้องหาอะไรเตือนสติยัยนั่นสักหน่อยแล้ว...)
 <0038> \s{strS[1011]}
 <0039> \s{strS[1012]}
 <0040> \s{strS[1013]}
 <0041> \s{strS[1014]}
-<0042> \{\m{B}}(Making her drink juice with her nose is getting old... Let's try something else...)
-<0043> \{\m{B}}(It's going to happen this time...)
-<0044> I dash to the school cafeteria vending machine to buy the juice and return.
-<0045> Fuko is still wandering in her dream land.
-<0046> I swiftly insert the top of the straw into Fuko's nose.
-<0047> \{\m{B}}(Okay... I'm gonna do it...)
-<0048> \{\m{B}}Haah!
-<0049> I ready myself and clench the hand gripping the pack of juice.
-<0050> *Pew*
-<0051> \{風子}Mmm-!
-<0052> She's returning to her senses. I jump back to put some distance between us and put on a calm face.
-<0053> Let's see... how it will turn out...
-<0054> \{風子}Nose feels strange again!
-<0055> \{風子}*Ppfffff* *Ppfffff*
-<0056> She's blowing her nose like last time.
-<0057> \{風子}Mmm, it feels kind of itchy, but nothing will come out.
-<0058> \{風子}And for some reason, Fuko's throat is wet.
-<0059> ...I did it\p
-<0060> ... I made her drink it!
-<0061> ...Am I dumb or something?
-<0062> Let's see. Not sure if it will be interesting, but why not?
-<0063> I dash to the school cafeteria vending machine to buy the juice and return.
-<0064> Fuko is still wandering in her dream land.
-<0065> I insert the juice pack's straw into her defenseless nose.
-<0066> *Sschlurp*
-<0067> \{風子}Wah...
-<0068> I was too forceful...
-<0069> Having regained her senses, Fuko jumps a step back.
-<0070> \{\m{B}}(Damn... I failed...)
-<0071> \{風子}Nose... feels... strange!
-<0072> \{風子}*Ppfffff* *Ppfffff*
-<0073> She's desperately blowing her nose.
-<0074> Well, there's no way anything would come out, though.
-<0075> I grab Fuko by the shoulders and pull her forward step by step.
-<0076> I take a turn at the corner and leave the tranced-out Fuko at the end of a narrow passageway. I then innocently return to my position in the corridor to wait for her.
+<0042> \{\m{B}}(การแกล้งให้กินน้ำผลไม้ทางจมูกมันชักจะมุกซ้ำแล้วแฮะ... ลองมุกอื่นดูดีกว่า...)
+<0043> \{\m{B}}(คราวนี้ต้องสำเร็จแน่ ๆ...)
+<0044>  ฉันวิ่งไปซื้อน้ำผลไม้ที่ตู้ขายน้ำอัตโนมัติหน้าโรงอาหารแล้วรีบวิ่งกลับมา
+<0045>  ฟูโกะยังคงล่องลอยอยู่ในแดนความฝันเหมือนเดิม
+<0046>  ฉันค่อย ๆ เสียบปลายหลอดเข้าไปในรูจมูกของฟูโกะอย่างว่องไว
+<0047> \{\m{B}}(เอาล่ะนะ... จะทำล่ะนะ...)
+<0048> \{\m{B}}ย่าห์!
+<0049>  ฉันเตรียมใจพร้อมแล้วบีบกล่องน้ำผลไม้ในมือเข้าอย่างจัง
+<0050>  *พุ่งพรวด*
+<0051> \{風子}อื้ม-!
+<0052>  เธอกำลังจะได้สติ ฉันเลยรีบกระโดดถอยหลังเว้นระยะห่างแล้วแกล้งทำหน้านิ่งตีเนียนทันที
+<0053>  มาดูกันซิ... ว่าผลลัพธ์จะเป็นยังไง...
+<0054> \{風子}จมูกรู้สึกแปลก ๆ อีกแล้วค่ะ!
+<0055> \{風子}*ฟึ้ด* *ฟึ้ด*
+<0056>  เธอสั่งน้ำมูกฟึดฟัดเหมือนคราวก่อน
+<0057> \{風子}อืม รู้สึกคัน ๆ แฮะ แต่ไม่มีอะไรไหลออกมาเลยค่ะ
+<0058> \{風子}แล้วทำไมไม่รู้ คอของฟูโกะถึงรู้สึกชุ่มชื่นจังเลยค่ะ
+<0059>  ...สำเร็จแล้วโว้ย\p
+<0060>  ...ฉันทำให้ยัยนี่กินน้ำผลไม้เข้าไปได้จริง ๆ ด้วย!
+<0061>  ...นี่ฉันเป็นคนปัญญาอ่อนหรือเปล่าเนี่ย?
+<0062>  เอาเถอะ ไม่รู้ว่าจะน่าสนุกไหม แต่ลองดูหน่อยก็ไม่เสียหาย
+<0063>  ฉันวิ่งไปซื้อน้ำผลไม้ที่ตู้ขายน้ำอัตโนมัติหน้าโรงอาหารแล้วรีบวิ่งกลับมา
+<0064>  ฟูโกะยังคงล่องลอยอยู่ในแดนความฝันเหมือนเดิม
+<0065>  ฉันเสียบหลอดน้ำผลไม้เข้าไปในรูจมูกที่ไร้การป้องกันของเธอ
+<0066>  *ซู้ด*
+<0067> \{風子}หวา...
+<0068>  ดันรุนแรงเกินไปหน่อยแฮะ...
+<0069>  พอกลับมารู้สึกตัว ฟูโกะก็รีบกระโดดถอยหลังไปก้าวหนึ่ง
+<0070> \{\m{B}}(ชิ... พลาดจนได้...)
+<0071> \{風子}จมูก... รู้สึก... แปลก ๆ ค่ะ!
+<0072> \{風子}*ฟึ้ด* *ฟึ้ด*
+<0073>  เธอพยายามสั่งน้ำมูกออกมาอย่างเอาเป็นเอาตาย
+<0074>  ก็นะ มันไม่มีทางมีอะไรไหลออกมาอยู่แล้วล่ะ
+<0075>  ฉันจับไหล่ฟูโกะแล้วค่อย ๆ ลากตัวเธอไปข้างหน้าทีละก้าว
+<0076>  ฉันเลี้ยวตรงหัวมุม แล้วทิ้งฟูโกะที่กำลังล่องลอยเอาไว้ตรงสุดทางเดินแคบ ๆ จากนั้นก็แกล้งทำตัวไร้เดียงสาเดินกลับมายืนรออยู่ที่ระเบียงทางเดิน
 <0077> \{\m{B}}...
-<0078> \{\m{B}}(It's taking some time...)
-<0079> \{風子}Wah!
-<0080> With her wits once again about her, Fuko runs out of the passageway.
-<0081> \{風子}Fuko was in a strange place just now!
-<0082> \{風子}There was a line of many weirdly-shaped toilet bowls!
-<0083> \{\m{B}}Excellent. You have learned something new. The place you just described is called the male washroom.
-<0084> \{風子}Why was Fuko in such a place?!
-<0085> \{\m{B}}How should I know? Maybe you just wandered in there without realizing it.
-<0086> \{風子}So that's what happened... Please intervene before something like that happens again.
-<0087> \{\m{B}}Like I said, stop spacing out like that.
-<0088> I grab Fuko by the shoulders and pull her forward step by step.
-<0089> I knock on the door of one of the rooms on the first floor.
-<0090> No reply. That means no one is inside.
-<0091> After slipping inside the room, I leave Fuko sitting on the innermost chair and go back to the corridor.
-<0092> Everything is ready. I stand in the distance and wait.
-<0093> \{\m{B}}(As usual, she's taking forever...)
-<0094> I notice a teacher descending the staircase. He heads straight to the room where I put Fuko, and enters.
-<0095> I keep on waiting.
-<0096> ......
-<0097> \{風子}Wah!
-<0098> She's coming out.
-<0099> \{\m{B}}What's wrong, Fuko?
-<0100> \{風子}Fuko was in some strange place again!
-<0101> \{風子}Fuko was sitting on a really big soft, chair with arm rests!
-<0102> \{風子}It was so comfy, but suddenly there was a bearded old man standing right beside Fuko and smiling!
-<0103> \{風子}It was really creepy!
-<0104> \{\m{B}}Excellent. You have learned something new. The person you just described is the most important individual in this school.
-<0105> \{風子}Eh?
-<0106> \{\m{B}}He's the school principal. And the place you were in is the principal's office.
-<0107> \{風子}Wah... But Fuko used this to hit his head as hard as possible...
-<0108> Sounds like that'd hurt like hell. 
-<0109> \{風子}Seriously though, why was Fuko in such a place...
-<0110> \{\m{B}}Really. Such a mystery.
-<0111> \{風子}So mysterious.
-<0112> \{風子}It's unsettling to think that Fuko may have some weird habit.
-<0113> \{\m{B}}Which you do.
-<0114> \{風子}But Fuko always pays attention to her surroundings, so that's not possible.
-<0115> Listen to what people say, will you?
-<0116> \{\m{B}}I've never met anyone as full of openings as you.
-<0117> \{風子}Impossible. Fuko was born with a cautious instinct.
-<0118> \{\m{B}}Is that so...
-<0119> There's nothing more to be achieved from this prank...
-<0120> ...Am I dumb or something?
-<0121> I grab Fuko by the shoulders and pull her forward step by step.
-<0122> Then I put her in a certain room.
-<0123> ......
-<0124> ......
-<0125> ......
-<0126> It's taking quite a long time...
-<0127> \{風子}Mmm!
-<0128> She's finally coming out.
-<0129> \{\m{B}}What's wrong, Fuko?
-<0130> \{風子}Fuko was in some strange place again!
-<0131> \{風子}There were a lot of old books all around the place!
-<0132> \{\m{B}}I see. That place is called the reference room.
-<0133> \{風子}Suddenly a cup of coffee appeared in front of Fuko!
-<0134> \{風子}Then there was this girl. The top of her head looked like the antenna of a demon detector. She was looking and smiling at Fuko!
-<0135> \{風子}When Fuko told her Fuko could only drink really sweet coffee, she put a lot of sugar into the cup.
-<0136> \{風子}Then she kept on watching as Fuko drank the coffee.
-<0137> \{風子}Then it felt really comfy there! Nothing else seemed to matter anymore!
-<0138> \{風子}Just a few more minutes and Fuko would have become a person without any purpose or goal in life!
-<0139> \{風子}Haa... haa... That was so scary...
-<0140> \{風子}It was such a dangerous place! Too relaxing!
-<0141> \{\m{B}}My goodness, that sounds terrible.
-<0142> \{風子}Seriously though, since when did Fuko start doing things like the 
-<0143> ?
-<0144> \{風子}Fuko's become quite a reckless adventurer.
-<0145> \{\m{B}}Totally.
-<0146> There's nothing more to be achieved from this prank...
-<0147> ...Am I dumb or something?
-<0148> \{\m{B}}(This is overdone already... Let's try something else...)
-<0149> I glance around the corridor.
-<0150> An underclassman is heading this way. I call him over and have him stand before the daydreaming Fuko.  
-<0151> \{男子生徒}What did you want?
-<0152> \{\m{B}}When she's come to, keep telling her "I'm 
-<0153> . My face has changed".
-<0154> \{男子生徒}Huh...? What for?
-<0155> \{\m{B}}I have to prove to her that she keeps spacing out all the time. Please do exactly as I say.
-<0156> \{男子生徒}Well...
-<0157> \{\m{B}}Then, if she ask why, tell her "I occasionally molt out of my skin."
-<0158> \{\m{B}}For everything else, just go with "Apparently." Got it?
-<0159> \{男子生徒}Well, yeah...
-<0160> I take a few steps away to observe them from a safe distance.
-<0161> \{風子}Hah...
-<0162> Fuko's back to reality.
-<0163> \{風子}Hmm, what were we talking about...
-<0164> \{風子}Huh?
-<0165> She's realized the person standing before her isn't me.
-<0166> \{風子}Where did 
-<0167> -san go?
-<0168> \{男子生徒}I'm 
-<0169> . My face has changed.
-<0170> \{風子}Wha...
-<0171> \{風子}Please wait a moment...
-<0172> \{風子}One more time...
-<0173> \{風子}What happened to 
-<0174> -san?
-<0175> \{男子生徒}I'm 
-<0176> . My face has changed.
-<0177> \{風子}Wah!
-<0178> \{風子}
-<0179> -san, your face has really changed!
-<0180> \{風子}Just what on earth could have happened to you?
-<0181> \{男子生徒}I occasionally molt out of my skin.
-<0182> \{風子}W-Wait a moment!
-<0183> \{風子}That's too shocking a confession!
-<0184> \{風子}
-<0185> -san, do you... molt?
-<0186> \{男子生徒}Apparently.
-<0187> \{風子}How can you be so calm about it?!
-<0188> \{風子}Ahh, Fuko never knew such a person existed!
-<0189> \{風子}Or maybe it's common and Fuko just wasn't aware of it?!
-<0190> \{風子}So are there other people who molt like you?
-<0191> \{男子生徒}Apparently.
-<0192> \{風子}So there are!
-<0193> \{風子}Fuko doesn't molt!
-<0194> \{風子}Or rather, Fuko wouldn't want to! It's such a gross thing to do!
-<0195> \{風子}Haa... It is incredibly confusing! The overturn of common sense!
-<0196> \{風子}Is this just a bad dream? Or is this real life? 
-<0197> \{男子生徒}Apparently.
-<0198> \{風子}So this is real life?!
-<0199> \{風子}There's no way to put it into words. This shocking truth!
-<0200> Oh, God, this is amazing.
-<0201> "That's enough," I signal the male student.
-<0202> Then I switch places with him while Fuko's still burying her face in her hands.
-<0203> \{\m{B}}Phew...
-<0204> \{\m{B}}Hey, Fuko.
-<0205> \{風子}It's such a shock, but there's no choice but to accept the new 
-<0206> -san...
-<0207> \{風子}Wait, you've just molted again!
-<0208> \{風子}Or rather, you've put your old skin back on!
-<0209> \{\m{B}}What the heck are you talking about?
-<0210> \{風子}You had a different face just now!
-<0211> \{風子}And you said that was because you molted out of your old skin.
-<0212> \{\m{B}}What? Where on earth would you ever find a person who molts? Humans aren't snakes, you know.
-<0213> \{風子}Huh...
-<0214> \{風子}Ah...
-<0215> \{\m{B}}What's wrong?
-<0216> \{風子}No... This is somewhat relieving...
-<0217> \{風子}So it was just a bad dream, after all...
-<0218> \{風子}That wasn't good for the heart at all. 
-<0219> \{\m{B}}That's what you get for daydreaming all the time.
-<0220> \{風子}Fuko doesn't daydream.
-<0221> She hasn't learned anything at all...
-<0222> I summon a female student from my class.
-<0223> \{椋}Er, excuse me... What did you call me here for...?
-<0224> \{\m{B}}When she's come to, keep telling her "I'm 
-<0225> . I've become a woman."
-<0226> \{椋}Huh...? But... What does that mean...
-<0227> \{\m{B}}I have to prove to her that she keeps spacing out all the time. Please do exactly as I say.
-<0228> \{\m{B}}It's for her own good. Think of it as helping people. Can you do it?
-<0229> \{椋}Well... Hm... I think I can do it...
-<0230> \{\m{B}}Okay, then. If she asks why, tell her "It falls off once in a while."
-<0231> \{\m{B}}For everything else, just go with "Apparently." Got it?
-<0232> \{椋}O-Okay...
-<0233> I take a few steps away to observe them from a safe distance.
-<0234> \{風子}Hah...
-<0235> Fuko's back to reality.
-<0236> \{風子}Hmm, what were we talking about...
-<0237> \{風子}Huh?
-<0238> She's realized the person standing before her isn't me.
-<0239> \{風子}Where did 
-<0240> -san go?
-<0241> \{椋}W-Well... I'm 
-<0242> ... I have become a woman...
-<0243> \{風子}Wha...
-<0244> \{風子}Please wait a moment...
-<0245> \{風子}One more time...
-<0246> \{風子}What happened to 
-<0247> -san?
-<0248> \{椋}Like I said... I'm 
-<0249> ... I've become a woman...
-<0250> \{風子}Wah!
-<0251> \{風子}That doesn't make any sense!
-<0252> \{風子}How could 
-<0253> -san have become a woman?!
-<0254> \{椋}It... It falls off... once in a while...
-<0255> \{風子}W-Wait a moment!
-<0256> \{風子}That's too shocking a confession!
-<0257> \{風子}
-<0258> -san... Does that thing of yours... fall of once in a while?
-<0259> \{椋}...A-Apparently.
-<0260> \{風子}How can you be so calm about it?! How can something like that fall off so easily?!
-<0261> \{風子}Ahh, Fuko never knew such a person existed!
-<0262> \{風子}But by falling off, it means... Ahh, this is already in the realm of a culture shock!
-<0263> \{風子}Or maybe it's common and Fuko just wasn't aware of it?!
-<0264> \{風子}So it falls off for other people like it does for you?
-<0265> \{椋}...Apparently.
-<0266> \{風子}So it's true!
-<0267> \{風子}Does that mean it could attach to Fuko after falling off?!
-<0268> \{椋}...Apparently.
-<0269> \{風子}It attaches to others?! That's even more shocking!
-<0270> \{風子}Haa... It is incredibly confusing! The overturn of common sense!
-<0271> \{風子}Is this just a bad dream? Or is this real life? 
-<0272> \{椋}...Apparently.
-<0273> \{風子}So this is real life?!
-<0274> \{風子}Fuko doesn't really understand, but the shocks keep coming one after another!
-<0275> It's about time I switched back, or else the damage to Fuko's mental health could become permanent.
-<0276> "That's enough," I signal Fujibayashi with my hand.
-<0277> Then I switch places with her while Fuko's still burying her face in her hands.
-<0278> \{\m{B}}Phew...
-<0279> \{\m{B}}Hey, Fuko.
-<0280> \{風子}It's such a shock, but there's no choice but to accept the new 
-<0281> -san...
-<0282> \{風子}Wait, it stuck back on?!
-<0283> \{\m{B}}What the heck are you talking about?
-<0284> \{風子}You were a girl until just now!
-<0285> \{風子}And you said that was because that thing fell off.
-<0286> \{\m{B}}Hah? What fell off? Are you talking about THAT? Like hell it does!
-<0287> \{風子}Huh...
-<0288> \{風子}Ah...
-<0289> \{\m{B}}What's wrong?
-<0290> \{風子}No... This is somewhat relieving...
-<0291> \{風子}So it was just a bad dream, after all...
-<0292> \{風子}For a moment, Fuko almost collapsed at the thought of becoming 
-<0293> ...
-<0294> \{\m{B}}That's what you get for daydreaming all the time.
-<0295> \{風子}Fuko doesn't daydream.
-<0296> You haven't learned anything at all, have you?...
-<0297> Well, that's enough for this prank...
-<0298> ...Am I dumb or something?
-<0299> \{\m{B}}(I can't think of anything new for this prank... Let's try another one...)
-<0300> I forcibly pull the wooden star she's embracing fondly from her hands.
-<0301> Then I hastily remove one of her slippers and put it where the star used to be.
-<0302> With that, all I have to do now is wait.
-<0303> \{風子}Hah...
-<0304> She's coming back.
-<0305> \{風子}Okay? Do you understand now?
-<0306> What am I supposed to understand?
-<0307> \{\m{B}}Well, maybe it's not that strange to collect such a thing.
-<0308> \{風子}Fuko's glad you've finally understood.
-<0309> \{\m{B}}Well, it's a necessary item, not to mention how much of a constant companion it can become in our school lives.
-<0310> \{風子}It's unbelievable how much you've been enlightened!
-<0311> \{\m{B}}Totally.
-<0312> \{\m{B}}Ah, someone is coming. Aren't you going to give it to them?
-<0313> \{風子}Yes, of course. 
-<0314> Fuko rushes toward the female student who is heading in our direction.
-<0315> Doesn't she find it hard running with one bare foot?
-<0316> \{風子}Excuse me.
-<0317> \{女生徒}Yes?
-<0318> \{風子}Here, a present for you!
+<0078> \{\m{B}}(ใช้เวลานานเหมือนกันแฮะ...)
+<0079> \{風子}หวา!
+<0080>  เมื่อได้สติกลับคืนมา ฟูโกะก็วิ่งกระหืดกระหอบออกมาจากทางเดินแคบ ๆ นั่น
+<0081> \{風子}เมื่อกี้ฟูโกะไปอยู่ในที่แปลก ๆ มาด้วยค่ะ!
+<0082> \{風子}มีโถส้วมหน้าตาประหลาด ๆ ตั้งเรียงกันเป็นแถวเต็มไปหมดเลยค่ะ!
+<0083> \{\m{B}}ยอดเยี่ยมมาก เธอได้เรียนรู้สิ่งใหม่แล้ว สถานที่ที่เธอเพิ่งบรรยายไปนั้นเรียกว่าห้องน้ำชาย
+<0084> \{風子}ทำไมฟูโกะถึงไปอยู่ในที่แบบนั้นได้คะเนี่ย?!
+<0085> \{\m{B}}ฉันจะไปรู้ได้ไงล่ะ? สงสัยเธอคงจะเดินละเมอเข้าไปเองโดยไม่รู้ตัวมั้ง
+<0086> \{風子}เรื่องมันเป็นแบบนี้นี่เอง... ช่วยห้ามฟูโกะก่อนที่เรื่องแบบนั้นจะเกิดขึ้นอีกทีนะคะ
+<0087> \{\m{B}}ก็บอกแล้วไง ว่าให้เลิกยืนใจลอยแบบนั้นได้แล้ว
+<0088>  ฉันจับไหล่ฟูโกะแล้วค่อย ๆ ลากตัวเธอไปข้างหน้าทีละก้าว
+<0089>  ฉันเคาะประตูห้องหนึ่งบนชั้นหนึ่ง
+<0090>  ไม่มีเสียงตอบรับ แปลว่าไม่มีใครอยู่ข้างใน
+<0091>  พอแอบย่องเข้าไปในห้อง ฉันก็จับฟูโกะนั่งลงบนเก้าอี้ตัวที่อยู่ด้านในสุด แล้วเดินกลับออกมารอที่ระเบียงทางเดิน
+<0092>  ทุกอย่างพร้อมแล้ว ฉันยืนรออยู่ห่าง ๆ อย่างใจจดใจจ่อ
+<0093> \{\m{B}}(เหมือนเคย ยัยนี่ใช้เวลานานชะมัด...)
+<0094>  ฉันสังเกตเห็นครูคนหนึ่งเดินลงบันไดมา เขามุ่งหน้าตรงไปยังห้องที่ฉันเอาฟูโกะไปวางไว้ แล้วเปิดประตูเดินเข้าไปข้างใน
+<0095>  ฉันยังคงยืนรอต่อไป
+<0096>  ......
+<0097> \{風子}หวา!
+<0098>  เธอวิ่งออกมาแล้ว
+<0099> \{\m{B}}เป็นอะไรไป ฟูโกะ?
+<0100> \{風子}ฟูโกะไปอยู่ในที่แปลก ๆ มาอีกแล้วค่ะ!
+<0101> \{風子}ฟูโกะได้นั่งบนเก้าอี้ตัวใหญ่เบิ้มที่นุ่มนิ่มมาก ๆ แถมยังมีที่วางแขนด้วยค่ะ!
+<0102> \{風子}มันนั่งสบายมากเลยนะคะ แต่จู่ ๆ ก็มีตาลุงไว้เครายืนยิ้มแป้นอยู่ข้าง ๆ ฟูโกะค่ะ!
+<0103> \{風子}น่ากลัวมากเลยค่ะ!
+<0104> \{\m{B}}ยอดเยี่ยมมาก เธอได้เรียนรู้สิ่งใหม่แล้ว บุคคลที่เธอเพิ่งบรรยายไปนั้นคือบุคคลที่สำคัญที่สุดในโรงเรียนแห่งนี้
+<0105> \{風子}เอ๊ะ?
+<0106> \{\m{B}}เขาคือผู้อำนวยการโรงเรียน และห้องที่เธอเพิ่งเข้าไปอยู่ก็คือห้องผู้อำนวยการ
+<0107> \{風子}หวา... แต่ฟูโกะเพิ่งใช้เจ้านี่ฟาดหัวเขาไปเต็มแรงเลยนะคะ...
+<0108>  ฟังดูแล้วน่าจะเจ็บโคตร ๆ เลยแฮะ
+<0109> \{風子}แต่ว่าทำไมฟูโกะถึงไปอยู่ในที่แบบนั้นได้กันแน่นะคะ...
+<0110> \{\m{B}}นั่นสิ ช่างเป็นปริศนาจริง ๆ
+<0111> \{風子}ลึกลับมากค่ะ
+<0112> \{風子}มันชวนให้รู้สึกไม่สบายใจเลยค่ะที่คิดว่าฟูโกะอาจจะมีนิสัยประหลาด ๆ แบบนั้น
+<0113> \{\m{B}}ซึ่งเธอก็มีจริง ๆ นั่นแหละ
+<0114> \{風子}แต่ฟูโกะคอยสังเกตสิ่งรอบตัวอยู่เสมอเลยนะคะ เพราะงั้นมันเป็นไปไม่ได้หรอกค่ะ
+<0115>  หัดฟังที่คนอื่นเขาพูดบ้างเซ่
+<0116> \{\m{B}}ฉันไม่เคยเจอใครที่เต็มไปด้วยช่องโหว่เยอะขนาดเธอมาก่อนเลยในชีวิต
+<0117> \{風子}เป็นไปไม่ได้ค่ะ ฟูโกะเกิดมาพร้อมกับสัญชาตญาณความระแวดระวังตัวระดับสูงนะคะ
+<0118> \{\m{B}}งั้นเหรอ...
+<0119>  มุกแกล้งนี้คงไม่มีอะไรให้เล่นต่อแล้วล่ะ...
+<0120>  ...นี่ฉันเป็นคนปัญญาอ่อนหรือเปล่าเนี่ย?
+<0121>  ฉันจับไหล่ฟูโกะแล้วค่อย ๆ ลากตัวเธอไปข้างหน้าทีละก้าว
+<0122>  จากนั้นก็พาเธอเข้าไปไว้ในห้องห้องหนึ่ง
+<0123>  ......
+<0124>  ......
+<0125>  ......
+<0126>  ใช้เวลานานเอาเรื่องเลยแฮะ...
+<0127> \{風子}อื้ม!
+<0128>  ในที่สุดเธอก็เดินออกมาแล้ว
+<0129> \{\m{B}}เป็นอะไรไป ฟูโกะ?
+<0130> \{風子}ฟูโกะไปอยู่ในที่แปลก ๆ มาอีกแล้วค่ะ!
+<0131> \{風子}มีหนังสือเก่า ๆ วางระเกะระกะอยู่เต็มไปหมดเลยค่ะ!
+<0132> \{\m{B}}งั้นเหรอ ที่นั่นเขาเรียกว่าห้องค้นคว้าเอกสารน่ะ
+<0133> \{風子}จู่ ๆ ก็มีถ้วยกาแฟโผล่มาอยู่ตรงหน้าฟูโกะค่ะ!
+<0134> \{風子}แล้วก็มีผู้หญิงคนหนึ่ง บนหัวของเธอมีเสาอากาศเหมือนเครื่องตรวจจับปิศาจ เธอกำลังยืนยิ้มหวานมองฟูโกะอยู่ค่ะ!
+<0135> \{風子}พอฟูโกะบอกเธอว่าฟูโกะดื่มได้แค่กาแฟหวาน ๆ เธอก็ใส่น้ำตาลลงไปในถ้วยเยอะมากเลยค่ะ
+<0136> \{風子}แล้วเธอก็ยืนมองดูฟูโกะดื่มกาแฟอยู่ตลอดเวลาเลยค่ะ
+<0137> \{風子}แล้วมันก็รู้สึกสบายใจมากเลยค่ะ! จนเหมือนกับว่าเรื่องอื่น ๆ ไม่มีความสำคัญอีกต่อไปแล้ว!
+<0138> \{風子}ถ้าอยู่อีกแค่ไม่กี่นาที ฟูโกะคงจะกลายเป็นคนที่ใช้ชีวิตไปวัน ๆ โดยไม่มีเป้าหมายในชีวิตแน่เลยค่ะ!
+<0139> \{風子}แฮ่ก... แฮ่ก... น่ากลัวมากเลยค่ะ...
+<0140> \{風子}ช่างเป็นสถานที่ที่อันตรายอะไรขนาดนี้นะคะ! สบายเกินไปแล้วค่ะ!
+<0141> \{\m{B}}แหม ฟังดูน่ากลัวเหลือเกินนะแม่คุณ
+<0142> \{風子}จะว่าไป ตั้งแต่เมื่อไหร่กันที่ฟูโกะเริ่มทำตัวเป็น 
+<0143> \ แบบนั้นกันคะ?
+<0144> \{風子}ฟูโกะกลายเป็นนักผจญภัยสุดบ้าระห่ำไปตั้งแต่เมื่อไหร่กันนะ
+<0145> \{\m{B}}นั่นสินะ
+<0146>  มุกแกล้งนี้คงไม่มีอะไรให้เล่นต่อแล้วล่ะ...
+<0147>  ...นี่ฉันเป็นคนปัญญาอ่อนหรือเปล่าเนี่ย?
+<0148> \{\m{B}}(มุกนี้เล่นจนพรุนแล้วแฮะ... ลองมุกอื่นดีกว่า...)
+<0149>  ฉันกวาดสายตามองไปรอบ ๆ ระเบียงทางเดิน
+<0150>  มีรุ่นน้องคนหนึ่งกำลังเดินมาทางนี้พอดี ฉันจึงกวักมือเรียกเขาเข้ามา แล้วให้ไปยืนอยู่ตรงหน้าฟูโกะที่กำลังใจลอย
+<0151> \{男子生徒}มีอะไรให้ช่วยเหรอครับรุ่นพี่?
+<0152> \{\m{B}}พอฟูโกะได้สติ ให้นายพูดซ้ำ ๆ ว่า \"ฉันคือคุณ 
+<0153> \ เองนะ หน้าฉันเปลี่ยนไปแล้ว\"
+<0154> \{男子生徒}หา...? ทำไปทำไมเหรอครับ?
+<0155> \{\m{B}}ฉันต้องพิสูจน์ให้ยัยนั่นเห็นว่าตัวเองชอบยืนใจลอยตลอดเวลา นายทำตามที่ฉันบอกเป๊ะ ๆ ก็พอ
+<0156> \{男子生徒}เอ่อคือ...
+<0157> \{\m{B}}แล้วถ้าเธอถามว่าทำไม ให้ตอบไปว่า \"ฉันลอกคราบเป็นครั้งคราวน่ะ\"
+<0158> \{\m{B}}ส่วนคำถามอื่น ๆ ให้ตอบไปแค่ว่า \"ดูเหมือนจะใช่นะ\" เข้าใจไหม?
+<0159> \{男子生徒}เอ่อ... ครับ...
+<0160>  ฉันถอยห่างออกมาสองสามก้าวเพื่อยืนดูสถานการณ์จากระยะปลอดภัย
+<0161> \{風子}ฮะ...
+<0162>  ฟูโกะกลับคืนสู่โลกแห่งความจริงแล้ว
+<0163> \{風子}หืม เมื่อกี้เราคุยเรื่องอะไรกันอยู่นะ...
+<0164> \{風子}เอ๊ะ?
+<0165>  เธอรู้ตัวแล้วว่าคนที่ยืนอยู่ตรงหน้าไม่ใช่ฉัน
+<0166> \{風子}คุณ 
+<0167> \ หายไปไหนแล้วล่ะคะ?
+<0168> \{男子生徒}ฉันคือคุณ 
+<0169> \ เองนะ หน้าฉันเปลี่ยนไปแล้ว
+<0170> \{風子}หา...
+<0171> \{風子}เดี๋ยวนะคะ ขออีกที...
+<0172> \{風子}ขอลองถามใหม่อีกทีนะคะ...
+<0173> \{風子}เกิดอะไรขึ้นกับคุณ 
+<0174> \ กันแน่คะ?
+<0175> \{男子生徒}ฉันคือคุณ 
+<0176> \ เองนะ หน้าฉันเปลี่ยนไปแล้ว
+<0177> \{風子}หวา!
+<0178> \{風子}คุณ 
+<0179> \ หน้าคุณเปลี่ยนไปจริง ๆ ด้วยค่ะ!
+<0180> \{風子}มันเกิดเรื่องบ้าอะไรขึ้นกับคุณกันแน่คะเนี่ย?
+<0181> \{男子生徒}ฉันลอกคราบเป็นครั้งคราวน่ะ
+<0182> \{風子}ด... เดี๋ยวก่อนสิคะ!
+<0183> \{風子}นั่นมันคำสารภาพที่น่าตกตะลึงเกินไปแล้วนะคะ!
+<0184> \{風子}คุณ 
+<0185> \ คุณ... ลอกคราบได้ด้วยเหรอคะ?
+<0186> \{男子生徒}ดูเหมือนจะใช่นะ
+<0187> \{風子}ทำไมถึงยังใจเย็นอยู่ได้คะเนี่ย?!
+<0188> \{風子}อ๊ายยย ฟูโกะไม่เคยรู้มาก่อนเลยว่ามีคนแบบนี้อยู่บนโลกด้วย!
+<0189> \{風子}หรือว่าจริง ๆ แล้วมันเป็นเรื่องปกติ แต่ฟูโกะแค่ไม่รู้เรื่องอยู่คนเดียวกันแน่นะ?!
+<0190> \{風子}แล้วยังมีคนอื่นที่ลอกคราบเหมือนคุณอีกไหมคะ?
+<0191> \{男子生徒}ดูเหมือนจะใช่นะ
+<0192> \{風子}มีจริง ๆ ด้วยสินะคะ!
+<0193> \{風子}ฟูโกะไม่ขอลอกคราบด้วยหรอกนะคะ!
+<0194> \{風子}หรือจะพูดให้ถูกคือ ฟูโกะไม่อยากทำเลยสักนิดค่ะ! มันเป็นเรื่องที่น่าขยะแขยงชะมัดเลยค่ะ!
+<0195> \{風子}ฮือ... สับสนไปหมดแล้วค่ะ! สามัญสำนึกพังทลายหมดแล้ว!
+<0196> \{風子}นี่มันเป็นแค่ฝันร้ายใช่ไหมคะ? หรือว่านี่คือชีวิตจริงกันแน่คะ?
+<0197> \{男子生徒}ดูเหมือนจะใช่นะ
+<0198> \{風子}นี่คือชีวิตจริงงั้นเหรอคะเนี่ย?!
+<0199> \{風子}ไม่มีคำไหนจะมาบรรยายความจริงอันน่าตกตะลึงนี้ได้เลยค่ะ!
+<0200>  ให้ตายสิ มันยอดเยี่ยมชะมัดเลยแฮะ
+<0201>  "พอแค่นี้แหละ" ฉันส่งสัญญาณมือบอกนักเรียนชายคนนั้น
+<0202>  จากนั้นฉันก็เข้าไปสลับตัวกับเขา ในขณะที่ฟูโกะยังคงเอามือกุมหน้าด้วยความสับสน
+<0203> \{\m{B}}ฟู่...
+<0204> \{\m{B}}ไง ฟูโกะ
+<0205> \{風子}ถึงจะช็อกมากก็เถอะค่ะ แต่คงไม่มีทางเลือกอื่นนอกจากต้องยอมรับคุณ 
+<0206> \ คนใหม่...
+<0207> \{風子}เดี๋ยวสิคะ คุณเพิ่งจะลอกคราบใหม่อีกรอบงั้นเหรอคะ?!
+<0208> \{風子}หรือจะพูดให้ถูกคือ คุณเอาผิวหนังอันเก่ากลับมาสวมใหม่อีกแล้ว!
+<0209> \{\m{B}}เธอพูดจาเพ้อเจ้ออะไรของเธอน่ะ?
+<0210> \{風子}ก็เมื่อกี้คุณหน้าตาเป็นอีกแบบหนึ่งนี่คะ!
+<0211> \{風子}แถมคุณยังบอกเองด้วยว่านั่นเป็นเพราะคุณลอกคราบออกมาน่ะค่ะ
+<0212> \{\m{B}}หา? ใครในโลกนี้มันจะไปลอกคราบได้กันฟะ? คนเราไม่ใช่สัตว์เลื้อยคลานสักหน่อยนะเว้ย
+<0213> \{風子}เอ๊ะ...
+<0214> \{風子}อ๊ะ...
+<0215> \{\m{B}}เป็นอะไรไปล่ะ?
+<0216> \{風子}เปล่าค่ะ... รู้สึกโล่งอกขึ้นมานิดหน่อยแล้วล่ะค่ะ...
+<0217> \{風子}ที่แท้มันก็เป็นแค่ฝันร้ายจริง ๆ ด้วยสินะคะ...
+<0218> \{風子}เมื่อกี้มันไม่ดีต่อหัวใจเลยสักนิดค่ะ
+<0219> \{\m{B}}นั่นคือผลกรรมของการที่เธอชอบยืนใจลอยตลอดเวลายังไงล่ะ
+<0220> \{風子}ฟูโกะไม่ได้ใจลอยสักหน่อยค่ะ
+<0221>  ยัยนี่ไม่ได้เรียนรู้อะไรเลยจริง ๆ สินะ...
+<0222>  ฉันเรียกเพื่อนนักเรียนหญิงร่วมห้องของฉันมาคนหนึ่ง
+<0223> \{椋}เอ่อคือ... มีอะไรเหรอคะ ถึงเรียกฉันมาตรงนี้...?
+<0224> \{\m{B}}พอฟูโกะได้สติ ให้น้องเรียวพูดซ้ำ ๆ ว่า \"ฉันคือคุณ 
+<0225> \ เองนะ ตอนนี้ฉันกลายเป็นผู้หญิงไปแล้ว\"
+<0226> \{椋}เอ๊ะ...? แต่ว่า... นั่นมันหมายความว่าไงเหรอคะ...
+<0227> \{\m{B}}ฉันต้องพิสูจน์ให้ยัยนั่นเห็นว่าตัวเองชอบยืนใจลอยตลอดเวลา เธอทำตามที่ฉันบอกเป๊ะ ๆ เลยนะ
+<0228> \{\m{B}}ทำเพื่อตัวยัยนั่นเองนะ ถือว่าเป็นการช่วยเหลือเพื่อนมนุษย์แล้วกัน ทำได้ใช่ไหม?
+<0229> \{椋}เอ่อคือ... อืม... ฉันคิดว่าน่าจะพอทำได้ค่ะ...
+<0230> \{\m{B}}เอาล่ะ ถ้าเธอถามว่าทำไม ให้ตอบไปว่า \"ไอ้นั่นมันหลุดออกมาเป็นครั้งคราวน่ะ\"
+<0231> \{\m{B}}ส่วนเรื่องอื่น ๆ ทั้งหมด ให้ตอบแค่ว่า \"ดูเหมือนจะใช่นะ\" เข้าใจไหม?
+<0232> \{椋}ขะ... เข้าใจแล้วค่ะ...
+<0233>  ฉันถอยห่างออกมาสองสามก้าวเพื่อยืนดูสถานการณ์จากระยะปลอดภัย
+<0234> \{風子}ฮะ...
+<0235>  ฟูโกะกลับคืนสู่โลกแห่งความจริงแล้ว
+<0236> \{風子}หืม เมื่อกี้เราคุยเรื่องอะไรกันอยู่นะ...
+<0237> \{風子}เอ๊ะ?
+<0238>  เธอรู้ตัวแล้วว่าคนที่ยืนอยู่ตรงหน้าไม่ใช่ฉัน
+<0239> \{風子}คุณ 
+<0240> \ หายไปไหนแล้วล่ะคะ?
+<0241> \{椋}ดะ... คือว่า... ฉันคือคุณ 
+<0242> \ เองจ้ะ... ฉันกลายเป็นผู้หญิงไปแล้วนะ...
+<0243> \{風子}หา...
+<0244> \{風子}เดี๋ยวนะคะ ขออีกที...
+<0245> \{風子}ขอลองถามใหม่อีกทีนะคะ...
+<0246> \{風子}เกิดอะไรขึ้นกับคุณ 
+<0247> \ กันแน่คะ?
+<0248> \{椋}ก็บอกแล้วไงจ๊ะ... ว่าฉันคือคุณ 
+<0249> \ ...ฉันกลายเป็นผู้หญิงไปแล้วจริง ๆ นะ...
+<0250> \{風子}หวา!
+<0251> \{風子}มันไม่มีเหตุผลเอาซะเลยค่ะ!
+<0252> \{風子}คุณ 
+<0253> \ จะกลายเป็นผู้หญิงไปได้ยังไงกันคะ?!
+<0254> \{椋}มะ... มันหลุดออกมา... เป็นครั้งคราวน่ะจ้ะ...
+<0255> \{風子}ด... เดี๋ยวก่อนสิคะ!
+<0256> \{風子}นั่นมันคำสารภาพที่น่าตกตะลึงเกินไปแล้วนะคะ!
+<0257> \{風子}คุณ 
+<0258> \ ...ไอ้นั่นของคุณ... มันหลุดออกมาเป็นครั้งคราวด้วยงั้นเหรอคะ?
+<0259> \{椋}...ด... ดูเหมือนจะใช่นะจ๊ะ
+<0260> \{風子}ทำไมถึงยังใจเย็นอยู่ได้คะเนี่ย?! ของพรรค์นั้นมันจะหลุดออกมาง่าย ๆ ได้ยังไงกันคะ?!
+<0261> \{風子}อ๊ายยย ฟูโกะไม่เคยรู้มาก่อนเลยว่ามีคนแบบนี้อยู่บนโลกด้วย!
+<0262> \{風子}แต่การที่มันหลุดออกมาได้เนี่ย... อ๊ายยย นี่มันเข้าขั้นคัลเจอร์ช็อกแล้วนะคะ!
+<0263> \{風子}หรือว่าจริง ๆ แล้วมันเป็นเรื่องปกติ แต่ฟูโกะแค่ไม่รู้เรื่องอยู่คนเดียวกันแน่นะ?!
+<0264> \{風子}แล้วมันหลุดออกมาสำหรับคนอื่นเหมือนที่คุณเป็นด้วยหรือเปล่าคะ?
+<0265> \{椋}...ดูเหมือนจะใช่นะจ๊ะ
+<0266> \{風子}จริง ๆ ด้วยสินะคะ!
+<0267> \{風子}ถ้าอย่างนั้นมันแปลว่า พอมันหลุดออกมาแล้ว มันอาจจะลอยมาติดกับฟูโกะได้ด้วยงั้นเหรอคะ?!
+<0268> \{椋}...ดูเหมือนจะใช่นะจ๊ะ
+<0269> \{風子}มันมาติดคนอื่นได้ด้วยงั้นเหรอคะ?! นั่นยิ่งน่าตกใจเข้าไปใหญ่เลยค่ะ!
+<0270> \{風子}ฮือ... สับสนไปหมดแล้วค่ะ! สามัญสำนึกพังทลายหมดแล้ว!
+<0271> \{風子}นี่มันเป็นแค่ฝันร้ายใช่ไหมคะ? หรือว่านี่คือชีวิตจริงกันแน่คะ?
+<0272> \{椋}...ดูเหมือนจะใช่นะจ๊ะ
+<0273> \{風子}นี่คือชีวิตจริงงั้นเหรอคะเนี่ย?!
+<0274> \{風子}ฟูโกะไม่เข้าใจอะไรเลยค่ะ แต่เรื่องช็อกมันถาโถมเข้ามาไม่หยุดหย่อนเลยค่ะ!
+<0275>  ได้เวลาที่ฉันต้องรีบเข้าไปสลับตัวคืนแล้วล่ะ ไม่อย่างนั้นสุขภาพจิตของฟูโกะคงจะเสียหายถาวรแหง ๆ
+<0276>  "พอแค่นี้แหละ" ฉันส่งสัญญาณมือบอกฟูจิบายาชิ
+<0277>  จากนั้นฉันก็เข้าไปสลับตัวกับเธอ ในขณะที่ฟูโกะยังคงเอามือกุมหน้าด้วยความสับสน
+<0278> \{\m{B}}ฟู่...
+<0279> \{\m{B}}ไง ฟูโกะ
+<0280> \{風子}ถึงจะช็อกมากก็เถอะค่ะ แต่คงไม่มีทางเลือกอื่นนอกจากต้องยอมรับคุณ 
+<0281> \ คนใหม่...
+<0282> \{風子}เดี๋ยวสิคะ มันกลับมาติดใหม่อีกแล้วงั้นเหรอคะ?!
+<0283> \{\m{B}}เธอพูดบ้าอะไรของเธอเนี่ย?
+<0284> \{風子}ก็เมื่อกี้คุณเพิ่งเป็นผู้หญิงไปแท้ ๆ นี่คะ!
+<0285> \{風子}แถมคุณยังบอกเองด้วยว่านั่นเป็นเพราะไอ้นั่นมันหลุดออกมาน่ะค่ะ
+<0286> \{\m{B}}หา? อะไรหลุดนะ? นี่เธอหมายถึงไอ้นั่นเรอะ? มันจะไปหลุดได้ยังไงกันเล่าโว้ย!
+<0287> \{風子}เอ๊ะ...
+<0288> \{風子}อ๊ะ...
+<0289> \{\m{B}}เป็นอะไรไปล่ะ?
+<0290> \{風子}เปล่าค่ะ... รู้สึกโล่งอกขึ้นมานิดหน่อยแล้วล่ะค่ะ...
+<0291> \{風子}ที่แท้มันก็เป็นแค่ฝันร้ายจริง ๆ ด้วยสินะคะ...
+<0292> \{風子}เมื่อกี้ ฟูโกะเกือบจะเป็นลมล้มพับไปเลยค่ะ พอนึกภาพว่าตัวเองต้องกลายเป็น 
+<0293> \ ...
+<0294> \{\m{B}}นั่นคือผลกรรมของการที่เธอชอบยืนใจลอยตลอดเวลายังไงล่ะ
+<0295> \{風子}ฟูโกะไม่ได้ใจลอยสักหน่อยค่ะ
+<0296>  เธอไม่ได้เรียนรู้อะไรเลยจริง ๆ สินะเนี่ย...?
+<0297>  เอาเถอะ สำหรับมุกแกล้งนี้คงพอแค่นี้แล้วล่ะ...
+<0298>  ...นี่ฉันเป็นคนปัญญาอ่อนหรือเปล่าเนี่ย?
+<0299> \{\m{B}}(คิดมุกใหม่สำหรับการแกล้งอันนี้ไม่ออกแล้วแฮะ... ลองมุกอื่นดีกว่า...)
+<0300>  ฉันดึงรูปสลักไม้รูปดาวที่เธอกำลังกอดแนบอกเอาไว้ออกจากมือของเธออย่างนิ่มนวล
+<0301>  จากนั้นก็รีบถอดรองเท้าแตะข้างหนึ่งของเธอออกมา แล้วยัดเข้าไปแทนที่ตรงที่เคยมีรูปสลักดาวอยู่
+<0302>  เท่านี้ สิ่งที่ฉันต้องทำต่อไปก็แค่ยืนรอ
+<0303> \{風子}ฮะ...
+<0304>  เธอได้สติกลับมาแล้ว
+<0305> \{風子}เข้าใจหรือยังคะ? ตอนนี้คุณเข้าใจแล้วใช่ไหมคะ?
+<0306>  จะให้ฉันเข้าใจอะไรมิทราบ?
+<0307> \{\m{B}}ก็นะ มันอาจจะไม่ใช่เรื่องแปลกอะไรก็ได้มั้งที่จะสะสมของแบบนี้น่ะ
+<0308> \{風子}ฟูโกะดีใจจังเลยค่ะที่คุณเข้าใจในที่สุด
+<0309> \{\m{B}}ก็นะ มันเป็นของใช้ที่จำเป็น แถมยังเป็นสิ่งที่คอยอยู่เคียงข้างเราตลอดชีวิตในรั้วโรงเรียนด้วยนี่นา
+<0310> \{風子}ไม่อยากจะเชื่อเลยค่ะว่าคุณจะตาสว่างได้ขนาดนี้!
+<0311> \{\m{B}}จริงแท้แน่นอน
+<0312> \{\m{B}}อ๊ะ มีคนเดินมาโน่นแล้ว เธอจะไม่เอาไปแจกให้เขาเหรอ?
+<0313> \{風子}แจกสิคะ แน่นอนอยู่แล้วค่ะ
+<0314>  ฟูโกะรีบวิ่งตรงไปยังนักเรียนหญิงคนหนึ่งที่กำลังเดินมุ่งหน้ามาทางพวกเรา
+<0315>  วิ่งเท้าเปล่าข้างหนึ่งแบบนั้น มันไม่วิ่งยากหรือไงนะ?
+<0316> \{風子}ขอรบกวนเวลาสักครู่นะคะ
+<0317> \{女生徒}คะ?
+<0318> \{風子}นี่ค่ะ ของขวัญสำหรับคุณค่ะ!
 <0319> \{風子}...
-<0320> \{風子}Wait! Why is Fuko handing out a slipper!
-<0321> \{女生徒}I have no idea...
-<0322> \{風子}Ah... Not to mention it's Fuko's!
-<0323> \{風子}You can't have it!
-<0324> \{女生徒}I don't need it...
-<0325> \{風子}Well, then!
-<0326> Fuko bows to the female student and runs back to me.
-<0327> \{風子}Fuko almost gave away her own slipper!
-<0328> \{風子}That person must have thought that Fuko was a weirdo!
-<0329> \{\m{B}}Well, aren't you?
-<0330> \{風子}Ah, that... It's Fuko's!
-<0331> She points at the carving I'm holding.
-<0332> \{風子}Why are you holding it again?
-<0333> \{\m{B}}Well, you said "It's time for a challenge, Fuko will try it with a slipper..." and left to give it to her.  
-<0334> \{風子}How can there be any situations in which you use a slipper to challenge anything?!
-<0335> \{\m{B}}Really? That's strange.
-<0336> With that said, I give the carving back to her.
-<0337> \{風子}Seriously.
-<0338> I rush with small steps toward the science classroom.
-<0339> I open the door on the innermost wall of the science room, which leads to the equipment room, and go inside and stand in front of the anatomical model.
-<0340> \{\m{B}}...It's huge.
-<0341> I put my hands around the model's neck and try to move its head.
-<0342> Good thing it was made to be detachable.
-<0343> I take the head out and fly back to Fuko.
-<0344> After that, I forcibly remove the star sculpture from her hands and make her embrace the creepy head instead.
-<0345> ......
-<0346> \{風子}Hah...
-<0347> She's coming back.
-<0348> \{風子}Okay? Do you understand now?
-<0349> What am I supposed to understand?
-<0350> \{\m{B}}Well, maybe it's not that strange to collect such a thing.
-<0351> \{風子}Fuko's glad you've finally understood.
-<0352> \{\m{B}}It looks kind of creepy on the first glance. But I must say, it's quite tasteful if you observe it carefully.
-<0353> \{風子}It's unbelievable how much you've been enlightened!
-<0354> \{\m{B}}Totally.
-<0355> \{\m{B}}Ah, someone is coming. Aren't you going to give it to them?
-<0356> \{風子}Yes, of course. 
-<0357> Fuko rushes toward the female student who is heading in our direction.
-<0358> \{風子}Excuse me.
-<0359> \{女生徒}Yes?
-<0360> \{風子}Here, a present for you!
-<0361> Chaos ensues.
-<0362> Fuko throws away the plastic head and runs back to me.
-<0363> \{風子}Why was Fuko embracing such a gross thing so dearly?!
-<0364> \{\m{B}}Good question.
-<0365> \{風子}Ah, that... It's Fuko's!
-<0366> She points at the carving I'm holding.
-<0367> \{風子}Why are you holding it again?
-<0368> \{\m{B}}Well, you said 'That's the kind of girl who is, surprisingly, into heads from anatomical models' and left to give it to her.
-<0369> \{風子}How can anyone be into that sort of thing?!
-<0370> \{\m{B}}I know, right? I thought you were up to a challenge.
-<0371> With that said, I give the carving back to her.
-<0372> \{風子}There's a limit to how much one can challenge!
-<0373> I can't think of anything new...
-<0374> I guess that's it for this prank...
-<0375> ...Am I dumb or something?
-<0376> \{\m{B}}Well, you should learn from this and stop daydreaming constantly.
-<0377> \{風子}Fuko has already said it many times before, but Fuko doesn't daydream.
-<0378> ...How can I make her aware of that?
-<0379> \{風子}Fuko has wasted time on something meaningless again.
-<0380> \{風子}Well, then.
-<0381> \{\m{B}}Yeah.
-<0382> I watch until she vanishes around the corner before returning to the classroom.
+<0320> \{風子}เดี๋ยวสิคะ! ทำไมฟูโกะถึงยื่นรองเท้าแตะให้เขาล่ะคะเนี่ย!
+<0321> \{女生徒}ฉันก็ไม่รู้เหมือนกันจ้ะ...
+<0322> \{風子}อ๊ะ... ยิ่งไปกว่านั้น นี่มันรองเท้าแตะของฟูโกะเองนี่นา!
+<0323> \{風子}ให้ไม่ได้นะคะ!
+<0324> \{女生徒}ฉันก็ไม่ได้อยากได้อยู่แล้วจ้ะ...
+<0325> \{風子}ถ้าเช่นนั้น ขอตัวนะคะ!
+<0326>  ฟูโกะค้อมศีรษะให้นักเรียนหญิงคนนั้นแล้วรีบวิ่งกระหืดกระหอบกลับมาหาฉัน
+<0327> \{風子}เมื่อกี้ฟูโกะเกือบจะแจกรองเท้าแตะของตัวเองไปแล้วล่ะค่ะ!
+<0328> \{風子}คนคนนั้นต้องคิดว่าฟูโกะเป็นคนบ้าแน่นอนเลยค่ะ!
+<0329> \{\m{B}}แล้วเธอไม่ใช่เรอะ?
+<0330> \{風子}อ๊ะ นั่นมัน... ของฟูโกะนี่คะ!
+<0331>  เธอชี้นิ้วมาที่รูปสลักไม้ที่ฉันถืออยู่
+<0332> \{風子}ทำไมคุณถึงถือมันอยู่อีกแล้วล่ะคะ?
+<0333> \{\m{B}}ก็เธอพูดเองนี่ว่า \"ถึงเวลาท้าทายแล้ว ฟูโกะจะลองใช้รองเท้าแตะดู...\" แล้วก็วิ่งแจ้นเอาไปให้เขาน่ะ
+<0334> \{風子}มันจะมีสถานการณ์ไหนที่คนเราจะใช้รองเท้าแตะไปท้าทายอะไรกันคะเนี่ย?!
+<0335> \{\m{B}}จริงเหรอ? แปลกจังแฮะ
+<0336>  พูดจบ ฉันก็ยื่นรูปสลักไม้คืนให้เธอ
+<0337> \{風子}จริง ๆ เลยนะคะ
+<0338>  ฉันซอยเท้าก้าวสั้น ๆ มุ่งหน้าไปยังห้องเรียนวิทยาศาสตร์อย่างรวดเร็ว
+<0339>  ฉันเปิดประตูด้านในสุดของห้องวิทยาศาสตร์ที่เชื่อมไปยังห้องเก็บอุปกรณ์ แล้วเดินเข้าไปยืนอยู่ตรงหน้าหุ่นจำลองกายวิภาค
+<0340> \{\m{B}}...หัวโตชะมัด
+<0341>  ฉันเอามือทั้งสองข้างจับรอบคอของหุ่น แล้วลองขยับส่วนศีรษะดู
+<0342>  โชคดีที่มันถูกสร้างมาให้สามารถถอดออกได้
+<0343>  ฉันถอดส่วนหัวออกมาแล้วรีบวิ่งตัวปลิวกลับไปหาฟูโกะ
+<0344>  จากนั้น ฉันก็ค่อย ๆ ดึงรูปสลักดาวออกจากมือของเธอ แล้วเอาหัวหุ่นจำลองชวนสยองขวัญยัดเข้าไปให้เธอกอดไว้แทน
+<0345>  ......
+<0346> \{風子}ฮะ...
+<0347>  เธอได้สติกลับมาแล้ว
+<0348> \{風子}เข้าใจหรือยังคะ? ตอนนี้คุณเข้าใจแล้วใช่ไหมคะ?
+<0349>  จะให้ฉันเข้าใจอะไรมิทราบ?
+<0350> \{\m{B}}ก็นะ มันอาจจะไม่ใช่เรื่องแปลกอะไรก็ได้มั้งที่จะสะสมของแบบนี้น่ะ
+<0351> \{風子}ฟูโกะดีใจจังเลยค่ะที่คุณเข้าใจในที่สุด
+<0352> \{\m{B}}แวบแรกมันอาจจะดูน่าขนลุกไปหน่อย แต่พอมองดูดี ๆ แล้ว ฉันว่ามันก็ดูมีรสนิยมลุ่มลึกดีเหมือนกันนะ
+<0353> \{風子}ไม่อยากจะเชื่อเลยค่ะว่าคุณจะตาสว่างได้ขนาดนี้!
+<0354> \{\m{B}}จริงแท้แน่นอน
+<0355> \{\m{B}}อ๊ะ มีคนเดินมาโน่นแล้ว เธอจะไม่เอาไปแจกให้เขาเหรอ?
+<0356> \{風子}แจกสิคะ แน่นอนอยู่แล้วค่ะ
+<0357>  ฟูโกะรีบวิ่งตรงไปยังนักเรียนหญิงคนหนึ่งที่กำลังเดินมุ่งหน้ามาทางพวกเรา
+<0358> \{風子}ขอรบกวนเวลาสักครู่นะคะ
+<0359> \{女生徒}คะ?
+<0360> \{風子}นี่ค่ะ ของขวัญสำหรับคุณค่ะ!
+<0361>  ความโกลาหลบังเกิดขึ้นในทันที
+<0362>  ฟูโกะโยนหัวหุ่นพลาสติกทิ้งแล้ววิ่งหน้าตื่นกลับมาหาฉันทันที
+<0363> \{風子}ทำไมฟูโกะถึงไปกอดของน่าขยะแขยงแบบนั้นไว้อย่างทะนุถนอมได้คะเนี่ย?!
+<0364> \{\m{B}}เป็นคำถามที่ดี
+<0365> \{風子}อ๊ะ นั่นมัน... ของฟูโกะนี่คะ!
+<0366>  เธอชี้นิ้วมาที่รูปสลักไม้ที่ฉันถืออยู่
+<0367> \{風子}ทำไมคุณถึงถือมันอยู่อีกแล้วล่ะคะ?
+<0368> \{\m{B}}ก็เธอพูดเองนี่ว่า \"ผู้หญิงคนนั้นดูท่าทางจะชอบหัวหุ่นจำลองกายวิภาคอย่างคาดไม่ถึง\" แล้วก็วิ่งแจ้นเอาไปให้เขาน่ะ
+<0369> \{風子}ใครในโลกนี้เขาจะไปชอบของพรรค์นั้นกันคะ?!
+<0370> \{\m{B}}นั่นสิเนอะ แต่ฉันนึกว่าเธอกำลังอยากลองท้าทายอะไรใหม่ ๆ ซะอีก
+<0371>  พูดจบ ฉันก็ยื่นรูปสลักไม้คืนให้เธอ
+<0372> \{風子}การท้าทายมันก็ต้องมีขอบเขตบ้างสิคะ!
+<0373>  นึกมุกใหม่ ๆ ไม่ออกแล้วแฮะ...
+<0374>  สำหรับมุกแกล้งนี้คงพอแค่นี้แล้วล่ะ...
+<0375>  ...นี่ฉันเป็นคนปัญญาอ่อนหรือเปล่าเนี่ย?
+<0376> \{\m{B}}ก็นะ เธอควรเรียนรู้จากบทเรียนนี้ แล้วเลิกยืนใจลอยตลอดเวลาได้แล้ว
+<0377> \{風子}ฟูโกะพูดไปหลายรอบแล้วนะคะ แต่ฟูโกะไม่ได้ใจลอยสักหน่อยค่ะ
+<0378>  ...จะทำยังไงให้ยัยนี่รู้ตัวสักทีนะ?
+<0379> \{風子}ฟูโกะเสียเวลาไปกับเรื่องไร้สาระอีกแล้วค่ะ
+<0380> \{風子}ถ้าอย่างนั้น ขอตัวนะคะ
+<0381> \{\m{B}}อือ
+<0382>  ฉันยืนมองจนกระทั่งแผ่นหลังของเธอลับหายไปตรงหัวมุมทางเดิน ก่อนจะเดินกลับเข้าห้องเรียน

@@ -23,670 +23,670 @@
 #character '＊Ｂ & Misae'
 #character '店員'
 
-<0000> May 11 (Sun.)
-<0001> It's the morning of the Founder's Festival.
-<0002> I wake up alone, prepare for school, and leave the house.
-<0003> \{\m{B}}Sunohara, wake up!
+<0000> 11 พฤษภาคม (อาทิตย์)
+<0001> เช้าวันงานเทศกาลก่อตั้งโรงเรียน
+<0002> ผมตื่นขึ้นมาเพียงลำพัง เตรียมตัวไปโรงเรียน แล้วก้าวออกจากบ้าน
+<0003> \{\m{B}}สึโนฮาระ ตื่นได้แล้ว!
 <0004> \{春原}...
-<0005> \{春原}I'm tired...
-<0006> \{\m{B}}Aren't you coming for the morning roll call?
-<0007> \{\m{B}}You can just come back and sleep afterward. I mean, it's so close by.
-<0008> \{春原}Yeah...
-<0009> He finally slips out bed.
-<0010> \{春原}Woah, everyone sure looks like they're having fun.
-<0011> \{\m{B}}That's because this is the last day third-years can actually relax.
-<0012> \{春原}It's not like they're elementary school students. They shouldn't be slacking off just because there's a school event.
-<0013> \{\m{B}}Your brain's actually slacking off all year round, though.
-<0014> \{春原}Oh, there's even a refreshment booth.
-<0015> \{\m{B}}Well, I'd expect at least one class to prepare something like that.
-<0016> \{春原}Hm... wait, isn't that a student from a different school?
-<0017> \{\m{B}}Yeah, even normal people are allowed to visit.
-<0018> \{春原}Huh...
-<0019> \{\m{B}}Have you never attended this at all?
-<0020> \{春原}Well, no, because I'm always skipping school.
-<0021> Just then, the bell rings.
-<0022> \{\m{B}}Come on, homeroom is starting.
-<0023> Once we finish taking attendance during homeroom, we get free time.
-<0024> \{春原}All right, we're free!
-<0025> \{\m{B}}Yeah, it's fine now. You can go home and sleep.
-<0026> \{春原}Well, I went through all the trouble of coming here, so I guess I'll stay for a little bit more.
-<0027> \{春原}You wanna go eat something?
-<0028> \{春原}Or perhaps try hitting on a girl from another school?
-<0029> Sunohara is totally getting in the mood for this.
-<0030> \{\m{B}}(This guy is so easy to understand...)
-<0031> \{春原}Oh, that girl's cute! Hyuu!
-<0032> \{春原}Let's go, 
+<0005> \{春原}เหนื่อยจัง...
+<0006> \{\m{B}}นายจะไม่ไปเช็กชื่อตอนเช้าเหรอ?
+<0007> \{\m{B}}เช็กชื่อเสร็จแล้วค่อยกลับมานอนต่อก็ได้นี่ บ้านพักก็อยู่ใกล้แค่นี้เอง
+<0008> \{春原}เออ...
+<0009> ในที่สุดหมอนั่นก็ยอมลากสังขารลุกออกจากเตียง
+<0010> \{春原}โห ทุกคนดูท่าทางสนุกสนานกันน่าดูเลยแฮะ
+<0011> \{\m{B}}ก็วันนี้เป็นวันสุดท้ายที่เด็กปีสามจะได้ผ่อนคลายกันจริงๆ จังๆ แล้วนี่นา
+<0012> \{春原}ไม่ใช่เด็กประถมสักหน่อย จะมาทำตัวเหลาะแหละแค่เพราะมีงานโรงเรียนได้ยังไงกัน
+<0013> \{\m{B}}แต่สมองของนายน่ะเหลาะแหละอู้ฟู่ตลอดทั้งปีเลยไม่ใช่เรอะ
+<0014> \{春原}โอ๊ะ มีซุ้มขายของกินด้วยแฮะ
+<0015> \{\m{B}}ก็นะ อย่างน้อยก็ต้องมีสักห้องแหละที่เตรียมของแบบนี้ไว้
+<0016> \{春原}หืม... เดี๋ยวนะ นั่นมันนักเรียนจากโรงเรียนอื่นไม่ใช่เหรอ?
+<0017> \{\m{B}}ใช่แล้ว คนทั่วไปก็เข้ามาเที่ยวได้เหมือนกัน
+<0018> \{春原}เห...
+<0019> \{\m{B}}นี่นายไม่เคยมางานนี้เลยเหรอเนี่ย?
+<0020> \{春原}ก็เออสิ ก็ฉันโดดเรียนตลอดเวลานี่หว่า
+<0021> ทันใดนั้น เสียงกริ่งก็ดังขึ้น
+<0022> \{\m{B}}ไปเร็ว โฮมรูมจะเริ่มแล้ว
+<0023> พอเช็กชื่อช่วงโฮมรูมเสร็จเรียบร้อย พวกเราก็เข้าสู่ช่วงเวลาอิสระ
+<0024> \{春原}เอาล่ะ พวกเราเป็นอิสระแล้วโว้ย!
+<0025> \{\m{B}}เออ เอาที่สบายใจเลย นายจะกลับไปนอนต่อก็ได้นะ
+<0026> \{春原}แหม อุตส่าห์ดั้นด้นมาถึงนี่ทั้งที ขออยู่ต่ออีกสักหน่อยก็แล้วกัน
+<0027> \{春原}นายอยากไปหาอะไรกินมั้ยล่ะ?
+<0028> \{春原}หรือว่าจะลองไปจีบสาวจากโรงเรียนอื่นดูดี?
+<0029> สึโนฮาระเริ่มเครื่องร้อนและอินกับบรรยากาศขึ้นมาเต็มที่แล้ว
+<0030> \{\m{B}}(หมอนี่มันอ่านทางง่ายชะมัด...)
+<0031> \{春原}โอ๊ะ ผู้หญิงคนนั้นน่ารักจัง! ฮิ้ววว!
+<0032> \{春原}ไปกันเถอะ 
 <0033> .
-<0034> \{\m{B}}Why?
-<0035> \{春原}To try and make friends with that girl, of course.
-<0036> \{\m{B}}Why, you... Don't you know I have Tomoyo?
-<0037> \{春原}Don't be so obstinate. Tomoyo-chan is busy anyway, so she won't find out.
-<0038> \{\m{B}}It's not a matter of her finding out or not.
-<0039> \{春原}Come on, don't say that, man... Won't she think I'm some kind of creepy guy if I go up and talk to her alone?
-<0040> \{春原}All you have to do is be in the conversation. Just stand there next to me. You should be fine with that, right?
-<0041> \{\m{B}}Is it all right if I make a demon face?
-<0042> \{春原}Why do you have to be angry, standing next to me?!
-<0043> \{春原}At least smile.
-<0044> \{\m{B}}All right, I'll just stare into empty space and laugh the whole time. "Hee... hee... hee..."
-<0045> \{春原}Please don't.
-<0046> \{\m{B}}Then how about I stand there with a surprised expression, and...
-<0047> \{春原}Just act normal.
-<0048> \{\m{B}}If I act normal, then she might try talking to me.
-<0049> \{春原}Then all you have to do is make sure you don't say anything that goes over well with her.
-<0050> \{\m{B}}Then how about I just respond, "Are you serious?" to anything she asks me.
-<0051> \{春原}Yeah, that'll be just fine. So come on, she's about to leave.
-<0052> Sunohara runs up behind a girl wearing a uniform from another school.
-<0053> Well, there isn't anything else to do, anyway. And this is better than being alone, at least.
-<0054> With that in mind, I follow after him.
-<0055> \{春原}Hey, you! What school are you from?
-<0056> \{女生徒Ａ}Excuse me?
-<0057> \{女生徒Ｂ}You don't waste time, do you?
-<0058> \{春原}How about I show you around?
-<0059> \{\m{B}}Are you serious?!
-<0060> \{春原}No, not you!
-<0061> \{女生徒Ａ}Haha...
-<0062> Damn, it went over well...
-<0063> \{女生徒Ａ}They're quite fun. So why not?
-<0064> \{女生徒Ｂ}Well, if you say so...
-<0065> \{\m{B}}Are you serious?!
-<0066> \{春原}What, YOU don't want this?!
-<0067> \{女生徒Ａ}Haha...
-<0068> \{女生徒Ｂ}Well, then, please do.
-<0069> \{春原}By the way, this school's actually the number one school in the city. Did you know?
-<0070> \{\m{B}}Are you serious?!
-<0071> \{春原}Why are YOU surprised?!
-<0072> \{女生徒Ｂ}Yes, I know this is a very good school... So, are you two good students, too?
-<0073> \{春原}Pretty much.
-<0074> \{女生徒Ａ}What year are you both in?
-<0075> \{春原}We're third-years.
-<0076> \{女生徒Ｂ}In that case, you're going to be taking your exams. What university are you aiming for?
-<0077> \{春原}Hmm, well I guess a national one for now.
-<0078> \{女生徒Ｂ}Oh, so something like Tokyo University?
-<0079> \{春原}Yes, that's certainly one of my primary choices.
-<0080> \{女生徒Ｂ}We're both hoping to get in there too. Maybe we'll see you on campus someday.
-<0081> \{春原}Yes, uh-huh, we might see each other.
-<0082> \{\m{B}}(That definitely ain't happening...)
-<0083> \{女生徒Ａ}We are still second-years, so we'd like to hear how you're preparing for your exams.
-<0084> \{春原}Sure. I'll tell you.
-<0085> \{春原}But it'll cost you.
-<0086> \{女生徒Ａ}Eh? How?
-<0087> \{春原}Like, say, the right to date you for the day.
-<0088> \{女生徒Ａ}Hmm... Well, that's a good deal if that's all it'll take to pass.
-<0089> \{春原}Yup, and believe it or not, I'm a good teacher too.
-<0090> \{春原}Right, 
+<0034> \{\m{B}}ไปทำไม?
+<0035> \{春原}ก็ไปตีสนิทกับสาวคนนั้นน่ะสิ ถามได้
+<0036> \{\m{B}}ไอ้นี่... ไม่รู้รึไงว่าฉันมีโทโมโยะอยู่แล้วน่ะ?
+<0037> \{春原}อย่าทำเป็นหัวโบราณไปหน่อยเลยน่า ยังไงโทโมโยะจังก็ยุ่งอยู่แล้ว ไม่รู้เรื่องหรอก
+<0038> \{\m{B}}มันไม่ได้เกี่ยวว่ายัยนั่นจะรู้หรือไม่รู้สักหน่อย
+<0039> \{春原}เอาน่า อย่าพูดแบบนั้นสิเพื่อน... ถ้าฉันเดินดุ่ยๆ เข้าไปคุยคนเดียว ยัยนั่นจะไม่คิดว่าฉันเป็นพวกโรคจิตเหรอวะ?
+<0040> \{春原}นายแค่เข้าไปอยู่ในวงสนทนาด้วยเฉยๆ แค่ยืนอยู่ข้างๆ ฉันก็พอ แค่นั้นคงไม่มีปัญหาใช่มั้ยล่ะ?
+<0041> \{\m{B}}ถ้าฉันจะทำหน้ายักษ์หน้ามารไปด้วยได้มั้ยล่ะ?
+<0042> \{春原}แล้วแกจะมายืนทำหน้าโกรธอยู่ข้างๆ ฉันทำซากอะไรวะ?!
+<0043> \{春原}อย่างน้อยก็ช่วยยิ้มหน่อยเถอะน่า
+<0044> \{\m{B}}ได้ งั้นฉันจะยืนเหม่อมองความว่างเปล่าแล้วหัวเราะ \"ฮิ... ฮิ... ฮิ...\" ตลอดเวลาเลยเป็นไง
+<0045> \{春原}ขอร้องล่ะ อย่าทำแบบนั้นเด็ดขาด
+<0046> \{\m{B}}งั้นถ้าฉันยืนทำหน้าตกใจสุดขีด แล้วก็...
+<0047> \{春原}ทำตัวให้มันปกติหน่อยเถอะเว้ย
+<0048> \{\m{B}}ถ้าฉันทำตัวปกติ ยัยนั่นก็อาจจะหันมาคุยกับฉันแทนน่ะสิ
+<0049> \{春原}งั้นนายก็แค่ต้องแน่ใจว่าอย่าพูดอะไรที่จะทำให้ยัยนั่นประทับใจก็สิ้นเรื่อง
+<0050> \{\m{B}}งั้นเอาเป็นว่า ไม่ว่ายัยนั่นจะถามอะไรมา ฉันจะตอบแค่ว่า \"เอาจริงดิ?!\" อย่างเดียวเลยดีมั้ย
+<0051> \{春原}เออ แบบนั้นแหละ เยี่ยมเลย รีบตามมาเร็ว ยัยนั่นกำลังจะเดินไปแล้ว
+<0052> สึโนฮาระวิ่งตรงไปหาเด็กสาวที่สวมเครื่องแบบของโรงเรียนอื่นจากด้านหลัง
+<0053> เอาเถอะ ยังไงก็ไม่มีอะไรทำอยู่แล้ว อย่างน้อยก็ยังดีกว่าอยู่คนเดียวล่ะนะ
+<0054> เมื่อคิดได้แบบนั้น ผมจึงเดินตามหมอนั่นไป
+<0055> \{春原}เฮ้ เธอคนนั้นน่ะ! มาจากโรงเรียนไหนเหรอ?
+<0056> \{女生徒Ａ}คะ?
+<0057> \{女生徒Ｂ}ไม่ปล่อยให้เสียเวลาเลยนะเนี่ย
+<0058> \{春原}ให้ฉันช่วยนำทางพาเที่ยวรอบๆ โรงเรียนมั้ยล่ะ?
+<0059> \{\m{B}}เอาจริงดิ?!
+<0060> \{春原}ไม่ใช่แกเฟ้ย!
+<0061> \{女生徒Ａ}ฮะๆ...
+<0062> บ้าเอ๊ย ดันชอบใจซะงั้น...
+<0063> \{女生徒Ａ}พวกเขาก็ตลกดีนะ งั้นให้พาเดินดูหน่อยก็ไม่เลวนะ
+<0064> \{女生徒Ｂ}ถ้าเธอว่าแบบนั้นล่ะก็นะ...
+<0065> \{\m{B}}เอาจริงดิ?!
+<0066> \{春原}อะไรวะ แกไม่อยากให้ฉันพาไปเรอะ?!
+<0067> \{女生徒Ａ}ฮะๆ...
+<0068> \{女生徒Ｂ}ถ้าอย่างนั้น ก็รบกวนด้วยนะคะ
+<0069> \{春原}จะว่าไป โรงเรียนนี้เป็นโรงเรียนอันดับหนึ่งของเมืองเลยนะ รู้รึเปล่า?
+<0070> \{\m{B}}เอาจริงดิ?!
+<0071> \{春原}แล้วแกจะมาตกใจอะไรด้วยวะ?!
+<0072> \{女生徒Ｂ}ค่ะ ทราบค่ะว่าเป็นโรงเรียนที่ดีมาก... แล้วพวกคุณทั้งสองคนเป็นนักเรียนหัวกะทิด้วยรึเปล่าคะ?
+<0073> \{春原}ก็ประมาณนั้นแหละ
+<0074> \{女生徒Ａ}พวกคุณอยู่ชั้นปีไหนกันเหรอคะ?
+<0075> \{春原}พวกเราอยู่ ม.6 แล้วล่ะ
+<0076> \{女生徒Ｂ}ถ้าอย่างนั้นก็ต้องเตรียมสอบเข้ามหาวิทยาลัยกันแล้วสิคะ เล็งมหาวิทยาลัยไหนไว้เหรอคะ?
+<0077> \{春原}หืม ก็นะ ตอนนี้คงเล็งพวกมหาวิทยาลัยแห่งรัฐไว้น่ะ
+<0078> \{女生徒Ｂ}อ๋อ อย่างเช่นมหาวิทยาลัยโตเกียวอะไรแบบนั้นเหรอคะ?
+<0079> \{春原}ใช่แล้วล่ะ นั่นก็เป็นหนึ่งในตัวเลือกหลักๆ ของฉันเหมือนกัน
+<0080> \{女生徒Ｂ}พวกเราสองคนก็ตั้งเป้าอยากจะเข้าที่นั่นเหมือนกันค่ะ บางทีสักวันเราอาจจะได้เจอกันในมหาวิทยาลัยก็ได้นะคะ
+<0081> \{春原}อื้ม นั่นสินะ พวกเราอาจจะได้เจอกันก็ได้
+<0082> \{\m{B}}(ไม่มีวันเกิดขึ้นแหงๆ ล่ะเฟ้ย...)
+<0083> \{女生徒Ａ}พวกเราเพิ่งอยู่ ม.5 เองค่ะ ก็เลยอยากฟังว่าพวกคุณเตรียมตัวสอบกันยังไงบ้าง
+<0084> \{春原}ได้สิ เดี๋ยวฉันเล่าให้ฟัง
+<0085> \{春原}แต่มีค่าตอบแทนนะ
+<0086> \{女生徒Ａ}เอ๊ะ? ยังไงเหรอคะ?
+<0087> \{春原}อย่างเช่น ขอสิทธิ์ในการไปเดตกับเธอสักหนึ่งวันเป็นไง
+<0088> \{女生徒Ａ}หืม... ก็ถือว่าเป็นข้อเสนอที่คุ้มค่าดีนะคะ ถ้าแลกกับการสอบติดได้
+<0089> \{春原}ใช่เลย แล้วเชื่อมั้ยว่าฉันเป็นครูสอนที่ดีมากด้วยนะ
+<0090> \{春原}ใช่มั้ยล่ะ 
 <0091> ?
-<0092> \{\m{B}}Are you serious?!
-<0093> \{春原}I was a fool for asking you...
-<0094> \{女生徒Ｂ}I'm not sure I trust you now... If that's what your friend says...
-<0095> \{春原}Hahaha... He's just kidding.
-<0096> \{\m{B}}I am serious!
-<0097> \{春原}Why'd you change your line there?!
-<0098> \{女生徒Ｂ}Maybe he's trying to emphasize something here...
+<0092> \{\m{B}}เอาจริงดิ?!
+<0093> \{春原}ฉันมันโง่เองที่ดันไปถามแก...
+<0094> \{女生徒Ｂ}ชักไม่ค่อยแน่ใจแล้วสิคะ... ขนาดเพื่อนของคุณยังพูดแบบนั้นเลย...
+<0095> \{春原}ฮะๆๆ... หมอนี่มันแค่ล้อเล่นน่ะ
+<0096> \{\m{B}}ฉันเอาจริงนะเว้ย!
+<0097> \{春原}แล้วแกจะเปลี่ยนบททำซากอะไรวะ?!
+<0098> \{女生徒Ｂ}สงสัยเขาคงพยายามจะเน้นย้ำอะไรบางอย่างอยู่น่ะค่ะ...
 <0099> \{春原}
-<0100> , come here!
-<0101> Sunohara takes me by the arm and pulls me along.
-<0102> \{春原}Please stop it with the "Are you serious?!" You're disturbing my skillful speechcraft here!
-<0103> \{\m{B}}Yeah, yeah, I get it.
-<0104> \{春原}Please, use a line that'll make better conversation.
-<0105> \{\m{B}}How about something like "That's his dream" then?
-<0106> \{春原}Oh, that's pretty cool.
-<0107> \{春原}I'm counting on you for this, all right?
-<0108> \{\m{B}}Yeah, leave it to me.
-<0109> We come back to the girls.
-<0110> \{春原}Sorry for making you wait.
-<0111> \{女生徒Ｂ}What a suspicious pair...
-<0112> \{女生徒Ｂ}I bet they were discussing how they want to bring us to their room.
-<0113> \{\m{B}}That's his dream.
-<0114> \{春原}Don't say it at a horrible time like thiiis!!
-<0115> \{女生徒Ｂ}No way! So we were on the mark?!
-<0116> \{春原}No no. I may not look like it, but I'm actually a feminist.
-<0117> \{春原}Someday, I'd like to become a dependable man that's kind and gentle to girls.
+<0100>  มานี่เดี๋ยวนี้เลย!
+<0101> สึโนฮาระคว้าแขนผมแล้วกระชากตัวออกไป
+<0102> \{春原}ช่วยเลิกพูดไอ้คำว่า \"เอาจริงดิ?!\" ทีเถอะเว้ย! แกกำลังทำลายทักษะการเจรจาอันยอดเยี่ยมของฉันอยู่นะ!
+<0103> \{\m{B}}เออๆ เข้าใจแล้วน่า
+<0104> \{春原}ขอร้องล่ะ ใช้ประโยคที่มันช่วยให้บทสนทนามันลื่นไหลกว่านี้หน่อยสิ
+<0105> \{\m{B}}งั้นถ้าเป็นคำว่า \"นั่นคือความฝันของหมอนี่ล่ะ\" เป็นไง?
+<0106> \{春原}โอ้ ฟังดูเท่ดีนี่หว่า
+<0107> \{春原}ฉันฝากความหวังไว้กับแกเลยนะ เข้าใจมั้ย?
+<0108> \{\m{B}}เออ ไว้ใจได้เลย
+<0109> พวกเราเดินกลับไปหาเด็กสาวทั้งสองคน
+<0110> \{春原}ขอโทษที่ให้รอนะ
+<0111> \{女生徒Ｂ}เป็นคู่ที่ดูน่าสงสัยจังเลยนะคะ...
+<0112> \{女生徒Ｂ}พนันได้เลยว่าเมื่อกี้คงแอบสุมหัวกันว่าจะพาพวกเราไปห้องพักของพวกคุณใช่มั้ยล่ะ
+<0113> \{\m{B}}นั่นคือความฝันของหมอนี่ล่ะ
+<0114> \{春原}อย่ามาพูดจังหวะนรกแบบนี้เซ่!!
+<0115> \{女生徒Ｂ}ไม่จริงน่า! สรุปว่าพวกเราเดาถูกจริงๆ เหรอเนี่ย?!
+<0116> \{春原}ไม่ใช่นะครับ ถึงหน้าตาผมจะดูไม่ให้ แต่จริงๆ แล้วผมเป็นพวกสุภาพบุรุษรักผู้หญิงนะ
+<0117> \{春原}สักวันหนึ่ง ฉันอยากจะเป็นผู้ชายที่พึ่งพาได้ อ่อนโยนและใจดีกับพวกผู้หญิงน่ะ
 <0118> \{\m{B}}...
-<0119> \{春原}Say it! That was an obvious cue for you to say it!
-<0120> \{女生徒Ｂ}It's like I'm watching a comedy act.
-<0121> \{女生徒Ｂ}Instead of aiming to become a dependable man, how about being a comedian instead?
-<0122> \{\m{B}}That's his dream.
-<0123> \{春原}No it isn't!
-<0124> \{女生徒Ｂ}But it doesn't look like you'd sell very well. You'd probably end up in the gutter.
-<0125> \{\m{B}}That's his dream.
-<0126> \{春原}I don't want to have a dream like that!!
-<0127> \{春原}Dammit... Now I'm just tired with no results to show for it at all...
-<0128> We sit in the hallway, watching the legs of the people coming and going.
-<0129> \{春原}Now it's almost like I'm not popular with the ladies at all.
-<0130> \{\m{B}}That's true, though.
-<0131> \{春原}And that's your fault, isn't it?!
-<0132> \{\m{B}}Don't blame other people, now. Not to mention your "speechcraft" or whatever is so outdated, it's really just lame.
-<0133> \{春原}How could that be? I've had people dancing in the palm of my hand with this ever since middle school!
-<0134> \{\m{B}}They weren't dancing anywhere just now though, were they?
-<0135> \{春原}I'm telling you, it's your fault they weren't in the palm of my hand!
-<0136> \{\m{B}}So now it's almost like you're Miss Machiko, huh, Youhei?
-<0137> \{春原}That's exactly how it is. It's quite a pickle.
-<0138> \{\m{B}}So now it's almost like you just have no choice here, huh, Youhei?
-<0139> \{春原}Indeed. I have no choice.
-<0140> \{\m{B}}So now it's almost like people should give alms if they feel bad for you huh, Youhei?
-<0141> \{春原}Yes, indubitably. Give me money.
-<0142> \{春原}Wait, are you making fun of me?!
-<0143> \{\m{B}}You're really slow on the uptake...
-<0144> A strange pair of legs stops right in front of me, and I stop talking.
-<0145> ...The legs are brown and floppy. And below them are round shoes of the same color, like those of a stuffed animal.
-<0146> \{\m{B}}...Huh?
-<0147> I look up. Standing there is...
-<0148> A bear.
+<0119> \{春原}พูดสิเว้ย! เมื่อกี้มันเป็นคิวให้แกพูดชัดๆ เลยนะ!
+<0120> \{女生徒Ｂ}เหมือนกำลังดูคณะตลกเล่นมุกกันอยู่เลยค่ะ
+<0121> \{女生徒Ｂ}แทนที่จะพยายามเป็นผู้ชายที่พึ่งพาได้ ทำไมไม่ลองไปเป็นนักแสดงตลกดูแทนล่ะคะ?
+<0122> \{\m{B}}นั่นคือความฝันของหมอนี่ล่ะ
+<0123> \{春原}ไม่ใช่เฟ้ย!
+<0124> \{女生徒Ｂ}แต่ดูท่าทางแล้วคงขายไม่ออกหรอกค่ะ สุดท้ายคงจบลงด้วยการนอนข้างถนนแหงๆ
+<0125> \{\m{B}}นั่นคือความฝันของหมอนี่ล่ะ
+<0126> \{春原}ใครมันจะไปอยากมีความฝันพรรค์นั้นกันวะ!!
+<0127> \{春原}โธ่เว้ย... กลายเป็นว่าเหนื่อยฟรีโดยไม่ได้ผลลัพธ์อะไรกลับมาสักอย่างเลย...
+<0128> พวกเรานั่งแหมะอยู่ตรงระเบียงทางเดิน มองดูขาของผู้คนที่เดินผ่านไปผ่านมา
+<0129> \{春原}แบบนี้มันเหมือนกับว่าฉันไม่เป็นที่นิยมในหมู่สาวๆ เลยสักนิดไม่ใช่เรอะ
+<0130> \{\m{B}}แต่มันก็เป็นเรื่องจริงนี่หว่า
+<0131> \{春原}แล้วมันเป็นความผิดของแกไม่ใช่รึไงวะ?!
+<0132> \{\m{B}}อย่ามาโทษคนอื่นสิ อีกอย่าง ไอ้ \"ทักษะการเจรจา\" อะไรของนายนั่นน่ะมันตกยุคไปตั้งนานแล้ว เชยระเบิดเลย
+<0133> \{春原}จะเป็นไปได้ยังไง? ฉันใช้มุกนี้ปั่นหัวพวกสาวๆ ให้อยู่ในกำมือมาตั้งแต่ ม.ต้น แล้วนะเว้ย!
+<0134> \{\m{B}}แต่เมื่อกี้ก็ไม่เห็นมีใครไปเต้นอยู่ในกำมือนายสักคนนี่นา?
+<0135> \{春原}ก็ฉันบอกแล้วไง ว่าที่พวกนั้นไม่อยู่ในกำมือฉัน มันเป็นความผิดของแกต่างหากเล่า!
+<0136> \{\m{B}}งั้นสภาพนายตอนนี้ก็เหมือน \"มาอิจจิ้ง มาจิโกะเซนเซย์\" เลยสินะ โยเฮย์?
+<0137> \{春原}ก็ใช่น่ะสิ ตามนั้นเป๊ะเลย ลำบากใจชะมัด
+<0138> \{\m{B}}งั้นสภาพนายตอนนี้ก็เหมือน \"จนปัญญาหาทางออกไม่ได้\" เลยสินะ โยเฮย์?
+<0139> \{春原}ถูกต้อง ฉันไม่มีทางเลือกแล้วล่ะ
+<0140> \{\m{B}}งั้นถ้ามีคนสงสาร ก็ต้องขอบริจาคทานเลยสินะ โยเฮย์?
+<0141> \{春原}ใช่แล้ว ไม่ต้องสงสัยเลย เอาเงินมาซะดีๆ
+<0142> \{春原}เดี๋ยวดิ นี่แกกำลังล้อฉันเล่นอยู่เรอะ?!
+<0143> \{\m{B}}รู้สึกตัวช้าชะมัด...
+<0144> ท่อนขาคู่หนึ่งที่ดูพิลึกพิลั่นหยุดยืนลงตรงหน้าผม ทำให้ผมต้องหยุดพูดไปโดยปริยาย
+<0145> ...ขาคู่นั้นเป็นสีน้ำตาลขนปุกปุย และด้านล่างก็เป็นรองเท้าทรงกลมสีเดียวกัน เหมือนกับขาของตุ๊กตายัดนุ่น
+<0146> \{\m{B}}...หืม?
+<0147> ผมเงยหน้าขึ้นมอง สิ่งที่ยืนอยู่ตรงนั้นคือ...
+<0148> หมีตัวหนึ่ง
 <0149> \{クマ}...
-<0150> \{春原}What's with that costume?
-<0151> \{\m{B}}A shop mascot?
-<0152> \{春原}Sorry, but we don't have any money.
-<0153> \{春原}If you pity us, give us some.
-<0154> It shakes its head, jiggling as it does.
-<0155> \{\m{B}}It's saying it wouldn't feel bad for the likes of you in the first place.
-<0156> \{春原}Seriously? That's pretty cold...
-<0157> \{春原}Then how about you just give us a special discount? Since I'm pretty hungry.
-<0158> *Shake* *Shake*
-<0159> \{春原}What a stingy bear.
-<0160> \{春原}Then how about you introduce me to a girl?
-<0161> *Shake* *Shake*
-<0162> \{春原}In that case, you've got no business here. Go somewhere else.
-<0163> *Shake* *Shake*
-<0164> \{春原}Huh? So you do have business with us?
-<0165> *Nod* *Nod*
-<0166> \{春原}What is it?
+<0150> \{春原}ชุดมาสคอตอะไรของแกเนี่ย?
+<0151> \{\m{B}}มาสคอตร้านค้าเหรอ?
+<0152> \{春原}โทษทีนะพวก แต่พวกเราไม่มีเงินหรอก
+<0153> \{春原}ถ้าสงสารพวกเรา ก็เอาเงินมาให้สักหน่อยสิ
+<0154> เจ้าหมีส่ายหัวไปมา หัวกลมๆ ดึ๋งดั๋งตามแรงส่าย
+<0155> \{\m{B}}มันคงกำลังบอกว่า ไม่มีความคิดที่จะสงสารคนอย่างนายตั้งแต่แรกอยู่แล้วล่ะ
+<0156> \{春原}เอาจริงดิ? เย็นชาชะมัด...
+<0157> \{春原}งั้นลดราคาให้พวกเราเป็นพิเศษหน่อยไม่ได้เหรอ? ฉันกำลังหิวไส้กิ่วอยู่พอดีเลยเนี่ย
+<0158> *ส่ายหัว* *ส่ายหัว*
+<0159> \{春原}เป็นหมีที่ขี้เหนียวเป็นบ้า
+<0160> \{春原}งั้นช่วยแนะนำสาวๆ ให้ฉันสักคนได้มั้ยล่ะ?
+<0161> *ส่ายหัว* *ส่ายหัว*
+<0162> \{春原}ถ้าอย่างนั้น แกก็ไม่มีธุระอะไรกับพวกเราแล้วนี่ ไปที่อื่นเลยไป
+<0163> *ส่ายหัว* *ส่ายหัว*
+<0164> \{春原}หา? สรุปว่ามีธุระกับพวกเรางั้นเหรอ?
+<0165> *พยักหน้า* *พยักหน้า*
+<0166> \{春原}มีอะไรเหรอ?
 <0167> \{クマ}...
-<0168> \{春原}Quit being so indirect. Why don't you just take that thing off?
-<0169> *Shake* *Shake*
-<0170> \{春原}What, you can't take it off?
-<0171> \{春原}Of course you can.
-<0172> \{春原}Well, I'll take it off for you, then.
-<0173> Sunohara lays his hands on the giant bear head.
-<0174> And then, Sunohara flies through the air.
-<0175> ...So it was Tomoyo.
-<0176> \{\m{B}}What're you doing, dressed up like that?
+<0168> \{春原}เลิกทำเป็นเล่นตัวได้แล้วน่า ถอดหัวนั่นออกเลยดีกว่ามั้ย?
+<0169> *ส่ายหัว* *ส่ายหัว*
+<0170> \{春原}อะไร ถอดไม่ออกเรอะ?
+<0171> \{春原}มันต้องถอดได้อยู่แล้วสิ
+<0172> \{春原}งั้นเดี๋ยวฉันช่วยถอดให้เอง
+<0173> สึโนฮาระยื่นมือไปจับหัวหมียักษ์
+<0174> และแล้ว สึโนฮาระก็ลอยละลิ่วปลิวไปในอากาศ
+<0175> ...ที่แท้ก็โทโมโยะนี่เอง
+<0176> \{\m{B}}เธอแต่งตัวแบบนั้นมาทำอะไรเนี่ย?
 <0177> \{クマ}...
-<0178> \{クマ}...Don't you think it's cute?
-<0179> I hear a muffled voice coming from the suit.
-<0180> \{\m{B}}Yeah, I guess it is.
-<0181> \{\m{B}}Yup, and we've all seen it now, so that should be enough, no?
+<0178> \{クマ}...นายไม่คิดว่ามันน่ารักบ้างเหรอ?
+<0179> ผมได้ยินเสียงอู้อี้ดังลอดออกมาจากข้างในชุด
+<0180> \{\m{B}}อืม มันก็น่ารักดีอยู่หรอก
+<0181> \{\m{B}}และตอนนี้ทุกคนก็ได้เห็นกันหมดแล้ว ก็น่าจะพอได้แล้วมั้ง?
 <0182> \{クマ}...
-<0183> \{\m{B}}...You're not going to take it off?
-<0184> \{\m{B}}We've already had more than enough of your mischief here, you know.
-<0185> \{クマ}...I want to keep it on.
-<0186> \{\m{B}}Why?
-<0187> \{クマ}...I like it.
-<0188> \{\m{B}}Really?
-<0189> \{クマ}Why not? It's cute...
-<0190> \{\m{B}}But isn't it hot in there?
-<0191> \{クマ}No... it's just fine.
-<0192> \{春原}Say... Isn't it strange that you can't even show your face to your boyfriend?
-<0193> \{春原}What, are you embarrassed about some giant pimple or something?
-<0194> \{クマ}...That's not it.
-<0195> \{春原}Then show us.
-<0196> \{クマ}...No.
-<0197> \{春原}An opening!
-<0198> Sunohara swoops down upon her, trying to seize the bear head.
-<0199> \{春原}...You're a pretty savage bear, aren't you?!
-<0200> \{クマ}Why not say I'm cute instead?
-<0201> \{\m{B}}So are you going around dressed like that?
-<0202> \{クマ}...Yeah.
-<0203> \{\m{B}}Are you serious...
-<0204> \{クマ}I'm telling you, I just like it.
-<0205> \{クマ}Forgive me for being a bit selfish here.
-<0206> \{\m{B}}It makes me a bit uneasy walking around with a bear rather than a girl, though...
-<0207> \{クマ}There's still a girl inside this costume, you know?
-<0208> \{\m{B}}Well, yeah... That's true...
-<0209> \{クマ}I don't have that much time. I need to go around again soon.
-<0210> \{春原}See you later.
-<0211> Sunohara waves.
-<0212> \{クマ}Yes, sorry for leaving you alone here, but you just go have fun.
-<0213> \{春原}I'm about to go home, though.
-<0214> \{クマ}Is that so? What a lonely guy...
-<0215> \{春原}Yep, bye-bye!
-<0216> \{クマ}Yeah... See you later, then.
-<0217> \{クマ}Let's go, 
+<0183> \{\m{B}}...จะไม่ถอดออกจริงๆ เหรอ?
+<0184> \{\m{B}}การเล่นแกล้งคนของเธอแค่นี้มันก็เกินพอแล้วนะ
+<0185> \{クマ}...ฉันอยากใส่อยู่แบบนี้
+<0186> \{\m{B}}ทำไมล่ะ?
+<0187> \{クマ}...ฉันชอบน่ะ
+<0188> \{\m{B}}จริงดิ?
+<0189> \{クマ}ก็มันน่ารักดีออก...
+<0190> \{\m{B}}แต่ข้างในนั้นมันไม่ร้อนเหรอ?
+<0191> \{クマ}ไม่ล่ะ... สบายดีออก
+<0192> \{春原}นี่... ไม่คิดว่ามันแปลกไปหน่อยเหรอ ที่แม้แต่แฟนตัวเองก็ยังไม่ยอมให้เห็นหน้าน่ะ?
+<0193> \{春原}อะไรกัน มีสิวเม็ดเป้งขึ้นจนอายรึไง?
+<0194> \{クマ}...ไม่ใช่แบบนั้นสักหน่อย
+<0195> \{春原}งั้นก็ให้พวกเราดูสิ
+<0196> \{クマ}...ไม่เอา
+<0197> \{春原}มีช่องโหว่แล้ว!
+<0198> สึโนฮาระพุ่งถลาเข้าไปหวังจะกระชากหัวหมีออกมา
+<0199> \{春原}...เป็นหมีที่ดุร้ายชะมัดเลยโว้ย?!
+<0200> \{クマ}ทำไมไม่ชมว่าฉันน่ารักแทนล่ะ?
+<0201> \{\m{B}}สรุปว่าเธอจะเดินไปรอบๆ ทั้งชุดแบบนี้เลยเหรอ?
+<0202> \{クマ}...อืม
+<0203> \{\m{B}}เอาจริงดิ...
+<0204> \{クマ}ก็บอกแล้วไง ว่าฉันชอบของฉัน
+<0205> \{クマ}ยกโทษให้ฉันที่เอาแต่ใจตัวเองหน่อยนะ
+<0206> \{\m{B}}แต่การต้องเดินไปไหนมาไหนกับหมีแทนที่จะเป็นผู้หญิง มันทำให้ฉันรู้สึกประหม่าชอบกลนะ...
+<0207> \{クマ}ข้างในชุดนี้ก็ยังเป็นผู้หญิงอยู่นะ รู้มั้ย?
+<0208> \{\m{B}}ก็นะ... มันก็จริง...
+<0209> \{クマ}ฉันมีเวลาไม่มาก เดี๋ยวต้องรีบไปตรวจตราต่อแล้ว
+<0210> \{春原}ไว้เจอกันนะ
+<0211> สึโนฮาระโบกมือ
+<0212> \{クマ}อืม ขอโทษที่ต้องปล่อยให้นายอยู่คนเดียวตรงนี้นะ แต่ขอให้สนุกก็แล้วกัน
+<0213> \{春原}แต่ฉันกำลังจะกลับบ้านแล้วนะเนี่ย
+<0214> \{クマ}งั้นเหรอ? ช่างเป็นคนที่น่าสงสารและโดดเดี่ยวจริงๆ...
+<0215> \{春原}เออ บ๊ายบาย!
+<0216> \{クマ}อืม... งั้นไว้เจอกันนะ
+<0217> \{クマ}ไปกันเถอะ 
 <0218> .
-<0219> \{\m{B}}Mhm.
-<0220> Tomoyo and I start walking side by side.
-<0221> \{春原}An opening!
-<0222> \{クマ}Hmph...!
-<0223> Sunohara comes flying toward me due to the force of Tomoyo's kicks.
-<0224> Kick him back
-<0225> Dodge
-<0226> \{\m{B}}Hah!
-<0227> I kick him back toward Tomoyo.
-<0228> *BAM*
-<0229> \{クマ}Huh?!
-<0230> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0231> \{椋}Kyaah!
-<0232> \{杏}Leave it to me!
-<0233> Kyou, who happened to pass by, throws a dictionary at Sunohara's face.
-<0234> *Whack*
-<0235> \{クマ}You're here AGAIN?!
-<0236> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0237> \{風子}Starfishilized!
-<0238> \ No meaning.
-<0239> \{風子}Wah! Something strange is flying up to me!
-<0240> Then Fuko, who was passing by, beats the living daylights out of Sunohara's face.
-<0241> *KA-BAM*
-<0242> \{クマ}Cut it out already!!
-<0243> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0244> \{美佐枝}Uwah, what's this?!
-<0245> Then Misae-san, who was passing by, reflexively kicks herself off the ground.
-<0246> \{美佐枝}Drooop kiiiiiiiick!!
-<0247> *THUD*
-<0248> \{クマ}Do you want to get kicked that badly?!
-<0249> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0250> \{宮沢}Oh, something's flying up here.
-<0251> Then Yukine, who was passing by, was surrounded by her gang.
-<0252> \{男}Nee-san, I'll handle this!
-<0253> One of them gives Sunohara a body blow.
-<0254> *SLAM*
-<0255> \{クマ}This is just annoying!
-<0256> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0257> Then a mysterious man passing by bumps into him with his shoulder.
-<0258> \{男}Whoa, sorry about that.
-<0259> *THUMP*
-<0260> \{クマ}Do you want to die?!
-<0261> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0262> Then Koumura, who was passing by...
-<0263> \{幸村}"HOWACHAA!"
-<0264> \{\m{B}}Are you kidding me?!
-<0265> \{クマ}This'll be the end!!
-<0266> Sunohara goes flying due to the force of Tomoyo's kicks.
-<0267> *Sliiiiiiiiide* \p
-<0268> *CRASH*\shake{2}
-<0269> He slides across the corridor and crashes head-first into the wall.
-<0270> I casually move out of the way.
-<0271> *Sliiiiiiiiide* \p
-<0272> *CRASH*\shake{2}
-<0273> He slides across the corridor and crashes head-first into the wall.
-<0274> \{客}Oh, street performers?
-<0275> \{客}Oooh, that bear's amazing! Can you do that again?!
-<0276> People start cheering and forming a crowd.
-<0277> \{クマ}This is bad... Now all the attention is on me.
-<0278> \{クマ}Let's leave.
-<0279> Tomoyo grabs my hand.
-<0280> Pushing our way through the crowd, we run away from there.
-<0281> It felt kind of nostalgic, having Tomoyo running and pulling me along, so I felt happy.
-<0282> \{声}Ah, it's a bear!
-<0283> A child points at Tomoyo, raising her voice.
-<0284> \{子供}I want to play with the bear!
+<0219> \{\m{B}}อื้ม
+<0220> ผมกับโทโมโยะเริ่มเดินเคียงข้างไปด้วยกัน
+<0221> \{春原}มีช่องโหว่แล้วโว้ย!
+<0222> \{クマ}ฮึ่ม...!
+<0223> สึโนฮาระลอยเคว้งมาทางผมด้วยแรงเตะของโทโมโยะ
+<0224> เตะสวนกลับไป
+<0225> หลบ
+<0226> \{\m{B}}ย้าก!
+<0227> ผมเตะเขากลับไปทางโทโมโยะ
+<0228> *พลั่ก*
+<0229> \{クマ}เอ๊ะ?!
+<0230> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0231> \{椋}กรี๊ดดด!
+<0232> \{杏}ไว้ใจฉันได้เลย!
+<0233> เคียวที่บังเอิญเดินผ่านมา ขว้างพจนานุกรมอัดเข้าใส่หน้าของสึโนฮาระเต็มรัก
+<0234> *เพียะ*
+<0235> \{クマ}แกยังจะลอยมาอีกเรอะ?!
+<0236> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0237> \{風子}แปลงร่างเป็นปลาดาว!
+<0238> \ ไร้ความหมายสิ้นดี
+<0239> \{風子}หวา! มีตัวประหลาดลอยมาทางนี้แล้ว!
+<0240> ฟูโกะที่บังเอิญเดินผ่านมา ซัดหน้าสึโนฮาระจนวิญญาณแทบหลุดออกจากร่าง
+<0241> *เปรี้ยงงง*
+<0242> \{クマ}พอได้แล้วโว้ยยย!!
+<0243> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0244> \{美佐枝}อุหวา อะไรกันเนี่ย?!
+<0245> คุณมิซาเอะที่บังเอิญเดินผ่านมา กระโดดดีดตัวขึ้นจากพื้นโดยสัญชาตญาณ
+<0246> \{美佐枝}ดร็อปคิ๊นนนนนนก์!!
+<0247> *ตึงงง*
+<0248> \{クマ}แกอยากโดนเตะขนาดนั้นเลยเรอะ?!
+<0249> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0250> \{宮沢}อ๊ะ มีอะไรลอยมาทางนี้ด้วยล่ะค่ะ
+<0251> ยูคิเนะที่บังเอิญเดินผ่านมา ถูกห้อมล้อมไปด้วยพวกพ้องแก๊งนักเลงของเธอ
+<0252> \{男}เจ๊ครับ ทางนี้ผมจัดการเอง!
+<0253> หนึ่งในนั้นซัดหมัดเข้าที่ลำตัวของสึโนฮาระเต็มๆ
+<0254> *ผัวะ*
+<0255> \{クマ}น่ารำคาญเป็นบ้าเลย!
+<0256> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0257> ชายปริศนาคนหนึ่งที่เดินผ่านมา ใช้ไหล่กระแทกเข้าใส่เขา
+<0258> \{男}โอ๊ะ ขอโทษทีนะ
+<0259> *อั่ก*
+<0260> \{クマ}แกอยากตายนักใช่มั้ย?!
+<0261> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0262> และแล้ว อาจารย์โควมุระที่บังเอิญเดินผ่านมา...
+<0263> \{幸村}\"โฮวาช่าาาา!\"
+<0264> \{\m{B}}ล้อกันเล่นใช่มั้ยเนี่ย?!
+<0265> \{クマ}ดอกนี้ขอปิดฉากล่ะนะ!!
+<0266> สึโนฮาระลอยละลิ่วปลิวไปด้วยแรงเตะของโทโมโยะ
+<0267> *ครืดยาาาาาว* \p
+<0268> *โครมมม*\shake{2}
+<0269> เขาลื่นไถลไปตามระเบียงทางเดินแล้วหัวพุ่งชนเข้ากับกำแพงอย่างจัง
+<0270> ผมเบี่ยงตัวหลบออกไปด้านข้างแบบสบายๆ
+<0271> *ครืดยาาาาาว* \p
+<0272> *โครมมม*\shake{2}
+<0273> เขาลื่นไถลไปตามระเบียงทางเดินแล้วหัวพุ่งชนเข้ากับกำแพงอย่างจัง
+<0274> \{客}โอ๊ะ การแสดงเปิดหมวกงั้นเหรอ?
+<0275> \{客}โอ้โห หมีตัวนั้นสุดยอดไปเลย! ทำอีกรอบได้มั้ยเนี่ย?!
+<0276> ผู้คนเริ่มส่งเสียงเชียร์และทยอยมารวมตัวกันเป็นฝูงชน
+<0277> \{クマ}แย่ล่ะสิ... ทุกคนหันมาสนใจฉันหมดเลย
+<0278> \{クマ}รีบหนีกันเถอะ
+<0279> โทโมโยะคว้ามือของผมไว้
+<0280> พวกเราเบียดฝ่าฝูงชนวิ่งหนีออกมาจากตรงนั้น
+<0281> การที่โทโมโยะวิ่งจูงมือพาผมไปด้วยแบบนี้ทำให้รู้สึกหวนคิดถึงวันวานขึ้นมา ผมเลยรู้สึกมีความสุข
+<0282> \{声}อ๊ะ คุณหมีนี่นา!
+<0283> เด็กน้อยคนหนึ่งชี้มาที่โทโมโยะพลางส่งเสียงร้อง
+<0284> \{子供}หนูอยากเล่นกับคุณหมี!
 <0285> \{クマ}...
-<0286> Unable to shake off that voice, Tomoyo stops.
-<0287> \{\m{B}}Say...
-<0288> \{\m{B}}Just how many times do you think little kids will call and stop you if you don't take that thing off?
+<0286> เมื่อไม่อาจตัดใจเดินผ่านเสียงนั้นไปได้ โทโมโยะจึงหยุดเดิน
+<0287> \{\m{B}}นี่...
+<0288> \{\m{B}}ถ้าเธอไม่ถอดชุดนั่นออก คิดว่าจะต้องโดนพวกเด็กๆ ร้องทักจนต้องหยุดเดินอีกกี่สิบรอบกันหืม?
 <0289> \{クマ}...
-<0290> \{\m{B}}Or what, are you going to ignore them?
+<0290> \{\m{B}}หรือว่าเธอจะแกล้งทำเป็นไม่สนใจพวกเด็กๆ ล่ะ?
 <0291> \{クマ}...
-<0292> The bear face turns over to me.
-<0293> \{クマ}...Of course I'm not going to ignore them.
-<0294> She says this and walks up to the child, who's holding her mother's hand.
-<0295> \{母親}Look, the bear's come for you.
-<0296> \{子供}Bear, shake!
-<0297> The bear crouches and shakes her hand.
-<0298> Another child jumps onto her from behind.
-<0299> And then even more children come squirming up, clinging to the bear.
-<0300> Even after she stands up, they continue dangling off her and won't let go.
-<0301> She can't even walk like this.
-<0302> And it's not like I can just tear them off of her, so all I can do is wait until the children are satisfied and get off her.
-<0303> Meanwhile, I find myself looking around the hallway.
-<0304> It was a huge crowd, containing a mix of students and people from outside.
-<0305> Within that crowd, I see a familiar face.
-<0306> Furukawa is standing there, talking to two guys.
-<0307> The guys are students from another school, and judging from how her smile looks forced and troubled, they must be paying her some undue attention.
-<0308> A female student is standing and talking to two guys.
-<0309> The guys are students from another school, and judging from how her smile looks forced and troubled, they must be paying her some undue attention.
-<0310> \{\m{B}}Tomoyo.
-<0311> I motioned in that direction with my chin.
-<0312> \{\m{B}}Let's help her. Didn't she help us when we were having a fight on the school grounds earlier?
+<0292> ใบหน้าหมีหันกลับมามองผม
+<0293> \{クマ}...แน่นอนว่าฉันไม่มีวันเมินพวกเขาหรอก
+<0294> เธอพูดแล้วเดินเข้าไปหาเด็กน้อยที่กำลังจูงมือแม่อยู่
+<0295> \{母親}ดูสิลูก คุณหมีเดินมาหาหนูแล้วจ้ะ
+<0296> \{子供}คุณหมี ขอมือหน่อย!
+<0297> เจ้าหมีย่อตัวลงแล้วจับมือกับเด็ก
+<0298> มีเด็กอีกคนกระโดดเกาะหลังเธอจากด้านหลัง
+<0299> จากนั้นก็มีเด็กๆ กรูเข้ามาเกาะแข้งเกาะขาคุณหมีกันเต็มไปหมด
+<0300> แม้ว่าเธอจะยืนขึ้น เด็กๆ ก็ยังคงห้อยต่องแต่งอยู่บนตัวเธอไม่ยอมปล่อย
+<0301> อยู่ในสภาพนี้เธอคงเดินไปไหนไม่ได้แน่
+<0302> และมันก็ไม่ใช่เรื่องที่ผมจะเข้าไปกระชากเด็กๆ ออกมาได้ สิ่งที่ผมทำได้จึงมีแค่รอให้พวกเด็กๆ พอใจแล้วยอมปล่อยเธอไปเอง
+<0303> ระหว่างนั้น ผมก็กวาดสายตามองไปรอบๆ ระเบียงทางเดิน
+<0304> มีผู้คนเนืองแน่นไปหมด ปะปนกันระหว่างนักเรียนและคนภายนอก
+<0305> ท่ามกลางฝูงชนนั้น ผมเห็นใบหน้าที่คุ้นตาคนหนึ่ง
+<0306> ฟุรุคาวะกำลังยืนคุยอยู่กับผู้ชายสองคน
+<0307> ผู้ชายพวกนั้นเป็นนักเรียนจากโรงเรียนอื่น และเมื่อดูจากรอยยิ้มเจื่อนๆ ที่ดูลำบากใจของเธอแล้ว พวกนั้นคงกำลังตามตื๊อเธออย่างไม่พึงประสงค์อยู่แน่
+<0308> นักเรียนหญิงคนหนึ่งกำลังยืนคุยอยู่กับผู้ชายสองคน
+<0309> ผู้ชายพวกนั้นเป็นนักเรียนจากโรงเรียนอื่น และเมื่อดูจากรอยยิ้มเจื่อนๆ ที่ดูลำบากใจของเธอแล้ว พวกนั้นคงกำลังตามตื๊อเธออย่างไม่พึงประสงค์อยู่แน่
+<0310> \{\m{B}}โทโมโยะ
+<0311> ผมพยักพเยิดคางไปทางนั้น
+<0312> \{\m{B}}ไปช่วยเธอหน่อยสิ เมื่อก่อนเธอเคยช่วยพวกเราตอนที่มีเรื่องชกต่อยกันที่สนามโรงเรียนไม่ใช่เหรอ?
 <0313> \{クマ}...
-<0314> I bet she's probably whispering "What a hopeless guy" to herself or something.
-<0315> She forcibly strips the children off her, and starts approaching them with a stride that seems to say, "Guess I've got no choice."
-<0316> \{\m{B}}No, wait. I'm not asking you. I'll go myself.
+<0314> ผมพนันได้เลยว่าเธอคงกำลังพึมพำกับตัวเองในชุดว่า "คนไม่ได้เรื่องเอ๊ย" อยู่แหงๆ
+<0315> เธอแกะเด็กๆ ออกจากตัวอย่างเด็ดขาด แล้วก้าวเดินเข้าไปหาพวกนั้นด้วยท่าทางที่เหมือนจะบอกว่า "ช่วยไม่ได้สินะ"
+<0316> \{\m{B}}เดี๋ยวสิ ฉันไม่ได้หมายถึงให้เธอไปนะ เดี๋ยวฉันไปเอง
 <0317> \{クマ}...
-<0318> When I try moving forward, she stops me with her hand.
-<0319> As if to say "Just leave this to me."
-<0320> That's true. I feel she's actually more qualified to do this than I am.
-<0321> What a reliable girlfriend.
-<0322> Tomoyo gives Furukawa a tap on the shoulder.
-<0323> Tomoyo gives the girl a tap on the shoulder.
-<0324> \{\l{A}}Excuse me?
-<0325> \{\l{A}}Ah, it's a bear. What is it?
-<0326> Tomoyo takes Furukawa's hand and tries leading her away.
-<0327> Tomoyo takes the girl's hand and tries leading her away.
-<0328> \{\l{A}}Eh? Are we going somewhere?
-<0329> If they are, the guys aren't just going to stay quiet, though.
-<0330> \{男Ａ}Erm, we were actually talking to her, so could you please not get in our way?
-<0331> Tomoyo shakes her head.
-<0332> \{男Ａ}Eh? You're planning on getting in our way?
-<0333> *Nod*
-<0334> \{男Ａ}Guess I have no choice, then. Hey!
-<0335> He orders the other guy with a gesture of his chin.
-<0336> \{男Ｂ}Yeah, just leave the bear extermination to me.
-<0337> A muscular man who looks like he probably trains constantly appears right behind her.
-<0338> His huge arms take hold of Tomoyo's shoulders.
-<0339> Apparently that's enough for Tomoyo to decide she can claim self defense, so she throws herself straight at the man's chest.
-<0340> His knees give way, and he falls to the floor.
-<0341> \{男Ａ}Huh...?
-<0342> It's like I'm looking at someone practicing breathing techniques.
-<0343> \{男Ａ}J-Just what is this...?!
-<0344> \{男Ａ}Wearing that silly thing to throw us off guard...
-<0345> \{男Ａ}You bastard, are you a security guard or something?!
-<0346> As he says this, the remaining man aims a kick at Tomoyo's face.
-<0347> She lowers her upper body to dodge, but the large bear-ears get caught, and the bear head flies off.
-<0348> \{智代}No...
-<0349> Her long hair flutters down.
-<0350> \{智代}...I'm just a simple student council president.
-<0351> \{男Ａ}A... A girl?!
-<0352> But they didn't have time to be surprised.
-<0353> Tomoyo leaps up and flies in the air.
-<0354> Her body then turns and makes a spin.
-<0355> At the same time, 
-<0356> I hear a cracking sound,\shake{4}
-<0357> \ and her roundhouse kick hits the guy straight in the jaw.
-<0358> He drops to his knees, just like the other guy.
-<0359> \{智代}Phew...
-<0360> Tomoyo picks up the bear head and puts it on again.
-<0361> \{風子}Fuko... 
-<0362> Didn't manage to arrive in time.
-<0363> \{風子}No, wait, if Fuko went up against something like that, it wouldn't end well!
-<0364> \{風子}Well, then.
+<0318> พอผมจะก้าวไปข้างหน้า เธอก็ยกมือขึ้นห้ามผมไว้
+<0319> ราวกับจะบอกว่า "ยกให้เป็นหน้าที่ฉันเถอะ"
+<0320> ก็นะ มันก็จริง ผมรู้สึกว่าเธอมีคุณสมบัติในการจัดการเรื่องนี้ได้ดีกว่าผมเยอะเลย
+<0321> ช่างเป็นแฟนสาวที่พึ่งพาได้จริงๆ
+<0322> โทโมโยะสะกิดไหล่ของฟุรุคาวะ
+<0323> โทโมโยะสะกิดไหล่ของเด็กสาวคนนั้น
+<0324> \{\l{A}}คะ?
+<0325> \{\l{A}}อ๊ะ คุณหมี มีอะไรเหรอคะ?
+<0326> โทโมโยะจูงมือฟุรุคาวะแล้วพยายามพาเธอเดินออกมา
+<0327> โทโมโยะจูงมือเด็กสาวคนนั้นแล้วพยายามพาเธอเดินออกมา
+<0328> \{\l{A}}เอ๊ะ? จะพาไปไหนเหรอคะ?
+<0329> แต่ถ้าจะพาไป พวกผู้ชายก็คงไม่ยอมยืนดูอยู่เฉยๆ แน่
+<0330> \{男Ａ}เอ่อ พวกเรากำลังคุยกับเธออยู่นะครับ เพราะงั้นช่วยอย่ามาเกะกะได้มั้ย?
+<0331> โทโมโยะส่ายหัวไปมา
+<0332> \{男Ａ}หา? แกคิดจะขวางพวกเรางั้นเหรอ?
+<0333> *พยักหน้า*
+<0334> \{男Ａ}ช่วยไม่ได้สินะ งั้นก็... เฮ้ย!
+<0335> เขาสั่งการผู้ชายอีกคนด้วยการพยักพเยิดคาง
+<0336> \{男Ｂ}เออ เรื่องกำจัดหมีปล่อยให้เป็นหน้าที่ฉันเอง
+<0337> ชายร่างบึ้กที่ดูเหมือนจะฟิตซ้อมกล้ามเนื้อมาตลอดเวลาโผล่มาดักด้านหลังเธอทันที
+<0338> แขนอันล่ำบึ้กของเขายื่นมาจับไหล่ของโทโมโยะไว้แน่น
+<0339> ดูเหมือนแค่นั้นก็เพียงพอแล้วที่จะทำให้โทโมโยะตัดสินใจว่าเธอสามารถอ้างการป้องกันตัวได้ เธอจึงพุ่งตัวกระแทกเข้าใส่หน้าอกของชายคนนั้นตรงๆ
+<0340> เข่าของหมอนั่นทรุดฮวบลงกับพื้นทันที
+<0341> \{男Ａ}เห...?
+<0342> เหมือนผมกำลังมองดูใครบางคนกำลังฝึกวิชาลมปราณสลายพลังอยู่ยังไงยังงั้น
+<0343> \{男Ａ}นะ นี่มันเรื่องบ้าอะไรกันวะเนี่ย...?!
+<0344> \{男Ａ}ใส่ชุดงี่เง่านั่นเพื่อทำให้พวกเราตายใจงั้นเรอะ...
+<0345> \{男Ａ}ไอ้เวรเอ๊ย แกเป็นพวกการ์ดรักษาความปลอดภัยรึไงฟะ?!
+<0346> ขณะที่พูด ชายคนที่เหลือก็เล็งลูกเตะตรงเข้าใส่ใบหน้าของโทโมโยะ
+<0347> เธอย่อตัวท่อนบนลงเพื่อหลบ แต่หูหมีขนาดใหญ่กลับไปเกี่ยวกับเท้าเข้า ทำให้หัวหมีหลุดกระเด็นลอยละลิ่วออกไป
+<0348> \{智代}แย่ล่ะ...
+<0349> เส้นผมยาวสลวยของเธอสยายปลิวลงมา
+<0350> \{智代}...ฉันเป็นแค่ประธานนักเรียนธรรมดาๆ ต่างหาก
+<0351> \{男Ａ}ผู้... ผู้หญิงเรอะ?!
+<0352> แต่พวกนั้นไม่มีเวลาแม้แต่จะมัวมาตกตะลึง
+<0353> โทโมโยะกระโดดตัวลอยขึ้นไปบนอากาศ
+<0354> จากนั้นร่างกายของเธอก็หมุนคว้างกลางเวหา
+<0355> ในขณะเดียวกันนั้นเอง 
+<0356> ผมก็ได้ยินเสียงดังเปรี๊ยะ,\shake{4}
+<0357> \ และลูกเตะฟาดกลับหลังของเธอก็กระแทกเข้าที่ปลายคางของหมอนั่นอย่างจัง
+<0358> เขาทรุดเข่าลงกองกับพื้น เหมือนกับเพื่อนอีกคนเปี๊ยบ
+<0359> \{智代}ฟู่...
+<0360> โทโมโยะหยิบหัวหมีขึ้นมาสวมกลับเข้าไปใหม่อีกครั้ง
+<0361> \{風子}ฟูโกะ... 
+<0362> มาช่วยไม่ทันเวลาจนได้
+<0363> \{風子}ไม่สิ ถ้าฟูโกะต้องไปสู้กับอะไรแบบนั้นล่ะก็ คงจบไม่สวยแน่ๆ ค่ะ!
+<0364> \{風子}ถ้าอย่างนั้น ขอตัวนะคะ
 <0365> \{クマ}......
-<0366> ...It looked cool, but only for a second.
-<0367> \{\l{A}}Ah, um...
-<0368> Furukawa's the only one baffled in this situation.
-<0369> The girl's the only one baffled in this situation.
-<0370> She must be thinking it's all her fault something terrible happened.
-<0371> \{\m{B}}Don't worry about it. These guys were only attacked because this bear's just that hot-blooded.
-<0372> I can sense a gaze on me that seems to ask "What's that supposed to mean?"
-<0373> \{\l{A}}Is that so...
-<0374> \{\l{A}}They were kind of bothering me... so thanks for helping me.
-<0375> \{\l{A}}Thank you very much.
-<0376> She lowers her head toward the bear.
-<0377> Tomoyo softly strokes her head, as if to say "Don't worry about it."
-<0378> \{\l{A}}Ehehe.
-<0379> I don't really care, but you know Tomoyo's actually the junior here, right?
-<0380> \{\m{B}}Furukawa, did you come here alone?
-<0381> \{\m{B}}Did you come here alone?
-<0382> \{\l{A}}Um... is that strange?
-<0383> \{\m{B}}Well, no, it's not strange, but...
-<0384> Given her personality, it probably took lots of courage to come to an event like this.
-<0385> So she is probably doing her best, in her own way.
-<0386> \{\m{B}}You've been coming to school every day, right?
-<0387> \{\l{A}}Yes, I'm keeping at it.
-<0388> \{\m{B}}It's important that you don't get discouraged on that.
-<0389> \{\m{B}}I'm sure if you keep at it just like you're doing right now, you'll be able to make lots of friends.
-<0390> \{\l{A}}Yes, I'll do my best.
-<0391> Tomoyo pulls on my shirt.
-<0392> People are starting to gather again because of that ruckus just now.
-<0393> \{声}Hey, apparently this time that bear's having a street fight over here!
-<0394> She's ended up being quite the show.
-<0395> \{\m{B}}Well, we have to get going now, so you'd better get going too.
-<0396> \{\l{A}}Yes, thanks for everything.
-<0397> \{\m{B}}And also, don't stand around daydreaming too much.
-<0398> \{\m{B}}Since you're pretty cute and all.
-<0399> \{\l{A}}Huh?
-<0400> Tomoyo and I start running.
-<0401> However, someone suddenly grabs my arm.
-<0402> \{\m{B}}How persistent can you be?!
-<0403> Thinking it's another one of those guys we wiped the floor with earlier, I shake it off.
-<0404> \{声}It's just me.
-<0405> When I do, I hear a large voice that rings out over the sound of the crowd.
-<0406> When I look back, standing there is Misae-san.
-<0407> \{\m{B}}What, so it's just you, Misae-san...? Is there something you want?
-<0408> \{美佐枝}Say... I can't find him again. Could you help me look?
-<0409> \{\m{B}}Your cat?
-<0410> \{美佐枝}Yes.
-<0411> \{美佐枝}Sunohara's passed out over at the dorm, so it seems you've come here alone, right?
-<0412> The bear standing next to me with her arms folded apparently looks like she's not with me.
-<0413> \{美佐枝}Come on, please?
-<0414> Well, even if you say that...
-<0415> Help
-<0416> Refuse
-<0417> \{\m{B}}Is it all right if we help find this person's cat?
-<0418> I whisper into the bear's ear.
-<0419> She nods deeply.
-<0420> I totally thought she was going to be reluctant here, so that unhesitating response was a surprise.
-<0421> \{美佐枝}Oh, so this bear is a friend of yours?
-<0422> \{\m{B}}Pretty much.
-<0423> \{美佐枝}It's not Sunohara, though... Right?
-<0424> \{\m{B}}Well, does it really matter?
-<0425> She'd probably make fun of me if she found out I was accompanied by a girl, so I'll just tell a little white lie.
-<0426> \{\m{B}}So, why're you searching inside the school building?
-<0427> \{美佐枝}Since I chased it all the way to the school gates.
-<0428> \{\m{B}}So you mean he just plain ran away from you again.
-<0429> \{\m{B}}Have you considered that maybe he hates you?
-<0430> \{美佐枝}Aah... I wonder...
-<0431> \{美佐枝}It's not like I'd even mind that much, even if he disappeared right now...
-<0432> \{美佐枝}But we've been together for so long, and he's always been there in my room...
-<0433> \{美佐枝}It's not like he's got any chance of winning if he ever got into a fight with another stray. So wouldn't it be horrible if he got killed trying to do something like that?
-<0434> \{美佐枝}After coming this far, I just feel I should be taking care of him.
-<0435> \{\m{B}}I don't think he'd die or anything, though...
-<0436> \{\m{B}}Well, whatever. Let's go search.
-<0437> Just as I'm about to ask where we should start searching, a cat appears out of nowhere, carried by the scruff of its neck.
+<0366> ...เมื่อกี้ดูเท่ชะมัด แต่มันก็แค่เสี้ยววินาทีเดียวล่ะนะ
+<0367> \{\l{A}}เอ่อ คือว่า...
+<0368> ฟุรุคาวะเป็นคนเดียวที่ยืนงุนงงทำตัวไม่ถูกกับสถานการณ์ตรงหน้า
+<0369> เด็กสาวคนนั้นเป็นคนเดียวที่ยืนงุนงงทำตัวไม่ถูกกับสถานการณ์ตรงหน้า
+<0370> เธอคงกำลังคิดว่าเรื่องเลวร้ายทั้งหมดนี้เกิดขึ้นเพราะเป็นความผิดของเธอแน่ๆ
+<0371> \{\m{B}}ไม่ต้องคิดมากหรอก เจ้าพวกนี้โดนเล่นงานก็เพราะว่าเจ้าหมีตัวนี้มันเลือดร้อนเกินไปต่างหากล่ะ
+<0372> ผมสัมผัสได้ถึงสายตาที่จ้องมองมาราวกับจะถามว่า "พูดจาแบบนั้นหมายความว่าไงยะ?"
+<0373> \{\l{A}}อย่างนั้นเหรอคะ...
+<0374> \{\l{A}}พวกนั้นตามตื๊อฉันอยู่พอดีเลยค่ะ... ขอบคุณมากเลยนะคะที่ช่วย
+<0375> \{\l{A}}ขอบคุณมากจริงๆ ค่ะ
+<0376> เธอก้มหัวขอบคุณเจ้าหมี
+<0377> โทโมโยะลูบหัวเธอเบาๆ ราวกับจะบอกว่า "ไม่ต้องเป็นห่วงหรอก"
+<0378> \{\l{A}}เอะเฮะเฮะ
+<0379> ผมก็ไม่ได้อยากจะขัดหรอกนะ แต่รู้ตัวรึเปล่าว่าจริงๆ แล้วโทโมโยะเป็นรุ่นน้องน่ะ?
+<0380> \{\m{B}}ฟุรุคาวะ เธอมาคนเดียวเหรอ?
+<0381> \{\m{B}}เธอมาคนเดียวเหรอ?
+<0382> \{\l{A}}เอ่อคือ... มันดูแปลกเหรอคะ?
+<0383> \{\m{B}}เปล่าหรอก ไม่ได้แปลกอะไรหรอก แต่...
+<0384> เมื่อดูจากนิสัยของเธอแล้ว การจะกล้ามาร่วมงานแบบนี้คงต้องใช้ความกล้าหาญอย่างมากเลยทีเดียว
+<0385> เพราะงั้นเธอคงกำลังพยายามอย่างเต็มที่ในแบบของเธออยู่สินะ
+<0386> \{\m{B}}ช่วงนี้มาโรงเรียนทุกวันเลยใช่มั้ยล่ะ?
+<0387> \{\l{A}}ค่ะ ฉันยังคงพยายามอยู่เรื่อยๆ ค่ะ
+<0388> \{\m{B}}สำคัญที่สุดคืออย่าเพิ่งท้อแท้ไปซะก่อนนะ
+<0389> \{\m{B}}ฉันเชื่อว่าถ้าเธอพยายามต่อไปแบบตอนนี้เรื่อยๆ เดี๋ยวก็หาเพื่อนได้เยอะแยะเองแหละ
+<0390> \{\l{A}}ค่ะ ฉันจะพยายามนะคะ
+<0391> โทโมโยะดึงชายเสื้อของผมเบาๆ
+<0392> ผู้คนเริ่มทยอยมารวมตัวกันอีกครั้งเพราะความวุ่นวายเมื่อครู่นี้
+<0393> \{声}เฮ้ย คราวนี้ดูเหมือนคุณหมีจะมีเรื่องชกต่อยแถวนี้ว่ะ!
+<0394> สุดท้ายเธอก็กลายเป็นจุดเด่นจนคนมุงดูจนได้
+<0395> \{\m{B}}พวกเราคงต้องรีบไปแล้วล่ะ เธอก็รีบไปได้แล้วนะ
+<0396> \{\l{A}}ค่ะ ขอบคุณสำหรับทุกอย่างเลยนะคะ
+<0397> \{\m{B}}แล้วก็ อย่ามัวแต่ยืนเหม่อลอยให้มากนักล่ะ
+<0398> \{\m{B}}เพราะเธอน่ะน่ารักไม่เบาเลยนะจะบอกให้
+<0399> \{\l{A}}เอ๊ะ?
+<0400> ผมกับโทโมโยะเริ่มออกวิ่ง
+<0401> แต่ทว่า จู่ๆ ก็มีใครบางคนคว้าแขนของผมไว้
+<0402> \{\m{B}}จะตื๊อไปถึงไหนกันฟะ?!
+<0403> ด้วยความที่คิดว่าเป็นพวกที่โดนจัดการเมื่อกี้ตามมาเอาคืน ผมจึงสะบัดแขนออกทันที
+<0404> \{声}ฉันเอง
+<0405> พอผมหันไป ก็ได้ยินเสียงดังฟังชัดก้องกังวานทะลุผ่านเสียงอึกทึกของฝูงชน
+<0406> คนที่ยืนอยู่ตรงนั้นคือคุณมิซาเอะนั่นเอง
+<0407> \{\m{B}}อะไรกัน ที่แท้ก็คุณมิซาเอะเองหรอกเหรอครับ...? มีธุระอะไรเหรอครับ?
+<0408> \{美佐枝}นี่... ฉันหาเจ้าหมอนั่นไม่เจออีกแล้วล่ะ ช่วยฉันหาหน่อยได้มั้ย?
+<0409> \{\m{B}}แมวของคุณเหรอครับ?
+<0410> \{美佐枝}ใช่แล้ว
+<0411> \{美佐枝}สึโนฮาระสลบเหมือดอยู่ที่หอพัก ดูเหมือนเธอจะมาคนเดียวใช่มั้ยล่ะ?
+<0412> เจ้าหมีที่ยืนกอดอกอยู่ข้างๆ ผม ดูเหมือนจะทำให้เธอมองว่าไม่ได้มาด้วยกันสินะ
+<0413> \{美佐枝}เอาน่า ช่วยหน่อยเถอะนะ?
+<0414> ถึงจะพูดแบบนั้นก็เถอะนะ...
+<0415> ช่วยหา
+<0416> ปฏิเสธ
+<0417> \{\m{B}}ถ้าพวกเราจะช่วยหาแมวให้คนคนนี้ จะเป็นอะไรมั้ย?
+<0418> ผมกระซิบข้างหูของเจ้าหมี
+<0419> เธอพยักหน้าตอบรับอย่างหนักแน่น
+<0420> ผมนึกว่าเธอจะไม่ยอมซะอีก การที่เธอตอบรับทันทีโดยไม่ลังเลเลยแบบนี้ทำให้ผมประหลาดใจอยู่เหมือนกัน
+<0421> \{美佐枝}อ้าว เจ้าหมีนี่เป็นเพื่อนของเธอหรอกเหรอ?
+<0422> \{\m{B}}ก็ประมาณนั้นแหละครับ
+<0423> \{美佐枝}คงไม่ใช่สึโนฮาระหรอกนะ... ใช่มั้ย?
+<0424> \{\m{B}}จะเป็นใครก็ช่างเถอะครับ ว่าแต่จะไปหาที่ไหนล่ะ?
+<0425> ถ้าเธอรู้ว่าผมมาเที่ยวงานกับผู้หญิง คงโดนแซวไม่หยุดแน่ๆ ผมเลยเลือกที่จะโกหกสีขาวไปคำโต
+<0426> \{\m{B}}แล้วทำไมถึงมาหาข้างในอาคารเรียนล่ะครับ?
+<0427> \{美佐枝}ก็ฉันวิ่งไล่ตามมันมาจนถึงหน้าประตูโรงเรียนเลยน่ะสิ
+<0428> \{\m{B}}แปลว่ามันวิ่งหนีคุณออกมาอีกแล้วสินะครับ
+<0429> \{\m{B}}เคยคิดบ้างมั้ยครับว่าบางทีมันอาจจะเกลียดคุณก็ได้นะ?
+<0430> \{美佐枝}อา... นั่นสินะ...
+<0431> \{美佐枝}ถึงมันจะหายไปตอนนี้ ฉันก็ไม่ได้คิดอะไรมากหรอกนะ...
+<0432> \{美佐枝}แต่พวกเราอยู่ด้วยกันมานานมากแล้ว แถมมันก็อยู่ที่ห้องของฉันมาโดยตลอด...
+<0433> \{美佐枝}ถ้ามันต้องไปสู้กับพวกแมวจรจัดตัวอื่น มันไม่มีทางเอาชนะได้หรอก ถ้าโดนแมวตัวอื่นฆ่าตายขึ้นมา มันคงจะน่าสงสารแย่เลยใช่มั้ยล่ะ?
+<0434> \{美佐枝}ไหนๆ ก็ดูแลกันมาถึงขนาดนี้แล้ว ฉันก็รู้สึกว่าควรจะรับผิดชอบดูแลมันต่อไปให้ดีน่ะ
+<0435> \{\m{B}}ผมว่ามันคงไม่ถึงกับตายหรอกมั้งครับ...
+<0436> \{\m{B}}เอาเถอะ ช่างมันเถอะครับ พวกเราไปช่วยกันหาดีกว่า
+<0437> ในขณะที่ผมกำลังจะถามว่าควรเริ่มหาจากตรงไหน จู่ๆ ก็มีแมวตัวหนึ่งโผล่มาตรงหน้า โดยถูกหิ้วคอมาโตงเตง
 <0438> \{クマ}...
-<0439> It's Tomoyo.
-<0440> \{\m{B}}Damn, you're pretty quick!
-<0441> \{\m{B}}But that's not the one.
-<0442> The cat Tomoyo had caught was just another stray cat you could find anywhere.
-<0443> \{美佐枝}It's a tabby. The cat I'm looking for, I mean.
+<0439> โทโมโยะนั่นเอง
+<0440> \{\m{B}}ให้ตายสิ เร็วเป็นบ้าเลยนะเนี่ย!
+<0441> \{\m{B}}แต่ว่า ตัวนี้ไม่ใช่แฮะ
+<0442> แมวที่โทโมโยะจับมาเป็นแค่แมวจรจัดธรรมดาๆ ที่หาได้ทั่วไป
+<0443> \{美佐枝}มันเป็นแมวลายสลิดน่ะจ้ะ ตัวที่ฉันกำลังตามหาอยู่น่ะ
 <0444> \{クマ}...
-<0445> She crouches and lets the cat go, and then immediately gets back up and dashes away.
-<0446> That is one incredibly agile bear.
-<0447> \{美佐枝}I don't know who that is, but it's quite a strong helper.
-<0448> It looks like things'll be fine even if we don't do anything.
-<0449> The bear stands in front of a classroom and beckons us over.
-<0450> Apparently he's in the classroom.
-<0451> The face of the bear looks as calm as ever, but its shoulders are heaving up and down furiously.
-<0452> \{\m{B}}You really gave it your all in searching, didn't you?
-<0453> \{美佐枝}Really, it's a very nice thing to do for a total stranger like me.
+<0445> เธอย่อตัวลงปล่อยแมวไป จากนั้นก็ลุกขึ้นยืนแล้ววิ่งปราดออกไปทันที
+<0446> เป็นหมีที่ว่องไวปราดเปรียวอย่างเหลือเชื่อจริงๆ
+<0447> \{美佐枝}ไม่รู้หรอกนะว่าเป็นใคร แต่เป็นผู้ช่วยที่พึ่งพาได้ยอดเยี่ยมจริงๆ เลยนะเนี่ย
+<0448> ดูท่าแล้ว ต่อให้พวกเราไม่ทำอะไร ทุกอย่างก็น่าจะเรียบร้อยดีนะเนี่ย
+<0449> เจ้าหมียืนอยู่หน้าห้องเรียนห้องหนึ่งแล้วกวักมือเรียกพวกเรา
+<0450> ดูเหมือนมันจะอยู่ในห้องเรียนห้องนั้น
+<0451> แม้ว่าหน้ากากหมีจะดูสงบนิ่งเหมือนเดิม แต่ช่วงไหล่กลับกระเพื่อมขึ้นลงอย่างรุนแรงด้วยความเหนื่อยหอบ
+<0452> \{\m{B}}ทุ่มเทหาแบบสุดชีวิตเลยสินะเนี่ย?
+<0453> \{美佐枝}จริงๆ เลยนะ อุตส่าห์ช่วยคนแปลกหน้าอย่างฉันขนาดนี้ เป็นเด็กดีจังเลย
 <0454> \{クマ}...
-<0455> \{美佐枝}Ah, could it be... We know each other?
-<0456> The bear's body faces toward the window.
-<0457> And then she points her thumb over her shoulder to the classroom, as if to say, "Just get going, already."
-<0458> \{美佐枝}A bear of few words, huh...
-<0459> \{美佐枝}Although I do feel now I've met you somewhere.
-<0460> \{美佐枝}You're a girl, aren't you?
-<0461> \{\m{B}}Come on, Misae-san. The cat'll run away if we don't go and catch it quickly.
-<0462> I don't know what made her guess that it's a girl, but I try urging her on so she won't find out.
-<0463> \{美佐枝}Ah, you're right.
-<0464> Misae-san enters the classroom, and I follow after her.
-<0465> The classroom is empty.
-<0466> I can hear distant, boisterous noises from outside. The room itself though, is completely silent, as if abandoned.
-<0467> \{美佐枝}...Is he here?
-<0468> \{\m{B}}Dunno...
-<0469> She crouches and looks around the floor.
-<0470> \{\m{B} & Misae}Ah, there he is.
-<0471> We both call out at the same time.
-<0472> He's curled up asleep at the far end of the room.
-<0473> Weaving our way through the desks, we approach him.
-<0474> \{美佐枝}Aah... I really wonder what this little guy came all the way here for.
-<0475> The cat, noticing Misae-san, lifts his head.
-<0476> \{美佐枝}Hey, hey.
-<0477> Misae-san beckons him over.
-<0478> The cat kneads his paws on her hand a couple times.
-<0479> \{美佐枝}Don't play around, come on, come here.
-<0480> Misae-san opens both her arms, but he won't come up and jump onto her chest.
-<0481> All he does is chase the tip of her finger around for a bit.
-<0482> \{美佐枝}Aah, come on, what are you so unhappy about...
-<0483> \{美佐枝}Have you started not liking being with me?
-<0484> \{\m{B}}(I guess my business is finished here...)
-<0485> With Misae-san still talking to the cat, I leave the classroom.
-<0486> \{美佐枝}Hey, hey.
-<0487> Misae-san beckons him over.
-<0488> The cat kneads his paws on her hand a couple times.
-<0489> \{美佐枝}Don't play around, come on, come here.
-<0490> Misae-san opens both her arms, but he won't come up and jump onto her chest.
-<0491> All he does is chase the tip of her finger around for a bit.
-<0492> \{美佐枝}Aah, come on, what are you so unhappy about...
-<0493> \{美佐枝}Have you started not liking being with me?
+<0455> \{美佐枝}อ๊ะ หรือว่า... พวกเราเคยรู้จักกันมาก่อนเหรอจ๊ะ?
+<0456> ตัวของเจ้าหมีหันหน้าเข้าหาหน้าต่าง
+<0457> จากนั้นเธอก็ใช้นิ้วโป้งชี้ข้ามไหล่ไปที่ห้องเรียน ราวกับจะบอกว่า "รีบๆ เข้าไปได้แล้วน่า"
+<0458> \{美佐枝}เป็นหมีที่พูดน้อยจังเลยน้า...
+<0459> \{美佐枝}แต่ฉันรู้สึกเหมือนเคยเจอเธอที่ไหนมาก่อนจริงๆ นะ
+<0460> \{美佐枝}เธอเป็นผู้หญิงใช่มั้ยล่ะ?
+<0461> \{\m{B}}รีบเข้าไปเถอะครับ คุณมิซาเอะ เดี๋ยวแมวมันจะหนีไปซะก่อนนะ
+<0462> ผมไม่รู้ว่าอะไรทำให้เธอเดาออกว่าเป็นผู้หญิง แต่ผมก็รีบเร่งเร้าเธอเพื่อไม่ให้ความลับแตก
+<0463> \{美佐枝}อ๊ะ จริงด้วยสิ
+<0464> คุณมิซาเอะเดินเข้าไปในห้องเรียน และผมก็เดินตามเธอเข้าไป
+<0465> ในห้องเรียนว่างเปล่าไม่มีใครอยู่เลย
+<0466> ผมได้ยินเสียงอึกทึกครึกโครมแว่วมาจากข้างนอกไกลๆ แต่ภายในห้องนี้กลับเงียบสงัด ราวกับถูกทิ้งร้างไว้
+<0467> \{美佐枝}...มันอยู่ที่นี่เหรอ?
+<0468> \{\m{B}}ไม่รู้สิครับ...
+<0469> เธอย่อตัวลงกวาดสายตามองไปตามพื้นห้อง
+<0470> \{\m{B} & Misae}อ๊ะ อยู่นั่นไง
+<0471> พวกเราส่งเสียงขึ้นมาพร้อมกันโดยไม่ได้นัดหมาย
+<0472> มันนอนขดตัวหลับปุ๋ยอยู่ที่มุมห้องด้านในสุด
+<0473> พวกเราเดินลัดเลาะผ่านโต๊ะเรียนเข้าไปหามัน
+<0474> \{美佐枝}โธ่เอ๊ย... ฉันอยากรู้จริงๆ เลยว่าเจ้าตัวเล็กนี่ดั้นด้นมาถึงที่นี่ทำไมกันนะ
+<0475> พอสังเกตเห็นคุณมิซาเอะ เจ้าแมวก็เงยหน้าขึ้นมา
+<0476> \{美佐枝}นี่แน่ะ มานี่เร็ว
+<0477> คุณมิซาเอะกวักมือเรียกมัน
+<0478> เจ้าแมวยกอุ้งเท้านวดลงบนมือของเธอสองสามที
+<0479> \{美佐枝}อย่าเล่นตัวสิ มานี่เร็ว เข้ามาหาหน่อย
+<0480> คุณมิซาเอะอ้าแขนทั้งสองข้างออก แต่มันกลับไม่ยอมกระโดดเข้าสู่อ้อมอกของเธอ
+<0481> สิ่งที่มันทำมีแค่วิ่งไล่ตามปลายนิ้วของเธอไปมานิดหน่อยเท่านั้น
+<0482> \{美佐枝}โธ่เอ๊ย เป็นอะไรไปล่ะเนี่ย ไม่พอใจอะไรของแกหืม...
+<0483> \{美佐枝}เริ่มไม่อยากอยู่กับฉันแล้วงั้นเหรอ?
+<0484> \{\m{B}}(ธุระของฉันคงหมดแค่นี้แล้วล่ะนะ...)
+<0485> ปล่อยให้คุณมิซาเอะคุยกับแมวต่อไป ผมจึงเดินออกจากห้องเรียนมา
+<0486> \{美佐枝}นี่แน่ะ มานี่เร็ว
+<0487> คุณมิซาเอะกวักมือเรียกมัน
+<0488> เจ้าแมวยกอุ้งเท้านวดลงบนมือของเธอสองสามที
+<0489> \{美佐枝}อย่าเล่นตัวสิ มานี่เร็ว เข้ามาหาหน่อย
+<0490> คุณมิซาเอะอ้าแขนทั้งสองข้างออก แต่มันกลับไม่ยอมกระโดดเข้าสู่อ้อมอกของเธอ
+<0491> สิ่งที่มันทำมีแค่วิ่งไล่ตามปลายนิ้วของเธอไปมานิดหน่อยเท่านั้น
+<0492> \{美佐枝}โธ่เอ๊ย เป็นอะไรไปล่ะเนี่ย ไม่พอใจอะไรของแกหืม...
+<0493> \{美佐枝}เริ่มไม่อยากอยู่กับฉันแล้วงั้นเหรอ?
 <0494> \{\m{B}}...
-<0495> At that moment, I felt like I could hear the cat's voice.
-<0496> Not a meow, but its "thoughts."
-<0497> It was a strange feeling.
-<0498> \{美佐枝}Aah, come on. Let's go home, okay?
-<0499> Misae-san grabs the cat by the scruff with her other hand.
-<0500> \{\m{B}}Say, Misae-san.
-<0501> \{\m{B}}Why don't you play with him like that for a bit?
-<0502> \{美佐枝}Huh? Why?
-<0503> \{\m{B}}Well, I don't really know, but...
-<0504> \{\m{B}}I feel like I heard that it's fun.
-<0505> \{美佐枝}Huh? And who said that?
-<0506> \{\m{B}}This guy.
-<0507> \{美佐枝}Don't be silly, this little guy is a cat.
-<0508> \{\m{B}}Of course, I know that.
-<0509> \{\m{B}}But I heard it.
-<0510> \{\m{B}}Say... Misae-san.
-<0511> \{美佐枝}What is it?
-<0512> \{\m{B}}Didn't you promise something?
-<0513> \{美佐枝}Promise what? And to who?
-<0514> \{\m{B}}Well...
-<0515> I think deeply, frantically trying to recover the emotions instilled in that feeling I had just now.
+<0495> ในชั่วพริบตานั้น ผมรู้สึกราวกับได้ยินเสียงของเจ้าแมวตัวนั้น
+<0496> ไม่ใช่เสียงร้องเหมียวๆ แต่เป็น "ความคิด" ของมัน
+<0497> มันเป็นความรู้สึกที่แปลกประหลาดมาก
+<0498> \{美佐枝}โธ่เอ๊ย เอาน่า กลับบ้านกันเถอะนะ นะ?
+<0499> คุณมิซาเอะใช้มืออีกข้างจับหนังคอของเจ้าแมวไว้
+<0500> \{\m{B}}นี่ คุณมิซาเอะครับ
+<0501> \{\m{B}}ลองเล่นกับมันแบบนั้นต่อไปอีกสักพักไม่ได้เหรอครับ?
+<0502> \{美佐枝}หืม? ทำไมล่ะ?
+<0503> \{\m{B}}คือผมเองก็ไม่ค่อยแน่ใจหรอกนะครับ แต่ว่า...
+<0504> \{\m{B}}ผมรู้สึกเหมือนได้ยินว่ามันกำลังสนุกอยู่น่ะครับ
+<0505> \{美佐枝}เอ๊ะ? แล้วใครเป็นคนพูดล่ะ?
+<0506> \{\m{B}}เจ้าหมอนี่ครับ
+<0507> \{美佐枝}อย่ามาพูดเพ้อเจ้อหน่อยเลยน่า เจ้าตัวเล็กนี่เป็นแมวนะ
+<0508> \{\m{B}}เรื่องนั้นผมรู้อยู่แล้วล่ะครับ
+<0509> \{\m{B}}แต่ผมได้ยินจริงๆ นะครับ
+<0510> \{\m{B}}นี่... คุณมิซาเอะครับ
+<0511> \{美佐枝}อะไรเหรอ?
+<0512> \{\m{B}}คุณเคยสัญญาอะไรไว้รึเปล่าครับ?
+<0513> \{美佐枝}สัญญาอะไร? แล้วสัญญากับใครล่ะ?
+<0514> \{\m{B}}คือว่า...
+<0515> ผมครุ่นคิดอย่างหนัก พยายามเค้นความรู้สึกและอารมณ์ที่แฝงอยู่ในความรู้สึกเมื่อครู่นี้ออกมา
 <0516> \{\m{B}}...
-<0517> As I go silent, the clamor from outside becomes louder.
-<0518> Ah... I see. Today is...
-<0519> \{\m{B}}The Founder's Festival.
-<0520> That's the answer that comes to mind.
-<0521> \{\m{B}}It was a promise that you'd go to the Founder's Festival with someone.
-<0522> \{美佐枝}Huh...?
-<0523> \{\m{B}}And so it was almost like that promise was fulfilled, and he's really glad...
-<0524> \{\m{B}}I heard a voice saying he's enjoying it.
-<0525> \{\m{B}}That it may have taken a long time, but you've finally managed to make good on that promise.
+<0517> เมื่อผมเงียบลง เสียงจอแจจากข้างนอกก็แว่วดังชัดขึ้น
+<0518> อ๊ะ... เข้าใจแล้ว วันนี้คือ...
+<0519> \{\m{B}}งานเทศกาลก่อตั้งโรงเรียน
+<0520> นั่นคือคำตอบที่ผุดขึ้นมาในหัวของผม
+<0521> \{\m{B}}มันเป็นสัญญาที่ว่าจะไปงานเทศกาลก่อตั้งโรงเรียนด้วยกันกับใครบางคนน่ะครับ
+<0522> \{美佐枝}เอ๊ะ...?
+<0523> \{\m{B}}และตอนนี้ก็เหมือนกับว่าสัญญานั้นได้เป็นจริงแล้ว มันก็เลยดีใจมากๆ...
+<0524> \{\m{B}}ผมได้ยินเสียงที่บอกว่ามันกำลังสนุกมากเลยล่ะครับ
+<0525> \{\m{B}}ถึงแม้มันอาจจะใช้เวลานานมาก แต่ในที่สุดคุณก็สามารถทำตามสัญญานั้นได้แล้ว
 <0526> \{美佐枝}...
-<0527> \{美佐枝}Other than that...
-<0528> \{美佐枝}Did he say anything else...?
-<0529> \{\m{B}}Yeah...
-<0530> \{\m{B}}I only heard him for a moment.
-<0531> The cat continues kneading his paws on Misae-san, who's sitting there dumbfounded.
-<0532> It looked like he's entranced in playing, and it's all he's thinking about.
-<0533> As if that promise had been everything to him.
-<0534> \{美佐枝}Aah... I don't remember promising something like that to a cat, though...
-<0535> \{美佐枝}But, well...
-<0536> \{美佐枝}I guess I'll play with him today.
-<0537> \{美佐枝}Really... 
-<0538> He's such a burden.
-<0539> I leave Misae-san, who's still messing about with the cat, in the empty classroom...
-<0540> And leave the room.
-<0541> \{\m{B}}Thanks for helping out.
-<0542> I say my thanks to Tomoyo, who's still standing in the hallway.
-<0543> \{\m{B}}Are you still doing fine on time?
+<0527> \{美佐枝}นอกจากเรื่องนั้นแล้ว...
+<0528> \{美佐枝}เจ้าหมอนั่นได้พูดอะไรอีกมั้ย...?
+<0529> \{\m{B}}เอ่อ...
+<0530> \{\m{B}}ผมได้ยินแค่ชั่วพริบตาเดียวเท่านั้นเองครับ
+<0531> เจ้าแมวยังคงเอาอุ้งเท้านวดลงบนมือของคุณมิซาเอะที่นั่งนิ่งอึ้งอยู่อย่างนั้น
+<0532> ดูราวกับว่ามันกำลังเพลิดเพลินกับการเล่นจนลืมทุกสิ่งทุกอย่างไปหมด
+<0533> ราวกับว่าสัญญานั้นคือทุกสิ่งทุกอย่างในชีวิตของมัน
+<0534> \{美佐枝}เฮ้อ... ฉันจำไม่ได้เลยนะ ว่าเคยไปสัญญาอะไรแบบนั้นไว้กับแมวน่ะ...
+<0535> \{美佐枝}แต่ก็นะ เอาเถอะ...
+<0536> \{美佐枝}วันนี้ฉันยอมเล่นเป็นเพื่อนมันสักวันก็ได้
+<0537> \{美佐枝}จริงๆ เลยนะ... 
+<0538> เป็นตัวภาระจริงๆ เลย
+<0539> ผมปล่อยให้คุณมิซาเอะหยอกล้อกับแมวต่อไปในห้องเรียนที่ว่างเปล่านั้น...
+<0540> แล้วเดินก้าวออกจากห้องมา
+<0541> \{\m{B}}ขอบใจนะที่ช่วย
+<0542> ผมเอ่ยขอบคุณโทโมโยะที่ยังคงยืนรออยู่ที่ระเบียงทางเดิน
+<0543> \{\m{B}}เวลายังพอไหวอยู่มั้ย?
 <0544> \{クマ}...
-<0545> She gives a small, uneasy nod.
-<0546> \{\m{B}}Let's hurry, then.
-<0547> She gives a bigger nod.
-<0548> \{\m{B}}Even if you ignore him, won't he come home eventually, anyway?
-<0549> \{美佐枝}Well, that might be true, but still...
-<0550> \{\m{B}}Well, if he doesn't come home today, I'll help you with looking for him tomorrow.
-<0551> \{美佐枝}You promise?
-<0552> \{\m{B}}Yeah, I promise.
-<0553> Finally getting through that situation, I run through the hallways with Tomoyo.
-<0554> Tomoyo and I start running.
-<0555> We finally manage to slip out of the crowd of the school building.
+<0545> เธอพยักหน้าตอบรับเบาๆ อย่างไม่ค่อยมั่นใจนัก
+<0546> \{\m{B}}งั้นพวกเรารีบไปกันเถอะ
+<0547> เธอพยักหน้าตอบรับให้ชัดเจนขึ้น
+<0548> \{\m{B}}ถึงคุณจะปล่อยมันไว้ เดี๋ยวสุดท้ายมันก็กลับบ้านไปเองไม่ใช่เหรอครับ?
+<0549> \{美佐枝}มันก็อาจจะจริงอย่างที่เธอว่า แต่ว่านะ...
+<0550> \{\m{B}}เอาเถอะ ถ้าวันนี้มันยังไม่ยอมกลับบ้าน พรุ่งนี้ผมจะช่วยออกตามหามันอีกแรงก็แล้วกันครับ
+<0551> \{美佐枝}สัญญานะ?
+<0552> \{\m{B}}ครับ สัญญาครับ
+<0553> ในที่สุดก็หลุดพ้นจากสถานการณ์นั้นมาได้ ผมจึงวิ่งไปตามระเบียงทางเดินพร้อมกับโทโมโยะ
+<0554> ผมกับโทโมโยะเริ่มออกวิ่ง
+<0555> ในที่สุดพวกเราก็สามารถแทรกตัวหลุดพ้นจากฝูงชนในอาคารเรียนออกมาได้สำเร็จ
 <0556> \{クマ}...
-<0557> Tomoyo gives a few hard tugs on the edge of my shirt.
-<0558> \{\m{B}}What's wrong?
-<0559> She points at the refreshment booth right next to us.
-<0560> It's selling ice cream.
-<0561> \{\m{B}}You want to eat ice cream?
-<0562> She nods deeply.
-<0563> \{\m{B}}You want to eat some together?
-<0564> *Nod*
+<0557> โทโมโยะกระตุกชายเสื้อของผมแรงๆ สองสามครั้ง
+<0558> \{\m{B}}มีอะไรเหรอ?
+<0559> เธอชี้ไปที่ซุ้มขายของกินที่อยู่ข้างๆ พวกเรา
+<0560> มันเป็นซุ้มขายไอศกรีม
+<0561> \{\m{B}}อยากกินไอศกรีมเหรอ?
+<0562> เธอพยักหน้าตอบรับอย่างหนักแน่น
+<0563> \{\m{B}}อยากกินด้วยกันเหรอ?
+<0564> *พยักหน้า*
 <0565> \{クマ}...
-<0566> \{\m{B}}Am I buying?
-<0567> *Nod*
-<0568> \{\m{B}}Why, you... Man, it's a pretty nasty situation to be in, having to buy ice cream for both myself and a bear...
+<0566> \{\m{B}}ฉันเป็นคนเลี้ยงสินะ?
+<0567> *พยักหน้า*
+<0568> \{\m{B}}ยัยนี่... ให้ตายสิ การต้องมาเลี้ยงไอศกรีมให้ทั้งตัวเองแล้วก็หมีเนี่ย มันเป็นสถานการณ์ที่ดูพิลึกพิลั่นชะมัด...
 <0569> \{クマ}...
-<0570> \{\m{B}}Yeah, I get it. Don't look at me with those enthusiastic eyes.
-<0571> \{\m{B}}Hey, I'd like two ice creams, please.
-<0572> I say this to the person tending the shop.
-<0573> \{店員}We have chocolate, vanilla, strawberry, and melon. Which one would you like?
-<0574> \{\m{B}}She asks.
+<0570> \{\m{B}}เออๆ รู้แล้วน่า อย่ามองฉันด้วยสายตาเป็นประกายวิบวับแบบนั้นสิ
+<0571> \{\m{B}}นี่ครับ ขอไอศกรีมสองที่ครับ
+<0572> ผมสั่งคนขายที่ดูแลซุ้ม
+<0573> \{店員}มีรสช็อกโกแลต วานิลลา สตรอว์เบอร์รี แล้วก็เมลอนค่ะ รับรสไหนดีคะ?
+<0574> \{\m{B}}เขาถามมาน่ะ
 <0575> \{クマ}...
-<0576> \{\m{B}}Vanilla?
-<0577> She shakes her head.
-<0578> \{\m{B}}Chocolate?
-<0579> *Shake* *Shake*
-<0580> \{\m{B}}Come on, just say it!
+<0576> \{\m{B}}วานิลลามั้ย?
+<0577> เธอส่ายหัว
+<0578> \{\m{B}}ช็อกโกแลตล่ะ?
+<0579> *ส่ายหัว* *ส่ายหัว*
+<0580> \{\m{B}}โธ่เอ๊ย พูดออกมาเลยสิเฟ้ย!
 <0581> \{クマ}...
-<0582> The bear comes close and embraces me.
-<0583> \{クマ}...Strawberry, of course!
-<0584> \{\m{B}}What's this "of course"? It's the first I've heard of it!
-<0585> I distance myself from the bear and face the shop attendant once more.
-<0586> \{\m{B}}Vanilla and strawberry.
-<0587> \{店員}That makes 200 yen for the both of them.
-<0588> \{\m{B}}That's pretty expensive...
-<0589> I exchange a bill for the ice creams.
-<0590> \{\m{B}}Here you go.
-<0591> I give one of them to Tomoyo.
-<0592> \{\m{B}}Well...?
-<0593> \{\m{B}}How do you plan on eating this?
+<0582> เจ้าหมีขยับเข้ามาใกล้แล้วโผเข้ากอดผม
+<0583> \{クマ}...สตรอว์เบอร์รีอยู่แล้วสิ!
+<0584> \{\m{B}}อะไรคือ \"อยู่แล้ว\" ฟะ? ฉันเพิ่งเคยได้ยินเป็นครั้งแรกเนี่ยนะ!
+<0585> ผมผละตัวออกจากเจ้าหมีแล้วหันกลับไปหาคนขายอีกครั้ง
+<0586> \{\m{B}}เอาวานิลลากับสตรอว์เบอร์รีครับ
+<0587> \{店員}รวมทั้งหมดสองอัน 200 เยนค่ะ
+<0588> \{\m{B}}แพงเอาเรื่องแฮะ...
+<0589> ผมยื่นธนบัตรแลกกับไอศกรีม
+<0590> \{\m{B}}เอ้า นี่ของเธอ
+<0591> ผมยื่นอันหนึ่งให้โทโมโยะ
+<0592> \{\m{B}}แล้ว...?
+<0593> \{\m{B}}เธอวางแผนจะกินมันยังไงล่ะนั่น?
 <0594> \{クマ}...
-<0595> \{\m{B}}That mouth doesn't open, does it?
-<0596> Seeming troubled, she looks at her surroundings.
-<0597> Then, she grabs my arm and starts running off with me.
-<0598> When we get under the shade of a tree, she finally takes off the costume.
-<0599> Sweat is dripping from her forehead like a waterfall.
-<0600> \{智代}...Haah... haah...
-<0601> She's breathing heavily.
-<0602> \{\m{B}}You sure look like you're having an incredible amount of fun.
-<0603> \{智代}Of course I am.
-<0604> \{智代}After all is said and done, this IS a festival, after all...
-<0605> \{\m{B}}It looks to me like you're just forcing yourself to have fun, though...
-<0606> \{智代}Of course I'm not forcing myself...!
-<0607> \{\m{B}}Well, you look restless...
-<0608> \{智代}Yes... Maybe I am...
-<0609> \{智代}I mean... I've never been to this kind of thing without looking out of place.
-<0610> I think you've been looking plenty out of place already, though...
-<0611> \{智代}Not to mention... I'm not alone here this time...
-<0612> Tomoyo's hot red face turns toward me.
-<0613> I've always been happy with Tomoyo's honest confessions to me.
-<0614> I'd say that a normal person would be so embarrassed, they'd really hesitate to do so.
-<0615> Not even bothered by our ice cream melting, we kiss under the tree.
-<0616> \{智代}It really is hot, isn't it?
-<0617> \{\m{B}}You're the only one who's hot. I feel cool right now.
-<0618> \{智代}You're quite the calm one, aren't you 
+<0595> \{\m{B}}ปากนั่นมันอ้าไม่ได้ไม่ใช่เหรอ?
+<0596> เธอทำท่าทางลำบากใจพลางกวาดสายตามองไปรอบๆ
+<0597> จากนั้น เธอก็คว้าแขนผมแล้วเริ่มออกวิ่งลากผมไปด้วยกัน
+<0598> เมื่อพวกเรามาถึงใต้ร่มเงาไม้ ในที่สุดเธอก็ยอมถอดชุดมาสคอตออก
+<0599> เหงื่อไหลหยดรินจากหน้าผากของเธอราวกับสายน้ำตก
+<0600> \{智代}...แฮ่ก... แฮ่ก...
+<0601> เธอหอบหายใจอย่างหนัก
+<0602> \{\m{B}}เธอดูกำลังสนุกสุดเหวี่ยงน่าดูเลยนะเนี่ย
+<0603> \{智代}มันก็ต้องแน่อยู่แล้วสิ
+<0604> \{智代}ไม่ว่าจะยังไง ที่นี่มันก็คืองานเทศกาลนี่นา...
+<0605> \{\m{B}}แต่เท่าที่ฉันเห็น เหมือนเธอกำลังฝืนทำเป็นสนุกมากกว่านะ...
+<0606> \{智代}ฉันไม่ได้ฝืนตัวเองสักหน่อยนะ...!
+<0607> \{\m{B}}ก็นะ เธอดูลุกลี้ลุกลนชอบกล...
+<0608> \{智代}อืม... ก็อาจจะจริงอย่างที่นายว่า...
+<0609> \{智代}ก็คือว่า... ฉันไม่เคยมางานแบบนี้โดยที่ไม่รู้สึกว่าตัวเองแปลกแยกจากคนอื่นเลยสักครั้งนี่นา
+<0610> ผมว่าการแต่งตัวเป็นหมีของเธอมันก็ดูแปลกแยกเกินพออยู่แล้วล่ะนะ...
+<0611> \{智代}ยิ่งไปกว่านั้น... ครั้งนี้ฉันไม่ได้มาที่นี่คนเดียวด้วย...
+<0612> ใบหน้าที่แดงก่ำและร้อนผ่าวของโทโมโยะหันมาสบตาผม
+<0613> ผมมักจะรู้สึกมีความสุขเสมอ เวลาที่โทโมโยะสารภาพความรู้สึกของเธอออกมาอย่างซื่อตรงแบบนี้
+<0614> คนปกติทั่วไปคงจะเขินอายจนลังเลที่จะพูดอะไรแบบนี้ออกมาแท้ๆ
+<0615> โดยไม่สนใจว่าไอศกรีมในมือจะละลายไปมากแค่ไหน พวกเราจูบกันใต้ร่มเงาไม้นั้น
+<0616> \{智代}มันร้อนจริงๆ เลยนะ ว่ามั้ย?
+<0617> \{\m{B}}มีแต่เธอคนเดียวต่างหากที่ร้อน ตอนนี้ฉันรู้สึกเย็นสบายดีออก
+<0618> \{智代}นายดูใจเย็นจังเลยนะ 
 <0619> ?
-<0620> \{\m{B}}Well, not really...
-<0621> I shift my gaze to the bustling crowd of people.
-<0622> Within it is a single small child.
-<0623> He bumps into the legs of the students walking around, looking at many points as if he's about to fall down.
-<0624> \{\m{B}}Look.
-<0625> \{智代}Mhm.
-<0626> Tomoyo sees it too.
-<0627> \{智代}I'll go for a bit.
-<0628> \{\m{B}}True student council president material.
-<0629> \{智代}Yes... Really, what a hopeless child.
-<0630> I wonder if she likes children.
-<0631> Almost as if taking this opportunity as a nice excuse, I puff out my chest for her.
-<0632> \{\m{B}}I'll come too.
-<0633> \{智代}No, the ice cream'll melt if you do. Please wait here.
-<0634> \{\m{B}}Really?
-<0635> \{智代}Yes. I'll be right back.
-<0636> Believing in her words, I decide to wait.
-<0637> Her long hair fluttering in the wind, she gallantly goes running over.
-<0638> She crouches down and talks to the child.
-<0639> She protects him with both arms as she does, so he won't get kicked by students passing through.
-<0640> And the child smiles back at her.
-<0641> I guess even a child that young can feel how uplifting it is to have Tomoyo so close to you.
-<0642> At the very least, I can guarantee that with her around, being in this school will be safer than any other place out there.
-<0643> Tomoyo embraces the child. She then holds him by the backside and lifts him up.
-<0644> She starts running around, weaving her way through the surging crowd.
-<0645> I bet she's looking for his parents.
-<0646> However, after a few steps, her run comes to a halt.
-<0647> Tomoyo stands stock still.
-<0648> At the end of my gaze... Several male students are weaving through the crowd in a similar way, and start approaching Tomoyo.
-<0649> From that, I can vaguely imagine what this is about.
-<0650> The bear costume lying at my feet.
-<0651> It's about why she'd been wearing that up until now.
-<0652> Even when Tomoyo ran up to the child, she ought to have been wearing this.
-<0653> If she did, she might have not been caught...
-<0654> ...by the people from the student council.
-<0655> From their exchange afterward, I can hazard a guess as to what this is all about, although I can't hear what they're saying.
-<0656> She's probably saying, "I'm making sure this child is taken to his parents."
-<0657> And in return, the student council is probably saying, "Then we'll make sure that is indeed all you do."
-<0658> When it ends, Tomoyo comes running up to me.
-<0659> She makes sure to smile for me, even as sweat is causing her hair to stick to her forehead.
+<0620> \{\m{B}}ก็ไม่ได้ขนาดนั้นหรอกน่า...
+<0621> ผมเบนสายตาไปมองฝูงชนที่กำลังเดินขวักไขว่อย่างคึกคัก
+<0622> ท่ามกลางผู้คนเหล่านั้น มีเด็กตัวเล็กๆ คนหนึ่งยืนอยู่
+<0623> เขาเดินชนเข้ากับขาของเหล่านักเรียนที่เดินผ่านไปมา ดูเหมือนพร้อมจะล้มพับลงไปได้ทุกเมื่อ
+<0624> \{\m{B}}ดูนั่นสิ
+<0625> \{智代}อื้ม
+<0626> โทโมโยะก็มองเห็นเหมือนกัน
+<0627> \{智代}ฉันขอตัวไปแป๊บหนึ่งนะ
+<0628> \{\m{B}}สมกับเป็นประธานนักเรียนตัวจริงเสียงจริง
+<0629> \{智代}ก็นะ... ช่างเป็นเด็กที่ไม่ได้เรื่องจริงๆ เลย
+<0630> ผมสงสัยจังว่าเธอชอบเด็กๆ รึเปล่านะ
+<0631> ราวกับใช้โอกาสนี้เป็นข้ออ้างที่ดี ผมจึงยืดอกเสนอตัวทันที
+<0632> \{\m{B}}ฉันไปด้วยสิ
+<0633> \{智代}ไม่ต้องหรอก ถ้าไปด้วยเดี๋ยวไอศกรีมจะละลายหมดนะ ช่วยรออยู่ตรงนี้เถอะ
+<0634> \{\m{B}}เอาจริงดิ?
+<0635> \{智代}อื้ม เดี๋ยวฉันรีบกลับมานะ
+<0636> เมื่อเชื่อในคำพูดของเธอ ผมจึงตัดสินใจยืนรอ
+<0637> เส้นผมยาวสลวยของเธอปลิวไสวไปตามสายลม ในขณะที่เธอวิ่งตรงไปข้างหน้าอย่างสง่างาม
+<0638> เธอย่อตัวลงแล้วพูดคุยกับเด็กคนนั้น
+<0639> เธอใช้แขนทั้งสองข้างโอบกั้นปกป้องเขาไว้ เพื่อไม่ให้โดนเท้าของนักเรียนที่เดินผ่านไปมาเตะเข้า
+<0640> และเด็กคนนั้นก็ส่งยิ้มตอบกลับมาให้เธอ
+<0641> แม้แต่เด็กที่ไร้เดียงสาขนาดนั้น ก็คงสัมผัสได้ถึงความอบอุ่นและรู้สึกสบายใจเมื่อได้อยู่ใกล้ชิดกับโทโมโยะ
+<0642> อย่างน้อยที่สุด ผมก็กล้ารับประกันได้เลยว่าการมีเธออยู่ตรงนี้ ทำให้โรงเรียนนี้ปลอดภัยยิ่งกว่าที่ไหนๆ ทั้งนั้น
+<0643> โทโมโยะสวมกอดเด็กคนนั้น จากนั้นก็ช้อนตัวเขาขึ้นมาอุ้มไว้
+<0644> เธอเริ่มออกวิ่ง ลัดเลาะผ่านฝูงชนที่กำลังหลั่งไหลไปมา
+<0645> ผมพนันได้เลยว่าเธอคงกำลังตามหาพ่อแม่ของเด็กอยู่แน่ๆ
+<0646> ทว่า หลังจากก้าวไปได้เพียงไม่กี่ก้าว เธอก็หยุดวิ่งลงกะทันหัน
+<0647> โทโมโยะยืนนิ่งสนิทอยู่กับที่
+<0648> ปลายสายตาของผม... มีนักเรียนชายหลายคนกำลังเดินฝ่าฝูงชนในลักษณะเดียวกัน และเริ่มมุ่งตรงเข้าไปหาโทโมโยะ
+<0649> จากภาพนั้น ผมพอจะจินตนาการออกลางๆ แล้วว่ามันคือเรื่องอะไร
+<0650> ชุดมาสคอตหมีที่วางกองอยู่แทบเท้าของผม
+<0651> มันคือเหตุผลว่าทำไมเธอถึงยอมทนใส่มันมาจนถึงเมื่อกี้นี้
+<0652> แม้กระทั่งตอนที่โทโมโยะวิ่งเข้าไปหาเด็ก เธอก็ควรจะสวมชุดนี้เอาไว้
+<0653> ถ้าเธอสวมมันไว้ เธออาจจะไม่โดนจับได้...
+<0654> ...โดยพวกสมาชิกสภานักเรียน
+<0655> จากการพูดคุยของพวกเขาหลังจากนั้น แม้ผมจะไม่ได้ยินเสียง แต่ผมก็พอจะเดาออกว่าพวกเขากำลังคุยเรื่องอะไรกันอยู่
+<0656> เธอคงกำลังพูดว่า "ฉันแค่จะพาเด็กคนนี้ไปส่งให้ถึงมือพ่อแม่ของเขาก่อนค่ะ"
+<0657> และในทางกลับกัน สภานักเรียนก็คงตอบกลับไปว่า "ถ้าอย่างนั้น พวกเราจะคอยดูแลให้แน่ใจว่าคุณจะทำแค่เรื่องนั้นจริงๆ ครับ"
+<0658> เมื่อการสนทนาสิ้นสุดลง โทโมโยะก็วิ่งกลับมาหาผม
+<0659> เธอพยายามส่งยิ้มให้ผม แม้ว่าเหงื่อจะทำให้เส้นผมเปียกชุ่มแนบติดกับหน้าผากของเธอก็ตาม
 <0660> \{\m{B}}...
-<0661> I wonder why she's able to smile like that.
-<0662> I wasn't able to figure it out.
-<0663> Because she was causing so much trouble for the people close to her.
-<0664> Betraying all their expectations, only for the likes of me.
-<0665> In my hand... \p
-<0666> the ice cream continues to melt.
+<0661> ผมสงสัยเหลือเกิน ว่าทำไมเธอถึงยังยิ้มแบบนั้นออกมาได้
+<0662> ผมไม่เข้าใจเลยสักนิด
+<0663> ทั้งที่เธอกำลังสร้างความเดือดร้อนมากมายให้กับคนรอบข้าง
+<0664> และหักหลังความคาดหวังของทุกคน เพียงเพื่อคนอย่างผม
+<0665> ในมือของผม... \p
+<0666> ไอศกรีมยังคงละลายต่อไปเรื่อยๆ

@@ -6,586 +6,586 @@
 #character 'おばちゃん'
 #character 'ことみ'
 
-<0000> Third period is over.
-<0001> Because the teacher likes to tell stupid stories, most of the break is already used up.
-<0002> I stop random students in the hallway and ask for the name and class of someone who recently returned to school.
-<0003> \{男子生徒}Oh, she's in our class. You mean Furukawa, right?
-<0004> Second person I ask has what I want.
-<0005> \{男子生徒}She's in Class B.
-<0006> After hearing that, I head to my objective.
-<0007> I head over to Class 3-B in a hurry.
-<0008> I nonchalantly look through the open door.
-<0009> I find Furukawa right away.
-<0010> Isolated from various cliques, she's sitting alone at her desk.
-<0011> \{\m{B}}Furukawa... Furukawa!
-<0012> I whisper to her.
-<0013> She notices right away and starts glancing around the room.
-<0014> \{\m{B}}Over here.
-<0015> \{古河}Oh...
-<0016> I wave to her and she walks over to me.
-<0017> \{古河}This is a surprise. How did you know my name?
-<0018> \{\m{B}}I asked one of your classmates.
-<0019> \{古河}Oh. I want to know your name, too.
-<0020> \{\m{B}}My name?
-<0021> \{古河}Yes.
+<0000> คาบที่สามจบลงแล้ว
+<0001> เพราะอาจารย์มัวแต่เล่าเรื่องไร้สาระ เวลาพักส่วนใหญ่จึงหมดไปแล้ว
+<0002> ผมหยุดถามนักเรียนที่เดินผ่านไปมาตรงระเบียงทางเดิน เพื่อถามหาชื่อและห้องเรียนของคนที่เพิ่งกลับมาเรียน
+<0003> \{男子生徒}อ๋อ คนนั้นอยู่ห้องเราเอง หมายถึงฟูรุคาวะใช่ไหม?
+<0004> คนที่สองที่ผมถามก็รู้สิ่งที่ผมอยากได้ทันที
+<0005> \{男子生徒}เธออยู่ห้องบีน่ะ
+<0006> พอได้ยินดังนั้น ผมก็มุ่งหน้าไปยังเป้าหมาย
+<0007> ผมรีบเดินไปที่ห้อง 3-B อย่างรวดเร็ว
+<0008> ผมชะโงกหน้ามองผ่านประตูที่เปิดอยู่เข้าไปอย่างแนบเนียน
+<0009> และพบฟูรุคาวะในทันที
+<0010> เธอนั่งอยู่ที่โต๊ะเพียงลำพัง แยกตัวออกมาจากกลุ่มต่างๆ
+<0011> \{\m{B}}ฟูรุคาวะ... ฟูรุคาวะ!
+<0012> ผมกระซิบเรียกเธอ
+<0013> เธอรู้สึกตัวทันทีพลางกวาดสายตามองไปรอบห้อง
+<0014> \{\m{B}}ทางนี้
+<0015> \{古河}อ๊ะ...
+<0016> ผมโบกมือให้เธอ และเธอก็เดินตรงมาหาผม
+<0017> \{古河}แปลกใจจังเลยค่ะ รู้จักชื่อฉันได้ยังไงเหรอคะ?
+<0018> \{\m{B}}ฉันถามเพื่อนร่วมห้องของเธอมาน่ะ
+<0019> \{古河}อย่างนี้นี่เอง ฉันเองก็อยากรู้ชื่อของคุณเหมือนกันค่ะ
+<0020> \{\m{B}}ชื่อของฉันน่ะเหรอ?
+<0021> \{古河}ค่ะ
 <0022> \{\m{B}}
 <0023> .
 <0024> \{古河}
-<0025> -san.
-<0026> \{\m{B}}Yeah.
+<0025> ซัง
+<0026> \{\m{B}}อืม
 <0027> \{古河}
-<0028> -san, did you want something?
-<0029> \{\m{B}}What's happening with your drama club?
-<0030> \{古河}Oh, about that... the drama club doesn't exist anymore...
-<0031> \{\m{B}}Yeah. I know about that.
-<0032> \{\m{B}}So, are you going to give up on it?
-<0033> \{古河}Oh, no... I'm going to keep practicing alone.
-<0034> \{\m{B}}In the club room?
-<0035> \{古河}Yes... I already took the initiative to clean it up...
-<0036> \{\m{B}}All right. In that case, wait at the club room after school.
-<0037> \{古河}What is it, 
-<0038> -san?
-<0039> \{\m{B}}What's happening with your drama club?
-<0040> \{古河}Oh, about that... just as I thought, there isn't a drama club anymore...
-<0041> \{古河}Oh, about that... the drama club doesn't exist anymore...
-<0042> \{\m{B}}Yeah. I know about that.
-<0043> \{\m{B}}So, are you going to give up on it?
-<0044> \{古河}Oh, no... I'm going to keep practicing alone.
-<0045> \{\m{B}}In the club room?
-<0046> \{古河}Yes... I already took the initiative to clean it up...
-<0047> \{\m{B}}All right. In that case, wait at the club room after school.
-<0048> \{古河}What is it, 
-<0049> -san?
-<0050> \{\m{B}}Hey, Furukawa...
-<0051> \{\m{B}}Are you free after school today?
-<0052> \{古河}I have practice, but what's up?
-<0053> \{\m{B}}It's about the drama club...
-<0054> \{古河}What?
-<0055> Just then, the bell rings.
-<0056> One after another, the students in the hallway go back into their classrooms.
-<0057> People are looking at us because we're just standing here.
-<0058> \{\m{B}}Anyway, I need to talk to you after school, so wait in the club room.
-<0059> \{\m{B}}I'll explain then. See you.
-<0060> \{古河}Okay...
-<0061> I leave the confused Furukawa behind and walk away from Class B.
-<0062> \{\m{B}}Now then...
-<0063> It's a pain in the ass to get out of class once it starts, so I decide to skip fourth period entirely.
-<0064> I stay in the hallway and walk to the restroom.
-<0065> I enter a stall and wait until the sounds of the teachers' slippers fade.
-<0066> I return to the hallway to find it empty.
-<0067> All I can sense is tension seeping out of the classrooms onto the linoleum floor.
-<0068> The cafeteria isn't open for business yet, so I duck inside to pass the time.
-<0069> Waiting around with nothing to do just makes me hungry.
-<0070> I regret not buying some bread this morning, but it's too late for that.
-<0071> Is Kotomi in the library already?
-<0072> I wonder what kind of bread she'd like.
-<0073> I should try getting a sweet bun that I normally wouldn't buy.
-<0074> My head snaps up in surprise when I hear a noise.
-<0075> I make eye contact with the old woman lining up the bread.
-<0076> \{\m{B}}Hey, lady. I'd like a bun.
-<0077> \{おばちゃん}Oh my. It's still a bit too early.
-<0078> She says that teasingly, with a huge smile.
-<0079> \{おばちゃん}You're a growing boy. Buy any that you like.
-<0080> Thanks to the head start I got by skipping class, I can buy as many of the popular chocolate bar buns and fried cutlet sandwiches as I want.
-<0081> After paying, I head to the vending machine to buy some green tea.
-<0082> With my catch of the day in a paper bag, I head to the library.
-<0083> \{ことみ}Hello, 
-<0084> -kun.
-<0085> I'm greeted as soon as I enter the library, as if she had been waiting for me.
-<0086> \{\m{B}}Yeah, nice weather today, huh? Wait...
-<0087> When I see what's on the table, I groan.
-<0088> It isn't the usual small container, but a large lunch box used for picnics.
-<0089> \{\m{B}}...How many people is that for?
-<0090> \{ことみ}Two. Kotomi-chan and 
-<0091> -kun.
-<0092> \{\m{B}}Look...
-<0093> \{\m{B}}I thought we were going to do halfsies with your lunch box and my bread.
-<0094> \{ことみ}Yeah. We'll do halfsies.
-<0095> She happily repeats what I said.
-<0096> \{\m{B}}If you made enough for two, then we're now eating for three.
+<0028> ซัง มีธุระอะไรเหรอคะ?
+<0029> \{\m{B}}เรื่องชมรมการแสดงของเธอเป็นยังไงบ้างล่ะ?
+<0030> \{古河}อ๊ะ เรื่องนั้น... ชมรมการแสดงไม่มีอยู่อีกต่อไปแล้วล่ะค่ะ...
+<0031> \{\m{B}}อืม เรื่องนั้นฉันรู้แล้ว
+<0032> \{\m{B}}แล้วเธอจะยอมแพ้ไปเลยงั้นเหรอ?
+<0033> \{古河}อ๊ะ เปล่าค่ะ... ฉันจะยังฝึกซ้อมคนเดียวต่อไปค่ะ
+<0034> \{\m{B}}ในห้องชมรมงั้นเหรอ?
+<0035> \{古河}ค่ะ... ฉันเริ่มทำความสะอาดไปบ้างแล้วด้วย...
+<0036> \{\m{B}}เข้าใจแล้ว งั้นหลังเลิกเรียนไปรอที่ห้องชมรมนะ
+<0037> \{古河}มีอะไรเหรอคะ คุณ
+<0038> ซัง?
+<0039> \{\m{B}}แล้วเรื่องชมรมการแสดงของเธอล่ะ?
+<0040> \{古河}อ๊ะ เรื่องนั้น... เป็นอย่างที่คิดไว้เลยค่ะ ชมรมการแสดงไม่มีอยู่อีกต่อไปแล้ว...
+<0041> \{古河}อ๊ะ เรื่องนั้น... ชมรมการแสดงไม่มีอยู่อีกต่อไปแล้วล่ะค่ะ...
+<0042> \{\m{B}}อืม เรื่องนั้นฉันรู้แล้ว
+<0043> \{\m{B}}แล้วเธอจะยอมแพ้ไปเลยงั้นเหรอ?
+<0044> \{古河}อ๊ะ เปล่าค่ะ... ฉันจะยังฝึกซ้อมคนเดียวต่อไปค่ะ
+<0045> \{\m{B}}ในห้องชมรมงั้นเหรอ?
+<0046> \{古河}ค่ะ... ฉันเริ่มทำความสะอาดไปบ้างแล้วด้วย...
+<0047> \{\m{B}}เข้าใจแล้ว งั้นหลังเลิกเรียนไปรอที่ห้องชมรมนะ
+<0048> \{古河}มีอะไรเหรอคะ คุณ
+<0049> ซัง?
+<0050> \{\m{B}}นี่ ฟูรุคาวะ...
+<0051> \{\m{B}}วันนี้หลังเลิกเรียนเธอว่างไหม?
+<0052> \{古河}มีซ้อมอยู่ค่ะ แต่ว่ามีอะไรเหรอคะ?
+<0053> \{\m{B}}ก็เรื่องชมรมการแสดงนั่นแหละ...
+<0054> \{古河}คะ?
+<0055> ทันใดนั้น เสียงออดก็ดังขึ้น
+<0056> เหล่านักเรียนที่อยู่ตรงระเบียงทางเดินต่างทยอยกลับเข้าห้องเรียนกันทีละคน
+<0057> คนอื่นๆ เริ่มมองมาที่เราเพราะพวกเรายังคงยืนคุยกันอยู่ตรงนี้
+<0058> \{\m{B}}เอาเป็นว่า หลังเลิกเรียนฉันมีเรื่องจะคุยด้วย ไปรอที่ห้องชมรมแล้วกัน
+<0059> \{\m{B}}ไว้เดี๋ยวฉันจะอธิบายให้ฟังตอนนั้น แล้วเจอกันนะ
+<0060> \{古河}ได้ค่ะ...
+<0061> ผมทิ้งฟูรุคาวะที่ยังงุนงงไว้เบื้องหลัง แล้วเดินออกมาจากห้อง B
+<0062> \{\m{B}}เอาล่ะ...
+<0063> พอเริ่มคาบเรียนแล้วจะแว่บออกมายาก ผมเลยตัดสินใจโดดคาบที่สี่มันซะเลย
+<0064> ผมเดินไปตามระเบียงทางเดินมุ่งหน้าไปยังห้องน้ำ
+<0065> ผมเข้าไปแอบในห้องน้ำจนกระทั่งเสียงรองเท้าแตะของอาจารย์เงียบหายไป
+<0066> พอกลับออกมาที่ระเบียงทางเดิน ก็ไม่พบใครเหลืออยู่เลย
+<0067> สัมผัสได้เพียงความตึงเครียดที่แผ่ออกมาจากห้องเรียนสู่พื้นเสื่อน้ำมันเท่านั้น
+<0068> โรงอาหารยังไม่เปิดให้บริการ ผมจึงแวะเข้าไปนั่งฆ่าเวลาข้างใน
+<0069> การนั่งรอเฉยๆ โดยไม่มีอะไรทำทำให้ผมเริ่มรู้สึกหิว
+<0070> ผมรู้สึกเสียดายที่ไม่ได้ซื้อขนมปังไว้ตั้งแต่เมื่อเช้า แต่ตอนนี้ก็สายเกินไปแล้ว
+<0071> ตอนนี้โคโตมิจะอยู่ที่ห้องสมุดหรือยังนะ?
+<0072> เธอจะชอบกินขนมปังแบบไหนกันนะ
+<0073> ลองซื้อขนมปังไส้หวานๆ แบบที่ปกติผมไม่ค่อยซื้อดูดีกว่า
+<0074> ผมสะดุ้งเงยหน้าขึ้นมาเมื่อได้ยินเสียงดังแว่วมา
+<0075> ผมสบตากับคุณป้าที่กำลังจัดเรียงขนมปังอยู่
+<0076> \{\m{B}}นี่ครับคุณป้า ผมขอซื้อขนมปังหน่อยครับ
+<0077> \{おばちゃん}แหมๆ ยังเร็วไปหน่อยนะจ๊ะเนี่ย
+<0078> คุณป้าพูดหยอกพลางส่งยิ้มกว้างให้
+<0079> \{おばちゃん}วัยกำลังโตนี่นะ อยากกินชิ้นไหนก็เลือกซื้อตามสบายเลยจ้ะ
+<0080> ด้วยความที่ผมได้เปรียบจากการโดดเรียน ผมจึงสามารถกวาดซื้อขนมปังยอดฮิตอย่างขนมปังสอดไส้ช็อกโกแลตแท่งและแซนด์วิชหมูทอดได้มากเท่าที่ต้องการ
+<0081> หลังจากจ่ายเงินเสร็จ ผมก็เดินไปที่ตู้ขายเครื่องดื่มเพื่อซื้อชาเขียว
+<0082> พร้อมด้วยถุงกระดาษที่เต็มไปด้วยของกินสำหรับวันนี้ ผมมุ่งหน้าไปยังห้องสมุด
+<0083> \{ことみ}สวัสดีจ้ะ
+<0084> คุง
+<0085> เธอเอ่ยทักทายทันทีที่ผมก้าวเข้าไปในห้องสมุด ราวกับว่ากำลังเฝ้ารอผมอยู่
+<0086> \{\m{B}}อืม วันนี้อากาศดีเนอะ... เดี๋ยวสิ...
+<0087> พอเห็นสิ่งที่อยู่บนโต๊ะ ผมก็ถึงกับร้องครางออกมา
+<0088> มันไม่ใช่กล่องใบเล็กตามปกติ แต่เป็นกล่องข้าวขนาดใหญ่เบิ้มสำหรับไปปิกนิก
+<0089> \{\m{B}}...นั่นมันสำหรับกินกี่คนกันน่ะ?
+<0090> \{ことみ}สองคนจ้ะ โคโตมิกับ
+<0091> คุง
+<0092> \{\m{B}}ฟังนะ...
+<0093> \{\m{B}}เราตกลงกันว่าจะแบ่งกันกินคนละครึ่ง ระหว่างกล่องข้าวของเธอกับขนมปังของฉันไม่ใช่เหรอ
+<0094> \{ことみ}จ้ะ แบ่งกันคนละครึ่ง
+<0095> เธอพูดทวนคำพูดของผมอย่างอารมณ์ดี
+<0096> \{\m{B}}ถ้าเธอทำมาสำหรับสองคน งั้นตอนนี้เราก็กำลังกินสำหรับสามคนแล้วสิ
 <0097> \{ことみ}?
-<0098> She really doesn't get it.
-<0099> \{ことみ}Oh, right...
+<0098> เธอไม่เข้าใจจริงๆ ด้วยแฮะ
+<0099> \{ことみ}อ๋อ จริงด้วย...
 <0100> \{ことみ}
-<0101> -kun, you're smart.
-<0102> \{\m{B}}I don't know how to react when I hear that from you.
+<0101> คุง ฉลาดจังเลยนะ
+<0102> \{\m{B}}โดนเธอชมแบบนั้น ฉันไม่รู้จะทำหน้ายังไงเลยแฮะ
 <0103> \{ことみ}??
-<0104> \{\m{B}}Whatever. I'm hungry, so let's eat.
-<0105> I pull a chair over and sit down.
-<0106> \{ことみ}Yeah. Let's eat.
-<0107> Kotomi sits next to me.
-<0108> She opens her lunch box.
-<0109> A salmon fillet, fried chicken, fried shrimp, chicken saute, hamburger steak, omelet, cherry tomatoes, fries...
-<0110> The array of side dishes fills the box to the brim.
-<0111> \{\m{B}}Isn't there enough for four here?
-<0112> \{ことみ}Just eat a lot and it'll be okay.
-<0113> She says that as if it were nothing.
-<0114> \{\m{B}}Well, I'll give it a shot...
-<0115> \{\m{B}}Don't get mad if I don't finish.
-<0116> \{ことみ}Okay. Here are your chopsticks, 
-<0117> -kun.
-<0118> \{ことみ}And these are mine.
-<0119> \{ことみ}Put your palms together to say thanks.
-<0120> She says it properly with her hands pressed together like she's the student on lunch duty in grade school.
-<0121> Oh a whim, I follow suit.
-<0122> \{ことみ}Let us eat.
-<0123> \{\m{B}}Let's eat.
-<0124> \{ことみ}Now, eat up.
-<0125> I grab the chopsticks and wonder where to start.
-<0126> I go for the fried chicken first and put it in my mouth.
-<0127> I savor it.
-<0128> \{ことみ}Good?
-<0129> \{\m{B}}Yeah, it's good.
-<0130> The moment I answer, she beams.
-<0131> This is embarrassing.
-<0132> \{\m{B}}Is there anything you're picky about? I'm talking about food, by the way.
-<0133> \{ことみ}No, I'm not picky. I'll eat anything.
-<0134> \{\m{B}}Then feel free to take any that you want.
-<0135> I bring out the buns I bought.
+<0104> \{\m{B}}ช่างเถอะ ฉันหิวแล้ว มากินกันดีกว่า
+<0105> ผมลากเก้าอี้มานั่งลง
+<0106> \{ことみ}จ้ะ มากินกันเถอะ
+<0107> โคโตมินั่งลงข้างๆ ผม
+<0108> เธอเปิดฝากล่องข้าวออก
+<0109> แซลมอนย่าง, ไก่ทอดคาราอาเกะ, กุ้งชุบแป้งทอด, ไก่ผัดซอส, แฮมเบิร์ก, ไข่ม้วน, มะเขือเทศราชินี, เฟรนช์ฟรายส์...
+<0110> กับข้าวหลากหลายชนิดอัดแน่นเต็มกล่องจนแทบล้น
+<0111> \{\m{B}}นี่มันกินได้ตั้งสี่คนเลยไม่ใช่เหรอเนี่ย?
+<0112> \{ことみ}กินเยอะๆ ก็ไม่เป็นไรแล้วจ้ะ
+<0113> เธอพูดออกมาหน้าตาเฉย
+<0114> \{\m{B}}เอ้า จะลองพยายามดูแล้วกัน...
+<0115> \{\m{B}}ถ้ากินไม่หมดอย่ามาโกรธกันนะ
+<0116> \{ことみ}จ้ะ นี่ตะเกียบของ
+<0117> คุงนะ
+<0118> \{ことみ}แล้วก็นี่ของโคโตมิ
+<0119> \{ことみ}พนมมือขอบคุณก่อนทานด้วยนะจ๊ะ
+<0120> เธอพูดอย่างถูกต้องพลางพนมมือเข้าด้วยกัน ราวกับเป็นนักเรียนเวรประจำมื้อกลางวันตอนประถม
+<0121> ด้วยความนึกสนุก ผมจึงทำตามเธอด้วย
+<0122> \{ことみ}จะทานแล้วนะคะ
+<0123> \{\m{B}}ทานแล้วนะครับ
+<0124> \{ことみ}เอาล่ะ ทานเยอะๆ เลยนะจ๊ะ
+<0125> ผมหยิบตะเกียบขึ้นมา พลางลังเลว่าจะเริ่มจากตรงไหนดี
+<0126> ผมตัดสินใจคีบไก่ทอดคาราอาเกะก่อนแล้วเอาเข้าปาก
+<0127> แล้วค่อยๆ ลิ้มรสชาติของมัน
+<0128> \{ことみ}อร่อยไหม?
+<0129> \{\m{B}}อืม อร่อยดีนะ
+<0130> ทันทีที่ผมตอบ เธอก็ยิ้มแป้นออกมาอย่างมีความสุข
+<0131> ชวนให้เขินเหมือนกันนะเนี่ย
+<0132> \{\m{B}}เธอมีของที่ไม่ชอบกินบ้างไหม? หมายถึงเรื่องอาหารน่ะนะ
+<0133> \{ことみ}ไม่มีจ้ะ โคโตมิไม่เลือกกิน กินได้หมดทุกอย่างเลย
+<0134> \{\m{B}}งั้นก็เลือกกินได้ตามสบายเลยนะ
+<0135> ผมหยิบขนมปังที่ซื้อมาออกมาวางเรียงไว้
 <0136> \{ことみ}...?
-<0137> \{\m{B}}What's the matter? Never seen these before?
+<0137> \{\m{B}}มีอะไรเหรอ? ไม่เคยเห็นพวกนี้มาก่อนเหรอ?
 <0138> \{ことみ}??
-<0139> *Crinkle*
-<0140> She grabs the closest bun and tears the wrapping off.
-<0141> She peers closely at it.
-<0142> \{\m{B}}That's a cream-filled brioche. These are a chocolate bar bun, a fried cutlet sandwich, and a teriyaki chicken egg sandwich.
+<0139> *กรอบแกรบ*
+<0140> เธอหยิบขนมปังชิ้นที่อยู่ใกล้ที่สุดแล้วฉีกซองออก
+<0141> แล้วเพ่งมองมันอย่างละเอียด
+<0142> \{\m{B}}นั่นคือบริออชสอดไส้ครีมน่ะ ส่วนพวกนี้คือขนมปังไส้ช็อกโกแลตแท่ง แซนด์วิชหมูทอด แล้วก็แซนด์วิชไข่กับไก่เทริยากิ
 <0143> \{ことみ}...
-<0144> She turns it upside down and looks inside.
-<0145> \{\m{B}}You won't see anything but cream.
-<0146> She ignores me and takes the sandwich in her hand.
-<0147> I decide to let her do what she wants.
-<0148> I go for a piece of stewed pumpkin in the corner of the lunch box.
-<0149> This one is pretty good too.
-<0150> \{\m{B}}Did you stew this yourself?
-<0151> \{\m{B}}...Hey, what are you doing?
+<0144> เธอพลิกขนมปังกลับด้านแล้วมองเข้าไปข้างใน
+<0145> \{\m{B}}มองไปก็ไม่เห็นอะไรนอกจากครีมหรอกน่า
+<0146> เธอไม่สนใจผมแล้วหยิบแซนด์วิชขึ้นมาถือไว้ในมือ
+<0147> ผมตัดสินใจปล่อยให้เธอทำตามใจชอบ
+<0148> ผมเอื้อมตะเกียบไปคีบฟักทองต้มที่อยู่ตรงมุมกล่องข้าว
+<0149> อันนี้ก็รสชาติดีเหมือนกันแฮะ
+<0150> \{\m{B}}นี่เธอต้มเองเหรอ?
+<0151> \{\m{B}}...เฮ้ เธอกำลังทำอะไรอยู่น่ะ?
 <0152> \{ことみ}?
-<0153> \{\m{B}}Stop taking the sandwich apart to see what's inside.
+<0153> \{\m{B}}หยุดแกะแซนด์วิชแยกชิ้นส่วนเพื่อดูไส้ข้างในได้แล้วน่า
 <0154> \{ことみ}...
-<0155> *Crinkle* *Crinkle*
-<0156> \{\m{B}}Stop putting it neatly back together and stuffing it back in the wrapper.
+<0155> *กรอบแกรบ กรอบแกรบ*
+<0156> \{\m{B}}แล้วก็หยุดเอามันมาประกอบคืนให้เรียบร้อยแล้วยัดกลับเข้าไปในซองด้วย
 <0157> \{ことみ}...
-<0158> \{\m{B}}Don't look so confused.
-<0159> \{ことみ}Then what should I do...?
-<0160> \{\m{B}}Just eat it.
-<0161> She nods.
-<0162> She chomps down on it and starts chewing.
-<0163> *Gulp*
-<0164> \{\m{B}}Good?
-<0165> \{ことみ}Yeah.
-<0166> \{ことみ}It's very good...
-<0167> She glances at the part she bit into and answers me with a little confusion in her voice.
-<0168> \{\m{B}}It's a regular bun from the school store.
-<0169> \{ことみ}I usually eat what I make for lunch...
-<0170> \{\m{B}}You make lunch for yourself all the time?
-<0171> \{ことみ}Yeah.
-<0172> \{\m{B}}That's nice.
-<0173> \{ことみ}Yes...
-<0174> Kotomi is still staring at the sandwich.
-<0175> With steady hands, she rips it exactly in half.
-<0176> \{ことみ}Here you go, 
-<0177> -kun.
-<0178> \{ことみ}Halfsies.
-<0179> \{\m{B}}There's another piece you haven't eaten yet. I'll take that one...
-<0180> \{ことみ}Halfsies.
-<0181> \{\m{B}}Hey, I was just...
-<0182> \{ことみ}Halfsies.
+<0158> \{\m{B}}ไม่ต้องมาทำหน้างงเลย
+<0159> \{ことみ}ถ้างั้น โคโตมิต้องทำยังไงเหรอ...?
+<0160> \{\m{B}}ก็กินมันเข้าไปสิ
+<0161> เธอพยักหน้ารับ
+<0162> เธออ้าปากงับลงไปคำโตแล้วเริ่มเคี้ยวตุ้ยๆ
+<0163> *อึก*
+<0164> \{\m{B}}อร่อยไหม?
+<0165> \{ことみ}อืม
+<0166> \{ことみ}อร่อยมากๆ เลย...
+<0167> เธอเหลือบมองรอยที่ตัวเองกัดไป พลางตอบผมด้วยน้ำเสียงที่เจือความสับสนเล็กน้อย
+<0168> \{\m{B}}มันก็แค่ขนมปังธรรมดาๆ จากร้านค้าสหกรณ์โรงเรียนนั่นแหละ
+<0169> \{ことみ}ปกติมื้อเที่ยง โคโตมิกินแต่ของที่ทำเองนี่นา...
+<0170> \{\m{B}}เธอทำข้าวกล่องมากินเองตลอดเลยเหรอ?
+<0171> \{ことみ}อืม
+<0172> \{\m{B}}เก่งจังเลยนะ
+<0173> \{ことみ}จ้ะ...
+<0174> โคโตมิยังคงจ้องมองแซนด์วิชในมือตาไม่กะพริบ
+<0175> เธอใช้มือทั้งสองข้างฉีกมันออกเป็นสองส่วนเท่าๆ กันอย่างแม่นยำ
+<0176> \{ことみ}นี่จ้ะ
+<0177> คุง
+<0178> \{ことみ}คนละครึ่งนะ
+<0179> \{\m{B}}ยังมีอีกชิ้นที่เธอยังไม่ได้กินนี่นา ฉันขอกินชิ้นนั้น...
+<0180> \{ことみ}คนละครึ่ง
+<0181> \{\m{B}}เฮ้ ฉันแค่จะบอกว่า...
+<0182> \{ことみ}คนละครึ่ง
 <0183> \{\m{B}}...
-<0184> \{ことみ}Halfsies.
-<0185> She's adamant about it.
-<0186> \{\m{B}}Well, I guess it's all the same...
-<0187> I accept the half and toss it in my mouth.
-<0188> It's tasty, but not enough to move me to tears.
-<0189> \{ことみ}I feel really happy for some reason.
-<0190> Her bangs flutter as she smiles.
-<0191> I start chipping away at the pile of food in the lunch box.
-<0192> \{\m{B}}Phew...
-<0193> As I finish eating, lunchtime begins for the school.
-<0194> \{\m{B}}*Burp*
-<0195> I wash it all down with some green tea and take a break.
-<0196> \{ことみ}Thank you for the food.
-<0197> She puts her palms together and bows slightly.
-<0198> \{\m{B}}It was good. Thanks.
+<0184> \{ことみ}คนละครึ่ง
+<0185> เธอยืนกรานหนักแน่นอย่างไม่ยอมถอย
+<0186> \{\m{B}}เอาเถอะ ยังไงมันก็เหมือนๆ กันแหละนะ...
+<0187> ผมรับแซนด์วิชครึ่งชิ้นนั้นมาแล้วโยนเข้าปาก
+<0188> มันก็อร่อยดีอยู่หรอก แต่ไม่ได้ถึงขั้นซาบซึ้งจนน้ำตาไหลอะไรขนาดนั้น
+<0189> \{ことみ}ไม่รู้ทำไม แต่รู้สึกมีความสุขจังเลย
+<0190> ผมหน้าม้าของเธอพริ้วไหวเบาๆ ขณะที่เธอยิ้มออกมา
+<0191> ผมเริ่มลุยจัดการกองอาหารในกล่องข้าวต่อไปเรื่อยๆ
+<0192> \{\m{B}}ฟู่...
+<0193> เมื่อผมกินเสร็จ เวลาพักกลางวันของโรงเรียนก็เริ่มต้นขึ้นพอดี
+<0194> \{\m{B}}*เอิ๊ก*
+<0195> ผมดื่มชาเขียวตามลงไปเพื่อล้างคอแล้วนั่งพักผ่อน
+<0196> \{ことみ}ขอบคุณสำหรับอาหารจ้ะ
+<0197> เธอพนมมือเข้าด้วยกันแล้วโค้งศีรษะลงเล็กน้อย
+<0198> \{\m{B}}อร่อยมาก ขอบใจนะ
 <0199> \{ことみ}
-<0200> -kun, your bread was good, too.
-<0201> \{\m{B}}Glad to hear it.
-<0202> In front of me is the empty lunch box.
-<0203> \{ことみ}All finished. I feel so happy.
+<0200> คุง ขนมปังของคุณก็อร่อยเหมือนกันนะจ๊ะ
+<0201> \{\m{B}}ดีใจที่ได้ยินแบบนั้นนะ
+<0202> ตรงหน้าผมตอนนี้เหลือเพียงกล่องข้าวที่ว่างเปล่า
+<0203> \{ことみ}หมดเกลี้ยงเลย มีความสุขจัง
 <0204> \{ことみ}
-<0205> -kun and Kotomi-chan, doing halfsies.
-<0206> \{\m{B}}I ate most of your lunch.
-<0207> \{ことみ}But we did halfsies.
-<0208> \{\m{B}}Can you make less next time? I had a hard time finishing everything.
-<0209> \{ことみ}Okay.
-<0210> She closes the lid of the lunch box and wraps it in a cloth.
-<0211> \{\m{B}}What are you going to do now?
+<0205> คุงกับโคโตมิจัง แบ่งกันคนละครึ่ง
+<0206> \{\m{B}}ฉันกินข้าวกล่องของเธอไปตั้งเยอะนะ
+<0207> \{ことみ}แต่เราก็แบ่งกันคนละครึ่งนี่จ๊ะ
+<0208> \{\m{B}}คราวหน้าช่วยทำให้น้อยลงหน่อยได้ไหม? กว่าจะกินหมดแทบแย่แน่ะ
+<0209> \{ことみ}ได้จ้ะ
+<0210> เธอปิดฝากล่องข้าวแล้วห่อด้วยผ้าตามเดิม
+<0211> \{\m{B}}หลังจากนี้เธอจะทำอะไรต่อล่ะ?
 <0212> \{ことみ}??
-<0213> \{\m{B}}I mean, what do you do and where do you go after eating every day?
-<0214> \{ことみ}I return to class and wait for break time to end.
-<0215> I thought as much.
-<0216> She can't eat lunch or sit on the floor to read when other students are here.
-<0217> \{ことみ}Once afternoon classes start, I come back here to read.
-<0218> \{\m{B}}What about after school?
-<0219> \{ことみ}Sometimes I come back here after hours...
-<0220> \{ことみ}But most of the time I just go home.
-<0221> \{ことみ}I go to the prefectural library or a bookstore sometimes.
-<0222> \{\m{B}}In other words, you don't come here during normal hours.
-<0223> She nods.
-<0224> \{ことみ}This place doesn't belong to me.
-<0225> She stands up as she says that and starts organizing the books scattered on the floor.
-<0226> It's almost time for lunchtime library hours.
-<0227> She must be planning on gathering her things and leaving.
-<0228> She appears to be doing whatever she pleases, but she never leaves the boundaries she set for herself.
-<0229> I think that's part of who she is.
-<0230> \{\m{B}}Are you free after school today?
+<0213> \{\m{B}}หมายถึง ทุกวันพอกินข้าวเสร็จแล้วเธอทำอะไร แล้วไปอยู่ที่ไหนน่ะ?
+<0214> \{ことみ}โคโตมิกลับไปที่ห้องเรียนแล้วนั่งรอจนหมดเวลาพักจ้ะ
+<0215> กะไว้แล้วเชียว
+<0216> เวลาที่มีนักเรียนคนอื่นเข้ามา เธอคงนั่งกินข้าวหรือนั่งอ่านหนังสือบนพื้นไม่ได้สินะ
+<0217> \{ことみ}พอเริ่มคาบบ่าย โคโตมิก็จะกลับมาอ่านหนังสือที่นี่เหมือนเดิมจ้ะ
+<0218> \{\m{B}}แล้วหลังเลิกเรียนล่ะ?
+<0219> \{ことみ}บางครั้งหลังเลิกเรียน โคโตมิก็กลับมาที่นี่นะ...
+<0220> \{ことみ}แต่ส่วนใหญ่แล้วก็จะกลับบ้านเลยจ้ะ
+<0221> \{ことみ}บางทีก็ไปห้องสมุดประจำจังหวัด หรือไม่ก็ไปร้านหนังสือ
+<0222> \{\m{B}}พูดง่ายๆ ก็คือ เธอไม่เคยมาที่นี่ในช่วงเวลาทำการปกติเลยสินะ
+<0223> เธอพยักหน้ารับ
+<0224> \{ことみ}ที่นี่ไม่ใช่ที่ของโคโตมินี่นา
+<0225> เธอพูดพลางลุกขึ้นยืน แล้วเริ่มจัดเก็บหนังสือที่วางกระจัดกระจายอยู่บนพื้นให้เข้าที่
+<0226> ใกล้จะได้เวลาเปิดห้องสมุดช่วงพักกลางวันแล้ว
+<0227> เธอคงตั้งใจจะเก็บของแล้วออกไปสินะ
+<0228> ดูเผินๆ เหมือนเธอจะทำอะไรตามใจชอบ แต่จริงๆ แล้วเธอไม่เคยล้ำเส้นขอบเขตที่ตัวเองตั้งไว้เลย
+<0229> ผมคิดว่านั่นก็คงเป็นตัวตนส่วนหนึ่งของเธอล่ะนะ
+<0230> \{\m{B}}วันนี้หลังเลิกเรียนเธอว่างไหม?
 <0231> \{ことみ}??
-<0232> \{\m{B}}Is there anything that you have to do?
-<0233> \{ことみ}No...
-<0234> \{\m{B}}In that case, can you come with me after school for a bit?
+<0232> \{\m{B}}มีอะไรที่ต้องทำหรือเปล่า?
+<0233> \{ことみ}ไม่มีจ้ะ...
+<0234> \{\m{B}}ถ้างั้น หลังเลิกเรียนช่วยตามฉันมาหน่อยได้ไหม?
 <0235> \{ことみ}???
-<0236> \{\m{B}}There's someone I want you to meet.
-<0237> Her hands stop and she turns to give me a blank stare.
-<0238> \{ことみ}Um...
-<0239> \{ことみ}Is this person...
-<0240> She looks around nervously.
-<0241> \{ことみ}...a bully?
+<0236> \{\m{B}}มีคนคนหนึ่งที่ฉันอยากให้เธอรู้จักน่ะ
+<0237> มือของเธอชะงักลง แล้วหันมามองผมด้วยแววตาว่างเปล่า
+<0238> \{ことみ}เอ่อ...
+<0239> \{ことみ}คนคนนั้น...
+<0240> เธอมองซ้ายมองขวาอย่างหวาดระแวง
+<0241> \{ことみ}...เป็นคนเกเรหรือเปล่าจ๊ะ?
 <0242> \{\m{B}}...
-<0243> I think we have a long road ahead of us.
-<0244> We decide to meet by the stairwell.
-<0245> Kotomi is already waiting there.
-<0246> \{ことみ}Hello, 
-<0247> -kun.
-<0248> As usual, she's wearing an obviously stiff expression.
-<0249> \{\m{B}}Good girl. I'm glad you didn't run away.
-<0250> \{ことみ}You won't bully me?
-<0251> \{\m{B}}I won't, so let's go.
-<0252> \{\m{B}}Wait here for a second.
-<0253> \{\m{B}}And don't run away.
-<0254> I warn Kotomi once more before opening the sliding door to the drama club room.
-<0255> Furukawa stands up from her chair to face me.
-<0256> As expected, Furukawa is the only one here.
-<0257> \{\m{B}}Yo.
-<0258> I raise my hand as I enter the club room.
-<0259> \{古河}Hello, 
-<0260> -san.
-<0261> \{\m{B}}What's wrong? You don't sound very cheerful.
-<0262> \{古河}It's not that at all.
-<0263> \{\m{B}}Well, okay. Hey, come in here.
-<0264> I turn my head to say that.
-<0265> Cautiously, Kotomi enters the room.
-<0266> She stops beside me and starts looking around the room.
-<0267> \{\m{B}}She's a fellow truant student.
-<0268> \{\m{B}}Come on, say "hi."
+<0243> ดูท่าทางหนทางข้างหน้าของพวกเราคงจะอีกยาวไกลแฮะ
+<0244> พวกเรานัดเจอกันตรงบันได
+<0245> โคโตมิมายืนรออยู่ที่นั่นเรียบร้อยแล้ว
+<0246> \{ことみ}สวัสดีจ้ะ
+<0247> คุง
+<0248> และเหมือนเคย เธอทำหน้าเกร็งแข็งทื่ออย่างเห็นได้ชัด
+<0249> \{\m{B}}เด็กดีมาก ดีใจจังที่เธอไม่วิ่งหนีไป
+<0250> \{ことみ}จะไม่แกล้งโคโตมิใช่ไหมจ๊ะ?
+<0251> \{\m{B}}ไม่แกล้งหรอกน่า ไปกันเถอะ
+<0252> \{\m{B}}รออยู่ตรงนี้แป๊บหนึ่งนะ
+<0253> \{\m{B}}แล้วก็ห้ามหนีไปไหนด้วยล่ะ
+<0254> ผมเตือนโคโตมิอีกครั้ง ก่อนจะเลื่อนเปิดประตูห้องชมรมการแสดง
+<0255> ฟูรุคาวะลุกขึ้นจากเก้าอี้หันมามองผม
+<0256> เป็นไปตามคาด ในห้องนี้มีฟูรุคาวะอยู่เพียงคนเดียวเท่านั้น
+<0257> \{\m{B}}ไง
+<0258> ผมยกมือทักทายขณะก้าวเข้าไปในห้องชมรม
+<0259> \{古河}สวัสดีค่ะ คุณ
+<0260> ซัง
+<0261> \{\m{B}}เป็นอะไรไปเหรอ? น้ำเสียงดูไม่ค่อยสดใสเลยนะ
+<0262> \{古河}ไม่ได้เป็นอะไรเลยสักนิดค่ะ
+<0263> \{\m{B}}งั้นก็ดีแล้ว นี่ เข้ามาข้างในสิ
+<0264> ผมหันศีรษะกลับไปเรียก
+<0265> โคโตมิค่อยๆ ก้าวเข้ามาในห้องอย่างระมัดระวัง
+<0266> เธอหยุดยืนอยู่ข้างๆ ผมแล้วเริ่มกวาดสายตามองไปรอบห้อง
+<0267> \{\m{B}}นี่เพื่อนร่วมอุดมการณ์โดดเรียนน่ะ
+<0268> \{\m{B}}เอ้า ทักทายกันหน่อยสิ
 <0269> \{ことみ}?
-<0270> \{\m{B}}Say "hi"!
-<0271> \{ことみ}Hello, 
-<0272> -kun.
-<0273> \{\m{B}}What good does it do to say it to me?
+<0270> \{\m{B}}ทักทายไงเล่า!
+<0271> \{ことみ}สวัสดีจ้ะ
+<0272> คุง
+<0273> \{\m{B}}จะมาทักฉันทำไมเล่า?
 <0274> \{ことみ}??
-<0275> \{\m{B}}Say it to her.
+<0275> \{\m{B}}ทักทายเธอสิ
 <0276> \{ことみ}???
-<0277> How can you get flustered by this?
-<0278> Furukawa is looking at us as if watching peculiar animals.
-<0279> Well, she's not far off in that regard.
-<0280> \{ことみ}Um...
-<0281> Kotomi looks from Furukawa to me and mumbles something.
-<0282> \{\m{B}}First, tell her your name.
-<0283> After I say that, she awkwardly turns to Furukawa.
-<0284> It feels like a grade schooler who's bigger than the teacher is about to get yelled at.
-<0285> She points to her face with her right index finger.
-<0286> \{ことみ}Kotomi.
-<0287> \{ことみ}Three hiragana letters, Kotomi.
-<0288> \{ことみ}Call me Kotomi-chan.
-<0289> \{古河}One kanji character, Nagisa.
-<0290> \{古河}People call me different things...
-<0291> \{ことみ}Nagisa-chan.
-<0292> She decides instantly.
-<0293> \{\m{B}}Don't you two have anything else to discuss besides your names?
-<0294> \{ことみ}My last name is Ichinose.
-<0295> \{古河}Mine is Furukawa.
-<0296> \{ことみ}Class A.
-<0297> \{古河}I'm in Class B.
-<0298> \{ことみ}Type A.
-<0299> \{古河}I'm also type A.
-<0300> \{ことみ}Teriyaki chicken egg sandwich.
+<0277> แค่เรื่องแค่นี้จะสับสนอะไรขนาดนั้นกันนะ?
+<0278> ฟูรุคาวะมองดูพวกเราสองคน ราวกับกำลังเฝ้าดูสิ่งมีชีวิตประหลาด
+<0279> ก็นะ มองแบบนั้นก็ไม่ถือว่าผิดเท่าไหร่หรอก
+<0280> \{ことみ}เอ่อ...
+<0281> โคโตมิมองสลับไปมาระหว่างฟูรุคาวะกับผมพลางพึมพำอะไรบางอย่าง
+<0282> \{\m{B}}บอกชื่อของเธอไปก่อนสิ
+<0283> พอผมบอกแบบนั้น เธอก็หันไปหาฟูรุคาวะอย่างเก้ๆ กังๆ
+<0284> บรรยากาศเหมือนเด็กประถมที่ตัวโตกว่าครูกำลังกลัวว่าจะโดนดุยังไงยังงั้น
+<0285> เธอใช้นิ้วชี้ขวาชี้มาที่หน้าตัวเอง
+<0286> \{ことみ}โคโตมิ
+<0287> \{ことみ}ฮิรางานะสามตัว โค-โต-มิ
+<0288> \{ことみ}เรียกโคโตมิจังนะ
+<0289> \{古河}คันจิหนึ่งตัว นางิสะค่ะ
+<0290> \{古河}คนอื่นๆ มักจะเรียกฉันหลายๆ แบบค่ะ...
+<0291> \{ことみ}นางิสะจัง
+<0292> เธอตัดสินใจเรียกแบบนั้นในทันที
+<0293> \{\m{B}}พวกเธอสองคนไม่มีเรื่องอื่นจะคุยกันนอกจากเรื่องชื่อแล้วเหรอ?
+<0294> \{ことみ}นามสกุลอิจิโนเสะจ้ะ
+<0295> \{古河}ของฉันฟูรุคาวะค่ะ
+<0296> \{ことみ}อยู่ห้องเอ
+<0297> \{古河}ฉันอยู่ห้องบีค่ะ
+<0298> \{ことみ}กรุ๊ปเลือดเอ
+<0299> \{古河}ฉันก็กรุ๊ปเอเหมือนกันค่ะ
+<0300> \{ことみ}แซนด์วิชไข่กับไก่เทริยากิ
 <0301> \{古河}
 <0302> .
-<0303> \{ことみ}African elephant.
-<0304> \{古河}Kitty cat.
-<0305> \{ことみ}Seven-spotted ladybug.
-<0306> \{古河}Grasshopper-san.
-<0307> This strange conversation keeps going.
-<0308> I honestly don't think this is a conversation at all.
-<0309> \{\m{B}}I think we should wrap up our introductions.
-<0310> I gently push Kotomi closer to Furukawa.
-<0311> \{\m{B}}She might not look it, but she's amazingly smart. She doesn't need to study for exams.
-<0312> \{\m{B}}And she loves books, so she knows lots of complicated words.
-<0313> \{\m{B}}On top of that, she's not in any clubs, and she doesn't have any friends that I know of.
-<0314> \{\m{B}}In other words, she's got lots of free time.
-<0315> I feel like I'm saying really hurtful things, but the girl in question doesn't notice, so I guess it's fine.
-<0316> And what is Kotomi doing? She's preoccupied by some equipment on the ground.
+<0303> \{ことみ}ช้างแอฟริกา
+<0304> \{古河}ลูกแมวเหมียวค่ะ
+<0305> \{ことみ}เต่าทองเจ็ดจุด
+<0306> \{古河}คุณตั๊กแตนค่ะ
+<0307> บทสนทนาพิลึกกึกกือยังคงดำเนินต่อไปเรื่อยๆ
+<0308> เอาจริงๆ ผมว่านี่มันไม่น่าจะเรียกว่าการคุยกันได้เลยด้วยซ้ำ
+<0309> \{\m{B}}ฉันว่าพอแค่นี้ก่อนดีกว่าสำหรับการแนะนำตัวน่ะ
+<0310> ผมค่อยๆ ดันตัวโคโตมิให้ขยับเข้าไปใกล้ฟูรุคาวะมากขึ้น
+<0311> \{\m{B}}เห็นแบบนี้แต่ยัยนี่ฉลาดเป็นกรดเลยนะ ข้อสอบอะไรก็ไม่ต้องอ่านหนังสือเลยสักนิด
+<0312> \{\m{B}}แถมยังชอบอ่านหนังสือมาก เลยรู้ศัพท์ยากๆ เพียบเลยล่ะ
+<0313> \{\m{B}}ยิ่งไปกว่านั้น ยัยนี่ไม่ได้อยู่ชมรมไหนเลย แล้วเท่าที่ฉันรู้ก็ไม่มีเพื่อนด้วย
+<0314> \{\m{B}}พูดง่ายๆ ก็คือ มีเวลาว่างเหลือเฟือสุดๆ
+<0315> ผมรู้สึกเหมือนตัวเองกำลังพูดจาแทงใจดำคนอื่นอยู่ แต่ดูเหมือนเจ้าตัวจะไม่รู้เรื่องรู้ราวอะไรด้วย งั้นก็คงไม่เป็นไรหรอกมั้ง
+<0316> แล้วตอนนี้โคโตมิกำลังทำอะไรอยู่ล่ะ? เธอกำลังให้ความสนใจกับอุปกรณ์บางอย่างที่วางอยู่บนพื้น
 <0317> \{ことみ}...??
-<0318> She picks up a box filled with props.
-<0319> The moment she opens the lid, a puff of dust rises into the air.
-<0320> She coughs a few times.
+<0318> เธอหยิบกล่องที่เต็มไปด้วยอุปกรณ์ประกอบฉากขึ้นมา
+<0319> ทันทีที่เปิดฝาออก ฝุ่นผงกลุ่มหนึ่งก็ลอยฟุ้งขึ้นมาในอากาศทันที
+<0320> เธอไอค่อกแค่กออกมาสองสามครั้ง
 <0321> \{ことみ}...
-<0322> She looks at me with teary eyes.
+<0322> เธอมองมาที่ผมด้วยดวงตาฉ่ำน้ำ
 <0323> \{ことみ}
 <0324> ?
-<0325> \{\m{B}}No.
-<0326> \{\m{B}}And stop touching stuff.
-<0327> *Nod*
-<0328> She nods obediently and puts the box back where she found it.
-<0329> \{\m{B}}Anyway, I brought you a good candidate.
-<0330> I say that to Furukawa, who's still having trouble understanding the situation.
-<0331> \{\m{B}}You can take it from here.
-<0332> \{古河}Um...
-<0333> She doesn't know what to do.
-<0334> \{古河}Um...
-<0335> She cautiously approaches Kotomi and pats her head.
-<0336> Then she rubs her hair.
-<0337> \{古河}I'm jealous. Your hair is so soft.
+<0325> \{\m{B}}ไม่ใช่เฟ้ย
+<0326> \{\m{B}}แล้วก็หยุดแตะต้องของมั่วซั่วได้แล้ว
+<0327> *พยักหน้า*
+<0328> เธอพยักหน้ารับอย่างว่าง่าย แล้ววางกล่องกลับคืนที่เดิมที่เธอไปหยิบมา
+<0329> \{\m{B}}เอาเป็นว่า ฉันพาสมาชิกที่มีแววมาให้เธอแล้วนะ
+<0330> ผมพูดกับฟูรุคาวะที่ยังคงทำความเข้าใจกับสถานการณ์ไม่ค่อยทัน
+<0331> \{\m{B}}หลังจากนี้เธอจัดการต่อเองแล้วกัน
+<0332> \{古河}เอ่อ...
+<0333> เธอดูไม่รู้ว่าจะต้องทำตัวยังไง
+<0334> \{古河}เอ่อ...
+<0335> เธอค่อยๆ เดินเข้าไปใกล้โคโตมิอย่างระมัดระวัง แล้วลูบหัวเธอเบาๆ
+<0336> จากนั้นก็ลูบผมของเธอไปมา
+<0337> \{古河}อิจฉาจังเลยค่ะ ผมนุ่มสลวยมากๆ เลย
 <0338> \{ことみ}...
-<0339> \{古河}Oh, a split end.
-<0340> \{古河}Can I pull it out?
-<0341> \{ことみ}It won't hurt, will it?
-<0342> \{古河}It'll be fine...
-<0343> She twirls a long strand of hair around her finger as she says it.
-<0344> *Pluck*
-<0345> \{古河}That wasn't so bad, was it?
-<0346> \{ことみ}No...
-<0347> They seem to be getting along.
-<0348> \{\m{B}}Hey, that's not the point here!
-<0349> \{\m{B}}I'm saying that you should recruit her for the drama club!
-<0350> \{古河}What?
+<0339> \{古河}อ๊ะ มีผมแตกปลายด้วยค่ะ
+<0340> \{古河}ขอฉันดึงออกให้ได้ไหมคะ?
+<0341> \{ことみ}ไม่เจ็บใช่ไหมจ๊ะ?
+<0342> \{古河}ไม่เป็นไรหรอกค่ะ...
+<0343> เธอพูดพลางเอานิ้วม้วนเส้นผมยาวเส้นหนึ่งไว้รอบนิ้ว
+<0344> *เปรี๊ยะ*
+<0345> \{古河}ไม่เจ็บเท่าไหร่ใช่ไหมคะ?
+<0346> \{ことみ}อืม...
+<0347> ดูเหมือนพวกเธอจะเข้ากันได้ดีทีเดียวแฮะ
+<0348> \{\m{B}}เฮ้ย ประเด็นมันไม่ได้อยู่ตรงนั้นเฟ้ย!
+<0349> \{\m{B}}ฉันหมายถึงให้เธอชวนยัยนี่เข้าชมรมการแสดงต่างหากเล่า!
+<0350> \{古河}เอ๊ะ?
 <0351> \{ことみ}???
-<0352> \{\m{B}}You two really shouldn't be looking so confused right now.
-<0353> \{古河}But...
-<0354> \{古河}First and foremost, you need to be interested in acting...
-<0355> Stop talking like it doesn't concern you, Club President.
-<0356> \{\m{B}}You can't put on a show by yourself.
-<0357> \{ことみ}A show?
-<0358> \{\m{B}}Wasn't that what you were talking about? Being a horse yesterday and a deer today or something?
-<0359> \{ことみ}Oh...
-<0360> \{\m{B}}Wasn't that a line from a play? That means you're interested in the drama club, right?
-<0361> \{ことみ}Um...
-<0362> \{\m{B}}Furukawa, don't sweat the details and just recruit her.
-<0363> Kotomi is trying to say something as I cut her off to yell at Furukawa.
-<0364> I feel like a stupid hunter setting a stupid hound on a stupid duck.
-<0365> But if I miss this chance, I honestly think the drama club will never get any other members.
-<0366> \{古河}But... I don't know what to say in times like these.
-<0367> \{\m{B}}Weren't you practicing making a speech?
-<0368> \{\m{B}}You can say anything.
-<0369> \{\m{B}}"Will you join me in the drama club as we shed the sweat and tears of our youth?" Something like that...
-<0370> \{ことみ}Do there have to be tears?
-<0371> \{古河}If the scene calls for it, you may have to cry.
-<0372> \{ことみ}I don't want to cry...
-<0373> \{古河}Even if you don't want to cry, there are times you may have to.
+<0352> \{\m{B}}พวกเธอสองคนไม่ต้องมาทำหน้างงเป็นไก่ตาแตกใส่ฉันเลย
+<0353> \{古河}แต่ว่า...
+<0354> \{古河}ก่อนอื่นเลย ต้องมีความสนใจในการแสดงก่อนนะคะ...
+<0355> อย่ามาพูดเหมือนเป็นเรื่องของคนอื่นสิฟะ ประธานชมรม
+<0356> \{\m{B}}เธอเปิดการแสดงคนเดียวไม่ได้หรอกนะ
+<0357> \{ことみ}การแสดงเหรอจ๊ะ?
+<0358> \{\m{B}}ไม่ใช่ว่าที่เธอพูดเมื่อวานคือเรื่องนี้เหรอ? ที่บอกว่าเมื่อวานเห็นม้า วันนี้เห็นกวางอะไรทำนองนั้นน่ะ?
+<0359> \{ことみ}อ๋อ...
+<0360> \{\m{B}}นั่นมันบทละครไม่ใช่เหรอ? แสดงว่าเธอก็สนใจชมรมการแสดงอยู่ใช่ไหมล่ะ?
+<0361> \{ことみ}เอ่อ...
+<0362> \{\m{B}}ฟูรุคาวะ ไม่ต้องไปสนรายละเอียดปลีกย่อยหรอก รีบๆ ชวนยัยนี่เข้าชมรมซะ
+<0363> โคโตมิพยายามจะพูดอะไรบางอย่าง แต่ผมพูดแทรกขึ้นมาเพื่อกระตุ้นฟูรุคาวะ
+<0364> รู้สึกเหมือนตัวเองเป็นนายพรานงี่เง่าที่กำลังสั่งให้สุนัขล่าเนื้อทึ่มๆ ไปไล่จับเป็ดซื่อบื้อเลยแฮะ
+<0365> แต่ถ้าพลาดโอกาสนี้ไป ผมคิดว่าชมรมการแสดงคงไม่มีทางหาสมาชิกคนอื่นได้อีกแล้วล่ะ
+<0366> \{古河}แต่ว่า... เวลาแบบนี้ฉันไม่รู้ว่าควรจะพูดอะไรดีนี่คะ
+<0367> \{\m{B}}ไม่ใช่ว่าเธอกำลังฝึกพูดปราศรัยอยู่หรอกเหรอ?
+<0368> \{\m{B}}พูดอะไรก็ได้ทั้งนั้นแหละ
+<0369> \{\m{B}}\"มาร่วมกันหลั่งเหงื่อและน้ำตาแห่งวัยเยาว์ในชมรมการแสดงด้วยกันไหม?\" อะไรทำนองนี้...
+<0370> \{ことみ}ต้องมีน้ำตาด้วยเหรอจ๊ะ?
+<0371> \{古河}ถ้าฉากนั้นจำเป็นต้องร้องไห้ ก็อาจจะต้องร้องจริงๆ ค่ะ
+<0372> \{ことみ}โคโตมิไม่อยากร้องไห้นี่นา...
+<0373> \{古河}ถึงจะไม่อยากร้อง แต่บางครั้งมันก็จำเป็นต้องร้องไห้นะคะ
 <0374> \{ことみ}...
-<0375> \{ことみ}Nagisa-chan, are you a bully?
-<0376> \{古河}No. I'm not a bully.
-<0377> \{古河}Besides, I don't know too much about acting either...
-<0378> \{古河}It's not simple enough that I can easily recommend it to others...
+<0375> \{ことみ}นางิสะจังเป็นคนเกเรเหรอจ๊ะ?
+<0376> \{古河}ไม่ใช่ค่ะ ฉันไม่ใช่คนเกเรนะคะ
+<0377> \{古河}อีกอย่าง ตัวฉันเองก็ยังไม่ค่อยรู้เรื่องการแสดงมากเท่าไหร่ด้วย...
+<0378> \{古河}มันไม่ได้ง่ายขนาดที่จะแนะนำให้คนอื่นทำตามได้ง่ายๆ หรอกค่ะ...
 <0379> \{\m{B}}...
-<0380> The club president keeps making this as inaccessible as possible.
-<0381> \{古河}Besides...
-<0382> \{古河}Recruiting new members is on hold for a while.
-<0383> \{\m{B}}What?
-<0384> \{古河}I was in the hallway after class and saw that all of the recruitment fliers were gone.
-<0385> Now that she mentions it, I don't remember seeing any of the Big 
-<0386> \ Family as I dragged Kotomi here.
-<0387> \{古河}I thought the wind might have blown them away, but then I saw the student council tearing them down.
-<0388> \{古河}So I went to talk to them in the student council room earlier.
-<0389> \{古河}They got mad at me because the recruitment period has already ended.
-<0390> You need the student council's permission to put up recruitment fliers, and since the drama club is defunct, they won't approve it.
-<0391> According to Furukawa, that's what's going on.
-<0392> \{古河}I'm technically not even allowed to use this room, but since I want to prepare to start the drama club, they gave me tacit approval.
-<0393> \{古河}And they gave me my posters back.
-<0394> How are you even going to start the drama club...?
-<0395> \{古河}Besides...
-<0396> \{古河}I'm not allowed to recruit new members.
-<0397> \{\m{B}}What?
-<0398> \{古河}I made fliers for new members, but after asking the student council, they said the recruiting period is over...
-<0399> You need the student council's permission to put up recruitment fliers, and since the drama club is defunct, they won't approve it.
-<0400> According to Furukawa, that's what's going on.
-<0401> \{古河}I'm technically not even allowed to use this room, but since I want to prepare to start the drama club, they gave me tacit approval.
-<0402> \{古河}That's good.
-<0403> \{\m{B}}And you just let it go without a fight?
-<0404> \{古河}Yes.
-<0405> \{古河}I had no other choice.
-<0406> \{\m{B}}Hold on...
-<0407> I look up at the ceiling.
-<0408> She wants to recruit because there are no members, and they're telling her she has to start an official club with members if she wants to recruit others. What kind of crazy Catch-22 is this?
-<0409> I'm sure Furukawa couldn't even respond to them.
-<0410> \{\m{B}}All right. Let's go see them one more time and...
-<0411> I head for the door, but Furukawa stops me with a look.
-<0412> \{古河}It's fine.
-<0413> \{古河}I haven't given up on restarting the drama club just yet.
-<0414> \{古河}I think maybe I should study more beforehand.
-<0415> She says that with determination.
-<0416> I consider Furukawa's expression.
-<0417> It isn't the worried look she had when I first met her.
-<0418> \{\m{B}}All right...
-<0419> There's nothing else to say.
-<0420> I was pumped up to give them a piece of my mind, but her statement let all the air out of me.
-<0421> I look at Kotomi.
-<0422> She's looking through the wrong end of a yellow megaphone, the kind they use to give directions during a play.
+<0380> ท่านประธานชมรมขยันทำเรื่องให้มันยากขึ้นไปอีกเรื่อยๆ แฮะ
+<0381> \{古河}อีกอย่าง...
+<0382> \{古河}การรับสมัครสมาชิกใหม่ต้องระงับไว้ก่อนสักพักค่ะ
+<0383> \{\m{B}}หา?
+<0384> \{古河}พอเดินออกมาที่ระเบียงหลังเลิกเรียน ฉันก็เห็นว่าใบปลิวรับสมัครหายไปหมดเลยค่ะ
+<0385> พอเธอพูดถึงเรื่องนี้ ผมก็นึกขึ้นมาได้ว่าตอนที่ลากโคโตมิมาที่นี่ ผมไม่เห็นโปสเตอร์ครอบครัวใหญ่
+<0386> เลยแม้แต่แผ่นเดียว
+<0387> \{古河}ตอนแรกนึกว่าลมพัดปลิวไป แต่พอดีเห็นกรรมการนักเรียนกำลังช่วยกันดึงออกน่ะค่ะ
+<0388> \{古河}ฉันก็เลยเพิ่งไปคุยกับพวกเขาที่ห้องกรรมการนักเรียนมาเมื่อกี้นี้เอง
+<0389> \{古河}พวกเขาดุฉันใหญ่เลย บอกว่าช่วงเวลารับสมัครชมรมมันหมดเขตไปแล้วน่ะค่ะ
+<0390> การจะติดใบปลิวรับสมัครได้ต้องได้รับอนุญาตจากสภานักเรียนก่อน และในเมื่อชมรมการแสดงถูกยุบไปแล้ว พวกเขาจึงไม่อนุมัติ
+<0391> ตามที่ฟูรุคาวะเล่ามา สถานการณ์มันเป็นแบบนั้น
+<0392> \{古河}ตามหลักแล้วฉันไม่ได้รับอนุญาตให้ใช้ห้องนี้ด้วยซ้ำ แต่เพราะฉันอยากเตรียมการเพื่อเริ่มชมรมการแสดง พวกเขาเลยยอมหลับตาข้างหนึ่งให้ค่ะ
+<0393> \{古河}แล้วพวกเขาก็คืนโปสเตอร์กลับมาให้ฉันด้วยค่ะ
+<0394> แบบนี้แล้วเธอจะเริ่มต้นชมรมการแสดงได้ยังไงกันเล่า...?
+<0395> \{古河}อีกอย่าง...
+<0396> \{古河}ฉันไม่ได้รับอนุญาตให้รับสมัครสมาชิกใหม่ด้วยค่ะ
+<0397> \{\m{B}}ว่าไงนะ?
+<0398> \{古河}ฉันทำใบปลิวรับสมัครสมาชิกใหม่ขึ้นมา แต่พอไปถามสภานักเรียน พวกเขาก็บอกว่าหมดเขตรับสมัครไปแล้ว...
+<0399> การจะติดใบปลิวรับสมัครได้ต้องได้รับอนุญาตจากสภานักเรียนก่อน และในเมื่อชมรมการแสดงถูกยุบไปแล้ว พวกเขาจึงไม่อนุมัติ
+<0400> ตามที่ฟูรุคาวะเล่ามา เรื่องราวมันก็เป็นแบบนั้นแหละ
+<0401> \{古河}ตามหลักแล้วฉันไม่ได้รับอนุญาตให้ใช้ห้องนี้ด้วยซ้ำ แต่เพราะฉันอยากเตรียมการเพื่อเริ่มชมรมการแสดง พวกเขาเลยยอมหลับตาข้างหนึ่งให้ค่ะ
+<0402> \{古河}แค่นั้นก็ดีมากแล้วค่ะ
+<0403> \{\m{B}}แล้วเธอก็ยอมถอยง่ายๆ โดยไม่สู้เลยเนี่ยนะ?
+<0404> \{古河}ค่ะ
+<0405> \{古河}ฉันไม่มีทางเลือกอื่นนี่คะ
+<0406> \{\m{B}}เดี๋ยวก่อนสิ...
+<0407> ผมแหงนหน้ามองเพดานห้อง
+<0408> เพราะไม่มีสมาชิกถึงต้องรับสมัคร แต่กลับบอกว่าต้องตั้งชมรมอย่างเป็นทางการที่มีสมาชิกครบก่อนถึงจะรับสมัครคนอื่นได้ นี่มันตรรกะวิบัติแบบ Catch-22 อะไรกันเนี่ย?
+<0409> ฟูรุคาวะคงเถียงอะไรพวกเขาไม่ออกเลยแหงๆ
+<0410> \{\m{B}}เอาล่ะ ไปคุยกับพวกนั้นอีกรอบดีกว่า...
+<0411> ผมหันหลังจะเดินไปที่ประตู แต่ฟูรุคาวะส่งสายตาห้ามผมไว้
+<0412> \{古河}ไม่เป็นไรหรอกค่ะ
+<0413> \{古河}ฉันยังไม่ได้ยอมแพ้เรื่องการฟื้นฟูชมรมการแสดงหรอกนะคะ
+<0414> \{古河}ฉันคิดว่าตัวเองคงต้องศึกษาหาความรู้ให้มากกว่านี้ก่อนน่ะค่ะ
+<0415> เธอพูดด้วยน้ำเสียงที่มุ่งมั่น
+<0416> ผมพิจารณาสีหน้าของฟูรุคาวะ
+<0417> มันไม่ใช่สีหน้าอมทุกข์และกังวลเหมือนตอนที่ผมเจอเธอครั้งแรกอีกต่อไปแล้ว
+<0418> \{\m{B}}เอาอย่างนั้นก็ได้...
+<0419> ไม่มีอะไรจะต้องพูดอีกแล้ว
+<0420> ตอนแรกผมกะจะไปเฉ่งพวกนั้นให้หายแค้นสักหน่อย แต่พอได้ยินคำพูดของเธอ ความฮึดสู้ก็พลันมอดลงไปในพริบตา
+<0421> ผมหันไปมองโคโตมิ
+<0422> เธอกำลังเอาโทรโข่งสีเหลืองที่ปกติใช้สำหรับสั่งการตอนซ้อมละคร มาส่องดูจากปลายด้านกว้างแทนที่จะเป็นด้านปากเป่า
 <0423> \{\m{B}}...
-<0424> This serious scene is totally ruined.
-<0425> \{\m{B}}Are you really the best honor student this school has to offer?
+<0424> บรรยากาศจริงจังเมื่อกี้พังทลายลงไม่เหลือชิ้นดีเลย
+<0425> \{\m{B}}นี่เธอเป็นนักเรียนหัวกะทิอันดับหนึ่งของโรงเรียนนี้จริงๆ เหรอเนี่ย?
 <0426> \{ことみ}...
-<0427> She's busy fiddling with the props and isn't listening.
-<0428> \{ことみ}...?
-<0429> Looks like she found something.
-<0430> There's a stack of papers on a desk in the corner of the room.
-<0431> They're the member recruitment posters that had been torn down.
-<0432> \{ことみ}Big 
-<0433> \ Family.
-<0434> \{古河}Oh, you know about them?
-<0435> \{\m{B}}She's Japanese, so of course she does.
-<0436> It may be Furukawa's drawing, but the design is so simple that anyone could recognize it.
-<0437> Furukawa probably made those member recruitment posters.
-<0438> Old nostalgic characters, nothing more than ovals with eyes, fill the poster.
-<0439> \{ことみ}Big 
-<0440> \ Family.
-<0441> It's the title of a song that became a huge hit a while back.
-<0442> I think it was used in a children's show.
-<0443> \{古河}Oh, you know about them?
-<0444> \{\m{B}}She's Japanese, so of course she does.
-<0445> It may be Furukawa's drawing, but the design is so simple that anyone could recognize it.
-<0446> \{ことみ}It's very cute...
-<0447> She picks up the piece of paper and stares at it.
-<0448> \{古河}The Big 
-<0449> \ Family is always together.
-<0450> \{古河}They may fight sometimes, but they always get along in the end.
-<0451> \{古河}Do you like the Big 
-<0452> \ Family?
-<0453> She squints a little as she smiles.
-<0454> Kotomi doesn't answer her right away.
-<0455> She's staring intently at the many laughing and angry 
-<0456> .
-<0457> \{ことみ}Yeah.
-<0458> She looks at Furukawa once more.
-<0459> \{ことみ}I love it...
-<0460> She gives a bright yet somewhat awkward smile.
-<0461> By the time we leave the building, the sun is setting.
-<0462> Kotomi is walking beside me.
-<0463> I'm carrying her bag full of complex books.
-<0464> Seeing Kotomi in the drama club room was a new experience for me.
-<0465> She walked all over, touching whatever interested her. She asked Furukawa completely irrelevant questions.
-<0466> Furukawa didn't seem to find her annoying. Rather, she treated her politely.
-<0467> I don't think there's any tension between the two.
-<0468> Halfway down the hill, I turn to see a row of trees.
-<0469> The branches with countless budding leaves are rustling in the reddish light.
-<0470> When I first met Furukawa here, the cherry blossoms were still in full bloom.
-<0471> She was all worked up because she couldn't bring herself to climb the hill.
-<0472> Are Furukawa and I changing?
-<0473> \{\m{B}}She's a good person, right?
-<0474> I turn to face Kotomi as I say that.
+<0427> เธอมัวแต่วุ่นวายกับการเล่นอุปกรณ์ประกอบฉากจนไม่ได้ฟังผมเลยสักนิด
+<0428> \{ことみ}...??
+<0429> ดูเหมือนเธอจะเจออะไรบางอย่างเข้าแล้ว
+<0430> มีกองกระดาษตั้งอยู่บนโต๊ะตรงมุมห้อง
+<0431> มันคือโปสเตอร์รับสมัครสมาชิกชมรมที่ถูกดึงลงมานั่นเอง
+<0432> \{ことみ}ครอบครัวใหญ่
+<0433> ...
+<0434> \{古河}อ๊ะ รู้จักด้วยเหรอคะ?
+<0435> \{\m{B}}ยัยนี่ก็คนญี่ปุ่นนะ จะรู้จักก็ไม่แปลกหรอก
+<0436> ถึงจะเป็นฝีมือวาดภาพของฟูรุคาวะ แต่การออกแบบก็เรียบง่ายซะจนใครเห็นก็จำได้ในทันที
+<0437> ฟูรุคาวะคงเป็นคนวาดโปสเตอร์รับสมัครสมาชิกพวกนี้เองแน่ๆ
+<0438> ตัวละครเก่าแก่น่าคิดถึง ที่เป็นแค่รูปวงรีมีตาจุดๆ เติมเต็มอยู่เต็มแผ่นโปสเตอร์
+<0439> \{ことみ}ครอบครัวใหญ่
+<0440> ...
+<0441> มันคือชื่อเพลงที่เคยฮิตระเบิดเถิดเทิงเมื่อสมัยก่อน
+<0442> ถ้าจำไม่ผิด รู้สึกว่าจะเคยใช้เป็นเพลงประกอบในรายการเด็กด้วยมั้ง
+<0443> \{古河}อ๊ะ รู้จักด้วยเหรอคะ?
+<0444> \{\m{B}}ยัยนี่ก็คนญี่ปุ่นนะ จะรู้จักก็ไม่แปลกหรอก
+<0445> ถึงจะเป็นภาพวาดของฟูรุคาวะ แต่ดีไซน์มันเรียบง่ายจนใครๆ ก็ดูออกทั้งนั้นแหละ
+<0446> \{ことみ}น่ารักมากๆ เลยจ้ะ...
+<0447> เธอหยิบแผ่นกระดาษขึ้นมาจ้องมองตาไม่กะพริบ
+<0448> \{古河}ครอบครัวใหญ่
+<0449> จะอยู่ด้วยกันเสมอค่ะ
+<0450> \{古河}ถึงบางครั้งจะทะเลาะกันบ้าง แต่สุดท้ายพวกเขาก็จะคืนดีกันเสมอค่ะ
+<0451> \{古河}ชอบครอบครัวใหญ่
+<0452> ไหมคะ?
+<0453> เธอหยีตายิ้มอย่างอ่อนโยนขณะเอ่ยถาม
+<0454> โคโตมิไม่ได้ตอบเธอในทันที
+<0455> เธอกำลังจ้องมองเหล่าตัว
+<0456> มากมายที่มีทั้งหน้าหัวเราะและหน้าโกรธอย่างใจจดใจจ่อ
+<0457> \{ことみ}จ้ะ
+<0458> เธอหันกลับไปมองฟูรุคาวะอีกครั้ง
+<0459> \{ことみ}ชอบมากๆ เลย...
+<0460> เธอส่งยิ้มสดใสทว่าแฝงไปด้วยความขัดเขินเล็กน้อย
+<0461> กว่าพวกเราจะเดินออกมาจากอาคารเรียน ดวงอาทิตย์ก็เริ่มจะคล้อยต่ำลงแล้ว
+<0462> โคโตมิเดินเคียงข้างผมไปตามทาง
+<0463> ผมช่วยถือกระเป๋าที่อัดแน่นไปด้วยหนังสือวิชาการเล่มหนาเตอะของเธอ
+<0464> การได้เห็นโคโตมิอยู่ในห้องชมรมการแสดงถือเป็นประสบการณ์ใหม่สำหรับผมจริงๆ
+<0465> เธอเดินสำรวจไปทั่ว แตะต้องทุกอย่างที่สนใจ แล้วก็ถามคำถามฟูรุคาวะด้วยเรื่องที่ไม่ได้เกี่ยวข้องกันเลยสักนิด
+<0466> แต่ฟูรุคาวะก็ไม่ได้ดูรำคาญเธอเลย ตรงกันข้าม เธอกลับปฏิบัติต่อโคโตมิอย่างสุภาพอ่อนโยน
+<0467> ผมว่าระหว่างพวกเธอสองคนดูไม่มีความตึงเครียดหรือความอึดอัดต่อกันเลยแฮะ
+<0468> พอเดินลงมาได้ครึ่งทางของเนินเขา ผมก็หันกลับไปมองทิวแถวของต้นไม้
+<0469> กิ่งก้านที่ผลิใบอ่อนนับไม่ถ้วนกำลังเสียดสีส่งเสียงแผ่วเบาท่ามกลางแสงสีส้มอมแดงยามเย็น
+<0470> ตอนที่ผมเจอฟูรุคาวะที่นี่เป็นครั้งแรก ดอกซากุระยังบานสะพรั่งอยู่เต็มต้นเลยแท้ๆ
+<0471> ตอนนั้นเธอเอาแต่ลังเลและกระสับกระส่ายเพราะไม่กล้าก้าวเดินขึ้นเนินเขา
+<0472> ตัวผมกับฟูรุคาวะกำลังเปลี่ยนแปลงไปบ้างหรือเปล่านะ?
+<0473> \{\m{B}}ยัยนั่นเป็นคนดีใช่ไหมล่ะ?
+<0474> ผมหันไปพูดกับโคโตมิ
 <0475> \{ことみ}...?
-<0476> She looks at me with surprise.
-<0477> Either she doesn't understand what I mean or she isn't listening.
-<0478> \{\m{B}}Do you want to try joining the drama club?
-<0479> \{ことみ}Um...
-<0480> \{ことみ}I have to go home right after school.
-<0481> I had a feeling she'd say that, so I'm not too disappointed.
-<0482> Getting her out of the library to meet Furukawa is a huge success in itself.
-<0483> But I'm not sure whether or not Kotomi wants this.
-<0484> \{\m{B}}All right...
-<0485> \{\m{B}}I won't force you to do anything.
-<0486> I don't know which of us does it first, but we stop in our tracks.
-<0487> \{\m{B}}Well, see you.
-<0488> I try to hand her bag back.
+<0476> เธอมองมาที่ผมด้วยความประหลาดใจ
+<0477> ดูท่าทางเธอคงไม่เข้าใจความหมายที่ผมจะสื่อ หรือไม่ก็ไม่ได้ตั้งใจฟังอยู่แต่แรก
+<0478> \{\m{B}}เธออยากลองเข้าชมรมการแสดงดูไหม?
+<0479> \{ことみ}เอ่อ...
+<0480> \{ことみ}พอเลิกเรียนแล้ว โคโตมิต้องรีบกลับบ้านจ้ะ
+<0481> ผมคิดไว้อยู่แล้วว่าเธอต้องตอบแบบนี้ ผมก็เลยไม่ได้รู้สึกผิดหวังอะไรมาก
+<0482> แค่ดึงเธอออกมาจากห้องสมุดให้มารู้จักกับฟูรุคาวะได้ ก็นับว่าเป็นความสำเร็จครั้งใหญ่แล้ว
+<0483> แต่ผมก็ไม่แน่ใจเหมือนกันว่าตัวโคโตมิเองต้องการสิ่งนี้จริงๆ หรือเปล่า
+<0484> \{\m{B}}งั้นเหรอ...
+<0485> \{\m{B}}ฉันไม่บังคับเธอหรอกนะ
+<0486> ไม่รู้ว่าใครเป็นฝ่ายเริ่มก่อน แต่พวกเราทั้งคู่ก็หยุดเดินพร้อมกัน
+<0487> \{\m{B}}งั้น ไว้เจอกันนะ
+<0488> ผมยื่นกระเป๋าคืนให้เธอ
 <0489> \{ことみ}
-<0490> -kun.
-<0491> \{\m{B}}What is it?
-<0492> \{ことみ}Um...
-<0493> She's being evasive with her words, as if she doesn't know what to say.
-<0494> Maybe it's something that's difficult for her to talk about.
-<0495> \{\m{B}}Do you want to walk together a little longer?
-<0496> I say that instead of asking her to clarify.
-<0497> \{ことみ}Yeah.
-<0498> She smiles with relief.
-<0499> \{ことみ}I want to walk with you some more.
-<0500> After saying that, she lines up beside me.
-<0501> I match Kotomi's stride as we continue walking in the evening glow.
-<0502> The street gently curves through the upscale neighborhood.
-<0503> \{\m{B}}Your house is around here?
-<0504> \{ことみ}No...
-<0505> Kotomi's been almost silent.
-<0506> She's been thinking of something the whole way back.
-<0507> \{ことみ}Today...
-<0508> After turning a few corners, she resumes the conversation with newfound determination.
-<0509> \{ことみ}Today, I was a little scared.
-<0510> \{ことみ}I'm always like that when talking to someone I just met...
-<0511> \{ことみ}But...
-<0512> \{ことみ}Nagisa-chan is really nice.
-<0513> \{\m{B}}Oh. That's good.
-<0514> \{ことみ}Nagisa-chan is a really good person.
-<0515> \{\m{B}}You're right, she's not a bad person.
-<0516> \{ことみ}Her drawing of the Big 
-<0517> \ Family was really good.
-<0518> \{\m{B}}...Let's just leave it at that.
-<0519> \{ことみ}Nagisa-chan...
-<0520> Her words start to falter. She stands still at an intersection.
-<0521> \{ことみ}Is Nagisa-chan your lover, 
-<0522> -kun?
+<0490> คุง
+<0491> \{\m{B}}มีอะไรเหรอ?
+<0492> \{ことみ}คือว่า...
+<0493> เธอพูดอึกอักอ้อมแอ้ม ราวกับไม่รู้ว่าจะเรียบเรียงคำพูดยังไงดี
+<0494> บางทีอาจจะเป็นเรื่องที่พูดยากสำหรับเธอก็ได้
+<0495> \{\m{B}}อยากเดินด้วยกันต่ออีกหน่อยไหมล่ะ?
+<0496> ผมเอ่ยปากชวนแทนที่จะถามซักไซ้ให้เธออธิบาย
+<0497> \{ことみ}อืม
+<0498> เธอยิ้มออกมาด้วยความโล่งอก
+<0499> \{ことみ}โคโตมิอยากเดินกับคุณต่ออีกหน่อยจ้ะ
+<0500> พูดจบ เธอก็ก้าวเข้ามาเดินเคียงข้างผม
+<0501> ผมปรับจังหวะก้าวเดินให้เท่ากับโคโตมิ ขณะที่พวกเราก้าวเดินต่อไปท่ามกลางแสงอาทิตย์อัสดง
+<0502> ถนนทอดยาวคดเคี้ยวไปตามย่านที่อยู่อาศัยอันเงียบสงบ
+<0503> \{\m{B}}บ้านเธออยู่แถวนี้เหรอ?
+<0504> \{ことみ}เปล่าจ้ะ...
+<0505> โคโตมิแทบจะไม่ได้พูดอะไรเลย
+<0506> เธอดูเหมือนกำลังครุ่นคิดอะไรบางอย่างมาตลอดทาง
+<0507> \{ことみ}วันนี้...
+<0508> หลังจากเลี้ยวผ่านหัวมุมถนนมาสองสามแยก เธอก็เปิดประเด็นขึ้นมาอีกครั้งด้วยความมุ่งมั่น
+<0509> \{ことみ}วันนี้ โคโตมิกลัวนิดหน่อยจ้ะ
+<0510> \{ことみ}เวลาคุยกับคนที่เพิ่งเคยเจอหน้ากันครั้งแรก โคโตมิก็มักจะเป็นแบบนี้เสมอ...
+<0511> \{ことみ}แต่ว่า...
+<0512> \{ことみ}นางิสะจังใจดีมากๆ เลยนะ
+<0513> \{\m{B}}อืม งั้นก็ดีแล้วล่ะ
+<0514> \{ことみ}นางิสะจังเป็นคนดีจริงๆ จ้ะ
+<0515> \{\m{B}}นั่นสิ ยัยนั่นไม่ใช่คนไม่ดีหรอก
+<0516> \{ことみ}ภาพวาดครอบครัวใหญ่
+<0517> ของเธอก็วาดได้เก่งมากๆ เลย
+<0518> \{\m{B}}...เอาเป็นว่าเรื่องนั้นปล่อยผ่านไปแล้วกัน
+<0519> \{ことみ}นางิสะจังน่ะ...
+<0520> คำพูดของเธอเริ่มขาดห้วงไป เธอหยุดยืนนิ่งตรงสี่แยก
+<0521> \{ことみ}นางิสะจังเป็นคนรักของคุณ
+<0522> คุงเหรอจ๊ะ?
 <0523> \{\m{B}}...
-<0524> \{\m{B}}What?
-<0525> What a stupid response to her question.
-<0526> The last thing I expected to come out of Kotomi's mouth was the word "lover."
+<0524> \{\m{B}}หา?
+<0525> เป็นการตอบสนองที่งี่เง่าสิ้นดีสำหรับคำถามของเธอ
+<0526> คำว่า "คนรัก" เป็นคำสุดท้ายที่ผมคิดว่าจะได้ยินหลุดออกมาจากปากของโคโตมิ
 <0527> \{ことみ}???
-<0528> Looks like she's confused, too.
-<0529> I brought them together without any explanation, so I guess it's sensible to think we're lovers.
-<0530> Deny it
-<0531> Tease her a bit
-<0532> I decide to tease her a bit.
-<0533> \{\m{B}}So what if she is?
-<0534> \{ことみ}...Huh?
-<0535> \{\m{B}}If I were dating Furukawa, what would you do?
-<0536> \{ことみ}Oh...
-<0537> She looks down.
-<0538> \{ことみ}If there's someone you like, 
-<0539> -kun...
-<0540> \{ことみ}I...
-<0541> She closes her eyes as if searching for the right words.
-<0542> \{ことみ}I...
-<0543> Her thin fingers are folded in front of her chest.
-<0544> She's wearing a mature expression that I've never seen before.
-<0545> The next moment, I regret what I said.
-<0546> \{\m{B}}It's not like that.
-<0547> I tell her.
-<0548> \{\m{B}}Furukawa is like...
-<0549> \{\m{B}}She's like my tardy buddy.
-<0550> \{\m{B}}And you're my truant buddy.
-<0551> I gently place my hand on Kotomi's head.
-<0552> Her round hair decoration rests against my fingertips.
-<0553> \{\m{B}}That's why I thought you two would get along.
-<0554> Kotomi stares straight at me.
-<0555> \{\m{B}}Kotomi, you wanted friends, right?
-<0556> \{ことみ}Friends...
-<0557> She whispers the word as if hearing it for the first time.
-<0558> She has the innocent eyes of a child.
-<0559> \{ことみ}Yeah.
-<0560> She nods.
-<0561> \{\m{B}}It might be scary to talk to strangers when you're not used to it...
-<0562> \{\m{B}}But can you hang out after school with us for now?
-<0563> \{\m{B}}Being alone all the time isn't as fun as people make it out to be.
-<0564> These words aren't me. I'm not being my usual self.
-<0565> I drop my gaze to the middle of the intersection.
-<0566> My shadow seems to have grown darker and longer in the past few minutes.
-<0567> \{\m{B}}Now then, which way do we go?
-<0568> I stretch one of my arms as I ask Kotomi.
-<0569> \{ことみ}Here is fine.
-<0570> \{\m{B}}Your house is nearby, right? I'll walk you the rest of the way.
-<0571> Even though I offer to go, she shakes her head.
-<0572> \{ことみ}No.
-<0573> \{ことみ}I got to talk to you a lot.
-<0574> \{ことみ}I want to save some for tomorrow.
-<0575> She gives a big smile.
-<0576> \{\m{B}}All right. Take care then.
-<0577> I support the bottom of the heavy bag as I hand it to her.
-<0578> Kotomi looks at me one more time.
+<0528> ดูเหมือนเธอเองก็กำลังสับสนอยู่เหมือนกัน
+<0529> จู่ๆ ผมก็พาพวกเธอมาเจอกันโดยไม่มีการอธิบายอะไรล่วงหน้า เธอจะคิดว่าพวกเราเป็นแฟนกันมันก็สมเหตุสมผลอยู่หรอก
+<0530> ปฏิเสธ
+<0531> แกล้งหยอกสักหน่อย
+<0532> ผมตัดสินใจว่าจะแกล้งหยอกเธอสักหน่อย
+<0533> \{\m{B}}แล้วถ้าใช่ล่ะ จะทำไมเหรอ?
+<0534> \{ことみ}...เอ๊ะ?
+<0535> \{\m{B}}ถ้าฉันคบกับฟูรุคาวะอยู่จริงๆ แล้วเธอจะทำยังไงล่ะ?
+<0536> \{ことみ}อ๊ะ...
+<0537> เธอก้มหน้าลง
+<0538> \{ことみ}ถ้ามีคนที่ชอบอยู่แล้วล่ะก็...
+<0539> คุง...
+<0540> \{ことみ}โคโตมิก็...
+<0541> เธอหลับตาลง ราวกับกำลังพยายามค้นหาถ้อยคำที่เหมาะสม
+<0542> \{ことみ}โคโตมิก็...
+<0543> นิ้วเรียวบางของเธอประสานเข้าหากันแน่นอยู่ตรงหน้าอก
+<0544> เธอแสดงสีหน้าแบบผู้ใหญ่ที่ผมไม่เคยเห็นมาก่อนในชีวิต
+<0545> วินาทีถัดมา ผมก็รู้สึกเสียใจกับสิ่งที่ตัวเองเพิ่งพูดออกไปทันที
+<0546> \{\m{B}}ไม่ได้เป็นแบบนั้นหรอกน่า
+<0547> ผมบอกเธอ
+<0548> \{\m{B}}ฟูรุคาวะน่ะ ก็อารมณ์ประมาณว่า...
+<0549> \{\m{B}}เป็นเพื่อนร่วมชะตากรรมมาสายของฉันน่ะ
+<0550> \{\m{B}}ส่วนเธอก็คือเพื่อนร่วมอุดมการณ์โดดเรียนของฉันไงล่ะ
+<0551> ผมวางมือลงบนศีรษะของโคโตมิอย่างอ่อนโยน
+<0552> ยางรัดผมทรงกลมของเธอสัมผัสกับปลายนิ้วของผม
+<0553> \{\m{B}}ฉันก็เลยคิดว่าพวกเธอน่าจะเข้ากันได้ดีน่ะสิ
+<0554> โคโตมิจ้องมองตรงมาที่ผมตาแป๋ว
+<0555> \{\m{B}}โคโตมิ เธอเองก็อยากมีเพื่อนไม่ใช่เหรอ?
+<0556> \{ことみ}เพื่อน...
+<0557> เธอพึมพำคำนั้นออกมาราวกับเพิ่งเคยได้ยินเป็นครั้งแรก
+<0558> แววตาของเธอยังคงไร้เดียงสาเหมือนเด็กน้อย
+<0559> \{ことみ}จ้ะ
+<0560> เธอพยักหน้ารับ
+<0561> \{\m{B}}การคุยกับคนแปลกหน้าตอนที่ยังไม่ชินมันอาจจะน่ากลัวไปบ้าง...
+<0562> \{\m{B}}แต่ช่วงนี้หลังเลิกเรียน ลองมาใช้เวลาด้วยกันกับพวกเราก่อนได้ไหม?
+<0563> \{\m{B}}การต้องอยู่คนเดียวตลอดเวลามันไม่ได้สนุกอย่างที่คิดหรอกนะ
+<0564> คำพูดพวกนี้มันไม่ใช่ตัวผมเลย ไม่เหมือนตัวผมตามปกติสักนิด
+<0565> ผมหลุบสายตาลงมองตรงกลางสี่แยก
+<0566> เงาของผมดูเหมือนจะทอดยาวและเข้มขึ้นอย่างรวดเร็วในช่วงไม่กี่นาทีที่ผ่านมา
+<0567> \{\m{B}}เอาล่ะ จะต้องไปทางไหนต่อนะ?
+<0568> ผมยืดแขนออกข้างหนึ่งพลางเอ่ยถามโคโตมิ
+<0569> \{ことみ}ตรงนี้ก็พอแล้วจ้ะ
+<0570> \{\m{B}}บ้านเธออยู่แถวนี้ใช่ไหมล่ะ? เดี๋ยวฉันเดินไปส่งจนถึงบ้านเลยแล้วกัน
+<0571> ถึงผมจะอาสาเดินไปส่ง แต่เธอกลับส่ายหน้าปฏิเสธ
+<0572> \{ことみ}ไม่เป็นไรจ้ะ
+<0573> \{ことみ}วันนี้โคโตมิได้คุยกับคุณเยอะมากแล้ว
+<0574> \{ことみ}โคโตมิอยากเก็บไว้คุยต่อพรุ่งนี้บ้างน่ะจ้ะ
+<0575> เธอส่งยิ้มกว้างอย่างมีความสุข
+<0576> \{\m{B}}เข้าใจแล้ว งั้นกลับดีๆ ล่ะ
+<0577> ผมประคองก้นกระเป๋าหนักอึ้งขณะส่งคืนให้เธอ
+<0578> โคโตมิหันมามองผมอีกครั้งหนึ่ง
 <0579> \{ことみ}
-<0580> -kun. See you tomorrow.
-<0581> \{\m{B}}Yeah. See you tomorrow, Kotomi.
-<0582> I turn around and start going back along the road.
+<0580> คุง ไว้เจอกันพรุ่งนี้นะจ๊ะ
+<0581> \{\m{B}}อืม ไว้เจอกันพรุ่งนี้นะ โคโตมิ
+<0582> ผมหันหลังกลับแล้วเริ่มเดินย้อนกลับไปตามทางเดิม

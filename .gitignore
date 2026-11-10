@@ -57,7 +57,8 @@ rldev-source-code/bin/
 # Old working copies of scenes. Only Seen.txt matters here - it is the BUILD
 # BASELINE every compile starts from, not a disposable backup.
 /UTF/backup/*
-!/UTF/backup/Seen.txt
+/UTF/backup/Seen.txt
+/UTF/decompiled_go.zip
 
 # Ghidra decompilation of the retail game executable: useful locally for
 # reverse-engineering the text layout, never redistributed from here

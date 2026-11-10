@@ -5,303 +5,303 @@
 #character 'ことみ'
 #character '杏'
 
-<0000> They'll start selling bread soon...
-<0001> I keep my eye on the teacher.
-<0002> He's too busy writing on the blackboard to take notice of me.
-<0003> Now's my chance.
-<0004> I slide off my seat and stay low to the ground.
-<0005> I crawl toward the exit.
-<0006> This is the hard part.
-<0007> I have to open the sliding door as quietly as possible.
-<0008> Just as I'm about to begin this delicate job, feeling like a nervous member of the bomb squad...
-<0009> *Rattle* *Rattle*
-<0010> For some reason, the sliding door opens on its own.
-<0011> Looks like someone opened it.
-<0012> Still on the ground, I slowly look up.
+<0000> ขนมปังใกล้จะเริ่มขายแล้ว...
+<0001> ผมจับตาดูครูอยู่ตลอด
+<0002> เขาเอาแต่หันหลังเขียนกระดานดำจนไม่ทันสังเกตเห็นผม
+<0003> จังหวะนี้แหละ
+<0004> ผมไถลตัวลงจากเก้าอี้แล้วหมอบต่ำติดพื้น
+<0005> คลานตรงไปยังประตูทางออก
+<0006> ตรงนี้แหละคือส่วนที่ยากที่สุด
+<0007> ต้องเลื่อนเปิดประตูบานเลื่อนให้เงียบที่สุดเท่าที่จะทำได้
+<0008> และในตอนที่ผมกำลังจะเริ่มภารกิจอันละเอียดอ่อนนี้ด้วยความรู้สึกราวกับหน่วยกู้ระเบิดที่กำลังลุ้นระทึก...
+<0009> *ครืด* *ครืด*
+<0010> ประตูบานเลื่อนกลับเปิดออกเองซะอย่างนั้น
+<0011> ดูเหมือนจะมีคนเปิดมันจากข้างนอก
+<0012> ทั้งที่ยังหมอบอยู่กับพื้น ผมค่อย ๆ เงยหน้าขึ้นมอง
 <0013> \{教師}...
 <0014> \{\m{B}}...
-<0015> Our eyes meet.
-<0016> \{教師}...Hey, \shake{5}
+<0015> สายตาของเราสบกัน
+<0016> \{教師}...นี่ \shake{5}
 <0017> !\shake{5}
-<0018> I manage to slip through by a hair and dash out into the hallway.
-<0019> \{教師}Why do you even bother coming to school?!
-<0020> On the receiving end of a heartless insult, I run full speed ahead.
-<0021> Seriously, why do I bother?
-<0022> Someone, please tell me.
-<0023> I buy the buns I want and go to the library.
-<0024> I open the sliding door and head inside.
-<0025> Curtains are fluttering beside a half-open window.
-<0026> Kotomi smiles at me as if she had been waiting for me.
+<0018> ผมเบียดตัวรอดผ่านช่องแคบ ๆ ออกมาได้อย่างเฉียดฉิวแล้วพุ่งพรวดไปตามทางเดิน
+<0019> \{教師}แกจะมาโรงเรียนไปหาพระแสงอะไรวะเนี่ย?!
+<0020> พลางรับคำด่าทออันไร้เยื่อใยไว้ข้างหลัง ผมก็ซอยเท้าวิ่งสุดกำลัง
+<0021> นั่นสินะ ผมจะถ่อมาทำไมกัน?
+<0022> ใครก็ได้ช่วยบอกผมที
+<0023> พอซื้อขนมปังที่ต้องการเสร็จ ผมก็มุ่งหน้าไปยังห้องสมุด
+<0024> ผมเลื่อนเปิดประตูแล้วเดินเข้าไปข้างใน
+<0025> ผ้าม่านกำลังพลิ้วไหวอยู่ข้างหน้าต่างที่เปิดแง้มไว้ครึ่งหนึ่ง
+<0026> โคโตมิส่งยิ้มให้ผมราวกับเฝ้ารออยู่ก่อนแล้ว
 <0027> \{ことみ}
-<0028> -kun, hello.
-<0029> Next to her hand is a lunch box wrapped in cloth.
-<0030> It's smaller than yesterday's, but still larger than the one I first saw her with.
-<0031> \{ことみ}I made Chinese food today.
-<0032> She opens the lid as she says that.
-<0033> Fried noodles, shrimp in chili sauce, spring rolls, dumplings, meat balls...
-<0034> \{ことみ}I also made fried rice with shrimp and bamboo shoots.
-<0035> She points at each one and describes them with joy.
-<0036> \{\m{B}}I'm hungry. Let's hurry up and eat.
-<0037> I grab a chair and sit down. It's a strange feeling, as if I've come home.
-<0038> \{ことみ}Here. These are your chopsticks, 
-<0039> -kun.
-<0040> \{ことみ}And these are mine.
-<0041> \{ことみ}Put your hands together.
-<0042> \{ことみ}Let us eat.
-<0043> \{\m{B}}Let's eat.
-<0044> We put on the same routine as yesterday.
-<0045> Our odd lunch together begins.
-<0046> \{ことみ}Good?
-<0047> \{\m{B}}Yeah. It's good.
-<0048> \{ことみ}Is it too little?
-<0049> She asks me with a worried look.
-<0050> \{\m{B}}No, this is just right...
-<0051> After reviewing the side dishes again, I tell her that.
-<0052> There are about the same number of dishes as yesterday, but less food overall.
-<0053> \{\m{B}}Isn't it hard making this many different kinds?
-<0054> \{ことみ}Um, not really...
-<0055> \{ことみ}Making too few is actually harder.
-<0056> \{\m{B}}I thought so...
-<0057> \{\m{B}}In other words, it's better if you cook for more people, right?
-<0058> I stop eating. That makes Kotomi look at me.
-<0059> \{\m{B}}So, can you hang out again after school today?
-<0060> \{ことみ}Um...
-<0061> She slowly nods.
-<0062> To Kotomi, I'm sure it isn't an easy decision.
-<0063> That's why I talk about it lightly.
-<0064> \{\m{B}}All right. I'll introduce you to lots of people. Let's aim for a hundred friends.
-<0065> \{ことみ}A hundred friends...?
-<0066> Her eyes widen.
+<0028> คุง สวัสดีค่ะ
+<0029> ข้าง ๆ มือของเธอมีกล่องข้าวห่อผ้าผืนหนึ่งวางอยู่
+<0030> มันเล็กกว่าของเมื่อวาน แต่ก็ยังใหญ่กว่าอันแรกที่ผมเคยเห็น
+<0031> \{ことみ}วันนี้ทำอาหารจีนมาค่ะ
+<0032> เธอเอ่ยพลางเปิดฝากล่องข้าวออก
+<0033> ยากิโซบะ กุ้งผัดซอสพริก เปาะเปี๊ยะทอด เกี๊ยวซ่า มีทบอล...
+<0034> \{ことみ}แล้วก็ทำข้าวผัดกุ้งกับหน่อไม้มาด้วยค่ะ
+<0035> เธอชี้ไปทีละอย่างแล้วอธิบายด้วยสีหน้าเบิกบาน
+<0036> \{\m{B}}หิวแล้วสิ รีบกินกันเถอะ
+<0037> ผมลากเก้าอี้มานั่งลง รู้สึกแปลก ๆ เหมือนได้กลับมาบ้านยังไงชอบกล
+<0038> \{ことみ}นี่จ้ะ ตะเกียบของ 
+<0039> คุง
+<0040> \{ことみ}ส่วนอันนี้ของฉันค่ะ
+<0041> \{ことみ}พนมมือนะคะ
+<0042> \{ことみ}จะทานแล้วนะคะ
+<0043> \{\m{B}}จะทานแล้วนะ
+<0044> พวกเราทำตามลำดับขั้นตอนเหมือนกับเมื่อวาน
+<0045> มื้อกลางวันอันแสนพิลึกพิลั่นของพวกเราสองคนได้เริ่มขึ้นแล้ว
+<0046> \{ことみ}อร่อยไหมคะ?
+<0047> \{\m{B}}อื้ม อร่อยดี
+<0048> \{ことみ}น้อยไปไหมคะ?
+<0049> เธอถามผมด้วยสีหน้ากังวล
+<0050> \{\m{B}}ไม่หรอก กำลังพอดีเลย...
+<0051> หลังกวาดสายตามองกับข้าวอีกรอบ ผมก็ตอบเธอไปแบบนั้น
+<0052> จำนวนชนิดของกับข้าวพอ ๆ กับเมื่อวาน แต่ปริมาณโดยรวมลดลงมา
+<0053> \{\m{B}}ทำกับข้าวตั้งหลายอย่างขนาดนี้ ไม่เหนื่อยเหรอ?
+<0054> \{ことみ}เอ่อ ก็ไม่เท่าไหร่นะคะ...
+<0055> \{ことみ}จริง ๆ แล้วการทำน้อย ๆ ยากกว่าอีกค่ะ
+<0056> \{\m{B}}ว่าแล้วเชียว...
+<0057> \{\m{B}}พูดอีกอย่างก็คือ ยิ่งทำกินกันหลายคนก็ยิ่งดีใช่ไหมล่ะ?
+<0058> ผมหยุดกิน ทำให้โคโตมิเงยหน้าขึ้นมองผม
+<0059> \{\m{B}}เพราะงั้น หลังเลิกเรียนวันนี้ ไปเที่ยวกันอีกได้ไหม?
+<0060> \{ことみ}เอ่อ...
+<0061> เธอค่อย ๆ พยักหน้าช้า ๆ
+<0062> สำหรับโคโตมิแล้ว ผมมั่นใจว่ามันไม่ใช่การตัดสินใจที่ง่ายเลย
+<0063> ด้วยเหตุนั้น ผมจึงพูดคุยด้วยน้ำเสียงสบาย ๆ
+<0064> \{\m{B}}เอาล่ะ ฉันจะแนะนำคนให้เธอรู้จักเยอะ ๆ เลย ตั้งเป้าไว้ที่เพื่อนร้อยคนไปเลย
+<0065> \{ことみ}เพื่อนร้อยคน...?
+<0066> เธอเบิกตากว้าง
 <0067> \{ことみ}
-<0068> -kun, you're amazing.
-<0069> \{\m{B}}Sorry. I don't actually have that many friends.
+<0068> คุง สุดยอดไปเลยค่ะ
+<0069> \{\m{B}}โทษที เอาเข้าจริงฉันก็ไม่ได้มีเพื่อนเยอะขนาดนั้นหรอก
 <0070> \{ことみ}?
-<0071> \{\m{B}}Don't give me that look. You're supposed to give me a retort...
+<0071> \{\m{B}}อย่าทำหน้างงแบบนั้นสิ เธอต้องตบมุกฉันเซ่...
 <0072> \{ことみ}...
-<0073> \{ことみ}...A retort?
-<0074> \{\m{B}}Never mind. I'm getting in over my head...
+<0073> \{ことみ}...ตบมุกเหรอคะ?
+<0074> \{\m{B}}ช่างเถอะ ฉันคงคาดหวังมากไปเอง...
 <0075> \{ことみ}??
-<0076> \{\m{B}}Here, I bought some bread.
-<0077> I flip the bag over and scatter buns across the table.
-<0078> \{\m{B}}I got different ones from yesterday, so try any that you like.
-<0079> \{\m{B}}If you think it's good, just eat the whole thing. You don't need to leave any for me.
+<0076> \{\m{B}}นี่ ซื้อขนมปังมาให้ด้วยนะ
+<0077> ผมเทถุงคว่ำลงแล้วแผ่ขนมปังกระจายไปทั่วโต๊ะ
+<0078> \{\m{B}}ซื้อมาไม่ซ้ำกับเมื่อวานเลย ชอบอันไหนก็หยิบกินได้ตามสบายนะ
+<0079> \{\m{B}}ถ้าอันไหนอร่อยก็กินให้หมดชิ้นไปเลย ไม่ต้องเหลือไว้ให้ฉันหรอก
 <0080> \{ことみ}...
-<0081> She gets an idea and taps her fist on her palm.
-<0082> \{ことみ}Whatcha talking 'bout?
-<0083> \{ことみ}You're a terrible partner.
-<0084> \{ことみ}See ya later.
+<0081> จู่ ๆ เธอก็นึกอะไรบางอย่างขึ้นมาได้ แล้วทุบกำปั้นลงบนฝ่ามือ
+<0082> \{ことみ}พูดเรื่องอะไรของนายกันเนี่ย?
+<0083> \{ことみ}เป็นคู่หูที่ไม่ได้เรื่องเลยจริง ๆ
+<0084> \{ことみ}งั้นไปก่อนล่ะเด้อ
 <0085> \{\m{B}}...
-<0086> \{\m{B}}Farewell, Kotomi.
-<0087> I stand up and walk over to the door.
-<0088> \{ことみ}O-Oh...
-<0089> She hurriedly walks barefoot after me.
-<0090> She grabs hold of my sleeve.
-<0091> \{ことみ}Don't go...
-<0092> She really is like a small child.
-<0093> \{\m{B}}I'm kidding. Don't worry.
-<0094> I laugh as I say that, and she pouts.
+<0086> \{\m{B}}ลาก่อนนะ โคโตมิ
+<0087> ผมลุกขึ้นแล้วเดินตรงไปยังประตู
+<0088> \{ことみ}อ-อ้าว...
+<0089> เธอรีบเดินเท้าเปล่าจ้ำอ้าวตามผมมา
+<0090> คว้าชายเสื้อผมเอาไว้แน่น
+<0091> \{ことみ}อย่าไปนะ...
+<0092> เหมือนเด็กตัวเล็ก ๆ จริง ๆ เลยแฮะ
+<0093> \{\m{B}}ล้อเล่นน่า ไม่ต้องห่วงหรอก
+<0094> ผมหัวเราะพลางพูดแบบนั้น เธอเลยทำแก้มป่องงอนใส่
 <0095> \{ことみ}
-<0096> -kun, you're a bully...
-<0097> \{\m{B}}Everything I'm doing is to train you.
-<0098> \{\m{B}}Listen, Kotomi. Retorting is all about timing. If you're too late, the audience won't know what you're talking about.
-<0099> \{ことみ}It's very hard...
-<0100> \{ことみ}But I'll try.
-<0101> \{\m{B}}That's the spirit, Kotomi.
-<0102> \{\m{B}}We'll sell out 
-<0103> \ with the comedy act we put on as a couple.
-<0104> \{ことみ}But...
+<0096> คุง ขี้แกล้งจังเลยค่ะ...
+<0097> \{\m{B}}ที่ทำไปทั้งหมดก็เพื่อฝึกเธอหรอกน่า
+<0098> \{\m{B}}ฟังนะโคโตมิ การตบมุกน่ะจังหวะสำคัญที่สุด ถ้าช้าเกินไปคนดูก็ไม่รู้หรอกนะว่าพูดถึงเรื่องอะไร
+<0099> \{ことみ}ยากจังเลยค่ะ...
+<0100> \{ことみ}แต่จะพยายามดูนะคะ
+<0101> \{\m{B}}ต้องยังงั้นสิ โคโตมิ
+<0102> \{\m{B}}พวกเราจะไปเปิดการแสดงจนบัตรขายเกลี้ยงที่ 
+<0103> \ ด้วยมุกตลกคู่สามีภรรยาของพวกเราเลย
+<0104> \{ことみ}แต่ว่า...
 <0105> \{ことみ}
-<0106> \ is a tourist tower that's 103 meters tall. I don't think it has a performance hall.
-<0107> \{ことみ}The concert hall on floor B1 only allows 
-<0108> , I think.
-<0109> \{\m{B}}You really know a lot of useless stuff, huh?
-<0110> \{ことみ}If you look at the neon sign at the very top, you can learn tomorrow's weather.
-<0111> \{\m{B}}All right. I think we've had enough 
-<0112> \ trivia. Let's go back to our seats.
-<0113> *Nod*
-<0114> She nods and does as I suggest.
-<0115> \{ことみ}Couple...
-<0116> \{\m{B}}Did you say something?
-<0117> \{ことみ}Um...
-<0118> \{ことみ}Whatcha talking 'bout?
-<0119> \{\m{B}}Okay, I think we're done with that joke, too.
-<0120> \{ことみ}Okay.
-<0121> We return to our peaceful meal together.
-<0122> As I open the Swiss roll package, Kotomi says...
-<0123> \{ことみ}To be honest...
-<0124> \{ことみ}I'm very happy.
+<0106> \ เป็นหอคอยชมวิวที่มีความสูง 103 เมตรนะคะ ไม่คิดว่าจะมีเวทีการแสดงหรอกค่ะ
+<0107> \{ことみ}โรงละครที่ชั้นใต้ดิน B1 มีไว้สำหรับ 
+<0108> \ เท่านั้นมั้งคะ
+<0109> \{\m{B}}นี่เธอรู้เรื่องไม่จำเป็นเยอะจังเลยนะ?
+<0110> \{ことみ}ถ้าดูป้ายไฟนีออนที่ยอดหอคอย ก็จะรู้อากาศของวันพรุ่งนี้ได้ด้วยนะคะ
+<0111> \{\m{B}}เอาเถอะ พอเรื่องเกร็ดความรู้ 
+<0112> \ ได้แล้วล่ะ กลับไปที่นั่งกันเถอะ
+<0113> *พยักหน้า*
+<0114> เธอพยักหน้ารับแล้วทำตามที่ผมบอก
+<0115> \{ことみ}สามีภรรยา...
+<0116> \{\m{B}}หืม? เธอพูดอะไรหรือเปล่า?
+<0117> \{ことみ}เอ่อ...
+<0118> \{ことみ}พูดเรื่องอะไรของนายกันเนี่ย?
+<0119> \{\m{B}}โอเค มุกนั้นก็พอได้แล้วเหมือนกัน
+<0120> \{ことみ}เข้าใจแล้วค่ะ
+<0121> พวกเรากลับมากินมื้อกลางวันอันสงบสุขด้วยกันต่อ
+<0122> ตอนที่ผมกำลังแกะห่อสวิสโรล โคโตมิก็เอ่ยขึ้นว่า...
+<0123> \{ことみ}ความจริงแล้ว...
+<0124> \{ことみ}ฉันดีใจมากเลยค่ะ
 <0125> \{ことみ}
-<0126> -kun, you do so much for me.
-<0127> \{\m{B}}I haven't done much.
-<0128> \{ことみ}That's not true.
-<0129> \{ことみ}You're so nice to me that I have to wonder why...
-<0130> She looks at me, wondering.
-<0131> \{\m{B}}Why...?
-<0132> \{\m{B}}I wonder why.
-<0133> I don't know either.
-<0134> Except...
-<0135> Eating food someone made for me, talking with someone...
-<0136> Those things are distant memories at my house.
-<0137> I eat a meatball.
-<0138> The taste is nostalgic for some reason.
-<0139> \{\m{B}}Well, see you after school.
-<0140> \{ことみ}Okay. After school.
-<0141> I leave the library and part ways with Kotomi.
-<0142> I head back to class.
-<0143> The meeting place is the same as it was yesterday.
-<0144> Kotomi is already there.
+<0126> คุง ทำเพื่อฉันขนาดนี้
+<0127> \{\m{B}}ฉันไม่ได้ทำอะไรมากมายขนาดนั้นซะหน่อย
+<0128> \{ことみ}ไม่จริงหรอกค่ะ
+<0129> \{ことみ}ใจดีกับฉันมากจนฉันอดสงสัยไม่ได้เลยว่าทำไม...
+<0130> เธอจ้องมองผมด้วยความสงสัย
+<0131> \{\m{B}}ทำไมน่ะเหรอ...?
+<0132> \{\m{B}}นั่นสิ ทำไมกันนะ
+<0133> แม้แต่ตัวผมเองก็ยังไม่เข้าใจเหมือนกัน
+<0134> เพียงแต่ว่า...
+<0135> การได้กินกับข้าวที่มีคนทำให้ ได้พูดคุยกับใครสักคน...
+<0136> เรื่องพวกนั้นเป็นความทรงจำอันไกลโพ้นสำหรับบ้านของผมไปแล้ว
+<0137> ผมเคี้ยวมีทบอลเข้าไปคำหนึ่ง
+<0138> ไม่รู้ทำไม รสชาติมันชวนให้หวนคิดถึงอดีตเหลือเกิน
+<0139> \{\m{B}}งั้นไว้เจอกันหลังเลิกเรียนนะ
+<0140> \{ことみ}ค่ะ หลังเลิกเรียนนะคะ
+<0141> ผมเดินออกจากห้องสมุดแล้วแยกย้ายกับโคโตมิ
+<0142> จากนั้นก็เดินกลับไปที่ห้องเรียน
+<0143> จุดนัดพบเป็นที่เดิมเหมือนกับเมื่อวาน
+<0144> โคโตมิไปยืนรออยู่ที่นั่นแล้ว
 <0145> \{ことみ}
-<0146> -kun, hello.
-<0147> \{\m{B}}Have you been waiting long?
-<0148> \{ことみ}No...
-<0149> She seems a little nervous.
-<0150> I think about who she should meet.
-<0151> \{\m{B}}Let's start with...
-<0152> Kyou's face comes to mind as I say that.
-<0153> That would be an uphill battle from the start.
-<0154> But despite how she looks, Kyou is really caring.
-<0155> If we can manage this, I think everything will start falling into place.
-<0156> I look inside Class 3-E.
-<0157> \{\m{B}}Hey, Kyou. You got a minute?
-<0158> I call to her and she comes out into the hallway with her bag.
-<0159> \{\m{B}}I heard there was trouble.
-<0160> \{杏}If you had kept Botan for me, that wouldn't have happened.
-<0161> If I had, that disaster would have happened to my class instead.
-<0162> \{\m{B}}So, where did he go?
-<0163> \{杏}He left the classroom.
-<0164> \{\m{B}}Aren't you going to look for him?
-<0165> \{杏}It's fine. He's my pet.
-<0166> That's exactly why I'm worried.
-<0167> \{杏}So, what do you want?
-<0168> \{\m{B}}I want to ask you for a favor.
-<0169> \{杏}Oh, that's rare, you wanting something from me.
-<0170> \{\m{B}}Yeah. It's usually the other way around.
-<0171> \{杏}The other way around?
-<0172> \{杏}Ahaha, what are you talking about?
-<0173> \{杏}I've never asked you for anything.
-<0174> \{杏}Oh, but I do love ordering you around.
+<0146> คุง สวัสดีค่ะ
+<0147> \{\m{B}}รอนานไหม?
+<0148> \{ことみ}ไม่ค่ะ...
+<0149> ดูเหมือนเธอจะประหม่านิดหน่อย
+<0150> ผมลองคิดดูว่าจะพาเธอไปเจอใครดี
+<0151> \{\m{B}}เริ่มจาก...
+<0152> ใบหน้าของเคียวผุดขึ้นมาในหัวตอนที่ผมพูดแบบนั้น
+<0153> เปิดศึกหนักตั้งแต่ด่านแรกเลยแฮะ
+<0154> แต่เห็นแบบนั้นเคียวก็เป็นคนที่ชอบดูแลคนอื่น
+<0155> ถ้าผ่านตรงนี้ไปได้ หลังจากนี้ทุกอย่างก็น่าจะราบรื่นขึ้น
+<0156> ผมชะโงกหน้าเข้าไปในห้อง 3-E
+<0157> \{\m{B}}นี่ เคียว พอมีเวลาไหม?
+<0158> ผมส่งเสียงเรียก เธอจึงหิ้วกระเป๋าเดินออกมาที่ทางเดิน
+<0159> \{\m{B}}ได้ยินว่าเกิดเรื่องวุ่นขึ้นเหรอ
+<0160> \{杏}ถ้านายยอมช่วยดูแลโบตันให้แต่แรก เรื่องแบบนั้นก็ไม่เกิดขึ้นหรอก
+<0161> ถ้าผมช่วย ความวินาศสันตะโรนั่นก็คงจะไปเกิดที่ห้องของผมแทนน่ะสิ
+<0162> \{\m{B}}แล้วเจ้านั่นไปไหนแล้วล่ะ?
+<0163> \{杏}วิ่งเตลิดออกไปนอกห้องแล้ว
+<0164> \{\m{B}}ไม่ไปตามหาเหรอ?
+<0165> \{杏}ไม่เป็นไรหรอก สัตว์เลี้ยงของฉันซะอย่าง
+<0166> เพราะเป็นสัตว์เลี้ยงของเธอนี่แหละผมถึงได้เป็นห่วง
+<0167> \{杏}แล้ว มีธุระอะไรล่ะ?
+<0168> \{\m{B}}มีเรื่องอยากจะวานให้ช่วยหน่อยน่ะ
+<0169> \{杏}เห แปลกจังนะที่คนอย่างนายมีเรื่องมาขอร้องฉันเนี่ย
+<0170> \{\m{B}}ก็นะ ปกติมีแต่เธอที่เป็นฝ่ายขอไม่ใช่เรอะ
+<0171> \{杏}ตรงกันข้ามงั้นเหรอ?
+<0172> \{杏}อะฮะฮะ พูดเรื่องอะไรของนายน่ะ?
+<0173> \{杏}ฉันไม่เคยขอร้องอะไรนายสักหน่อย
+<0174> \{杏}อ้อ แต่ถ้าสั่งให้ไปทำนู่นทำนี่ล่ะก็ชอบเป็นบ้าเลยล่ะ
 <0175> \{\m{B}}...
-<0176> I might have picked the wrong person... \p
-<0177> No, I'm sure I picked the wrong person.
-<0178> \{杏}By the way, who's that?
-<0179> She points at Kotomi, who is hiding behind me.
-<0180> \{ことみ}Is she a bully? Is she a bully?
-<0181> She's panicking.
-<0182> \{\m{B}}She won't bully you, so calm down, okay?
-<0183> I make it really clear to her.
-<0184> \{\m{B}}First, say "hi." Come on.
+<0176> บางทีผมอาจจะเลือกคนผิดไปก็ได้... \p
+<0177> ไม่สิ เลือกผิดคนเต็มประตูเลยต่างหาก
+<0178> \{杏}ว่าแต่ คนที่อยู่ข้างหลังนั่นใครน่ะ?
+<0179> เธอชี้ไปที่โคโตมิซึ่งกำลังแอบอยู่ข้างหลังผม
+<0180> \{ことみ}คนขี้แกล้งหรือเปล่าคะ? คนขี้แกล้งหรือเปล่าคะ?
+<0181> เธอเริ่มลนลาน
+<0182> \{\m{B}}ยัยนี่ไม่แกล้งหรอกน่า ใจเย็น ๆ ก่อนนะ
+<0183> ผมพูดปลอบให้เธอคลายกังวล
+<0184> \{\m{B}}ก่อนอื่นก็ทักทายเขาก่อนสิ เอ้า
 <0185> \{ことみ}
-<0186> -kun, hello.
-<0187> \{\m{B}}All right, you got everyone's attention. Now let's do it for real.
-<0188> Kyou is still dumbfounded, but I push Kotomi out in front by force.
+<0186> คุง สวัสดีค่ะ
+<0187> \{\m{B}}เอาล่ะ ตบมุกเรียกความสนใจสำเร็จแล้ว คราวนี้เอาจริงได้แล้ว
+<0188> ระหว่างที่เคียวยังยืนอึ้ง ผมก็ดันตัวโคโตมิให้ออกมายืนข้างหน้า
 <0189> \{ことみ}...
-<0190> She's freezing up.
-<0191> I think she's a hundred times more nervous now than she was with Furukawa.
-<0192> \{ことみ}Hello.
-<0193> She bows as if she's spring-loaded. Then she awkwardly points at herself.
-<0194> \{ことみ}Kotomi.
-<0195> \{ことみ}Three hiragana letters, Kotomi.
-<0196> \{ことみ}Call me Kotomi-chan.
+<0190> เธอแข็งทื่อไปเรียบร้อย
+<0191> ดูท่าเธอจะประหม่ายิ่งกว่าตอนเจอคุณฟุรุคาวะเป็นร้อยเท่าซะอีก
+<0192> \{ことみ}สวัสดีค่ะ
+<0193> เธอโค้งตัวคำนับอย่างรวดเร็วราวกับติดสปริง จากนั้นก็ชี้นิ้วเข้าหาตัวเองอย่างเก้ ๆ กัง ๆ
+<0194> \{ことみ}โคโตมิค่ะ
+<0195> \{ことみ}โค-โต-มิ ฮิรางานะสามตัว โคโตมิค่ะ
+<0196> \{ことみ}เรียกโคโตมิว่า โคโตมิจัง นะคะ
 <0197> \{杏}...
-<0198> \{ことみ}You're a bully?
-<0199> She's about to cry.
-<0200> \{杏}Uhh...
-<0201> Kyou is at a loss for words.
-<0202> \{\m{B}}This is how she always is. Don't mind her.
-<0203> \{杏}*Sigh* So, what's going on?
-<0204> \{\m{B}}I wanted to talk to you about her.
-<0205> Kotomi is still trying to hide behind me, so I pull her away from me.
-<0206> \{\m{B}}This is Kotomi Ichinose, and she's a friend of mine.
-<0207> \{杏}Hm...? I think I've heard that name before...
-<0208> She tilts her head to the side and thinks for a moment.
-<0209> \{杏}Hey, she's among the top ten in the national mock exams. How do you know her?!
-<0210> \{\m{B}}It just happened. That's all I can say.
-<0211> \{杏}Uh-huh. How can a wholesome idiot like you know her?
-<0212> \{\m{B}}Who are you calling an idiot?!
-<0213> \{ことみ}Is she a bully? Is she a bully?
-<0214> \{杏}You there. Don't be afraid.
-<0215> *Nod* *Nod*
-<0216> She nods as well as she can.
-<0217> \{杏}So, what do you want me to do?
-<0218> \{\m{B}}Well, you have a lot of friends, right? So...
-<0219> \{\m{B}}I was hoping you could be friends with her...
-<0220> \{杏}What are you, some parent introducing his kid to everyone at the park?
-<0221> \{\m{B}}I think that's exactly how I'm feeling right now.
-<0222> \{杏}You know...
-<0223> She glances at Kotomi.
-<0224> \{ことみ}Is she a bully? Is she a bully?
-<0225> \{杏}You there. Stop looking like you're about to cry all the time.
-<0226> *Nod* *Nod* *Nod*
-<0227> \{杏}*Sigh*
-<0228> Still puzzled by the situation, she turns to me.
-<0229> \{杏}Doesn't she have any friends in her own class?
-<0230> \{\m{B}}If she did, I wouldn't be asking you.
-<0231> She turns to Kotomi.
-<0232> Kotomi is watching the exchange between Kyou and me with tears in her eyes.
-<0233> She probably doesn't know what to do.
-<0234> \{杏}Oh, isn't she from Class A?
-<0235> \{杏}That class is kinda gloomy...
-<0236> \{\m{B}}Come on. Please.
-<0237> \{杏}Mm...
-<0238> \{杏}To be honest, I don't know why you're asking me.
-<0239> \{\m{B}}Why do you have to be so mean?
-<0240> \{杏}I'm not being mean at all.
-<0241> \{杏}I don't think you can be friends with someone just because someone else asked you.
-<0242> \{\m{B}}Ugh...
-<0243> \{杏}Besides, friends are something you make, not something you're given.
-<0244> \{杏}I don't mind if you just want something superficial.
-<0245> It's annoying, but what she's saying makes sense, so I can't argue back.
-<0246> \{杏}See you later. I have something to do.
-<0247> After giving her speech, Kyou turns her back to me, her long hair flowing gracefully in the air.
-<0248> \{杏}Oh, by the way...
-<0249> As if remembering something, she turns to me again.
-<0250> Then she looks at Kotomi.
-<0251> \{杏}I'm Kyou.
-<0252> \{杏}Kyou Fujibayashi.
-<0253> \{杏}Bye.
-<0254> She waves her hand with a smile and walks down the hallway.
+<0198> \{ことみ}เป็นคนขี้แกล้งเหรอคะ?
+<0199> เธอทำหน้าเหมือนจะร้องไห้
+<0200> \{杏}เอ่อ...
+<0201> เคียวถึงกับพูดไม่ออกไปเลย
+<0202> \{\m{B}}ยัยนี่ก็เป็นแบบนี้ตลอดแหละ อย่าถือสาเลย
+<0203> \{杏}*เฮ้อ* แล้วมันเรื่องอะไรกันล่ะเนี่ย?
+<0204> \{\m{B}}ฉันมีเรื่องเกี่ยวกับยัยนี่อยากจะคุยด้วยหน่อยน่ะ
+<0205> โคโตมิยังพยายามจะมุดไปซ่อนตัวข้างหลัง ผมเลยดึงตัวเธอออกมา
+<0206> \{\m{B}}นี่คืออิจิโนเสะ โคโตมิ เพื่อนของฉันเอง
+<0207> \{杏}หืม...? เหมือนเคยได้ยินชื่อนี้ที่ไหนมาก่อนแฮะ...
+<0208> เธอเอียงคอครุ่นคิดอยู่ครู่หนึ่ง
+<0209> \{杏}เดี๋ยวนะ เธอติดท็อปเท็นคะแนนสอบวัดผลระดับประเทศไม่ใช่เหรอ! นายไปรู้จักกับเธอได้ยังไงเนี่ย?!
+<0210> \{\m{B}}เรื่องมันบังเอิญน่ะ บอกได้แค่นี้แหละ
+<0211> \{杏}เหรอ คนบื้อไร้สาระแบบนายเนี่ยนะจะไปรู้จักกับเขาได้?
+<0212> \{\m{B}}ใครเป็นคนบื้อไร้สาระกันหา?!
+<0213> \{ことみ}คนขี้แกล้งหรือเปล่าคะ? คนขี้แกล้งหรือเปล่าคะ?
+<0214> \{杏}เธอน่ะ ไม่ต้องกลัวไปหรอก
+<0215> *พยักหน้า* *พยักหน้า*
+<0216> เธอพยายามพยักหน้ารับอย่างสุดความสามารถ
+<0217> \{杏}แล้วตกลงจะให้ฉันทำอะไรยะ?
+<0218> \{\m{B}}ก็ เธอมีเพื่อนเยอะใช่ไหมล่ะ เพราะงั้น...
+<0219> \{\m{B}}ก็เลยหวังว่าเธอจะยอมเป็นเพื่อนกับยัยนี่น่ะ...
+<0220> \{杏}นายเป็นพ่อแม่ที่พาลูกมาแนะนำให้คนอื่นรู้จักที่สวนสาธารณะหรือไงยะ?
+<0221> \{\m{B}}ตอนนี้ความรู้สึกฉันมันก็ประมาณนั้นเลยล่ะ
+<0222> \{杏}ให้ตายสิ...
+<0223> เธอชำเลืองมองโคโตมิ
+<0224> \{ことみ}คนขี้แกล้งหรือเปล่าคะ? คนขี้แกล้งหรือเปล่าคะ?
+<0225> \{杏}เธอน่ะ เลิกทำหน้าเหมือนจะร้องไห้ตลอดเวลาได้แล้ว
+<0226> *พยักหน้า* *พยักหน้า* *พยักหน้า*
+<0227> \{杏}*เฮ้อ*
+<0228> เธอยังคงสับสนกับสถานการณ์ตรงหน้า ก่อนจะหันมาทางผม
+<0229> \{杏}เธอไม่มีเพื่อนในห้องตัวเองบ้างเลยเหรอ?
+<0230> \{\m{B}}ถ้ามี ฉันคงไม่ถ่อมาขอร้องเธอหรอก
+<0231> เธอหันไปมองโคโตมิอีกครั้ง
+<0232> โคโตมิมองการโต้เถียงระหว่างผมกับเคียวทั้งน้ำตาคลอเบ้า
+<0233> เธอคงไม่รู้ว่าจะต้องทำตัวยังไงดี
+<0234> \{杏}อ้อ เธออยู่ห้อง A สินะ?
+<0235> \{杏}ห้องนั้นบรรยากาศดูอึมครึมจะตายไป...
+<0236> \{\m{B}}ขอร้องล่ะนะ ช่วยหน่อยเถอะ
+<0237> \{杏}อืม...
+<0238> \{杏}บอกตามตรงนะ ฉันไม่เข้าใจเลยว่าทำไมนายต้องมาขอร้องฉันด้วย
+<0239> \{\m{B}}ทำไมต้องใจร้ายใจดำขนาดนี้ด้วยเล่า?
+<0240> \{杏}ฉันไม่ได้ใจร้ายสักหน่อย
+<0241> \{杏}ฉันคิดว่าคนเราจะเป็นเพื่อนกันได้ ไม่ใช่เพราะมีใครมาขอร้องให้เป็นหรอกนะ
+<0242> \{\m{B}}อึก...
+<0243> \{杏}อีกอย่าง เพื่อนเป็นสิ่งที่ต้องสร้างขึ้นมาเอง ไม่ใช่สิ่งที่จะยกให้กันได้
+<0244> \{杏}ถ้าแค่อยากได้ความสัมพันธ์ผิวเผิน ฉันก็ไม่ขัดหรอกนะ
+<0245> น่าเจ็บใจชะมัด แต่สิ่งที่เธอพูดมันก็มีเหตุผลจนผมเถียงไม่ออก
+<0246> \{杏}ไปล่ะ มีธุระต้องไปทำต่อ
+<0247> หลังพูดจบ เคียวก็หันหลังให้ผม ผมยาวสลวยของเธอพลิ้วไหวอย่างสง่างาม
+<0248> \{杏}อ้อ จริงสิ...
+<0249> ราวกับนึกอะไรขึ้นมาได้ เธอหันกลับมาอีกรอบ
+<0250> แล้วมองตรงไปที่โคโตมิ
+<0251> \{杏}ฉันชื่อเคียวนะ
+<0252> \{杏}ฟุจิบายาชิ เคียว
+<0253> \{杏}ไปล่ะนะ
+<0254> เธอโบกมือพร้อมรอยยิ้ม แล้วเดินจากไปตามทางเดิน
 <0255> \{ことみ}...
-<0256> \{ことみ}Friend?
-<0257> \{\m{B}}I'm not sure.
-<0258> We both watch Kyou as she walks off.
-<0259> In the end, I don't think we can say our friend-finding was successful.
-<0260> \{\m{B}}Well, stuff happens.
-<0261> While walking down the hill, I smile at Kotomi.
-<0262> She smiles faintly back.
-<0263> Her childish hair decoration dances up and down to the rhythm of her footsteps.
-<0264> \{\m{B}}Are you tired?
-<0265> \{ことみ}A little bit.
-<0266> She whispers those words.
-<0267> \{\m{B}}Sorry, Kotomi.
-<0268> \{\m{B}}The people I know are generally pretty weird...
-<0269> \{ことみ}No.
-<0270> \{ことみ}They're all very nice.
-<0271> I feel like she's straining herself to be nice.
-<0272> I look at the side of her face.
-<0273> Just looking at her, anyone would think she's a "quiet, mysterious girl."
-<0274> I think about what Kotomi did today.
-<0275> To be honest, she was as shy as a kindergartner.
-<0276> Which is the real Kotomi?
-<0277> I can't explain it very well, but I don't think either of them is her real self.
-<0278> I think the real Kotomi is hidden deep down inside. She's in a place where she hasn't been found yet.
-<0279> Am I the only one who thinks this?
-<0280> When I first met Kotomi, she was more...
+<0256> \{ことみ}เพื่อนเหรอคะ?
+<0257> \{\m{B}}ไม่รู้เหมือนกันแฮะ
+<0258> พวกเราสองคนมองส่งเคียวที่เดินไกลออกไป
+<0259> ท้ายที่สุดแล้ว คงพูดไม่ได้เต็มปากหรอกว่าการหาเพื่อนครั้งนี้ประสบความสำเร็จ
+<0260> \{\m{B}}เอาเถอะ เรื่องแบบนี้มันก็เกิดขึ้นได้
+<0261> ขณะเดินลงเนิน ผมก็ส่งยิ้มให้โคโตมิ
+<0262> เธอส่งยิ้มจาง ๆ ตอบกลับมา
+<0263> ที่ผูกผมอันดูไร้เดียงสาของเธอเด้งขึ้นเด้งลงตามจังหวะก้าวเดิน
+<0264> \{\m{B}}เหนื่อยไหม?
+<0265> \{ことみ}นิดหน่อยค่ะ
+<0266> เธอพึมพำตอบกลับมาเบา ๆ
+<0267> \{\m{B}}ขอโทษด้วยนะ โคโตมิ
+<0268> \{\m{B}}คนที่ฉันรู้จักส่วนใหญ่มีแต่พวกพิลึก ๆ ทั้งนั้นเลย...
+<0269> \{ことみ}ไม่หรอกค่ะ
+<0270> \{ことみ}ทุกคนใจดีมากเลยค่ะ
+<0271> ผมรู้สึกเหมือนเธอกำลังฝืนทำตัวเป็นเด็กดีอยู่
+<0272> ผมมองเสี้ยวหน้าด้านข้างของเธอ
+<0273> เพียงแค่แรกเห็น ใคร ๆ ก็คงมองว่าเธอเป็น "เด็กสาวลึกลับผู้เงียบขรึม"
+<0274> ผมนึกถึงสิ่งที่โคโตมิทำในวันนี้
+<0275> บอกตามตรง เธอขี้อายราวกับเด็กอนุบาลเลย
+<0276> แบบไหนคือตัวตนที่แท้จริงของโคโตมิกันแน่นะ?
+<0277> ผมอธิบายไม่ค่อยถูก แต่คิดว่าไม่ใช่ตัวตนที่แท้จริงของเธอทั้งสองแบบนั่นแหละ
+<0278> ผมคิดว่าโคโตมิตัวจริงซ่อนอยู่ลึกลงไปข้างใน อยู่ในที่ที่ยังไม่มีใครค้นพบ
+<0279> มีแค่ผมคนเดียวหรือเปล่านะที่คิดแบบนี้?
+<0280> ตอนที่ผมพบกับโคโตมิครั้งแรก เธอดู...
 <0281> \{ことみ}...?
-<0282> \{\m{B}}Oh, sorry.
-<0283> \{\m{B}}I was charmed by you.
-<0284> \{ことみ}Huh...?
-<0285> \{ことみ}Um...
-<0286> Both of us are silent.
-<0287> We've arrived at the student dorm.
-<0288> \{ことみ}We can part ways here today.
-<0289> \{\m{B}}Do you have something to do?
-<0290> \{ことみ}Yes...
-<0291> She's being ambiguous on purpose by not saying where she's going.
-<0292> It must be part of her that I don't know.
-<0293> \{\m{B}}See you, then. Take care.
-<0294> I hand over her bag and she grips it with her slender fingers.
-<0295> \{ことみ}See you tomorrow.
-<0296> \{\m{B}}Yeah. See you tomorrow.
-<0297> Kotomi walks off and eventually vanishes from view.
-<0298> If I can do better tomorrow...
-<0299> I sluggishly start walking, too.
+<0282> \{\m{B}}อ้อ ขอโทษที
+<0283> \{\m{B}}เผลอมองจนเคลิ้มไปหน่อยน่ะ
+<0284> \{ことみ}เอ๊ะ...?
+<0285> \{ことみ}เอ่อ...
+<0286> ความเงียบเข้าปกคลุมพวกเราทั้งสองคน
+<0287> พวกเราเดินมาถึงหอพักนักเรียนแล้ว
+<0288> \{ことみ}วันนี้แยกกันตรงนี้ก็ได้ค่ะ
+<0289> \{\m{B}}มีธุระต้องไปทำเหรอ?
+<0290> \{ことみ}ค่ะ...
+<0291> เธอจงใจตอบแบบคลุมเครือโดยไม่บอกว่าจะไปไหน
+<0292> นั่นคงเป็นอีกด้านหนึ่งของเธอที่ผมยังไม่รู้จัก
+<0293> \{\m{B}}งั้นไว้เจอกันนะ เดินทางปลอดภัยล่ะ
+<0294> ผมส่งกระเป๋าคืนให้เธอ นิ้วเรียวบางของเธอเอื้อมมารับไว้
+<0295> \{ことみ}ไว้เจอกันพรุ่งนี้นะคะ
+<0296> \{\m{B}}อืม ไว้เจอกันพรุ่งนี้
+<0297> โคโตมิเดินจากไปจนกระทั่งลับสายตาในที่สุด
+<0298> หวังว่าพรุ่งนี้จะทำได้ดีกว่านี้นะ...
+<0299> แล้วผมก็เริ่มก้าวเท้าเดินต่อไปอย่างเอื่อยเฉื่อยเช่นกัน

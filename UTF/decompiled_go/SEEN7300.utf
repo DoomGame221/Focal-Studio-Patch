@@ -7,268 +7,268 @@
 #character '声'
 #character '幸村'
 
-<0000> Whenever I had spare time, I would give Nagisa a sick visit.
-<0001> I had a lot of fun talking not only with Nagisa, but also with Sanae-san.
-<0002> Though as always, the old man was the only one I found hard to deal with.
-<0003> I pass by a customer in front of the store.
-<0004> \{客}Um... 
-<0005> ... san?
-<0006> She calls me to a stop.
-<0007> I look back to see a woman with short hair looking at me.
-<0008> \{\m{B}}Er... Ibuki-san, was it?
-<0009> \{伊吹}Yes.
-<0010> Where did I meet this woman...?
-<0011> Oh, that's right. It was the day before our match with the basketball club. We'd been inside the store, and Sanae-san had introduced her to me as Nagisa's former homeroom teacher.
-<0012> \{伊吹}Did you come to visit Nagisa-chan?
-<0013> \{\m{B}}Well, kind of. Sanae-san and the rest are here too.
-<0014> \{\m{B}}Erm, you're not here for bread today, are you, Ibuki-san?
-<0015> That's what I say, after checking to see that she's got nothing in her hand.
-<0016> \{伊吹}That's right. I'm just here to say hi today, since I'm going to be leaving town for a while.
-<0017> \{\m{B}}Huh? Are you going back home or something?
-<0018> \{伊吹}No, I'll be going one town over. My little sister is hospitalized there, and I want to stay by her side from now on.
-<0019> \{\m{B}}Ah, so that's what it's about.
-<0020> \{伊吹}Yes. So it looks like I won't be seeing you for a while either, 
-<0021> -san.
-<0022> \{\m{B}}You'll just be in the next town over. It's really not that far.
-<0023> \{伊吹}I guess so.
+<0000> เมื่อไหร่ที่มีเวลาว่าง ฉันมักจะแวะไปเยี่ยมนางิสะตอนที่เธอป่วยอยู่เสมอ
+<0001> ฉันรู้สึกสนุกมากที่ได้พูดคุย ไม่ใช่แค่กับนางิสะ แต่ยังรวมถึงคุณซานาเอะด้วย
+<0002> ถึงแม้ว่าคุณลุงจะเป็นคนเดียวที่ฉันยังคงรู้สึกรับมือยากเหมือนเคยก็เถอะ
+<0003> ฉันเดินสวนกับลูกค้าคนหนึ่งที่หน้าร้าน
+<0004> \{客}เอ่อ... คุณ 
+<0005>  ...ซังหรือเปล่าครับ?
+<0006> เธอส่งเสียงเรียกให้ฉันหยุดเดิน
+<0007> ฉันหันกลับไปมอง ก็เห็นผู้หญิงผมสั้นคนหนึ่งกำลังมองมาทางฉัน
+<0008> \{\m{B}}เอ่อ... คุณอิบุกิ... ใช่ไหมครับ?
+<0009> \{伊吹}ใช่ค่ะ
+<0010> ฉันเคยเจอผู้หญิงคนนี้ที่ไหนนะ...?
+<0011> อ๋อ จริงด้วย วันก่อนการแข่งกับชมรมบาสเกตบอล ตอนนั้นอยู่ในร้านขนมปัง แล้วคุณซานาเอะก็แนะนำให้ฉันรู้จักว่าเธอเป็นอดีตครูประจำชั้นของนางิสะนี่เอง
+<0012> \{伊吹}แวะมาเยี่ยมนางิสะจังเหรอคะ?
+<0013> \{\m{B}}ก็นิดหน่อยครับ คุณซานาเอะกับคนอื่นๆ ก็อยู่ที่นี่ด้วยเหมือนกัน
+<0014> \{\m{B}}ว่าแต่ วันนี้ไม่ได้มาซื้อขนมปังเหรอครับ คุณอิบุกิ?
+<0015> ฉันเอ่ยถามไปแบบนั้น หลังจากสังเกตเห็นว่าในมือของเธอไม่มีอะไรถืออยู่เลย
+<0016> \{伊吹}ใช่ค่ะ วันนี้ฉันแค่แวะมาทักทายน่ะค่ะ เพราะว่าฉันจะต้องออกจากเมืองนี้ไปสักพักหนึ่งแล้ว
+<0017> \{\m{B}}เอ๊ะ? จะกลับบ้านเกิดหรืออะไรทำนองนั้นเหรอครับ?
+<0018> \{伊吹}เปล่าหรอกค่ะ ฉันจะย้ายไปเมืองข้างๆ น่ะ พอดีน้องสาวของฉันนอนพักรักษาตัวอยู่ที่โรงพยาบาลที่นั่น จากนี้ไปฉันเลยอยากจะอยู่ดูแลข้างๆ เธอน่ะค่ะ
+<0019> \{\m{B}}อ๋อ อย่างนี้นี่เอง
+<0020> \{伊吹}ค่ะ เพราะงั้นดูเหมือนว่าฉันคงจะไม่ได้เจอคุณไปอีกสักพักเลยนะคะ คุณ 
+<0021>  ซัง
+<0022> \{\m{B}}ก็แค่เมืองข้างๆ เองนี่ครับ ไม่ได้ไกลขนาดนั้นสักหน่อย
+<0023> \{伊吹}ก็นั่นสินะคะ
 <0024> \{伊吹}...
-<0025> \{伊吹}
-<0026> -san...
-<0027> \{伊吹}You know Koumura-sensei, don't you?
-<0028> \{\m{B}}...Eh?
-<0029> I'm taken aback at the unexpected mention of that name.
-<0030> \{伊吹}Koumura-sensei. Who teaches ancient literature.
-<0031> \{\m{B}}Yes.
-<0032> \{伊吹}Was he your homeroom teacher during your first year?
-<0033> \{\m{B}}Yes.
-<0034> \{伊吹}So, 
-<0035> -san... are you, well... going to university?
-<0036> \{\m{B}}No, that'd seriously be impossible. I'll probably just get a job.
-<0037> \{伊吹}And your friend too?
+<0025> \{伊吹}คุณ 
+<0026>  ซัง...
+<0027> \{伊吹}คุณรู้จักอาจารย์โควมุระใช่ไหมคะ?
+<0028> \{\m{B}}...เอ๊ะ?
+<0029> ฉันถึงกับผงะไป เมื่อจู่ๆ ก็ได้ยินชื่อที่ไม่คาดคิดหลุดออกมาจากปากเธอ
+<0030> \{伊吹}อาจารย์โควมุระ ที่สอนวิชาวรรณคดีโบราณน่ะค่ะ
+<0031> \{\m{B}}ครับ
+<0032> \{伊吹}ท่านเคยเป็นครูประจำชั้นของคุณตอนอยู่ ม.4 ใช่ไหมคะ?
+<0033> \{\m{B}}ครับ
+<0034> \{伊吹}ว่าแต่ คุณ 
+<0035>  ซัง... คือว่า... จะเรียนต่อมหาวิทยาลัยหรือเปล่าคะ?
+<0036> \{\m{B}}ไม่ล่ะครับ เรื่องนั้นคงเป็นไปไม่ได้จริงๆ คงจะหางานทำเลยมากกว่า
+<0037> \{伊吹}แล้วเพื่อนของคุณล่ะคะ?
 <0038> \{\m{B}}...
-<0039> \{\m{B}}...You know about us two?
-<0040> I ask in return, ignoring her question.
-<0041> \{伊吹}Oh, I'm sorry for prying like this.
-<0042> \{伊吹}I just remembered what Nagisa-chan had told me before.
-<0043> \{伊吹}How you two couldn't participate in sports anymore, even if you wanted to.
-<0044> \{\m{B}}Yeah... what about that?
-<0045> \{伊吹}And so in that case, I was wondering if you and your friend might just be Koumura-sensei's final students.
-<0046> \{\m{B}}His final students...?
-<0047> \{伊吹}That's right. Koumura-sensei's going to retire after this year.
-<0048> \{\m{B}}Really...? I didn't know.
-<0049> \{\m{B}}But he was only my homeroom during my first year, not this one.
-<0050> \{伊吹}Yes, I know.
-<0051> \{伊吹}When I say you're his final students, I don't mean as in the last ones to be taught by him.
-<0052> \{伊吹}Well, saying it like this may be rude to you two...
-<0053> \{\m{B}}It's fine. Just say it.
-<0054> \{伊吹}What I meant was that you were the last ones he took care of.
-<0055> \{\m{B}}Huh...
-<0056> \{伊吹}Koumura-sensei had told me that there were two students exactly like that.
-<0057> \{\m{B}}In that case, yeah.
-<0058> \{\m{B}}If it's two people he talked about...
-<0059> \{\m{B}}Then it was probably me and Sunohara.
-<0060> Koumura
-<0061> \{伊吹}Up until six years ago, Koumura-sensei had been teaching at an industrial high school.
-<0062> Ibuki-san leans against the iron bar and starts talking.
-<0063> \{伊吹}For a time, the behaviour of the students there had become a problem, and the school had become famous for it.
-<0064> I knew the school she was talking about. It was an infamous school, containing all the town's delinquents.
-<0065> \{伊吹}And for a long time, he'd been working as a counselor there.
-<0066> \{\m{B}}With that frail body of his?
-<0067> \{伊吹}Of course he was far younger than he is now... Besides, that kind of thing doesn't take physical strength.
-<0068> \{\m{B}}Guess so...
-<0069> \{伊吹}At any rate, he was really strict.
-<0070> \{\m{B}}Seriously...?
-<0071> \{伊吹}Yes, it's really true. Sometimes he'd even throw the parents into the counseling room and give them a scolding too...
-<0072> I can't believe it...
-<0073> \{伊吹}He was pretty unconventional as a life coach...
-<0074> \{伊吹}But there was one principle he would never let go of.
-<0075> \{\m{B}}What was that?
-<0076> \{伊吹}He would definitely not let any students quit school.
-<0077> \{伊吹}He wouldn't even let them drop out of their own volition.
-<0078> \{伊吹}Koumura-sensei considered the school like a microcosm of life.
-<0079> \{伊吹}The three years you spend at school aren't just for studying.
-<0080> \{伊吹}They're to get in contact with people, make friends, and work together...
-<0081> \{伊吹}There are successes and failures...
-<0082> \{伊吹}Joy and pain...
-<0083> \{伊吹}Everyone there is walking toward the goal they set for themselves when they enrolled: graduation.
-<0084> \{伊吹}If he let them quit this path halfway, or let them stop in frustration...
-<0085> \{伊吹}They would be set back in life, as well.
-<0086> \{伊吹}They wouldn't be able to face the even bigger world to come.
-<0087> \{伊吹}That's why he wouldn't just scold the students, but he would also walk alongside them, encouraging them.
-<0088> \{伊吹}But ever since he came to this school...
-<0089> \{伊吹}There was no need for him to do so anymore. You understand why, right?
-<0090> \{伊吹}It's because the students here are all excellent.
-<0091> \{伊吹}What he surely must have considered his duty, something that he absolutely had to do as a teacher...
-<0092> \{伊吹}I think he must have spent these six years having that contradicted because he wasn't needed at all.
-<0093> \{伊吹}It's because everyone only ever thought of the three years they would spend in that school as merely another step in their lives...
-<0094> \{伊吹}So what he considered himself to be his duty wasn't at all needed here.
-<0095> \{伊吹}And for six years, he continued feeling that way.
-<0096> \{伊吹}And now this spring, his teaching career is going to come to an end.
-<0097> Ibuki-san finishes her story, and pulls away from the iron rod.
-<0098> She then faces my way.
-<0099> \{伊吹}What do you think... 
-<0100> -san?
+<0039> \{\m{B}}...คุณรู้เรื่องของพวกเราสองคนด้วยเหรอครับ?
+<0040> ฉันถามกลับไป โดยไม่ได้ตอบคำถามของเธอ
+<0041> \{伊吹}อุ๊ย ขอโทษด้วยนะคะที่ถามซอกแซกแบบนี้
+<0042> \{伊吹}ฉันแค่จำเรื่องที่นางิสะจังเคยเล่าให้ฟังก่อนหน้านี้ได้น่ะค่ะ
+<0043> \{伊吹}เรื่องที่พวกคุณสองคนไม่สามารถเล่นกีฬาได้อีกต่อไปแล้ว ทั้งที่ใจจริงยังอยากเล่นอยู่แท้ๆ
+<0044> \{\m{B}}ครับ... แล้วมันทำไมเหรอครับ?
+<0045> \{伊吹}ถ้าเป็นแบบนั้น ฉันก็เลยสงสัยน่ะค่ะ ว่าคุณกับเพื่อนของคุณอาจจะเป็นลูกศิษย์รุ่นสุดท้ายของอาจารย์โควมุระหรือเปล่า
+<0046> \{\m{B}}ลูกศิษย์รุ่นสุดท้าย... เหรอครับ?
+<0047> \{伊吹}ใช่ค่ะ หลังจากจบปีการศึกษานี้ไป อาจารย์โควมุระก็จะเกษียณอายุแล้วล่ะค่ะ
+<0048> \{\m{B}}จริงเหรอครับเนี่ย...? ผมไม่เคยรู้มาก่อนเลย
+<0049> \{\m{B}}แต่ท่านเป็นครูประจำชั้นของผมแค่ตอน ม.4 เองนะครับ ไม่ใช่ปีนี้สักหน่อย
+<0050> \{伊吹}ค่ะ ฉันรู้
+<0051> \{伊吹}ที่ฉันบอกว่าเป็นลูกศิษย์รุ่นสุดท้าย ฉันไม่ได้หมายถึงนักเรียนกลุ่มสุดท้ายที่ท่านสอนหรอกนะคะ
+<0052> \{伊吹}คือว่า พูดแบบนี้อาจจะดูเสียมารยาทกับพวกคุณไปหน่อย...
+<0053> \{\m{B}}ไม่เป็นไรครับ พูดมาเถอะ
+<0054> \{伊吹}ที่ฉันหมายถึงก็คือ พวกคุณเป็นเด็กกลุ่มสุดท้ายที่ท่านได้คอยดูแลเอาใจใส่ต่างหากล่ะคะ
+<0055> \{\m{B}}เห...
+<0056> \{伊吹}อาจารย์โควมุระเคยเล่าให้ฉันฟังน่ะค่ะ ว่ามีนักเรียนอยู่สองคนที่มีลักษณะแบบนั้นเป๊ะเลย
+<0057> \{\m{B}}ถ้าเป็นเรื่องนั้นล่ะก็ ใช่เลยครับ
+<0058> \{\m{B}}ถ้าท่านพูดถึงนักเรียนสองคนล่ะก็...
+<0059> \{\m{B}}ก็คงจะเป็นฉันกับสึโนฮาระนั่นแหละครับ
+<0060> อาจารย์โควมุระ
+<0061> \{伊吹}จนถึงเมื่อ 6 ปีก่อน อาจารย์โควมุระเคยสอนอยู่ที่โรงเรียนมัธยมปลายเทคนิคมาก่อนน่ะค่ะ
+<0062> คุณอิบุกิพิงราวเหล็กพลางเริ่มเล่าเรื่องราว
+<0063> \{伊吹}ในช่วงเวลานั้น พฤติกรรมของนักเรียนที่นั่นเคยกลายเป็นปัญหาใหญ่โต จนโรงเรียนมีชื่อเสียงในทางลบไปทั่วเลยล่ะค่ะ
+<0064> ฉันรู้จักโรงเรียนที่คุณอิบุกิพูดถึงเป็นอย่างดี มันคือโรงเรียนชื่อกระฉ่อนที่รวบรวมเด็กเกเรและนักเลงทั้งเมืองเอาไว้
+<0065> \{伊吹}และท่านก็ทำหน้าที่เป็นอาจารย์ฝ่ายแนะแนวและปกครองอยู่ที่นั่นมาเป็นเวลานานมาก
+<0066> \{\m{B}}ด้วยร่างกายที่ดูอ่อนแอแบบนั้นเนี่ยนะเหรอครับ?
+<0067> \{伊吹}แน่นอนว่าในตอนนั้นท่านยังหนุ่มกว่าตอนนี้มากเลยล่ะค่ะ... อีกอย่าง เรื่องแบบนั้นมันไม่ได้ขึ้นอยู่กับพละกำลังหรอกนะคะ
+<0068> \{\m{B}}ก็คงงั้นมั้งครับ...
+<0069> \{伊吹}ไม่ว่าจะยังไง ในตอนนั้นท่านเป็นคนที่เข้มงวดเอามากๆ เลยล่ะค่ะ
+<0070> \{\m{B}}จริงดิครับ...?
+<0071> \{伊吹}จริงแท้แน่นอนเลยค่ะ บางครั้งท่านถึงกับลากผู้ปกครองเข้ามาในห้องแนะแนวแล้วเทศนาสั่งสอนยกใหญ่เลยก็มีนะคะ...
+<0072> ไม่อยากจะเชื่อเลยแฮะ...
+<0073> \{伊吹}ในฐานะครูฝ่ายแนะแนวแล้ว ท่านถือว่าแปลกแหวกแนวไม่เหมือนใครเลยล่ะค่ะ...
+<0074> \{伊吹}แต่มีหลักการอยู่ข้อหนึ่งที่ท่านไม่มีวันยอมประนีประนอมเป็นอันขาด
+<0075> \{\m{B}}หลักการอะไรเหรอครับ?
+<0076> \{伊吹}ท่านจะไม่ยอมปล่อยให้นักเรียนคนไหนต้องลาออกจากโรงเรียนอย่างเด็ดขาดค่ะ
+<0077> \{伊吹}แม้แต่คนที่คิดจะลาออกด้วยความสมัครใจของตัวเอง ท่านก็ไม่มีวันยอมให้ทำแบบนั้น
+<0078> \{伊吹}อาจารย์โควมุระมองว่า โรงเรียนก็เปรียบเสมือนโลกจำลองขนาดย่อมของชีวิตคนเราค่ะ
+<0079> \{伊吹}ช่วงเวลา 3 ปีที่ใช้ชีวิตอยู่ในโรงเรียน ไม่ได้มีไว้แค่เพื่อการเรียนหนังสือเท่านั้น
+<0080> \{伊吹}แต่มีไว้เพื่อเรียนรู้การมีปฏิสัมพันธ์กับผู้คน การสร้างมิตรภาพ และการร่วมมือกันทำงาน...
+<0081> \{伊吹}มีทั้งความสำเร็จและความล้มเหลว...
+<0082> \{伊吹}มีความสุขและความเจ็บปวด...
+<0083> \{伊吹}ทุกคนที่นั่นต่างก้าวเดินไปสู่เป้าหมายที่ตั้งไว้ตั้งแต่ตอนเข้าเรียน นั่นก็คือ การสำเร็จการศึกษา
+<0084> \{伊吹}ถ้าท่านปล่อยให้พวกเขาล้มเลิกไปกลางคัน หรือยอมแพ้ถอยหนีไปเพราะความคับแค้นใจ...
+<0085> \{伊吹}ชีวิตของพวกเขาก็จะถอยหลังลงคลองไปด้วยเช่นกัน
+<0086> \{伊吹}และพวกเขาจะไม่สามารถเผชิญหน้ากับโลกภายนอกที่กว้างใหญ่ยิ่งกว่านี้ได้เลย
+<0087> \{伊吹}เพราะฉะนั้น ท่านจึงไม่ได้ทำเพียงแค่ดุด่าว่ากล่าว แต่ท่านยังคอยเดินเคียงข้างและให้กำลังใจพวกเขาเสมอ
+<0088> \{伊吹}แต่ตั้งแต่ที่ท่านย้ายมาสอนที่โรงเรียนแห่งนี้...
+<0089> \{伊吹}ท่านก็ไม่จำเป็นต้องทำเรื่องแบบนั้นอีกต่อไปแล้ว คุณเข้าใจเหตุผลใช่ไหมคะ?
+<0090> \{伊吹}ก็เพราะนักเรียนของที่นี่ ทุกคนล้วนเป็นเด็กดีเด่นกันทั้งนั้นยังไงล่ะคะ
+<0091> \{伊吹}สิ่งที่ท่านเชื่อมั่นมาตลอดว่าเป็นหน้าที่ เป็นสิ่งที่คนเป็นครูต้องทำอย่างถึงที่สุด...
+<0092> \{伊吹}ฉันคิดว่าตลอด 6 ปีที่ผ่านมา ท่านคงต้องใช้ชีวิตอยู่กับความขัดแย้งในใจ เพราะไม่มีใครต้องการหน้าที่นั้นของท่านเลยสักคน
+<0093> \{伊吹}เป็นเพราะทุกคนมองว่าช่วงเวลา 3 ปีในโรงเรียนแห่งนี้ เป็นเพียงแค่บันไดก้าวหนึ่งในชีวิตเท่านั้น...
+<0094> \{伊吹}หน้าที่ที่ท่านยึดมั่น จึงไม่มีความจำเป็นใดๆ ในโรงเรียนแห่งนี้เลย
+<0095> \{伊吹}และท่านต้องแบกรับความรู้สึกนั้นไว้ตลอด 6 ปีเต็ม
+<0096> \{伊吹}และในฤดูใบไม้ผลิปีนี้ ชีวิตการเป็นครูของท่านก็กำลังจะสิ้นสุดลงแล้วค่ะ
+<0097> คุณอิบุกิเล่าเรื่องจนจบ แล้วผละตัวออกจากราวเหล็ก
+<0098> จากนั้น เธอก็หันหน้ามาทางฉัน
+<0099> \{伊吹}คุณคิดว่ายังไงคะ... คุณ 
+<0100>  ซัง?
 <0101> \{\m{B}}...
-<0102> \{\m{B}}You really can't judge a book by its cover, huh?
-<0103> I tell her what came to mind.
-<0104> \{伊吹}Quite so!
-<0105> When she hears me say that, Ibuki-san smiles.
-<0106> \{春原}Hey, are you listening?
-<0107> \{\m{B}}Hm?
-<0108> \{春原}I'm telling you, let's do something crazy right before graduation.
-<0109> \{春原}I wanna give those rugby guys a run for their money!
-<0110> \{\m{B}}Yeah...
-<0111> I wonder how many months it's been since I had that conversation with Ibuki-san.
-<0112> I still remember that conversation quite clearly.
-<0113> How had I answered back then?
-<0114> ...You really can't judge a book by its cover, huh?
-<0115> What am I, an idiot...?
-<0116> In the end, we really were just children.
-<0117> We wouldn't have even graduated if it wasn't for him.
-<0118> \{\m{B}}Say, Sunohara.
-<0119> \{春原}Hm?
-<0120> \{\m{B}}Do you remember the day we first met?
-<0121> I ask that as I lie down on the 
+<0102> \{\m{B}}คนเรานี่ ดูกันแค่ภายนอกไม่ได้จริงๆ สินะครับ
+<0103> ฉันพูดสิ่งที่ผุดขึ้นมาในหัวออกไป
+<0104> \{伊吹}ถูกต้องที่สุดเลยล่ะค่ะ!
+<0105> พอได้ยินฉันพูดแบบนั้น คุณอิบุกิก็แย้มยิ้มออกมา
+<0106> \{春原}นี่ ฟังอยู่หรือเปล่าเนี่ย?
+<0107> \{\m{B}}หืม?
+<0108> \{春原}ฉันบอกว่า ก่อนจบการศึกษาพวกเราต้องทำเรื่องแสบๆ ให้สะเทือนกันสักหน่อยสิเฟ้ย
+<0109> \{春原}ฉันอยากจะสั่งสอนพวกชมรมรักบี้ให้หลาบจำชะมัดเลย!
+<0110> \{\m{B}}อา...
+<0111> ไม่รู้ว่าเวลาล่วงเลยผ่านมากี่เดือนแล้วนะ ตั้งแต่วันที่ฉันได้คุยเรื่องนั้นกับคุณอิบุกิ
+<0112> แต่ฉันยังคงจำบทสนทนานั้นได้อย่างแจ่มชัด
+<0113> ในตอนนั้น ฉันตอบเธอไปว่ายังไงนะ?
+<0114> ...คนเรานี่ ดูกันแค่ภายนอกไม่ได้จริงๆ สินะครับ?
+<0115> นี่ฉันเป็นคนงี่เง่าหรือไงกันนะ...?
+<0116> สุดท้ายแล้ว พวกเราก็เป็นได้แค่เด็กไม่ประสีประสาคนหนึ่งเท่านั้น
+<0117> ถ้าไม่มีเขา พวกเราก็คงไม่มีทางเรียนจบหรอก
+<0118> \{\m{B}}นี่ สึโนฮาระ
+<0119> \{春原}หืม?
+<0120> \{\m{B}}นายจำวันที่พวกเราเจอกันครั้งแรกได้ไหม?
+<0121> ฉันเอ่ยถามพลางนอนเอกเขนกอยู่ข้างโต๊ะ 
 <0122> .
-<0123> \{春原}Yeah, of course I do. You had such a crazy impact on me, after all.
-<0124> \{\m{B}}The one who had an impact was you, by the way, not me.
-<0125> \{春原}It was?
-<0126> \{\m{B}}I mean, your face was all bruised and swollen.
-<0127> \{春原}Yeah. You should've seen the other guy, though.
-<0128> \{\m{B}}He'd probably be dead if he was worse off than you.
-<0129> \{春原}So yeah, I'd gotten in a fight with another guy from the soccer club...
-<0130> \{春原}And then, when I was in the counseling room, that old geezer had brought you along with him.
-<0131> \{\m{B}}Yeah, I bet that Koumura was trying to introduce us.
-<0132> \{春原}Introduce? Who and who?
-<0133> \{\m{B}}You and me.
-<0134> \{春原}Why would he do that?
-<0135> \{\m{B}}How would things have gone if you'd been left alone after that?
-<0136> \{春原}How'd what have gone?
-<0137> \{\m{B}}I'm talking about you and this school. I'm asking how things would've gone if you'd been alone after that.
-<0138> \{春原}Can't say I ever thought about that.
-<0139> Koumura knew.
-<0140> He knew that if Sunohara and I had lived our school lives separately...
-<0141> ...that we would end up quitting.
-<0142> That's why he introduced us.
-<0143> When winter arrived, we became busy job-hunting.
-<0144> It was almost like the culmination of everything we'd done until now.
-<0145> Sunohara had returned home, hoping to find a job in his hometown.
-<0146> I also frequented the employment bureau at school, looking for a job.
-<0147> In the end, Sunohara didn't come back until the graduation ceremony.
-<0148> We spend our final hours together, having not even had the time to do anything crazy.
-<0149> \{春原}It'd feel far more like a graduation if there were sakura trees here.
-<0150> We were in the front yard.
-<0151> The graduation ceremony was being held at the gymnasium.
-<0152> Sunohara and I had snuck out, not being able to stand sitting next to those guys.
-<0153> After just one more hour, we will have graduated, whether we want to or not.
-<0154> Our time in which to do as we please will be coming to an end.
-<0155> \{春原}We can still go over to the rugby guys' rooms, and go around drawing nasty faces all over their walls.
-<0156> \{春原}And when they get back, they'll go all scared, like, "Eeeek! There's a person's face drawn on my wall!"
-<0157> \{春原}I'm telling you, they won't sleep a wink tonight.
-<0158> \{春原}They'll probably die of insomnia one week later!
-<0159> \{\m{B}}You know those guys will be graduating today too, right?
-<0160> \{春原}Eh? Seriously?!
-<0161> \{春原}Why?!
-<0162> \{\m{B}}That's a dumb question if I ever heard one.
-<0163> \{春原}Darn it! Those guys... Shamelessly running away like that...!
-<0164> \{\m{B}}I'm sure they'll come party with you one last time if you call them, you know.
+<0123> \{春原}จำได้สิเฟ้ย ทำไมจะจำไม่ได้ ก็แกเล่นสร้างความประทับใจครั้งแรกไว้ซะสะเทือนเลื่อนลั่นขนาดนั้น
+<0124> \{\m{B}}คนที่สะเทือนเลื่อนลั่นมันนายต่างหาก ไม่ใช่ฉันสักหน่อย
+<0125> \{春原}งั้นเรอะ?
+<0126> \{\m{B}}ก็นายเล่นหน้าตาบวมปูดเขียวช้ำไปทั้งหน้าเลยนี่หว่า
+<0127> \{春原}เออ แต่ถ้าแกเห็นสภาพของไอ้บ้านั่นล่ะก็ แกจะยิ่งอึ้งกว่านี้อีกนะเฟ้ย
+<0128> \{\m{B}}ถ้ามันเละกว่านาย ป่านนี้คงตายไปแล้วมั้ง
+<0129> \{春原}ก็นั่นแหละ ตอนนั้นฉันไปมีเรื่องต่อยตีกับหมอนั่นในชมรมฟุตบอลเข้า...
+<0130> \{春原}แล้วพอฉันโดนลากตัวไปนั่งสำนึกผิดในห้องแนะแนว ตาแก่นั่นก็พาแกเดินเข้ามาด้วยพอดี
+<0131> \{\m{B}}อา ฉันว่าตอนนั้นอาจารย์โควมุระคงตั้งใจจะแนะนำพวกเราให้รู้จักกันแน่ๆ
+<0132> \{春原}แนะนำเรอะ? ใครกับใครฟะ?
+<0133> \{\m{B}}นายกับฉันไง
+<0134> \{春原}แล้วตาแก่จะทำแบบนั้นไปเพื่ออะไรวะ?
+<0135> \{\m{B}}ถ้าหลังจากนั้นนายถูกทิ้งให้อยู่คนเดียว เรื่องราวมันจะเป็นยังไงต่อนายรู้ไหมล่ะ?
+<0136> \{春原}เป็นยังไงหมายความว่าไงฟะ?
+<0137> \{\m{B}}ฉันหมายถึงเรื่องนายกับโรงเรียนนี้น่ะ ถ้าหลังจากนั้นนายต้องอยู่ตัวคนเดียว คิดว่านายจะเป็นยังไงต่อไปล่ะ?
+<0138> \{春原}ไม่เคยคิดถึงเรื่องนั้นมาก่อนเลยแฮะ
+<0139> อาจารย์โควมุระรู้ดี
+<0140> ท่านรู้ดีว่าถ้าฉันกับสึโนฮาระต่างคนต่างใช้ชีวิตในโรงเรียนนี้ไปตามลำพัง...
+<0141> ...พวกเราทั้งคู่ก็คงจะต้องลงเอยด้วยการลาออกจากโรงเรียนไปในที่สุด
+<0142> นั่นคือเหตุผลที่ท่านจับพวกเราสองคนมาพบกัน
+<0143> เมื่อฤดูหนาวมาเยือน พวกเราก็เริ่มยุ่งอยู่กับการหางานทำ
+<0144> มันเปรียบเสมือนบทสรุปของทุกสิ่งทุกอย่างที่พวกเราได้ทำมาตลอดจนถึงตอนนี้
+<0145> สึโนฮาระกลับบ้านเกิด เพื่อหวังจะหางานทำในบ้านเกิดของตัวเอง
+<0146> ส่วนฉันก็เทียวไปเทียวมาที่ห้องแนะแนวการจัดหางานของโรงเรียน เพื่อหาตำแหน่งงานที่เหมาะสม
+<0147> สุดท้ายแล้ว สึโนฮาระก็ไม่ได้กลับมาที่นี่อีกเลย จนกระทั่งถึงวันพิธีจบการศึกษา
+<0148> พวกเราใช้เวลาชั่วโมงสุดท้ายร่วมกัน โดยที่ไม่มีเวลาแม้แต่จะไปทำเรื่องแสบๆ บ้าบออะไรเลยสักนิด
+<0149> \{春原}ถ้าแถวนี้มีต้นซากุระบานสะพรั่งอยู่ล่ะก็ มันคงให้ความรู้สึกเหมือนวันจบการศึกษามากกว่านี้เยอะเลยเนอะ
+<0150> พวกเรากำลังยืนอยู่ที่ลานหน้าโรงเรียน
+<0151> พิธีจบการศึกษากำลังจัดขึ้นภายในโรงยิม
+<0152> ฉันกับสึโนฮาระแอบโดดหนีออกมาข้างนอก เพราะทนอึดอัดที่ต้องนั่งทนอยู่ข้างๆ พวกเด็กเรียนพวกนั้นไม่ไหว
+<0153> ขอเพียงแค่ผ่านพ้นไปอีกหนึ่งชั่วโมง ไม่ว่าจะชอบหรือไม่ พวกเราก็จะกลายเป็นผู้สำเร็จการศึกษาอย่างเป็นทางการ
+<0154> ช่วงเวลาที่พวกเราจะได้ทำอะไรตามใจชอบ กำลังจะสิ้นสุดลงแล้ว
+<0155> \{春原}ตอนนี้พวกเรายังแอบย่องไปที่ห้องพักของพวกชมรมรักบี้ แล้วไปวาดรูปหน้าคนน่าเกลียดๆ ไว้เต็มกำแพงห้องได้อยู่นะเว้ย
+<0156> \{春原}แล้วพอพวกมันกลับมาเห็นเข้า พวกมันก็ต้องแหกปากร้องลั่นว่า "กรี๊ดดด! มีหน้าคนโผล่อยู่บนกำแพงด้วย!"
+<0157> \{春原}เชื่อฉันสิ คืนนี้พวกมันไม่ได้นอนหลับแหงๆ
+<0158> \{春原}อีกสักสัปดาห์นึง พวกมันคงได้ตายเพราะโรคนอนไม่หลับชัวร์!
+<0159> \{\m{B}}นายก็รู้ใช่ไหมว่าพวกนั้นเองก็จบการศึกษาวันนี้เหมือนกันน่ะ?
+<0160> \{春原}เอ๊ะ? จริงดิ?!
+<0161> \{春原}ทำไมฟะ?!
+<0162> \{\m{B}}ถามอะไรโง่ๆ อีกแล้วนะแกเนี่ย
+<0163> \{春原}บัดซบเอ๊ย! ไอ้พวกบ้านั่น... หนีรอดไปแบบหน้าด้านๆ ได้ไงฟะ...!
+<0164> \{\m{B}}ถ้านายเรียกพวกมันมา ฉันว่าพวกมันก็คงยอมมาฉลองส่งท้ายกับนายเป็นครั้งสุดท้ายอยู่หรอกน่า
 <0165> \{声}
-<0166> \ and Sunohara...
-<0167> \{春原}Eeeeek!
-<0168> Before I know it, Koumura is standing in front of us.
-<0169> \{春原}Man, it's just the old geezer? Don't scare me like that!
-<0170> \{幸村}Why don't you come at least for the end...
-<0171> \{春原}The end? You mean the ceremony?
-<0172> \{春原}Everyone's just gonna be saying stuff like "The school trip was very fun. And for some reason I bought a wooden sword," right? So no way...
-<0173> \{\m{B}}Yeah, everyone in elementary school, that is.
-<0174> \{春原}I said that when I was in middle school too!
-<0175> \{\m{B}}Yeah, over in your hometown!
-<0176> \{春原}Hey, don't spit on my hometown!
-<0177> \{幸村}You two really are...
-<0178> \{幸村}a pitiful pair, aren't you...?
-<0179> \{幸村}Even though you are supposed to be members of society starting today...
-<0180> \{\m{B}}It's the opposite, really. We're acting like this exactly because these are our final moments.
-<0181> \{幸村}Hmm... Well, I suppose that makes sense...
-<0182> \{幸村}Well, you should at least come to your homeroom...
-<0183> \{幸村}You'll make Inui sad otherwise.
-<0184> \{春原}Inui? Who that? 
-<0185> 's girl?
-<0186> \{\m{B}}No, man.
-<0187> \{幸村}It's your homeroom teacher.
-<0188> \{春原}Hmm. I'll try and remember this time.
-<0189> \{\m{B}}It's not like that'll be necessary after today, though.
-<0190> I feel bad for our homeroom teacher.
-<0191> \{幸村}Hmm... Well...
-<0192> \{幸村}That's all I had to say...
-<0193> Koumura heads back into the gymnasium.
-<0194> \{\m{B}}Hey, gramps.
-<0195> I call him to a stop.
-<0196> \{\m{B}}Why did you have us graduate?
-<0197> \{幸村}Hmm...
-<0198> \{幸村}My own students...
-<0199> \{幸村}I think all of them as my own children, without exception...
-<0200> He says without turning to face us.
-<0201> \{幸村}Though... in this school... there were just too many students that were a bit too excellent...
-<0202> \{幸村}So for a long time, there was nothing for me to do...
-<0203> \{幸村}However...
-<0204> \{幸村}I was glad I was at least able to take care of you two in the end...
-<0205> That's right...
-<0206> I'm sure he's been supporting us from the shadows even more than we could imagine.
-<0207> And I felt that, even more than I do now...
-<0208> That I would keep noticing his support, even in the far future.
-<0209> That's what I feel, from the bottom of my heart...
-<0210> I am who I am right now because of him.
-<0211> \{\m{B}}You know...
-<0212> \{\m{B}}I'm confident we'll be able to live a better life than even the hundreds of people here who are going to college.
-<0213> \{\m{B}}Though we'll probably go through so much more trouble because we didn't go to college...
-<0214> \{\m{B}}But I think we'll be able to do well despite that.
-<0215> \{幸村}Hmm...
-<0216> \{幸村}Do your best...
-<0217> Our final homeroom comes to an end.
-<0218> We leave the classroom, alongside our fellow classmates.
-<0219> A huge crowd has formed in front of the school gates.
-<0220> They're all teachers and underclassmen.
-<0221> \{春原}You're telling me we have to walk through all that applause? Man, this sucks...
-<0222> Next to me, Sunohara sticks out his tongue.
-<0223> The school gates are bustling with applause and people giving us their blessings.
-<0224> Juniors from the same club, advisors, homeroom teachers. They all wave to us.
-<0225> Koumura is there too, standing a little ways off.
-<0226> Nobody goes to speak to him.
-<0227> He stands there alone, almost like a forgotten statue.
-<0228> Sunohara and I exchange glances.
-<0229> \{春原}Well, I guess it would be good for an outro, so why not?
-<0230> And then, we both run over to the wizened teacher simultaneously, and give him a deep bow.
-<0231> It was an act unprecedented in either of our lives, one that we wouldn't have done for any of our other superiors.
-<0232> And we both did it, here, for the first time.
-<0233> It resounds into the bright blue sky.
-<0234> So loudly that, for a moment, it draws the crowd's attention.
-<0235> They were our words of gratitude for these last three years.
-<0236> \{\m{B}}See you, gramps. Take care.
-<0237> \{春原}You'd better not die before us, all right?!
-<0238> \{幸村}Don't be unreasonable, now...
-<0239> We burn his final smile as a teacher into our memory...
-<0240> And pass through the school gates.
-<0241> I'd actually had the opportunity of talking to Ibuki-san on the phone at one time.
-<0242> At that point, Ibuki-san had told me she wanted us to thank Koumura-sensei.
-<0243> In those days when he was in his prime, it was apparently difficult for students to show their gratitude to him.
-<0244> That's why she wanted us, the final students he had looked after, to give him those words.
-<0245> However, it's not like Ibuki-san had coerced the words out of us.
-<0246> We knew that there's no meaning to words of gratitude if they don't come naturally.
-<0247> ...We were his final students.
-<0248> Just those words had stayed with me, amazingly lucidly.
-<0249> I wonder if we were really good enough for that.
-<0250> So this is what Ibuki-san said in the end.
-<0251> It must be quite the honor for you.
-<0252> Since you're sure to remain in Koumura-sensei's memory forever...
-<0253> His life will be calm and quiet from now on...
-<0254> And during those calm, quiet days, he'll suddenly remember.
-<0255> His time as a teacher...
-<0256> And...
-<0257> He will remember those two bad students that he pulled through graduation.
-<0258> Will he smile about it?
-<0259> Narrow those narrow eyes of his even more.
-<0260> So much that he can't even see anymore.
-<0261> Will he smile about it?
-<0262> And be able to cherish those memories?
-<0263> Will he smile about it...?
-<0264> To the end of his long, long journey.\wait{5000}
+<0166> \ กับสึโนฮาระ...
+<0167> \{春原}เหวออออ!
+<0168> ไม่ทันรู้ตัว อาจารย์โควมุระก็มายืนอยู่ตรงหน้าพวกเราแล้ว
+<0169> \{春原}โธ่เอ๊ย ตาแก่นี่เองหรอกเรอะ? อย่ามาทำให้ตกใจสิวะตาแก่!
+<0170> \{幸村}อย่างน้อยที่สุด ในตอนท้ายแบบนี้... จะไม่เข้าไปร่วมหน่อยเหรอ...
+<0171> \{春原}ตอนท้ายเรอะ? หมายถึงพิธีจบการศึกษาน่ะเหรอ?
+<0172> \{春原}ทุกคนก็คงเอาแต่พูดประโยคเดิมๆ ซ้ำซากอย่าง "การทัศนศึกษาเป็นเรื่องที่สนุกมากครับ แล้วก็ไม่รู้ทำไมถึงซื้อดาบไม้กลับมาด้วย" อะไรทำนองนั้นไม่ใช่เรอะไง? เพราะงั้นไม่เอาด้วยหรอกเฟ้ย...
+<0173> \{\m{B}}นั่นมันคำพูดของเด็กประถมแล้วเฟ้ย
+<0174> \{春原}ตอน ม.ต้น ฉันก็พูดแบบนั้นเว้ย!
+<0175> \{\m{B}}เออ ก็ที่บ้านเกิดแกนั่นไงล่ะ!
+<0176> \{春原}เฮ้ย อย่ามาดูถูกบ้านเกิดฉันนะเว้ย!
+<0177> \{幸村}พวกเธอนี่นะ...
+<0178> \{幸村}เป็นคู่หูที่น่าสมเพชจริงๆ เลยนะเนี่ย...
+<0179> \{幸村}ทั้งที่ตั้งแต่วันนี้เป็นต้นไป พวกเธอจะต้องกลายเป็นส่วนหนึ่งของสังคมแล้วแท้ๆ เชียว...
+<0180> \{\m{B}}ตรงกันข้ามเลยต่างหากครับ ก็เพราะนี่คือช่วงเวลาสุดท้ายแล้ว พวกเราถึงได้ทำตัวแบบนี้ยังไงล่ะครับ
+<0181> \{幸村}อืม... ก็นั่นสินะ ถ้าคิดแบบนั้นก็คงมีเหตุผลอยู่เหมือนกัน...
+<0182> \{幸村}แต่ยังไงก็เถอะ อย่างน้อยก็ควรจะกลับเข้าไปที่ห้องเรียนรวมนะ...
+<0183> \{幸村}ไม่อย่างนั้น เดี๋ยวอาจารย์อินุอิจะเสียใจเอานะ
+<0184> \{春原}อินุอิ? ใครฟะ? แฟนของ 
+<0185>  เรอะ?
+<0186> \{\m{B}}ไม่ใช่เฟ้ย ไอ้บ้า
+<0187> \{幸村}อาจารย์ประจำชั้นของพวกเธอไงล่ะ
+<0188> \{春原}อืม คราวนี้จะพยายามจำให้ได้ก็แล้วกัน
+<0189> \{\m{B}}แต่หลังจากวันนี้ไป มันก็คงไม่มีความจำเป็นต้องจำแล้วล่ะนะ
+<0190> ฉันรู้สึกเห็นใจอาจารย์ประจำชั้นขึ้นมานิดๆ แฮะ
+<0191> \{幸村}อืม... เอาล่ะ...
+<0192> \{幸村}ครูมีเรื่องจะพูดแค่นี้แหละ...
+<0193> อาจารย์โควมุระหันหลังแล้วเดินกลับเข้าไปในโรงยิม
+<0194> \{\m{B}}นี่ ตาแก่
+<0195> ฉันส่งเสียงเรียกให้เขาหยุดเดิน
+<0196> \{\m{B}}ทำไมครูถึงให้พวกเราเรียนจนจบการศึกษาล่ะครับ?
+<0197> \{幸村}อืม...
+<0198> \{幸村}ลูกศิษย์ของครูทุกคน...
+<0199> \{幸村}ครูมองว่าพวกเขาเป็นเหมือนลูกแท้ๆ ของครูทั้งนั้นแหละ โดยไม่มีข้อยกเว้นเลยสักคน...
+<0200> เขาพูดออกมาโดยไม่หันกลับมามองพวกเรา
+<0201> \{幸村}ถึงอย่างนั้น... ในโรงเรียนแห่งนี้... มีแต่นักเรียนที่ยอดเยี่ยมจนเกินไปเยอะแยะเต็มไปหมด...
+<0202> \{幸村}ตลอดเวลาที่ผ่านมา ครูจึงไม่มีอะไรที่พอจะทำได้เลยสักอย่าง...
+<0203> \{幸村}แต่ว่านะ...
+<0204> \{幸村}ในท้ายที่สุดแล้ว ครูดีใจจริงๆ นะ ที่อย่างน้อยก็ได้คอยดูแลพวกเธอทั้งสองคน...
+<0205> จริงด้วยสินะ...
+<0206> ฉันมั่นใจว่าเขาคงคอยช่วยเหลือและสนับสนุนพวกเราอยู่เบื้องหลัง มากมายเกินกว่าที่พวกเราจะจินตนาการได้แน่ๆ
+<0207> และฉันก็รู้สึกได้ ยิ่งกว่าในตอนนี้เสียอีก...
+<0208> ว่าแม้ในอนาคตอันแสนยาวไกลข้างหน้า ฉันก็คงจะค่อยๆ ตระหนักถึงความช่วยเหลือที่เขาเคยมอบให้มากขึ้นเรื่อยๆ
+<0209> นั่นคือสิ่งที่ฉันรู้สึก จากก้นบึ้งของหัวใจ...
+<0210> ฉันมีตัวตนอยู่ในตอนนี้ได้ ก็เพราะเขานั่นเอง
+<0211> \{\m{B}}รู้ไหมครับ...
+<0212> \{\m{B}}ผมมั่นใจเลยนะ ว่าพวกเราจะสามารถใช้ชีวิตได้ดีกว่าคนเป็นร้อยๆ คนที่นี่ที่กำลังจะเข้ามหาวิทยาลัยซะอีก
+<0213> \{\m{B}}ถึงแม้ว่าการไม่ได้เรียนต่อมหาวิทยาลัย จะทำให้พวกเราต้องเจอกับความลำบากมากกว่าเดิมตั้งหลายเท่าก็ตาม...
+<0214> \{\m{B}}แต่ผมคิดว่า ถึงจะเป็นแบบนั้น พวกเราก็ต้องทำมันได้ดีแน่นอนครับ
+<0215> \{幸村}อืม...
+<0216> \{幸村}พยายามเข้านะ...
+<0217> คาบเรียนรวมในห้องประจำชั้นครั้งสุดท้ายสิ้นสุดลง
+<0218> พวกเราเดินออกจากห้องเรียน พร้อมๆ กับเพื่อนร่วมชั้นคนอื่นๆ
+<0219> มีผู้คนมารวมตัวกันเนืองแน่นอยู่บริเวณหน้าประตูโรงเรียน
+<0220> ทั้งหมดคือเหล่าคุณครูและรุ่นน้อง
+<0221> \{春原}นี่เราต้องเดินฝ่าเสียงปรบมือพวกนั้นออกไปจริงๆ เรอะ? โธ่เอ๊ย น่าเบื่อชะมัด...
+<0222> สึโนฮาระที่ยืนอยู่ข้างๆ แลบลิ้นออกมาอย่างเบื่อหน่าย
+<0223> บริเวณหน้าประตูโรงเรียนอบอวลไปด้วยเสียงปรบมือและคำอวยพรอันอบอุ่น
+<0224> ทั้งรุ่นน้องในชมรมเดียวกัน อาจารย์ที่ปรึกษา และอาจารย์ประจำชั้น ทุกคนต่างโบกมือให้พวกเรา
+<0225> อาจารย์โควมุระเองก็ยืนอยู่ที่นั่นด้วยเช่นกัน ยืนห่างออกไปเล็กน้อย
+<0226> ไม่มีใครเดินเข้าไปพูดคุยกับเขาเลย
+<0227> เขายืนอยู่อย่างโดดเดี่ยว ราวกับรูปปั้นที่ถูกทุกคนลืมเลือนไป
+<0228> ฉันกับสึโนฮาระหันมาสบตากัน
+<0229> \{春原}เอาเถอะ ถือว่าเป็นการส่งท้ายที่เข้าท่าดีเหมือนกันนี่เนอะ?
+<0230> จากนั้น พวกเราทั้งสองก็วิ่งตรงเข้าไปหาคุณครูชราพร้อมๆ กัน แล้วก้มศีรษะคำนับเขาอย่างสุดซึ้ง
+<0231> มันคือการกระทำที่ไม่เคยเกิดขึ้นมาก่อนในชีวิตของพวกเราทั้งสองคน และเป็นสิ่งที่ไม่เคยทำให้กับผู้หลักผู้ใหญ่คนไหนมาก่อนเลย
+<0232> และพวกเราทั้งคู่ ได้ทำมันลงไปที่นี่ เป็นครั้งแรกในชีวิต
+<0233> เสียงคำนับนั้นดังก้องกังวานขึ้นไปสู่ท้องฟ้าสีครามสดใส
+<0234> ดังกึกก้องจนดึงดูดสายตาของฝูงชนให้หันมามองชั่วขณะหนึ่ง
+<0235> นั่นคือคำขอบคุณของพวกเรา สำหรับช่วงเวลา 3 ปีที่ผ่านมา
+<0236> \{\m{B}}แล้วเจอกันนะครับครู รักษาสุขภาพด้วยล่ะครับ
+<0237> \{春原}อย่าเพิ่งรีบตายก่อนพวกเราล่ะ เข้าใจไหม?!
+<0238> \{幸村}อย่าพูดอะไรที่มันเป็นไปไม่ได้สิพวกเธอ...
+<0239> พวกเราจดจำรอยยิ้มสุดท้ายในฐานะครูของเขาไว้ในความทรงจำ...
+<0240> แล้วก้าวเท้าเดินผ่านประตูโรงเรียนออกไป
+<0241> ความจริงแล้ว ครั้งหนึ่งฉันเคยมีโอกาสได้คุยโทรศัพท์กับคุณอิบุกิ
+<0242> ในตอนนั้น คุณอิบุกิเคยบอกกับฉันว่า เธออยากให้พวกเราเอ่ยคำขอบคุณกับอาจารย์โควมุระ
+<0243> ในยุคสมัยที่ท่านยังอยู่ในวัยรุ่งโรจน์ ดูเหมือนว่ามันจะเป็นเรื่องยากมากที่เหล่านักเรียนจะกล้าแสดงความรู้สึกขอบคุณต่อท่าน
+<0244> เพราะเหตุนั้น เธอจึงอยากให้พวกเรา ซึ่งเป็นลูกศิษย์รุ่นสุดท้ายที่ท่านได้คอยดูแล เป็นคนมอบถ้อยคำเหล่านั้นให้แก่ท่าน
+<0245> แต่ถึงกระนั้น คุณอิบุกิก็ไม่ได้เป็นคนบีบบังคับให้พวกเราพูดคำเหล่านั้นออกมาแต่อย่างใด
+<0246> เพราะพวกเรารู้ดีว่า คำขอบคุณจะไม่มีความหมายใดๆ เลย หากมันไม่ได้ออกมาจากใจจริงตามธรรมชาติ
+<0247> ...พวกเราคือลูกศิษย์รุ่นสุดท้ายของเขา
+<0248> เพียงแค่ถ้อยคำนั้น มันกลับฝังแน่นอยู่ในใจของฉันอย่างแจ่มชัดและน่าประหลาดใจ
+<0249> ฉันอดสงสัยไม่ได้ว่า พวกเราคู่ควรกับคำๆ นั้นจริงๆ หรือเปล่า
+<0250> และนี่คือสิ่งที่คุณอิบุกิได้พูดทิ้งท้ายไว้ในตอนนั้น
+<0251> มันคงจะเป็นเกียรติอย่างยิ่งสำหรับพวกคุณเลยนะคะ
+<0252> เพราะพวกคุณจะต้องตราตรึงอยู่ในความทรงจำของอาจารย์โควมุระตลอดไปอย่างแน่นอน...
+<0253> จากนี้ไป ชีวิตของท่านคงจะสงบเงียบและเรียบง่าย...
+<0254> และในระหว่างวันคืนอันเงียบสงบเหล่านั้น จู่ๆ ท่านก็คงจะหวนนึกขึ้นมาได้
+<0255> ถึงช่วงเวลาที่เคยเป็นครู...
+<0256> และ...
+<0257> ท่านคงจะนึกถึงเด็กเกเรไม่ได้เรื่องสองคนนั้น ที่ท่านคอยประคับประคองจนสามารถจบการศึกษามาได้
+<0258> ท่านจะยิ้มออกมาไหมนะ?
+<0259> หรี่ดวงตาที่เรียวเล็กคู่นั้นลงยิ่งกว่าเดิม
+<0260> หรี่ตาลงจนแทบมองอะไรไม่เห็นอีกต่อไป
+<0261> ท่านจะยิ้มออกมาไหมนะ?
+<0262> และจะสามารถโอบกอดความทรงจำเหล่านั้นไว้ด้วยความทะนุถนอมได้หรือเปล่า?
+<0263> ท่านจะยิ้มออกมาไหมนะ...?
+<0264> สู่ปลายทางแห่งการเดินทางอันยาวไกลของเขา...\wait{5000}

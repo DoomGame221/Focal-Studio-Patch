@@ -11,601 +11,601 @@
 #character 'ボタン'
 #character '女生徒'
 
-<0000> The sky is overcast.
-<0001> My mood drops like an anvil out of a third-floor window.
-<0002> \{\m{B}}(Maybe it's the weather's fault...)
-<0003> I hear the sound of approaching footsteps.
+<0000> ท้องฟ้ามืดครึ้มไปด้วยเมฆหมอก
+<0001> อารมณ์ของผมดิ่งวูบลงราวกับทั่งเหล็กที่ถูกทิ้งลงมาจากหน้าต่างชั้นสาม
+<0002> \{\m{B}}(อาจเป็นเพราะสภาพอากาศล่ะมั้ง...)
+<0003> ผมได้ยินเสียงฝีเท้าก้าวเข้ามาใกล้
 <0004> \{古河}
-<0005> -san!
-<0006> \{古河}Good morning.
-<0007> Furukawa naturally walks up by my side.
-<0008> \{\m{B}}Yeah, 'morning...
-<0009> Those are the only words I say to her before falling silent.
-<0010> \{古河}I have a proposal, 
-<0011> -san.
-<0012> When we get to the bottom of the hill, Furukawa starts to talk.
-<0013> \{\m{B}}What is it?
-<0014> \{古河}We should play basketball after school today.
-<0015> \{\m{B}}What? Who's this "we"?
-<0016> \{古河}You and I, 
-<0017> -san.
-<0018> \{\m{B}}Huh?
-<0019> \{古河}I'll be waiting for you by the athletic grounds after school.
-<0020> \{古河}I'll be there waiting with basketball in-hand.
-<0021> What a foolish idea.
-<0022> \{\m{B}}What are you, stupid?
-<0023> \{古河}I may not seem like it, but I'm actually quite athletic.
-<0024> \{\m{B}}That's not what I meant...
-<0025> \{古河}I can even shoot the ball, as long as I throw it underhanded.
-<0026> \{古河}And if I'm standing still, I can dribble too.
+<0005> ซัง!
+<0006> \{古河}อรุณสวัสดิ์ค่ะ
+<0007> ฟูรุคาวะเดินเข้ามาเคียงข้างผมอย่างเป็นธรรมชาติ
+<0008> \{\m{B}}อืม อรุณสวัสดิ์...
+<0009> นั่นคือคำพูดเพียงไม่กี่คำที่ผมพูดกับเธอ ก่อนจะเงียบเสียงลงไป
+<0010> \{古河}ฉันมีข้อเสนอค่ะ คุณ
+<0011> ซัง
+<0012> พอพวกเราเดินมาถึงตีนเนินเขา ฟูรุคาวะก็เริ่มเอ่ยปากขึ้นมา
+<0013> \{\m{B}}มีอะไรเหรอ?
+<0014> \{古河}วันนี้หลังเลิกเรียน เรามาเล่นบาสเกตบอลด้วยกันไหมคะ
+<0015> \{\m{B}}หา? \"เรา\" ที่ว่านี่ใครกับใครกัน?
+<0016> \{古河}คุณกับฉันไงคะ คุณ
+<0017> ซัง
+<0018> \{\m{B}}เห?
+<0019> \{古河}หลังเลิกเรียน ฉันจะไปรออยู่ที่สนามกีฬานะคะ
+<0020> \{古河}ฉันจะถือลูกบาสเกตบอลไปยืนรออยู่ตรงนั้นค่ะ
+<0021> ช่างเป็นความคิดที่ไร้สาระสิ้นดี
+<0022> \{\m{B}}เธอจะบ้าเรอะ?
+<0023> \{古河}เห็นแบบนี้ แต่จริงๆ แล้วฉันก็มีหัวด้านกีฬาอยู่เหมือนกันนะคะ
+<0024> \{\m{B}}ฉันไม่ได้หมายถึงเรื่องนั้นสักหน่อย...
+<0025> \{古河}ถ้าชู้ตแบบหงายมือโยนขึ้น ฉันก็ชู้ตลงห่วงได้ด้วยนะคะ
+<0026> \{古河}แล้วถ้าให้ยืนอยู่เฉยๆ กับที่ ฉันก็เลี้ยงลูกได้ด้วยค่ะ
 <0027> \{\m{B}}...
-<0028> \{\m{B}}...That would make you unathletic.
-<0029> \{古河}What? Really?
-<0030> \{\m{B}}Yeah...
-<0031> \{\m{B}}So don't bother. You're not cut out for it.
-<0032> \{\m{B}}Just focus on the drama club.
-<0033> \{古河}But I want you to know too.
-<0034> \{\m{B}}Know what?
-<0035> \{古河}That you can put your all into something.
-<0036> A concept that's further removed from my life than just about anything else I can think of.
-<0037> The idea of working hard toward something seems unimaginable to me after what I've gone through.
-<0038> Which one of us here ended up with a whole lot of nothing to show for all their efforts?
-<0039> The thought makes me sick.
-<0040> \{\m{B}}If you want to play, go play on your own.
-<0041> \{古河}No, I'd rather play together.
-<0042> \{\m{B}}I'm going straight home today, all right?
-<0043> After telling her that, I head to my class.
-<0044> Through the window, I look up at the clouds in the sky.
-<0045> I wonder if Furukawa is waiting on the grounds somewhere, a basketball held to her chest.
-<0046> I don't see anything like that from here.
-<0047> So I just keep staring into the gray abyss above.
-<0048> ...Hoping that it doesn't rain.
-<0049> It's the least I could pray for.
+<0028> \{\m{B}}...แบบนั้นเขาเรียกว่าเล่นกีฬาไม่เป็นต่างหากเล่า
+<0029> \{古河}เอ๊ะ? จริงเหรอคะ?
+<0030> \{\m{B}}ก็เออน่ะสิ...
+<0031> \{\m{B}}เพราะงั้นอย่าเสียเวลาเลย เธอไม่ได้เหมาะกับมันหรอก
+<0032> \{\m{B}}เอาเวลาไปทุ่มเทให้ชมรมการแสดงของเธอเถอะ
+<0033> \{古河}แต่ฉันอยากให้คุณได้รู้ด้วยนี่คะ
+<0034> \{\m{B}}รู้อะไร?
+<0035> \{古河}การได้ทุ่มเทแรงกายแรงใจให้กับอะไรสักอย่างอย่างเต็มที่น่ะค่ะ
+<0036> แนวคิดแบบนั้นมันช่างห่างไกลจากชีวิตของผมยิ่งกว่าสิ่งใดๆ ในโลก
+<0037> หลังจากสิ่งที่ผมเคยเผชิญมา ความคิดที่จะพยายามทุ่มเทเพื่ออะไรสักอย่าง มันดูเป็นเรื่องที่เป็นไปไม่ได้สำหรับผมไปแล้ว
+<0038> แล้วคนที่ลงเอยด้วยความว่างเปล่าหลังจากพยายามอย่างหนักแทบตายมันคือใครกันล่ะ?
+<0039> แค่คิดถึงมันก็ชวนให้คลื่นไส้แล้ว
+<0040> \{\m{B}}ถ้าเธออยากเล่น ก็ไปเล่นคนเดียวเถอะ
+<0041> \{古河}ไม่เอาหรอกค่ะ ฉันอยากเล่นด้วยกันมากกว่า
+<0042> \{\m{B}}วันนี้ฉันจะตรงกลับบ้านทันที เข้าใจนะ?
+<0043> หลังจากบอกเธอไปแบบนั้น ผมก็เดินตรงไปยังห้องเรียนของตัวเอง
+<0044> ผมมองลอดหน้าต่างขึ้นไปดูเมฆหมอกบนท้องฟ้า
+<0045> ไม่รู้ว่าตอนนี้ฟูรุคาวะจะไปยืนกอดลูกบาสเกตบอลรออยู่ที่ไหนสักแห่งในสนามกีฬาหรือเปล่านะ
+<0046> จากตรงนี้ผมมองไม่เห็นอะไรแบบนั้นเลยสักนิด
+<0047> ผมได้แต่จ้องมองความเวิ้งว้างสีเทาหม่นเบื้องบนต่อไป
+<0048> ...หวังว่าฝนคงจะไม่ตกนะ
+<0049> นั่นคงเป็นสิ่งเดียวที่ผมพอจะภาวนาได้
 <0050> \{声}
 <0051> !
-<0052> Just then, someone calls my name.
-<0053> I look around, and... it's Tomoyo.
-<0054> \{智代}So you really made him stop.
-<0055> \{智代}Nothing happened today.
-<0056> \{\m{B}}Yeah, things'll be all right from now on.
-<0057> \{\m{B}}(Because it's already been proven that you're the stronger one...)
-<0058> ...I wonder how she would respond if I said something like that.
-<0059> \{智代}Mhm. Thanks a lot.
-<0060> \{智代}Then again, it was so lively, I feel like I'm going to be a bit lonely without you two around.
-<0061> \{\m{B}}Why's that? I mean, you have friends of your own, right?
-<0062> \{智代}Of course I do. And they're all good people.
-<0063> \{智代}And I don't mean to say anything bad about them.
-<0064> \{智代}However, they're a bit refined.
-<0065> \{智代}And you guys are nice and stupid.
-<0066> ...Is that supposed to be a compliment?
-<0067> \{\m{B}}Didn't you come to this school in order to become "refined" like the rest of 'em?
-<0068> \{\m{B}}You probably should just ignore people like us.
-<0069> \{智代}Aren't I already involved with people like you?
-<0070> \{\m{B}}Despite us being bad people?
-<0071> \{智代}Despite you being bad people. I'll still give you the time of day, at least.
-<0072> \{智代}Oh, by the way, it's not like there's any ill will or anything, you know.
-<0073> \{\m{B}}You mean toward Sunohara?
-<0074> \{智代}No, well... Him too.
-<0075> \{\m{B}}You sure are big-hearted.
-<0076> \{智代}That's right. Very big-hearted.
-<0077> \{智代}I'm brimming with motherly love.
-<0078> \{智代}Don't you think that is truly girlish of me?
-<0079> \{\m{B}}Girl? ...No, it's more like old woman-ish.
-<0080> \{智代}That's pretty rude. I'm younger than you.
-<0081> \{\m{B}}Ah, you're right. I'd forgotten.
-<0082> \{智代}You seem somehow disappointed.
-<0083> \{\m{B}}No...
-<0084> \{智代}Ah, I'll have to leave things here.
-<0085> \{智代}I'm walking home with some classmates today.
-<0086> \{智代}It'd be bad to make 'em wait.
-<0087> \{\m{B}}Yeah, you should get going.
-<0088> \{智代}It almost sounds like you want to get rid of me. Why don't you try sounding sadder about me leaving?
-<0089> \{\m{B}}In that case, please don't go!
-<0090> \{智代}Yeah, I feel a little better hearing that. But I'm afraid I can't.
-<0091> \{智代}I keep my promises.
-<0092> \{智代}See you later.
-<0093> She turns and walks away gallantly.
-<0094> I head in the opposite direction, toward the school's entrance.
-<0095> I see Furukawa there.
-<0096> She's standing motionless, waiting as she holds a ball to her chest.
-<0097> I don't want to tell her the reason why I quit playing basketball.
-<0098> But she'll probably keep trying to get me to play until she hears it.
-<0099> Ugh, what a bad situation to be in.
-<0100> \{\m{B}}She'll probably go home once it gets dark, though...
-<0101> I hide inside the crowd of other students who don't participate in after-school activities before leaving school.
-<0102> The door opens with a click.
-<0103> \{春原}Phew...
-<0104> \{春原}Whoa! Someone's in my room!
-<0105> \{\m{B}}Welcome back.
-<0106> \{春原}Hey. You shouldn't go into someone's room without their permission.
-<0107> \{春原}You'll surprise them...
-<0108> \{\m{B}}Next time I wait for you, I'll do my best corpse impression.
-<0109> \{春原}That's creepy, man!
-<0110> Sunohara closes the door and takes off his jacket.
-<0111> \{春原}Ugh, I really got chewed out this time...
-<0112> \{春原}And you're next, you know.
-<0113> \{春原}You basically live here, so they'll find you if they come by.
-<0114> \{\m{B}}Are you serious...?
-<0115> \{春原}I wonder if university is even a possibility...
-<0116> \{\m{B}}You think they'll let you go to university? Hah, no way!
-<0117> \{春原}I'm talking about you too!
-<0118> \{春原}Aah... I guess it really is raining now.
-<0119> Sunohara looks up at the sky through his window.
-<0120> \{春原}Now we can't go anywhere.
-<0121> \{春原}Great, alone with another guy in my room all day.
-<0122> \{\m{B}}If you don't like it, then leave.
-<0123> \{春原}This is my room!
-<0124> \{\m{B}}Well, it's better than being alone, isn't it?
-<0125> \{春原}I guess that's true...
-<0126> \{\m{B}}Right? That's why the two of us should play a crazy game. We'll run totally naked through the rain!
-<0127> \{\m{B}}When you lose in rock-paper-scissors, you have to strip and run through the rain. You'll be infamous!
-<0128> \{春原}When I lose...? What about when you lose?!
-<0129> \{\m{B}}All right, here goes!
-<0130> \{春原}What?
-<0131> \{\m{B}}Rock, paper, scissors, shoot!
-<0132> \{春原}All right, I win!
-<0133> \{\m{B}}Dammit.
-<0134> \{\m{B}}Okay, once more! Rock, paper, scissors, shoot!
-<0135> \{春原}Yeah! Two in a row!
-<0136> \{\m{B}}Hurry up and lose, I want you out there running! Rock, paper, scissors, shoot!
-<0137> \{春原}Look at that! Three in a row!
-<0138> \{春原}─Hey, wait! Does this game just keep going until I lose?
-<0139> \{\m{B}}Pretty much.
-<0140> \{春原}That's not a game, that's bullying!
-<0141> The two of us are sprawled out on Sunohara's floor, just reading magazines.
-<0142> I can tell by the sound of the rain that it's coming down harder now.
-<0143> \{春原}Any club that does stuff outside would have to be canceled today...
-<0144> \{春原}The rugby team might be heading back here...
-<0145> \{春原}I'm begging you, please don't cause any trouble.
+<0052> ทันใดนั้น ก็มีเสียงใครบางคนเรียกชื่อผม
+<0053> พอหันไปมอง... ก็พบว่าเป็นโทโมโยะ
+<0054> \{智代}นายทำให้หมอนั่นยอมหยุดได้จริงๆ สินะ
+<0055> \{智代}วันนี้ไม่มีอะไรเกิดขึ้นเลย
+<0056> \{\m{B}}อืม จากนี้ไปก็คงไม่มีปัญหาอะไรแล้วล่ะ
+<0057> \{\m{B}}(ก็เพราะมันพิสูจน์แล้วนี่นาว่าเธอน่ะแข็งแกร่งกว่าเห็นๆ...)
+<0058> ...สงสัยจังว่าถ้าผมพูดแบบนั้นออกไป เธอจะมีปฏิกิริยายังไงนะ
+<0059> \{智代}อืม ขอบใจมากนะ
+<0060> \{智代}แต่พอคิดดูอีกที ตอนนั้นมันก็ครึกครื้นดีแท้ๆ พอไม่มีพวกนายสองคนอยู่แถวนี้แล้ว ฉันคงแอบเหงานิดหน่อยเหมือนกันแฮะ
+<0061> \{\m{B}}ทำไมล่ะ? เธอก็มีเพื่อนของตัวเองอยู่แล้วไม่ใช่เหรอ?
+<0062> \{智代}มีสิ ทุกคนเป็นคนดีกันทั้งนั้นแหละ
+<0063> \{智代}และฉันก็ไม่ได้ตั้งใจจะว่าอะไรพวกเธอหรอกนะ
+<0064> \{智代}เพียงแต่ว่า พวกเธอดูเป็นกุลสตรีเรียบร้อยไปหน่อย
+<0065> \{智代}ส่วนพวกนายน่ะ ดูบ๊องๆ ตลกๆ น่ารักดี
+<0066> ...นี่เธอตั้งใจจะชมใช่ไหมเนี่ย?
+<0067> \{\m{B}}ไม่ใช่ว่าเธอมาเข้าโรงเรียนนี้เพื่อที่จะเป็น \"กุลสตรีเรียบร้อย\" เหมือนคนอื่นๆ หรอกเหรอ?
+<0068> \{\m{B}}เธอควรจะเมินคนอย่างพวกเราไปเลยดีกว่านะ
+<0069> \{智代}ตอนนี้ฉันก็พัวพันกับพวกนายไปเรียบร้อยแล้วไม่ใช่หรือไง?
+<0070> \{\m{B}}ทั้งที่พวกเราเป็นคนไม่ดีเนี่ยนะ?
+<0071> \{智代}ถึงจะเป็นคนไม่ดี แต่อย่างน้อยฉันก็ยอมสละเวลามาคุยด้วยล่ะน่า
+<0072> \{智代}จริงสิ จะว่าไป ฉันไม่ได้มีความแค้นเคืองอะไรเป็นพิเศษหรอกนะ รู้ใช่ไหม
+<0073> \{\m{B}}หมายถึงที่มีต่อซูโนฮาระน่ะเหรอ?
+<0074> \{智代}เปล่าหรอก... หมอนั่นก็ด้วยแหละ
+<0075> \{\m{B}}เธอนี่ใจกว้างจริงๆ เลยนะ
+<0076> \{智代}แน่นอนสิ ใจกว้างสุดๆ เลยล่ะ
+<0077> \{智代}ฉันน่ะเปี่ยมล้นไปด้วยความรักอันอบอุ่นแบบคุณแม่เชียวนะ
+<0078> \{智代}นายไม่คิดว่านี่มันช่างดูสมเป็นเด็กสาวน่ารักบ้างเหรอ?
+<0079> \{\m{B}}เด็กสาว? ...ไม่ล่ะ เหมือนคุณป้าแก่ๆ มากกว่า
+<0080> \{智代}เสียมารยาทจังนะ ฉันอายุน้อยกว่านายอีกนะยะ
+<0081> \{\m{B}}อ๊ะ จริงด้วย ลืมไปสนิทเลยแฮะ
+<0082> \{智代}ดูนายจะผิดหวังชอบกลนะ
+<0083> \{\m{B}}เปล่าสักหน่อย...
+<0084> \{智代}อ๊ะ ฉันคงต้องขอตัวก่อนแล้วล่ะ
+<0085> \{智代}วันนี้ฉันนัดเดินกลับบ้านกับเพื่อนร่วมชั้นไว้น่ะ
+<0086> \{智代}ขืนปล่อยให้พวกเธอรอนานคงไม่ดี
+<0087> \{\m{B}}อืม รีบไปเถอะ
+<0088> \{智代}พูดเหมือนอยากไล่ฉันไปให้พ้นๆ อย่างนั้นแหละ ลองทำเสียงเศร้าๆ ที่ฉันจะไปหน่อยไม่ได้หรือไง?
+<0089> \{\m{B}}ถ้างั้นก็ ได้โปรดอย่าเพิ่งไปเลยนะคร้าบ!
+<0090> \{智代}แหม ได้ยินแบบนี้แล้วค่อยรู้สึกดีขึ้นมาหน่อย แต่คงอยู่ต่อไม่ได้หรอกนะ
+<0091> \{智代}ฉันเป็นคนรักษาสัญญาน่ะ
+<0092> \{智代}แล้วเจอกันนะ
+<0093> เธอหันหลังแล้วเดินจากไปอย่างสง่างามผึ่งผาย
+<0094> ผมมุ่งหน้าไปในทิศทางตรงกันข้าม ตรงไปยังทางออกของโรงเรียน
+<0095> และตรงนั้น ผมก็เห็นฟูรุคาวะยืนอยู่
+<0096> เธอยืนนิ่งไม่ไหวติง ยืนรอกอดลูกบาสเกตบอลแนบอกไว้แน่น
+<0097> ผมไม่อยากบอกเหตุผลที่ผมเลิกเล่นบาสเกตบอลให้เธอฟังเลย
+<0098> แต่ถ้าไม่ได้ยินจากปากผม เธอก็คงจะพยายามตื๊อให้ผมเล่นอยู่อย่างนี้ต่อไปเรื่อยๆ แน่
+<0099> เฮ้อ ตกอยู่ในสถานการณ์ที่กลืนไม่เข้าคายไม่ออกชะมัด
+<0100> \{\m{B}}แต่พอมืด เดี๋ยวเธอก็คงกลับบ้านไปเองแหละน่า...
+<0101> ผมแฝงตัวเข้าไปในกลุ่มนักเรียนคนอื่นๆ ที่ไม่ได้ทำกิจกรรมชมรม แล้วเดินออกจากโรงเรียนไป
+<0102> เสียงเปิดประตูดังคลิก
+<0103> \{春原}เฮ้อ...
+<0104> \{春原}เหวอ! มีคนอยู่ในห้องฉันด้วย!
+<0105> \{\m{B}}ยินดีต้อนรับกลับบ้านนะ
+<0106> \{春原}นี่ เข้ามาในห้องคนอื่นโดยไม่ได้รับอนุญาตได้ยังไงกันฟะ
+<0107> \{春原}ตกใจหมดเลย...
+<0108> \{\m{B}}คราวหน้าถ้ามารอ เดี๋ยวฉันจะแกล้งทำตัวแข็งทื่อเป็นศพให้ดูแล้วกัน
+<0109> \{春原}หลอนเว้ยไอ้บ้า!
+<0110> ซูโนฮาระปิดประตูแล้วถอดเสื้อนอกออก
+<0111> \{春原}เฮ้อ คราวนี้ฉันโดนเฉ่งซะเละเทะเลย...
+<0112> \{春原}แล้วต่อไปก็นายนะ รู้ไว้ซะด้วย
+<0113> \{春原}นายแทบจะย้ายสำมะโนครัวมาอยู่ที่นี่อยู่แล้ว ถ้าพวกนั้นแวะมาตรวจก็คงเจอนายแน่นอน
+<0114> \{\m{B}}เอาจริงดิ...?
+<0115> \{春原}สงสัยจังว่าพวกเราจะมีโอกาสได้เข้ามหาวิทยาลัยกับเขาบ้างไหมนะ...
+<0116> \{\m{B}}คิดว่าคนอย่างนายจะเข้ามหาวิทยาลัยได้เรอะ? ฝันไปเถอะน่า!
+<0117> \{春原}ฉันหมายถึงนายด้วยเว้ย!
+<0118> \{春原}อ๊า... ดูเหมือนฝนจะตกลงมาจริงๆ แล้วแฮะ
+<0119> ซูโนฮาระมองออกไปนอกหน้าต่างดูท้องฟ้า
+<0120> \{春原}ทีนี้ก็ไปไหนไม่ได้แล้วล่ะสิ
+<0121> \{春原}เยี่ยมเลย ต้องมาอุดอู้อยู่กับผู้ชายสองต่อสองในห้องทั้งวันเนี่ยนะ
+<0122> \{\m{B}}ถ้าไม่ชอบใจ นายก็ออกไปข้างนอกสิ
+<0123> \{春原}นี่มันห้องฉันนะเฟ้ย!
+<0124> \{\m{B}}เอาน่า อยู่สองคนมันก็ยังดีกว่าอยู่คนเดียวไม่ใช่เหรอ?
+<0125> \{春原}มันก็จริงของนายนะ...
+<0126> \{\m{B}}ใช่ไหมล่ะ? เพราะงั้นพวกเรามาเล่นเกมสุดระห่ำกันดีกว่า วิ่งแก้ผ้าลุยสายฝนกันเถอะ!
+<0127> \{\m{B}}ใครแพ้เป่ายิ้งฉุบ ต้องแก้ผ้าแล้ววิ่งฝ่าสายฝนออกไป นายจะได้ดังกระฉ่อนไปเลยไงล่ะ!
+<0128> \{春原}ถ้าฉันแพ้เนี่ยนะ...? แล้วถ้านายแพ้ล่ะฟะ?!
+<0129> \{\m{B}}เอาล่ะ เริ่มเลยนะ!
+<0130> \{春原}เฮ้ย อะไรเนี่ย?
+<0131> \{\m{B}}เป่ายิ้งฉุบ ยันยิงเยา ปั๊กกะเป่ายิ้งฉุบ!
+<0132> \{春原}ฮ่าๆ ฉันชนะเว้ย!
+<0133> \{\m{B}}ชิ บ้าเอ๊ย
+<0134> \{\m{B}}เอาใหม่ อีกตา! ปั๊กกะเป่ายิ้งฉุบ!
+<0135> \{春原}เย้! สองตาติดแล้วเว้ย!
+<0136> \{\m{B}}รีบๆ แพ้สักทีสิวะ ฉันอยากเห็นนายวิ่งแก้ผ้าจะแย่อยู่แล้ว! ปั๊กกะเป่ายิ้งฉุบ!
+<0137> \{春原}เห็นไหมล่ะ! สามตาติดแล้ว!
+<0138> \{春原}─เฮ้ย เดี๋ยวก่อนดิ! นี่เกมนี้มันจะเล่นวนไปเรื่อยๆ จนกว่าฉันจะแพ้ใช่ไหมเนี่ย?
+<0139> \{\m{B}}ประมาณนั้นแหละ
+<0140> \{春原}นี่มันไม่ใช่เกมแล้วเว้ย นี่มันรังแกกันชัดๆ!
+<0141> พวกเราสองคนนอนแผ่หลาอยู่บนพื้นห้องของซูโนฮาระ นอนอ่านนิตยสารไปเรื่อยเปื่อย
+<0142> จากเสียงสายฝนที่ดังกระทบหน้าต่าง ผมรู้ได้ทันทีว่าตอนนี้ฝนกำลังเทกระหน่ำหนักขึ้นเรื่อยๆ
+<0143> \{春原}ชมรมไหนที่ซ้อมข้างนอก วันนี้คงต้องยกเลิกหมดแหงๆ...
+<0144> \{春原}พวกชมรมรักบี้อาจจะกำลังเดินกลับมาที่หอพักแล้วก็ได้...
+<0145> \{春原}ขอร้องล่ะนะ อย่าไปก่อเรื่องอะไรอีกล่ะ
 <0146> \{\m{B}}...
-<0147> \{\m{B}}(There's... no way she'd be waiting in this rain, right...?)
-<0148> \{\m{B}}(Standing out in rain this heavy would be awful, after all...)
+<0147> \{\m{B}}(คง... ไม่มีทางที่ยัยนั่นจะยังยืนรออยู่ท่ามกลางสายฝนแบบนี้หรอกนะ...?)
+<0148> \{\m{B}}(การต้องไปยืนตากฝนหนักขนาดนั้น มันแย่สุดๆ เลยนี่นา...)
 <0149> \{\m{B}}(...)
-<0150> Go check on her
-<0151> Stay
-<0152> \{\m{B}}I'm heading out.
-<0153> I stand up.
-<0154> \{春原}Huh? You're gonna run through the rain naked?
-<0155> \{\m{B}}Yeah, that's exactly what I'm gonna do.
-<0156> Minus the naked part.
-<0157> I borrow one of the dorm's umbrellas and take off running in the rain.
+<0150> ออกไปดูเธอหน่อย
+<0151> อยู่ต่อ
+<0152> \{\m{B}}ฉันจะออกไปข้างนอกหน่อยนะ
+<0153> ผมลุกขึ้นยืน
+<0154> \{春原}หา? นายจะออกไปวิ่งแก้ผ้าลุยฝนเรอะ?
+<0155> \{\m{B}}เออ กะว่าจะทำแบบนั้นเป๊ะๆ เลยล่ะ
+<0156> ยกเว้นไอ้เรื่องแก้ผ้าน่ะนะ
+<0157> ผมยืมร่มของหอพักมาคันหนึ่ง แล้ววิ่งฝ่าสายฝนออกไปทันที
 <0158> ......
-<0159> Maybe I should at least go out and check...
-<0160> I could make sure that she's not out there waiting for me... That way, I wouldn't have to worry...
-<0161> It's just around the corner too...
+<0159> บางที อย่างน้อยผมน่าจะออกไปดูสักหน่อย...
+<0160> จะได้แน่ใจว่าเธอไม่ได้กำลังยืนรอผมอยู่ตรงนั้น... ถ้าทำแบบนั้น ผมจะได้ไม่ต้องมานั่งกังวลแบบนี้...
+<0161> แถมมันก็แค่ตรงหัวมุมถนนนี้เองแท้ๆ...
 <0162> \{\m{B}}...
-<0163> If this rain would just let up...
-<0164> \{春原}What's wrong? Your eyes don't seem to be focused on anything.
-<0165> Sunohara waves his hand back and forth in front of my face.
-<0166> \{\m{B}}Huh?
-<0167> \{春原}Is the rain making you worried about something?
-<0168> \{\m{B}}No, not particularly...
-<0169> \{春原}Oh. Well, it seems like we've been in a drought lately, anyway. We might not be able to go outside right now, but all this rain is probably a good thing for the town.
-<0170> \{春原}Okay, let's start praying for a real torrential downpour!
-<0171> *WHACK*\shake{2}
-<0172> I unleash a body blow into his side.
-<0173> \{春原}Wh...What's your problem...?
-<0174> \{\m{B}}I'm heading out.
-<0175> \{春原}Huh? You're gonna run through the rain naked?
-<0176> \{\m{B}}Yeah, that's exactly what I'm gonna do.
-<0177> I can't bring myself to willingly ignore the fact that she might be out there waiting.
-<0178> That's not the kind of person I am.
-<0179> I borrow one of the dorm's umbrellas and take off running in the rain.
+<0163> ถ้าฝนนี้ยอมหยุดตกสักทีก็คงดี...
+<0164> \{春原}เป็นอะไรไปน่ะ? สายตานายดูเหม่อลอยชอบกลแฮะ
+<0165> ซูโนฮาระโบกมือไปมาตรงหน้าผม
+<0166> \{\m{B}}หา?
+<0167> \{春原}ฝนตกแค่นี้ถึงกับทำให้กลุ้มใจเลยเหรอ?
+<0168> \{\m{B}}เปล่า ไม่ได้มีอะไรเป็นพิเศษ...
+<0169> \{春原}งั้นเหรอ แต่จะว่าไป ช่วงนี้แถวนี้ก็แล้งมาตั้งนานแล้วนะ ถึงตอนนี้เราจะออกไปข้างนอกไม่ได้ แต่ฝนตกหนักแบบนี้คงเป็นเรื่องดีสำหรับเมืองนี้ล่ะมั้ง
+<0170> \{春原}เอาล่ะ มาสวดภาวนาให้ฝนตกหนักแบบพายุถล่มกันดีกว่า!
+<0171> *พลั่ก*\shake{2}
+<0172> ผมประเคนหมัดอัดเข้าสีข้างของหมอนั่นอย่างจัง
+<0173> \{春原}อั้ก... อะ... อะไรของนายเนี่ย...?
+<0174> \{\m{B}}ฉันจะออกไปข้างนอกหน่อย
+<0175> \{春原}หา? จะออกไปวิ่งแก้ผ้าลุยฝนเรอะ?
+<0176> \{\m{B}}เออ กะว่าจะทำแบบนั้นแหละ
+<0177> ผมคงทำใจปล่อยผ่านความจริงที่ว่าเธออาจจะกำลังยืนรออยู่ไม่ได้หรอก
+<0178> ผมไม่ใช่คนใจจืดใจดำขนาดนั้น
+<0179> ผมยืมร่มของหอพักมาคันหนึ่ง แล้วออกวิ่งฝ่าสายฝนไปทันที
 <0180> ......
-<0181> \{\m{B}}*Pant* *Pant*
-<0182> \{\m{B}}Furukawa...
-<0183> Furukawa is waiting there, still clutching the ball to her chest.
-<0184> She's drenched, without so much as an umbrella...
-<0185> \{\m{B}}What are you, stupid?
-<0186> I rush over to her.
-<0187> \{古河}Oh, 
-<0188> -san...
-<0189> \{古河}I'm glad... you came.
-<0190> \{\m{B}}How long have you been waiting here...? You're soaked...
-<0191> \{古河}And I borrowed this too... I'll need to wipe it off before I return it.
-<0192> She looks down at the ball she's holding.
-<0193> \{\m{B}}The ball isn't gonna catch a cold. You need to be worried about yourself.
-<0194> \{\m{B}}Here, I'll let you borrow this umbrella. Just hurry up and get back home.
-<0195> I hold out the umbrella.
-<0196> Large raindrops start falling on my head.
-<0197> \{古河}No, let's play basketball.
-<0198> \{\m{B}}How can we play on a court that's this wet...?
-<0199> \{古河}Does that make it not possible...?
-<0200> \{\m{B}}That's right. Now be a good girl and go home.
-<0201> \{古河}Then could you please at least make a shot for me?
-<0202> \{古河}I want to see you do it.
-<0203> \{古河}I've never seen someone who was in the basketball club take a shot up close.
-<0204> \{古河}You don't throw it underhanded like I do, right?
-<0205> \{古河}I'll bet you look really cool when you do it.
-<0206> \{古河}Which is why I want to see you do it.
-<0207> \{古河}Please.
-<0208> She pushes the ball into my chest.
+<0181> \{\m{B}}*แฮ่ก* *แฮ่ก*
+<0182> \{\m{B}}ฟูรุคาวะ...
+<0183> ฟูรุคาวะยังคงยืนรออยู่ตรงนั้น โดยยังกอดลูกบาสเกตบอลแนบอกไว้แน่น
+<0184> เนื้อตัวของเธอเปียกโชกไปหมดโดยไม่มีแม้แต่ร่มสักคัน...
+<0185> \{\m{B}}เธอจะบ้าเรอะ?
+<0186> ผมรีบวิ่งเข้าไปหาเธอ
+<0187> \{古河}อ๊ะ คุณ
+<0188> ซัง...
+<0189> \{古河}ดีใจจัง... ที่คุณมา
+<0190> \{\m{B}}มายืนรออยู่นานแค่ไหนแล้วเนี่ย...? เปียกโชกไปทั้งตัวแล้วนะ...
+<0191> \{古河}แถมลูกบาสนี้ก็ยืมเขามาด้วย... คงต้องเช็ดให้แห้งก่อนเอาไปคืนค่ะ
+<0192> เธอก้มมองลูกบาสเกตบอลที่ตัวเองกอดอยู่
+<0193> \{\m{B}}ลูกบาสมันไม่เป็นหวัดหรอกน่า เธอควรจะห่วงตัวเองก่อนเถอะ
+<0194> \{\m{B}}เอ้า ฉันให้ยืมร่มคันนี้ รีบๆ กลับบ้านไปได้แล้ว
+<0195> ผมยื่นร่มให้เธอ
+<0196> หยดน้ำฝนเม็ดใหญ่เริ่มตกลงมากระทบศีรษะของผม
+<0197> \{古河}ไม่เอาค่ะ มาเล่นบาสเกตบอลด้วยกันเถอะนะคะ
+<0198> \{\m{B}}สนามเปียกแฉะขนาดนี้จะไปเล่นได้ยังไงเล่า...?
+<0199> \{古河}แบบนั้นมันเล่นไม่ได้เหรอคะ...?
+<0200> \{\m{B}}ก็ใช่น่ะสิ เพราะงั้นเป็นเด็กดีแล้วรีบกลับบ้านไปซะ
+<0201> \{古河}ถ้างั้น ช่วยชู้ตให้ฉันดูสักลูกได้ไหมคะ?
+<0202> \{古河}ฉันอยากเห็นคุณชู้ตน่ะค่ะ
+<0203> \{古河}ฉันไม่เคยเห็นคนที่เคยอยู่ชมรมบาสเกตบอลชู้ตลูกใกล้ๆ มาก่อนเลยค่ะ
+<0204> \{古河}คุณไม่ได้ชู้ตแบบหงายมือโยนขึ้นเหมือนฉันใช่ไหมคะ?
+<0205> \{古河}ฉันว่าตอนที่คุณชู้ต มันต้องดูเท่มากแน่ๆ เลยค่ะ
+<0206> \{古河}เพราะงั้นฉันถึงอยากเห็นค่ะ
+<0207> \{古河}ได้โปรดเถอะนะคะ
+<0208> เธอยื่นลูกบาสเกตบอลมากดเข้าที่หน้าอกของผม
 <0209> \{\m{B}}...
-<0210> Am I really going to have to show her after all...?
-<0211> I throw the umbrella to the ground and take the ball.
-<0212> How many years has it been since I've held one of these...?
-<0213> I slowly turn around to face the basketball court, now covered in rain.
-<0214> Yeah... \p
-<0215> I just have to show her.
-<0216> Once I do, she'll be happy.
+<0210> สุดท้ายแล้ว ผมต้องทำให้เธอดูจริงๆ สินะ...?
+<0211> ผมโยนร่มทิ้งลงบนพื้นแล้วรับลูกบาสเกตบอลมา
+<0212> กี่ปีแล้วนะที่ผมไม่ได้จับลูกบาสเกตบอลแบบนี้...?
+<0213> ผมค่อยๆ หันหน้าไปเผชิญหน้ากับแป้นบาสเกตบอลที่ชุ่มไปด้วยสายฝน
+<0214> ใช่แล้ว... \p
+<0215> แค่ชู้ตให้เธอดูก็จบแล้ว
+<0216> พอได้เห็น เธอก็คงจะดีใจ
 <0217> \{\m{B}}...
-<0218> I try to hold the ball above my shoulders.
-<0219> But as I go to, it spills from my hands.
-<0220> It falls to the wet ground and splashes mud everywhere.
-<0221> I pick it up and try to lift it above my shoulders once more.
-<0222> But despite my efforts, my arms lower themselves again, powerless. I toss the ball to the ground.
+<0218> ผมพยายามยกบอลขึ้นเหนือระดับไหล่
+<0219> แต่ทันทีที่พยายามจะทำแบบนั้น บอลก็พลันหลุดมือร่วงลงไป
+<0220> มันตกลงกระทบพื้นเปียกแฉะจนน้ำโคลนกระเด็นไปทั่ว
+<0221> ผมก้มลงเก็บมันขึ้นมา แล้วพยายามยกขึ้นเหนือไหล่อีกครั้ง
+<0222> แต่แม้จะพยายามแค่ไหน แขนของผมก็ตกลงมาราวกับไร้เรี่ยวแรง ผมจึงปล่อยลูกบาสหล่นลงพื้นไป
 <0223> \{古河}...
-<0224> Furukawa is dumbfounded. She doesn't seem to understand what's going on at all.
-<0225> \{\m{B}}Hey, Furukawa.
-<0226> \{古河}Y-Yes?
-<0227> \{\m{B}}I can't do it.
-<0228> \{古河}Excuse me...?
-<0229> \{\m{B}}As you can see, I can't shoot a basketball.
-<0230> \{\m{B}}I can't lift my shoulders up.
-<0231> \{\m{B}}I got hurt once, and ever since then...
+<0224> ฟูรุคาวะยืนอึ้งไปเลย ดูเหมือนเธอจะไม่เข้าใจเลยสักนิดว่าเกิดอะไรขึ้น
+<0225> \{\m{B}}นี่ ฟูรุคาวะ
+<0226> \{古河}ค... คะ?
+<0227> \{\m{B}}ฉันทำไม่ได้หรอก
+<0228> \{古河}เอ๊ะ...?
+<0229> \{\m{B}}อย่างที่เธอเห็นนั่นแหละ ฉันชู้ตบาสไม่ได้หรอกนะ
+<0230> \{\m{B}}ฉันยกไหล่ไม่ขึ้น
+<0231> \{\m{B}}ฉันเคยได้รับบาดเจ็บมาน่ะ ตั้งแต่นั้นเป็นต้นมาก็...
 <0232> \{古河}...
-<0233> What must she be thinking right now...?
-<0234> She just gazes at the ball as it sits on the ground.
-<0235> She must be regretting her own conceited kindness right now.
-<0236> ──"You don't throw it underhanded like I do, right?"
-<0237> ──"I'll bet you look really cool when you do it."
-<0238> The remarks she made to me, someone who can't move his shoulders, must be spinning around in her mind right now.
-<0239> \{古河}I'm sorry... I didn't know.
-<0240> \{古河}I really am an idiot...
-<0241> \{古河}I'm so very sorry...
-<0242> Just before she turns around to leave, I notice that she's crying.
-<0243> I can see her trembling cheeks.
-<0244> Furukawa runs off holding the still-muddy ball.
-<0245> \{\m{B}}*Sigh*
-<0246> I assume she'll head home now, but...
-<0247> \{\m{B}}(She'll probably be feeling depressed...)
-<0248> I was too harsh when I confronted her with the truth.
-<0249> What should I say to her the next time we see each other?
-<0250> \{春原}Whoa, dude. You're seriously drenched!
-<0251> \{\m{B}}Yeah... 'Cause I went running out there...
-<0252> \{\m{B}}Phew...
-<0253> *Drip* *Drip* *Drip*
-<0254> \{春原}Don't come in here all wet like that.
-<0255> \{春原}Here, take a towel.
-<0256> \{\m{B}}Thanks... \wait{300}
-<0257> Ew, this reeks!
-<0258> \{春原}No it doesn't, liar. I washed it and everything.
-<0259> \{\m{B}}Oh... Well, I'll admit I let my biases get in the way there...
-<0260> \{春原}If you're gonna use a hair dryer, do it in the bathroom.
-<0261> \{\m{B}}Okay...
-<0262> Once evening comes...
-<0263> I find myself in the rain once again, this time in search of dinner.
-<0264> I'm actually under an umbrella, unlike before.
-<0265> \{\m{B}}(Bread...?)
-<0266> \{\m{B}}I doubt I'd be able to make dinner out of it...
-<0267> But...
-<0268> I just wanted to know... \p
-<0269> whether she's actually home or not.
-<0270> I can't tell from where I'm standing.
-<0271> \{\m{B}}(I guess I'll buy dinner somewhere else...)
-<0272> I go inside.
-<0273> \{秋生}Oh, if it isn't Big Bang Yamamoto.
-<0274> He seems to now call me by only a strange stage name.
-<0275> \{\m{B}}It's 
+<0233> ตอนนี้เธอจะกำลังคิดอะไรอยู่ในใจกันแน่นะ...?
+<0234> เธอได้แต่จ้องมองลูกบาสเกตบอลที่นอนนิ่งอยู่บนพื้น
+<0235> เธอคงกำลังนึกเสียใจในความหวังดีอันไม่เข้าท่าของตัวเองอยู่แน่ๆ
+<0236> ──"คุณไม่ได้ชู้ตแบบหงายมือโยนขึ้นเหมือนฉันใช่ไหมคะ?"
+<0237> ──"ฉันว่าตอนที่คุณชู้ต มันต้องดูเท่มากแน่ๆ เลยค่ะ"
+<0238> คำพูดพวกนั้นที่เธอพูดใส่คนที่ไม่สามารถขยับหัวไหล่ได้ คงกำลังวนเวียนอยู่ในหัวของเธออย่างไม่หยุดหย่อน
+<0239> \{古河}ขอโทษนะคะ... ฉันไม่เคยรู้มาก่อนเลย
+<0240> \{古河}ฉันนี่มันงี่เง่าจริงๆ...
+<0241> \{古河}ขอโทษจริงๆ นะคะ...
+<0242> ก่อนที่เธอจะหันหลังวิ่งหนีไป ผมสังเกตเห็นว่าเธอกำลังร้องไห้
+<0243> ผมมองเห็นแก้มของเธอสั่นสะท้านไปด้วยแรงสะอื้น
+<0244> ฟูรุคาวะวิ่งหนีออกไปทั้งที่ยังกอดลูกบาสเปื้อนโคลนลูกนั้นไว้
+<0245> \{\m{B}}*เฮ้อ*
+<0246> คิดว่าเธอคงตรงกลับบ้านไปเลยล่ะนะ แต่ว่า...
+<0247> \{\m{B}}(ยัยนั่นคงรู้สึกแย่และหดหู่มากแน่ๆ...)
+<0248> ผมพูดความจริงใส่เธอรุนแรงเกินไปหรือเปล่านะ
+<0249> คราวหน้าพอเจอกันอีก ผมควรจะพูดอะไรกับเธอดีล่ะ?
+<0250> \{春原}เหวอ พ่อคุณ เปียกมะล่อกมะแล่กมาเชียวนะ!
+<0251> \{\m{B}}เออ... ก็ฉันออกไปวิ่งลุยฝนมานี่หว่า...
+<0252> \{\m{B}}ฟู่...
+<0253> *แหมะ แหมะ แหมะ*
+<0254> \{春原}อย่าเดินตัวเปียกเข้ามาแบบนั้นเซ่
+<0255> \{春原}เอ้า เอาผ้าขนหนูไปเช็ดตัว
+<0256> \{\m{B}}ขอบใจนะ... \wait{300}
+<0257> แหวะ เหม็นฉิบหาย!
+<0258> \{春原}เหม็นที่ไหนเล่า โกหกแล้ว ฉันซักแล้วเรียบร้อยเหอะ
+<0259> \{\m{B}}อ้าวเหรอ... เอาเป็นว่าฉันยอมรับว่าตัวเองมีอคติไปหน่อยแล้วกัน...
+<0260> \{春原}ถ้าจะใช้ไดร์เป่าผม ก็ไปเป่าในห้องน้ำนู่นไป
+<0261> \{\m{B}}เออๆ...
+<0262> พอตกเย็น...
+<0263> ผมก็พบว่าตัวเองออกมายืนตากฝนอีกครั้ง คราวนี้เพื่อหาอะไรกินสำหรับมื้อเย็น
+<0264> แต่คราวนี้ผมกางร่มมาอย่างดี ไม่เหมือนรอบที่แล้ว
+<0265> \{\m{B}}(ขนมปังเหรอ...?)
+<0266> \{\m{B}}คงเอามากินเป็นมื้อเย็นจริงจังไม่ค่อยไหวล่ะมั้ง...
+<0267> แต่ว่า...
+<0268> ผมก็แค่อยากรู้ว่า... \p
+<0269> เธอถึงบ้านปลอดภัยดีแล้วหรือยังเท่านั้นเอง
+<0270> จากตรงที่ผมยืนอยู่ มองไม่เห็นข้างในเลย
+<0271> \{\m{B}}(ไปหาซื้อมื้อเย็นที่อื่นดีกว่า...)
+<0272> ผมก้าวเดินเข้าไปข้างในร้าน
+<0273> \{秋生}โอ้ นึกว่าใคร ที่แท้ก็ บิ๊กแบง ยามาโมโตะ นี่เอง
+<0274> ดูเหมือนตอนนี้ตาแก่นี่จะเรียกผมด้วยชื่อฉายาพิลึกๆ เท่านั้นแล้วแฮะ
+<0275> \{\m{B}}ฉันชื่อ
 <0276> \ 
-<0277> .
-<0278> \{\m{B}}It's 
-<0279> .
-<0280> \{秋生}Oh yeah, that's it. I forgot you had a grubby little name like that.
-<0281> \{秋生}Actually, it really is just Maggot, isn't it...
-<0282> \{秋生}When you really think about it, that's one amazing name...
-<0283> \{秋生}Oh yeah, that's right... What a majestic name...
-<0284> \{秋生}Oh, yeah...
-<0285> \{秋生}So, what do you want? You here as a customer? You're here to buy something today, right?
-<0286> \{秋生}You're going to buy some of Sanae's bread. All of the leftovers, in fact. Right?
-<0287> \{秋生}Now pay up. I know you're loaded. Parents these days spoil their kids so much. C'mon, jump up and down for me.
-<0288> He's like the schoolyard bully shaking down an elementary school student.
-<0289> \{\m{B}}I'm not a customer. Did Furukawa come home?
-<0290> \{秋生}Furukawa's my name. But you ought to call me Akio-sama.
-<0291> \{\m{B}}No, I'm talking about your daughter.
-<0292> \{秋生}Oh, Nagisa? What do you want with her? You'd better not lay your hands on her. Don't make me go ape on you.
-<0293> \{\m{B}}Is she back yet or not?
-<0294> \{秋生}Hmph. I don't think I can reveal that information to you.
-<0295> \{秋生}You want to buy some bread? If you do, I'll tell you.
-<0296> \{早苗}Oh, Grand Cross 
-<0297> -san.
-<0298> ...Close. She got the 
-<0299> \ part right.
-<0300> \{\m{B}}It's just 
-<0301> .
-<0302> \{早苗}Oh, I'm sorry, 
-<0303> -san.
-<0304> \{\m{B}}Is Nagisa home?
-<0305> \{早苗}No, she hasn't returned today yet.
-<0306> \{秋生}Gah, Sanae! You can't go and spill the beans to him like that!
-<0307> \{早苗}Why not?
-<0308> \{秋生}Er, well... Because, uh...
-<0309> \{\m{B}}Pops here was trying to make me buy your bread in exchange for that information.
-<0310> \{\m{B}}Seems like he can't sell any unless he does something shady like that.
-<0311> \{秋生}Ack...
-<0312> \{早苗}Is that true, Akio-san?
-<0313> \{秋生}N-No, Sanae!
-<0314> \{早苗}My bread... My bread...
-<0315> She starts to sniffle.
-<0316> \{早苗}Is just a big burden on Furukawa Bread, isn't it...!
-<0317> She darts off.
-<0318> \{秋生}Sanae...!
-<0319> \{秋生}D-Dammit...
-<0320> Furukawa's dad starts stuffing leftover bread into his mouth, and then...
-<0321> \{秋生}I love yooooou!!
-<0322> He follows after her, screaming all the way.
+<0277> ต่างหากเล่า
+<0278> \{\m{B}}ฉันชื่อ
+<0279> ต่างหากเล่า
+<0280> \{秋生}อ๋อ เออ ใช่ ลืมไปเลยว่าแกมีชื่อสวะๆ กระจอกงอกง่อยแบบนั้นอยู่ด้วย
+<0281> \{秋生}จริงๆ แล้วมันก็แค่ชื่อหนอนแมลงวันดีๆ นี่เองไม่ใช่เรอะ...
+<0282> \{秋生}พอลองมาคิดดูดีๆ แล้ว มันเป็นชื่อที่สุดยอดไปเลยแฮะ...
+<0283> \{秋生}ใช่แล้วๆ... ช่างเป็นชื่อที่น่าเกรงขามจริงๆ...
+<0284> \{秋生}เออ ใช่เลย...
+<0285> \{秋生}แล้วแกมีธุระอะไร? มาในฐานะลูกค้าเรอะ? วันนี้จะมาซื้อของใช่ไหมล่ะ?
+<0286> \{秋生}แกจะเหมาขนมปังของซานาเอะที่เหลือทั้งหมดใช่ไหมล่ะ? ใช่ไหม?
+<0287> \{秋生}จ่ายเงินมาซะดีๆ ฉันรู้ว่าแกมีตังค์ พ่อแม่สมัยนี้ชอบตามใจเด็กจะตายไป เอ้า กระโดดให้เงินในกระเป๋าดังกรุ๊งกริ๊งหน่อยซิ
+<0288> ทำตัวเหมือนพวกอันธพาลไถเงินเด็กประถมไม่มีผิด
+<0289> \{\m{B}}ฉันไม่ได้มาเป็นลูกค้าสักหน่อย ฟูรุคาวะกลับถึงบ้านหรือยัง?
+<0290> \{秋生}ฟูรุคาวะมันนามสกุลฉันโว้ย แต่แกควรเรียกฉันว่าท่านอากิโอะ
+<0291> \{\m{B}}ไม่ใช่ ฉันหมายถึงลูกสาวลุงต่างหาก
+<0292> \{秋生}อ๋อ นางิสะน่ะเหรอ? แกมีธุระอะไรกับยัยนั่น? อย่าริอาจมาแตะต้องลูกสาวฉันเชียวนะ ไม่งั้นป๋าจะอาละวาดให้เละเลย
+<0293> \{\m{B}}ตกลงยัยนั่นกลับมาหรือยัง?
+<0294> \{秋生}ฮึ เรื่องอะไรฉันจะต้องบอกแกด้วยล่ะ
+<0295> \{秋生}อยากซื้อขนมปังไหมล่ะ? ถ้าซื้อ ฉันจะยอมบอกให้ก็ได้
+<0296> \{早苗}อ้าว คุณแกรนด์ครอส
+<0297> ซัง
+<0298> ...เกือบถูกแฮะ อย่างน้อยก็เรียกคำว่า
+<0299> ถูกล่ะนะ
+<0300> \{\m{B}}แค่
+<0301> เฉยๆ ครับ
+<0302> \{早苗}อุ๊ยตาย ขอโทษด้วยนะคะ คุณ
+<0303> ซัง
+<0304> \{\m{B}}นางิสะกลับมาถึงบ้านหรือยังครับ?
+<0305> \{早苗}ยังเลยค่ะ วันนี้ยังไม่เห็นกลับมาเลยนะคะ
+<0306> \{秋生}โธ่เว้ย ซานาเอะ! เธอจะไปบอกความจริงกับมันทำไมเล่า!
+<0307> \{早苗}ทำไมล่ะคะ?
+<0308> \{秋生}เอ่อ... คือว่า... ก็แบบ...
+<0309> \{\m{B}}ก็ตาแก่นี่พยายามจะบังคับให้ผมซื้อขนมปังเพื่อแลกกับข้อมูลน่ะสิครับ
+<0310> \{\m{B}}ดูเหมือนถ้าไม่ใช้วิธีเจ้าเล่ห์แบบนี้ แกคงขายไม่ออกสักชิ้นเลยมั้งครับ
+<0311> \{秋生}อึก...
+<0312> \{早苗}จริงเหรอคะ คุณอากิโอะ?
+<0313> \{秋生}ม-ไม่จริงนะ ซานาเอะ!
+<0314> \{早苗}ขนมปังของฉัน... ขนมปังของฉัน...
+<0315> เธอเริ่มสะอึกสะอื้นน้ำตาคลอเบ้า
+<0316> \{早苗}เป็นภาระอันใหญ่หลวงให้กับร้านขนมปังฟูรุคาวะสินะคะ...!
+<0317> เธอวิ่งเตลิดเปิดเปิงออกไปทันที
+<0318> \{秋生}ซานาเอะ...!
+<0319> \{秋生}บ-บ้าเอ๊ย...
+<0320> พ่อของฟูรุคาวะรีบยัดขนมปังที่เหลือเข้าปากจนเต็มแก้ม แล้วจากนั้น...
+<0321> \{秋生}ฉันรักเธอนะะะะะะ!!
+<0322> เขาวิ่งตะโกนไล่ตามหลังเธอไปสุดเสียง
 <0323> \{\m{B}}...
-<0324> I just stare at the scene like an idiot.
-<0325> \{\m{B}}Er... I have something else I need to be doing.
-<0326> Furukawa isn't back yet. This is a serious situation.
-<0327> I go back outside.
-<0328> \{声}Ah!
-<0329> I hear a voice from behind me.
-<0330> \{早苗}Please wait, 
-<0331> -san.
-<0332> \{\m{B}}Yes, what is it?
-<0333> \{早苗}Please wait, Universe-pronounced-
-<0334> -san.
-<0335> \{\m{B}}My name is both written and pronounced "
-<0336> ," you realize.
-<0337> \{早苗}Is she not at school, either?
-<0338> \{\m{B}}I saw her leave for here, but... I don't know where she went after that.
-<0339> \{早苗}Is this unlike her?
-<0340> \{\m{B}}I have a feeling it is...
-<0341> \{早苗}Then I'll go look for her too.
-<0342> \{\m{B}}What about the store?
-<0343> \{早苗}It's okay, Akio-san will be there.
-<0344> I have a feeling the store would be better off unattended if he's your alternative...
-<0345> \{\m{B}}Then I'll search the road to school, and, uhh...
-<0346> \{早苗}My name's Sanae.
-<0347> \{\m{B}}Right... Then Sanae-san, you check anywhere you think she might go.
-<0348> \{早苗}Okay.
-<0349> Sanae-san puts up her own umbrella and rushes into the rain.
-<0350> After I see her run off, I start retracing the path I took to get here.
-<0351> I see a small umbrella flapping about around the edge of the road.
-<0352> I head toward the same side of the road and realize that it's a child, about elementary school age.
-<0353> Could he be looking for something?
-<0354> I pass by and head to school.
+<0324> ผมได้แต่ยืนมองภาพเหตุการณ์ตรงหน้าตาค้างอย่างงี่เง่า
+<0325> \{\m{B}}เอ่อ... ฉันมีเรื่องสำคัญอย่างอื่นที่ต้องทำนี่หว่า
+<0326> ฟูรุคาวะยังไม่กลับมาบ้าน นี่มันเรื่องคอขาดบาดตายแล้วนะ
+<0327> ผมก้าวเดินกลับออกไปข้างนอกร้าน
+<0328> \{声}อ๊ะ!
+<0329> ผมได้ยินเสียงเรียกดังมาจากข้างหลัง
+<0330> \{早苗}กรุณารอสักครู่ค่ะ คุณ
+<0331> ซัง
+<0332> \{\m{B}}ครับ มีอะไรเหรอครับ?
+<0333> \{早苗}กรุณารอสักครู่ค่ะ คุณยูนิเวิร์สที่อ่านว่า
+<0334> ซัง
+<0335> \{\m{B}}ชื่อของฉัน ทั้งเขียนทั้งอ่านออกเสียงว่า \"
+<0336> " เหมือนกันทั้งคู่นะครับ รู้ไว้ด้วย
+<0337> \{早苗}ลูกไม่อยู่ที่โรงเรียนเหมือนกันเหรอคะ?
+<0338> \{\m{B}}ผมเห็นเธอเดินออกจากโรงเรียนมาทางนี้นะครับ แต่ว่า... หลังจากนั้นก็ไม่รู้ว่าเธอไปไหนต่อ
+<0339> \{早苗}ปกติเธอไม่เคยทำตัวแบบนี้เลยใช่ไหมคะ?
+<0340> \{\m{B}}ผมสังหรณ์ใจว่าคงจะเป็นแบบนั้นครับ...
+<0341> \{早苗}ถ้างั้น ฉันจะช่วยออกไปตามหาเธอด้วยคนค่ะ
+<0342> \{\m{B}}แล้วที่ร้านล่ะครับ?
+<0343> \{早苗}ไม่เป็นไรหรอกค่ะ เดี๋ยวคุณอากิโอะก็เฝ้าร้านให้เอง
+<0344> ผมสังหรณ์ใจว่าปล่อยให้ร้านว่างไว้ยังจะปลอดภัยกว่าให้ตาแก่นั่นเฝ้าซะอีกนะ...
+<0345> \{\m{B}}ถ้างั้นผมจะไปหาตามเส้นทางไปโรงเรียน ส่วน เอ่อ...
+<0346> \{早苗}ฉันชื่อซานาเอะค่ะ
+<0347> \{\m{B}}นั่นแหละครับ... ถ้างั้นคุณซานาเอะช่วยไปตามหาตามที่ที่คิดว่าเธอน่าจะไปแล้วกันนะครับ
+<0348> \{早苗}เข้าใจแล้วค่ะ
+<0349> คุณซานาเอะกางร่มของตัวเองออกแล้วรีบวิ่งฝ่าสายฝนออกไปทันที
+<0350> พอมองส่งเธอจนลับสายตา ผมก็เริ่มเดินย้อนรอยตามเส้นทางที่ผมเพิ่งเดินมาเมื่อครู่
+<0351> ผมเห็นร่มคันเล็กๆ กำลังขยับไปมาอยู่ตรงริมถนนข้างหน้า
+<0352> พอเดินเข้าไปใกล้ถนนฝั่งนั้น ก็พบว่าเป็นเด็กประถมคนหนึ่ง
+<0353> กำลังก้มหาอะไรบางอย่างอยู่หรือเปล่านะ?
+<0354> ผมเดินผ่านเด็กคนนั้นแล้วมุ่งหน้าตรงไปยังโรงเรียน
 <0355> ......
-<0356> The place is deserted.
-<0357> I've searched all around the club rooms and the courtyard, but... Furukawa is nowhere to be found.
-<0358> I trudge along.
-<0359> I'm out of places to search. All I can do now is hope that Sanae-san comes up with something.
-<0360> I see the small umbrella again, still in the same place.
-<0361> I stop and stare for a while.
-<0362> Suddenly, I hear the whimper of an animal close to my ears.
-<0363> Caught by surprise, I look beside me to find a puppy on top of the wall.
-<0364> It's soaked and shaking. It probably can't get down.
-<0365> I reach out and hold it up.
-<0366> It has a collar on. I see, I think.
-<0367> As the child approaches me, I hold out the puppy.
-<0368> \{\m{B}}Is this what you were looking for?
-<0369> The child glances up and quickly breaks into a smile.
-<0370> \{子供}Oh, that's great! Where was he?
-<0371> \{\m{B}}Over there.
-<0372> I apathetically point toward the wall, then start to leave.
-<0373> \{子供}Oh, wait.
-<0374> He calls out for me to stop. To thank me? I don't even care about that, it's a pain. I decide to ignore the words.
-<0375> \{子供}Do you know where that big sis is?
-<0376> But his wording makes me turn around.
-<0377> \{\m{B}}Who are you talking about?
-<0378> \{子供}Big sis. She's helping me find him.
-<0379> \{\m{B}}Are you talking about your own sister?
-<0380> \{子供}No, I don't know who she is. But she said she'd help me look.
-<0381> \{\m{B}}Was she wearing a school uniform?
-<0382> \{子供}Um... I think.
-<0383> \{\m{B}}Which way did she go?
-<0384> \{子供}Umm... I don't know.
-<0385> \{子供}But she said she'd come back here once she found him.
-<0386> \{\m{B}}I see...
-<0387> \{子供}What should I do...?
-<0388> He sounds worried as he pats the puppy's head.
-<0389> \{\m{B}}You oughta go home.
-<0390> \{子供}Huh?
-<0391> \{\m{B}}It's late, your parents are probably worried.
-<0392> \{\m{B}}You'll catch a cold if you stay in the rain any longer. The same goes for that dog.
-<0393> \{子供}Umm... but...
-<0394> \{\m{B}}I'll thank her for you, so get going.
-<0395> \{子供}Really?
-<0396> \{\m{B}}Yup.
-<0397> \{子供}Thanks. Promise me you will, okay?
-<0398> \{\m{B}}Yeah, leave it to me.
-<0399> \{子供}See ya.
-<0400> \{\m{B}}Yeah. Be careful not to slip.
-<0401> I can hear the splish-splash of the child's footsteps as he runs off.
-<0402> What an innocent kid.
-<0403> \{\m{B}}All right, then...
-<0404> When is she going to give up and come back?
-<0405> My only option is to wait.
+<0356> สถานที่แห่งนี้ว่างเปล่าไร้ผู้คน
+<0357> ผมเดินหาจนทั่วทั้งบริเวณห้องชมรมและลานกว้างแล้ว แต่ว่า... ก็ไม่พบฟูรุคาวะอยู่ที่นี่เลย
+<0358> ผมเดินคอตกกลับมาอย่างเหนื่อยล้า
+<0359> ไม่มีที่ไหนให้ตามหาอีกแล้ว สิ่งเดียวที่ทำได้ตอนนี้คือหวังว่าคุณซานาเอะจะหาเบาะแสอะไรเจอบ้าง
+<0360> แล้วผมก็เห็นร่มคันเล็กคันเดิมยังคงอยู่ที่เดิมไม่ไปไหน
+<0361> ผมหยุดยืนมองดูอยู่ครู่หนึ่ง
+<0362> จู่ๆ ผมก็ได้ยินเสียงครางหงิงๆ ของสัตว์ดังแว่วมาใกล้ๆ หู
+<0363> ด้วยความประหลาดใจ ผมจึงหันไปมองข้างตัว แล้วพบลูกสุนัขตัวหนึ่งกำลังติดอยู่บนกำแพง
+<0364> เนื้อตัวของมันเปียกโชกและสั่นเทา คงจะกระโดดลงมาเองไม่ได้สินะ
+<0365> ผมเอื้อมมือไปอุ้มมันขึ้นมา
+<0366> มันมีปลอกคอสวมอยู่ด้วย อย่างนี้นี่เอง ผมคิดในใจ
+<0367> พอเด็กคนนั้นเดินเข้ามาใกล้ ผมก็ยื่นลูกสุนัขให้ดู
+<0368> \{\m{B}}นี่คือตัวที่กำลังหาอยู่ใช่ไหม?
+<0369> เด็กคนนั้นเงยหน้าขึ้นมาแล้วคลี่ยิ้มกว้างออกมาทันที
+<0370> \{子供}อ๊ะ ดีจังเลย! ไปอยู่ตรงไหนมาน่ะ?
+<0371> \{\m{B}}ตรงนู้นแน่ะ
+<0372> ผมชี้ไปที่กำแพงอย่างไม่ใส่ใจอะไรนัก แล้วเตรียมจะเดินจากไป
+<0373> \{子供}อ๊ะ เดี๋ยวก่อนสิครับ
+<0374> เขาตะโกนเรียกให้ผมหยุด จะขอบคุณงั้นเหรอ? ผมไม่ได้สนใจเรื่องนั้นหรอก มันน่ารำคาญเปล่าๆ เลยตั้งใจจะเดินเมินไป
+<0375> \{子供}พี่รู้ไหมครับว่าพี่สาวคนนั้นไปไหน?
+<0376> แต่คำพูดของเขาทำให้ผมต้องชะงักแล้วหันกลับไปมอง
+<0377> \{\m{B}}หมายถึงใครกันน่ะ?
+<0378> \{子供}พี่สาวครับ พี่สาวที่ช่วยผมตามหามันน่ะ
+<0379> \{\m{B}}หมายถึงพี่สาวแท้ๆ ของนายเหรอ?
+<0380> \{子供}เปล่าครับ ผมไม่รู้จักเธอหรอก แต่เธอบอกว่าจะช่วยผมตามหาน่ะครับ
+<0381> \{\m{B}}เธอใส่ชุดนักเรียนหรือเปล่า?
+<0382> \{子供}เอ่อ... คิดว่าใช่นะครับ
+<0383> \{\m{B}}เธอเดินไปทางไหนล่ะ?
+<0384> \{子供}เอ่อ... ผมไม่รู้เหมือนกันครับ
+<0385> \{子供}แต่เธอบอกว่าถ้าเจอแล้วจะกลับมาหาที่นี่น่ะครับ
+<0386> \{\m{B}}อย่างนี้นี่เอง...
+<0387> \{子供}ผมควรทำยังไงดีล่ะครับ...?
+<0388> เขาพูดด้วยน้ำเสียงเป็นกังวลพลางลูบหัวลูกสุนัขเบาๆ
+<0389> \{\m{B}}นายกลับบ้านไปก่อนเถอะ
+<0390> \{子供}เอ๊ะ?
+<0391> \{\m{B}}มันเย็นมากแล้ว พ่อแม่คงกำลังเป็นห่วงอยู่แน่ๆ
+<0392> \{\m{B}}ขืนยืนตากฝนอยู่นานกว่านี้ เดี๋ยวจะไม่สบายเอาได้นะ ทั้งนายแล้วก็หมาตัวนั้นด้วย
+<0393> \{子供}เอ่อ... แต่ว่า...
+<0394> \{\m{B}}เดี๋ยวฉันจะบอกขอบคุณเธอแทนนายให้เอง เพราะงั้นรีบกลับไปซะเถอะ
+<0395> \{子供}จริงเหรอครับ?
+<0396> \{\m{B}}อืม
+<0397> \{子供}ขอบคุณนะครับ สัญญากับผมแล้วนะ?
+<0398> \{\m{B}}เออ ปล่อยให้เป็นหน้าที่ฉันเถอะน่า
+<0399> \{子供}ไปก่อนนะครับ
+<0400> \{\m{B}}อืม ระวังลื่นล่ะ
+<0401> ผมได้ยินเสียงฝีเท้าของเด็กคนนั้นวิ่งย่ำน้ำดังจ๋อมแจ๋มจากไป
+<0402> ช่างเป็นเด็กที่ไร้เดียงสาจริงๆ
+<0403> \{\m{B}}เอาล่ะ ถ้างั้น...
+<0404> เมื่อไหร่ยัยนั่นจะยอมแพ้แล้วเดินกลับมาสักทีนะ?
+<0405> ทางเลือกเดียวของผมตอนนี้คือต้องยืนรออยู่ที่นี่เท่านั้น
 <0406> .........
 <0407> ......
 <0408> ...
-<0409> How long has it been by now?
-<0410> Just as my wet hands start to feel numb and achy...
-<0411> I see the silhouette of someone hurrying toward me, no umbrella in hand.
-<0412> \{古河}I finally found him. He's all right.
-<0413> \{古河}Ahh... it's cold.
-<0414> Furukawa comes back holding an animal to her chest.
-<0415> \{古河}Is this who you were looking for?
-<0416> Looking at what she's holding...
-<0417> \{\m{B}}That's...
-<0418> \{\m{B}}Not it...
-<0419> \{古河}Wha...?
-<0420> \{古河}Oh, 
-<0421> -san!
-<0422> She seems to have finally realized that it's me, not the kid, who's waiting for her.
-<0423> \{古河}Was there a small child here?
-<0424> \{\m{B}}There was. I made him go ahead and head home because it was getting late.
-<0425> \{古河}Then I need to give him this. He's worried.
-<0426> \{\m{B}}He found his dog. He went home resting easy.
-<0427> \{古河}What? Then whose is this?
-<0428> \{\m{B}}You took the words out of my mouth.
-<0429> \{古河}But he was shivering under a guard rail.
-<0430> \{\m{B}}Well, that's definitely not a dog...
+<0409> เวลามันผ่านไปนานแค่ไหนแล้วนะ?
+<0410> ตอนที่มือที่เปียกชื้นของผมเริ่มจะชาและปวดแสบปวดร้อนขึ้นมา...
+<0411> ผมก็เห็นเงาร่างของใครบางคนกำลังรีบร้อนวิ่งตรงมาทางนี้ โดยไม่มีร่มอยู่ในมือเลยแม้แต่คันเดียว
+<0412> \{古河}ในที่สุดก็เจอแล้วค่ะ ปลอดภัยดีนะคะ
+<0413> \{古河}ฮือ... หนาวจังเลย
+<0414> ฟูรุคาวะเดินกลับมาพลางกอดสัตว์ตัวหนึ่งแนบอกไว้แน่น
+<0415> \{古河}ใช่ตัวที่กำลังตามหาอยู่ไหมคะ?
+<0416> พอมองดูสิ่งที่เธออุ้มมา...
+<0417> \{\m{B}}นั่นมัน...
+<0418> \{\m{B}}ไม่ใช่แล้วเฟ้ย...
+<0419> \{古河}เอ๊ะ...?
+<0420> \{古河}อ้าว คุณ
+<0421> ซัง!
+<0422> ดูเหมือนเธอจะเพิ่งรู้ตัวว่าคนที่ยืนรอเธออยู่คือผม ไม่ใช่เด็กคนนั้น
+<0423> \{古河}เมื่อกี้มีเด็กตัวเล็กๆ อยู่แถวนี้ไหมคะ?
+<0424> \{\m{B}}มี ฉันไล่ให้เขากลับบ้านไปแล้วล่ะ เพราะมันเริ่มจะมืดแล้ว
+<0425> \{古河}ถ้าอย่างนั้นฉันต้องเอาตัวนี้ไปคืนให้เขาค่ะ เขากำลังเป็นห่วงอยู่นะคะ
+<0426> \{\m{B}}เขาเจอน้องหมาของตัวเองแล้ว สบายใจกลับบ้านไปเรียบร้อยแล้วล่ะ
+<0427> \{古河}เอ๊ะ? แล้วตัวนี้เป็นของใครกันล่ะคะ?
+<0428> \{\m{B}}นั่นมันคำพูดของฉันต่างหากเล่า
+<0429> \{古河}แต่ว่ามันนอนหนาวสั่นอยู่ใต้ราวกั้นถนนนี่คะ
+<0430> \{\m{B}}แต่ยังไงไอ้ตัวนั้นมันก็ไม่ใช่หมาแน่นอนล่ะนะ...
 <0431> \{古河}...
-<0432> \{古河}I-Is that so...
-<0433> She stoops forward, her hands on her knees. She grasps the wild piglet in her arms even harder.
-<0434> \{古河}...I'm such a dummy.
-<0435> She lets out a cough.
-<0436> \{\m{B}}Are you okay?
-<0437> \{古河}Yes... I'm... fine...
-<0438> She kneels next.
+<0432> \{古河}ย-อย่างนั้นเหรอคะ...
+<0433> เธอค้อมตัวลง มือทั้งสองข้างวางบนหัวเข่า พลางกระชับลูกหมูป่าในอ้อมแขนแน่นขึ้นไปอีก
+<0434> \{古河}...ฉันนี่มันงี่เง่าจริงๆ เลยค่ะ
+<0435> เธอไอค่อกแค่กออกมา
+<0436> \{\m{B}}เธอไม่เป็นไรแน่นะ?
+<0437> \{古河}ค่ะ... ฉัน... สบายดีค่ะ...
+<0438> แล้วเธอก็คุกเข่าทรุดตัวลงกับพื้น
 <0439> \{\m{B}}...
-<0440> \{\m{B}}You really are an idiot...
-<0441> \{\m{B}}Let's go.
-<0442> I pull her up by her shoulders.
-<0443> \{\m{B}}Hey, anyone home?
+<0440> \{\m{B}}เธอนี่มันงี่เง่าจริงๆ เลยนะ...
+<0441> \{\m{B}}ไปกันเถอะ
+<0442> ผมช่วยพยุงไหล่ดึงตัวเธอให้ลุกขึ้น
+<0443> \{\m{B}}เฮ้ มีใครอยู่บ้านไหมครับ?
 <0444> ......
-<0445> Furukawa's home is abandoned.
-<0446> \{\m{B}}(What is that dad of hers doing? He's even abandoned his store duty...)
-<0447> I decide to enter so that I can get Furukawa to a place where she can sleep.
-<0448> \{\m{B}}(Actually, if she went straight to sleep, she'd definitely catch a cold...)
-<0449> Her entire body is drenched. Her clothes must be wet down to her underwear.
-<0450> But it's not like I could change her clothes for her.
-<0451> \{早苗}We're back!
-<0452> That's when I hear Sanae-san's voice. I'm saved.
+<0445> บ้านของฟูรุคาวะว่างเปล่าไร้ร่องรอยของผู้คน
+<0446> \{\m{B}}(พ่อของยัยนี่มัวทำบ้าอะไรอยู่นะ? ถึงขนาดทิ้งหน้าที่เฝ้าร้านไปเลยเนี่ย...)
+<0447> ผมตัดสินใจพาเธอเข้าไปข้างใน เพื่อให้ฟูรุคาวะได้มีที่นอนพักผ่อน
+<0448> \{\m{B}}(แต่ขืนให้นอนหลับไปทั้งสภาพแบบนี้ มีหวังได้เป็นหวัดแหงๆ...)
+<0449> เนื้อตัวของเธอเปียกโชกไปหมด เสื้อผ้าคงเปียกชุ่มลึกไปถึงชุดชั้นในแล้วแน่นอน
+<0450> แต่ผมก็คงช่วยเปลี่ยนเสื้อผ้าให้เธอไม่ได้อยู่ดี
+<0451> \{早苗}กลับมาแล้วค่ะ!
+<0452> ทันใดนั้น ผมก็ได้ยินเสียงของคุณซานาเอะ รอดตายแล้วเรา
 <0453> \{早苗}
-<0454> -san!
-<0455> \{\m{B}}I found her. She's soaked, so please have her change clothes.
-<0456> \{早苗}Okay, I understand.
-<0457> I leave the rest in her hands and start to leave.
-<0458> It'd be improper for me to stay any longer.
-<0459> I step down from the hallway to the entryway.
-<0460> \{秋生}Welcome! Oh, it's just you.
-<0461> Furukawa's dad is there.
-<0462> \{秋生}And wait, you're coming down from the hallway, of course you're not a customer... God, I'm a moron.
-<0463> \{秋生}Make yourself scarce. I don't feel like keeping the store open any longer today.
-<0464> Beads of water are still dripping from his bangs as he yells at me.
-<0465> The cigarette in his mouth has been put out too.
-<0466> \{秋生}Gaaah! Look at how many stupid leftovers we have again.
-<0467> \{秋生}You want to take these home, kid?
-<0468> \{\m{B}}I don't want 'em, old man.
-<0469> I make sure to stress the "old man" to get back at him for calling me "kid."
-<0470> \{秋生}Hmph. You really are anti-social, you know that? Okay, get lost!
-<0471> \{\m{B}}Yup.
-<0472> I take the umbrella up to the entrance and step outside under the overhang.
-<0473> \{秋生}Hey, kid.
-<0474> He's probably going to make another weird parting threat. I ignore him.
+<0454> ซัง!
+<0455> \{\m{B}}ผมเจอตัวเธอแล้วครับ เนื้อตัวเปียกโชกไปหมด ช่วยพาเธอไปเปลี่ยนเสื้อผ้าทีนะครับ
+<0456> \{早苗}เข้าใจแล้วค่ะ ขอบคุณมากนะคะ
+<0457> ผมปล่อยให้ที่เหลือเป็นหน้าที่ของเธอ แล้วเตรียมตัวจะกลับ
+<0458> ขืนผมอยู่ต่อคงดูไม่เหมาะสมเท่าไหร่
+<0459> ผมก้าวลงจากโถงทางเดินลงไปยังหน้าทางเข้าบ้าน
+<0460> \{秋生}ยินดีต้อนรับ! อ้าว แกเองเรอะ
+<0461> พ่อของฟูรุคาวะยืนอยู่ตรงนั้น
+<0462> \{秋生}เดี๋ยวดิ แกเดินลงมาจากข้างในบ้านนี่หว่า ก็แหงสิว่าไม่ใช่ลูกค้า... ให้ตายสิ ฉันนี่งี่เง่าจริงๆ
+<0463> \{秋生}ไสหัวไปได้แล้ว วันนี้ฉันไม่มีอารมณ์จะเปิดร้านต่อแล้วโว้ย
+<0464> หยดน้ำยังคงเกาะพราวอยู่ตรงปลายผมหน้าม้าขณะที่เขาตะคอกใส่ผม
+<0465> บุหรี่ในปากของเขาก็ดับสนิทไปแล้วเหมือนกัน
+<0466> \{秋生}บ้าเอ๊ย! ดูสิว่ามีขนมปังเฮงซวยเหลือบานเบอะขนาดไหนอีกแล้ว
+<0467> \{秋生}แกอยากเหมากลับไปกินที่บ้านไหมล่ะ ไอ้หนู?
+<0468> \{\m{B}}ไม่เอาเฟ้ย ตาแก่
+<0469> ผมเน้นเสียงคำว่า "ตาแก่" ชัดถ้อยชัดคำ เพื่อเอาคืนที่เขาเรียกผมว่า "ไอ้หนู"
+<0470> \{秋生}ชิ ไร้มนุษยสัมพันธ์สิ้นดีเลยนะแกเนี่ย เอาล่ะ ไสหัวไปได้แล้ว!
+<0471> \{\m{B}}เออ ไปล่ะ
+<0472> ผมหยิบร่มตรงทางเข้าแล้วก้าวออกไปยืนอยู่ใต้ชายคา
+<0473> \{秋生}นี่ ไอ้หนู
+<0474> คงกะจะพูดขู่ทิ้งท้ายแปลกๆ อีกล่ะสิ ผมทำเป็นไม่สนใจ
 <0475> \{秋生}...
-<0476> I feel like the last thing I hear through the sound of the rain are a few words of gratitude.
+<0476> แต่ผมรู้สึกเหมือนได้ยินคำขอบคุณแผ่วเบาดังแทรกผ่านเสียงสายฝนมาแว่วๆ
 <0477> ......
-<0478> And then...
-<0479> \{ボタン}Puhi...
-<0480> \{\m{B}}(Am I going to have to return this thing to its owner...?)
-<0481> I grab it and pick it up.
-<0482> I enter the drama club room.
-<0483> \{古河}Ah, 
-<0484> -san.
-<0485> Furukawa is alone inside.
-<0486> \{古河}You're late. I was getting worried.
-<0487> \{\m{B}}You were waiting for me?
-<0488> \{古河}Yes.
-<0489> \{\m{B}}Just start practicing on your own.
-<0490> \{古河}Oh, okay. I will.
-<0491> \{\m{B}}Good.
-<0492> \{\m{B}}So why don't you start?
-<0493> I sit on the chair spaced out, staring at Furukawa as she practices.
-<0494> Around the time her voice starts to dry out again, we stop.
-<0495> \{古河}It's going to start raining soon.
-<0496> \{\m{B}}Looks like it.
-<0497> \{古河}We should go home early.
-<0498> \{\m{B}}Yup.
-<0499> \{古河}Do you have an umbrella?
-<0500> \{\m{B}}Yup.
-<0501> Actually, I don't.
+<0478> และแล้ว...
+<0479> \{ボタン}ปุฮิ...
+<0480> \{\m{B}}(นี่ฉันต้องเอาไอ้ตัวนี้ไปคืนเจ้าของมันด้วยใช่ไหมเนี่ย...?)
+<0481> ผมเอื้อมมือไปอุ้มมันขึ้นมา
+<0482> ผมก้าวเข้าไปในห้องชมรมการแสดง
+<0483> \{古河}อ๊ะ คุณ
+<0484> ซัง
+<0485> ฟูรุคาวะอยู่ข้างในนั้นเพียงลำพัง
+<0486> \{古河}มาช้าจังเลยนะคะ ฉันแอบเป็นห่วงแทบแย่แน่ะค่ะ
+<0487> \{\m{B}}เธอยืนรอฉันอยู่เหรอ?
+<0488> \{古河}ค่ะ
+<0489> \{\m{B}}เริ่มซ้อมคนเดียวไปก่อนเลยก็ได้นี่นา
+<0490> \{古河}อ๊ะ นั่นสินะคะ เดี๋ยวฉันจะทำแบบนั้นค่ะ
+<0491> \{\m{B}}ดีแล้ว
+<0492> \{\m{B}}ถ้างั้น ทำไมไม่เริ่มซ้อมล่ะ?
+<0493> ผมนั่งเหม่ออยู่บนเก้าอี้ พลางมองดูฟูรุคาวะฝึกซ้อมไปเรื่อยๆ
+<0494> จนกระทั่งเสียงของเธอเริ่มแห้งผากอีกครั้ง พวกเราจึงหยุดพัก
+<0495> \{古河}ดูเหมือนฝนใกล้จะตกแล้วนะคะ
+<0496> \{\m{B}}ดูท่าทางจะจริงแฮะ
+<0497> \{古河}พวกเรารีบกลับบ้านกันแต่หัววันดีกว่าค่ะ
+<0498> \{\m{B}}อืม
+<0499> \{古河}มีร่มไหมคะ?
+<0500> \{\m{B}}มีสิ
+<0501> ความจริงคือไม่มีหรอก
 <0502> \{古河}...
 <0503> \{古河}...
-<0504> \{古河}Goodbye!
-<0505> Furukawa walks off, leaving me still just standing there.
-<0506> Go home early because it's going to rain, eh...
-<0507> Tell it to someone normal.
-<0508> Cultural club activities...? That reminds me of her.
-<0509> That girl I met at the bottom of the hill... I think her name was Furukawa.
-<0510> She was standing in front of the drama club's old room that had been turned into a storage closet...
-<0511> I wonder what happened to her after that.
-<0512> I'm in front of that club room.
-<0513> I take a peek inside.
-<0514> Last time I looked in, there was a mountain of cardboard boxes. But now they're completely gone.
-<0515> In their place is Furukawa, standing in front of a chalkboard.
-<0516> Her eyes are closed, her hands are on her chest, and she's saying something.
-<0517> I don't see anyone who she could be talking to.
-<0518> Which means... she must be practicing her acting.
-<0519> I feel relieved. She reformed the drama club on her own.
-<0520> Furukawa lowers her hands and opens her eyes.
-<0521> They meet with mine through the door.
+<0504> \{古河}ลาก่อนนะคะ!
+<0505> ฟูรุคาวะเดินจากไป ทิ้งให้ผมยังคงยืนนิ่งอยู่ที่เดิม
+<0506> รีบกลับบ้านเพราะฝนจะตกงั้นเหรอ...
+<0507> เอาไว้ไปพูดกับคนปกติเถอะ
+<0508> กิจกรรมชมรมสายศิลปวัฒนธรรมงั้นเหรอ...? พอพูดถึงเรื่องนี้ มันทำให้นึกถึงเธอคนนั้นขึ้นมาแฮะ
+<0509> เด็กสาวที่ผมเจอตรงตีนเนินเขา... รู้สึกว่าจะชื่อฟูรุคาวะล่ะมั้ง
+<0510> เธอยืนอยู่หน้าห้องเก่าของชมรมการแสดงที่ถูกเปลี่ยนเป็นห้องเก็บของ...
+<0511> สงสัยจังว่าหลังจากนั้นเธอเป็นยังไงบ้างนะ
+<0512> ตอนนี้ผมมายืนอยู่หน้าห้องชมรมห้องนั้นแล้ว
+<0513> ผมชะโงกหน้ามองเข้าไปข้างใน
+<0514> คราวก่อนที่ผมแอบมอง มีกล่องกระดาษกองเป็นภูเขาเลากา แต่ตอนนี้มันหายไปหมดเกลี้ยงแล้ว
+<0515> คนที่มายืนอยู่ตรงนั้นแทนคือฟูรุคาวะ เธอกำลังยืนอยู่หน้ากระดานดำ
+<0516> เธอหลับตาลง มือทั้งสองข้างกุมไว้ตรงหน้าอก แล้วพึมพำอะไรบางอย่างออกมา
+<0517> ผมมองไม่เห็นใครที่เธอน่าจะคุยด้วยเลยสักคน
+<0518> ซึ่งหมายความว่า... เธอกำลังฝึกซ้อมการแสดงอยู่คนเดียวสินะ
+<0519> รู้สึกโล่งอกจังแฮะ เธอฟื้นฟูชมรมการแสดงขึ้นมาใหม่ได้ด้วยตัวคนเดียวจริงๆ ด้วย
+<0520> ฟูรุคาวะลดมือลงแล้วลืมตาขึ้น
+<0521> สายตาของเธอประสานเข้ากับผมผ่านช่องประตูพอดี
 <0522> \{古河}...
-<0523> She nods toward me.
-<0524> I reply by raising my hand.
-<0525> She might think that I'm here for something if I keep standing around. I start to leave, so not to bother her practice.
-<0526> She comes over to me, smiling.
+<0523> เธอพยักหน้าทักทายผม
+<0524> ผมตอบรับด้วยการยกมือขึ้นเบาๆ
+<0525> ขืนยืนเก้ๆ กังๆ อยู่ตรงนี้ต่อไป เธออาจจะคิดว่าผมมีธุระอะไรก็ได้ ผมจึงเริ่มเดินเลี่ยงออกมา เพื่อไม่ให้เป็นการรบกวนเวลาซ้อมของเธอ
+<0526> เธอเดินตรงมาหาผมด้วยรอยยิ้ม
 <0527> \{古河}
-<0528> -san!
-<0529> The door rattles open, revealing her face.
-<0530> \{\m{B}}Uh, yeah...
-<0531> \{古河}Hello. What is it today?
-<0532> \{\m{B}}Nothing, I was just wondering if you were doing well.
-<0533> \{古河}Yes, thank you for asking.
-<0534> \{\m{B}}Looks like you managed to put the drama club back together.
-<0535> \{古河}Hm? What do you mean by that?
-<0536> \{\m{B}}You found an advisor and rebuilt the club.
-<0537> \{古河}Ah, no... I'm... just... doing this without permission.
-<0538> \{\m{B}}Without permission? What you're doing isn't gonna be recognized as a club, then.
-<0539> \{\m{B}}Are you okay with that?
-<0540> \{古河}Well... I would like to be recognized as a club...
-<0541> \{古河}But I don't think there's anyone in school who still wants to act.
-<0542> \{古河}I think that's why the club disappeared.
-<0543> \{古河}And that's why I think I can't make a drama club just because I want to right now.
-<0544> \{\m{B}}That might be true, but...
-<0545> \{\m{B}}You won't know how it'll turn out until you try.
-<0546> \{\m{B}}Right?
-<0547> \{古河}...Yes, you may be right.
-<0548> \{古河}But I don't have any idea where to start.
-<0549> \{\m{B}}Hm...
-<0550> \{\m{B}}You should begin by finding the teacher who used to be the drama club's advisor.
-<0551> \{\m{B}}You can talk to them.
-<0552> \{古河}Oh, yes. I'll do that.
-<0553> \{\m{B}}After that, start looking for club members... If you spend the time on it, I'm sure you'll be able to rebuild it.
-<0554> \{古河}Thank you very much.
-<0555> \{古河}Um...
-<0556> \{\m{B}}Hm?
-<0557> \{古河}Theater is a lot of fun. Why don't you join me?
-<0558> She's already starting her recruitment pitch.
-<0559> \{\m{B}}I'll pass.
-<0560> \{古河}I see...
-<0561> \{\m{B}}That's the spirit, though. Go around and try that pitch on the other students.
-<0562> \{古河}I was only able to say that because I was talking to you, 
-<0563> -san...
-<0564> \{\m{B}}But you didn't know me until just last week, right?
-<0565> \{古河}Yes, but...
-<0566> \{古河}But you're the person who pushed me forward.
-<0567> \{\m{B}}Don't put any special importance on something like that. It was practically nothing.
-<0568> She cared so much about something that small?
-<0569> \{\m{B}}Give it your best. I'm sure you can do it.
-<0570> \{\m{B}}You cleaned this place up on your own, right?
-<0571> \{古河}Yes.
-<0572> \{\m{B}}Then use that same kind of motivation.
-<0573> I understand that cleaning a room and going up to talk to someone are two totally different things.
-<0574> I'm sure it'll require a lot of courage.
-<0575> \{古河}Yes.
-<0576> But even so, Furukawa seems positive as she nods.
-<0577> Seeing that puts me at ease, so I leave.
-<0578> \{\m{B}}See you later.
-<0579> \{古河}Okay. Please say "hello" if you see me again.
-<0580> \{\m{B}}Yup.
-<0581> Cultural club activities...? That reminds me of her.
-<0582> That girl I met at the bottom of the hill who wanted to join the drama club.
-<0583> I want to say that the drama club's room was on this floor...
-<0584> I look inside one of the club rooms.
-<0585> \{\m{B}}(Oh, there she is.)
-<0586> I see a familiar girl standing in front of a chalkboard.
-<0587> Her eyes are closed, her hands are on her chest, and she's saying something.
-<0588> I don't see anyone who she could be talking to.
-<0589> Which means... she must be practicing her acting.
-<0590> But she's alone. That's odd.
-<0591> \{\m{B}}(Maybe they're going to gather here after this...?)
-<0592> The girl lowers her hands and opens her eyes.
-<0593> They meet with mine through the door.
+<0528> ซัง!
+<0529> เสียงเลื่อนประตูดังแกร๊ก พร้อมกับใบหน้าของเธอที่โผล่ออกมา
+<0530> \{\m{B}}อ่า... ไง...
+<0531> \{古河}สวัสดีค่ะ วันนี้มีธุระอะไรเหรอคะ?
+<0532> \{\m{B}}เปล่าหรอก แค่แวะมาดูว่าเธอสบายดีไหมน่ะ
+<0533> \{古河}ค่ะ ขอบคุณที่เป็นห่วงนะคะ
+<0534> \{\m{B}}ดูเหมือนจะกอบกู้ชมรมการแสดงกลับมาได้แล้วสินะ
+<0535> \{古河}เอ๊ะ? หมายความว่ายังไงเหรอคะ?
+<0536> \{\m{B}}ก็หาอาจารย์ที่ปรึกษาได้ แล้วก็ตั้งชมรมขึ้นมาใหม่แล้วไม่ใช่เหรอ
+<0537> \{古河}อ๊ะ เปล่าค่ะ... ฉัน... แค่... แอบมาใช้ห้องนี้โดยไม่ได้รับอนุญาตน่ะค่ะ
+<0538> \{\m{B}}ไม่ได้รับอนุญาตเนี่ยนะ? ถ้าทำแบบนั้น ทางโรงเรียนก็ไม่รับรองว่าเป็นชมรมหรอกนะ
+<0539> \{\m{B}}เธอโอเคกับเรื่องแบบนั้นเหรอ?
+<0540> \{古河}คือ... ฉันเองก็อยากให้ได้รับการรับรองเป็นชมรมอยู่หรอกนะคะ...
+<0541> \{古河}แต่คิดว่าคงไม่มีใครในโรงเรียนนี้ที่อยากเล่นละครเวทีอีกแล้วล่ะค่ะ
+<0542> \{古河}ฉันคิดว่านั่นคงเป็นเหตุผลที่ชมรมนี้ต้องยุบไป
+<0543> \{古河}เพราะงั้นฉันเลยคิดว่า แค่ตัวเองอยากตั้งชมรมขึ้นมา มันคงทำตามใจชอบไม่ได้หรอกค่ะ
+<0544> \{\m{B}}มันก็อาจจะจริงอย่างที่เธอว่า แต่...
+<0545> \{\m{B}}ถ้าไม่ลองลงมือทำดู ก็ไม่มีวันรู้หรอกนะ
+<0546> \{\m{B}}จริงไหม?
+<0547> \{古河}...ค่ะ มันอาจจะเป็นอย่างที่คุณพูดก็ได้นะคะ
+<0548> \{古河}แต่ฉันไม่รู้เลยว่าจะต้องเริ่มต้นจากตรงไหนดีน่ะสิคะ
+<0549> \{\m{B}}อืม...
+<0550> \{\m{B}}ก่อนอื่นเลย เธอน่าจะลองไปหาอาจารย์ที่เคยเป็นที่ปรึกษาชมรมการแสดงดูนะ
+<0551> \{\m{B}}ลองไปปรึกษาเขาดูสิ
+<0552> \{古河}อ๊ะ จริงด้วยค่ะ เดี๋ยวฉันจะลองทำตามนั้นดูนะคะ
+<0553> \{\m{B}}หลังจากนั้นก็ค่อยเริ่มตามหาสมาชิกชมรม... ถ้าค่อยๆ ทุ่มเทเวลาให้กับมัน ฉันมั่นใจว่าเธอต้องฟื้นฟูมันขึ้นมาใหม่ได้แน่ๆ
+<0554> \{古河}ขอบคุณมากๆ เลยนะคะ
+<0555> \{古河}เอ่อ...
+<0556> \{\m{B}}หือ?
+<0557> \{古河}ละครเวทีมันสนุกมากๆ เลยนะคะ คุณมาเล่นด้วยกันกับฉันไหมคะ?
+<0558> เริ่มเปิดฉากชวนเข้าชมรมทันทีเลยแฮะ
+<0559> \{\m{B}}ฉันขอผ่านดีกว่า
+<0560> \{古河}งั้นเหรอคะ...
+<0561> \{\m{B}}แต่ใจสู้แบบนั้นน่ะดีแล้ว เอาความมุ่งมั่นนี้ไปลองชวนนักเรียนคนอื่นดูสิ
+<0562> \{古河}ที่ฉันกล้าพูดแบบนี้ ก็เพราะเป็นคุณ
+<0563> ซัง หรอกนะคะ...
+<0564> \{\m{B}}แต่เมื่อสัปดาห์ก่อน เธอยังไม่รู้จักฉันเลยไม่ใช่หรือไง?
+<0565> \{古河}ก็จริงอยู่ค่ะ แต่ว่า...
+<0566> \{古河}แต่คุณคือคนที่ช่วยผลักดันให้ฉันก้าวไปข้างหน้านี่คะ
+<0567> \{\m{B}}ไม่ต้องมาให้ความสำคัญกับเรื่องขี้ปะติ๋วพรรค์นั้นหรอก มันแทบไม่มีอะไรเลยสักนิด
+<0568> เรื่องเล็กน้อยแค่นั้น เธอยังเก็บมาใส่ใจขนาดนี้เลยเหรอเนี่ย?
+<0569> \{\m{B}}พยายามเข้านะ ฉันเชื่อว่าเธอทำได้อยู่แล้ว
+<0570> \{\m{B}}เธอยังอุตส่าห์ทำความสะอาดห้องนี้ได้ด้วยตัวคนเดียวเลยไม่ใช่เหรอ?
+<0571> \{古河}ค่ะ
+<0572> \{\m{B}}งั้นก็เอาจิตวิญญาณแบบนั้นแหละมาใช้สิ
+<0573> ผมรู้ดีว่าการทำความสะอาดห้องกับการเดินเข้าไปคุยกับคนอื่นมันเป็นคนละเรื่องกันโดยสิ้นเชิง
+<0574> มันคงต้องใช้ความกล้าหาญอย่างมหาศาลเลยล่ะ
+<0575> \{古河}ค่ะ
+<0576> ถึงอย่างนั้น ฟูรุคาวะก็ยังคงพยักหน้ารับด้วยแววตาที่มุ่งมั่น
+<0577> พอเห็นแบบนั้นแล้วผมก็รู้สึกสบายใจ เลยเตรียมตัวจะเดินกลับ
+<0578> \{\m{B}}ไว้เจอกันนะ
+<0579> \{古河}ค่ะ ถ้าเจอกันอีก ช่วยทักทายฉันด้วยนะคะ
+<0580> \{\m{B}}อืม
+<0581> กิจกรรมชมรมสายศิลปวัฒนธรรมงั้นเหรอ...? พอพูดถึงเรื่องนี้ มันทำให้นึกถึงเธอคนนั้นขึ้นมาแฮะ
+<0582> เด็กสาวที่ผมเจอตรงตีนเนินเขา คนที่บอกว่าอยากเข้าชมรมการแสดงน่ะ
+<0583> ถ้าจำไม่ผิด ห้องชมรมการแสดงน่าจะอยู่ชั้นนี้นี่แหละ...
+<0584> ผมชะโงกหน้ามองเข้าไปในห้องชมรมห้องหนึ่ง
+<0585> \{\m{B}}(อ๊ะ อยู่นั่นจริงๆ ด้วย)
+<0586> ผมเห็นเด็กสาวที่คุ้นหน้าคุ้นตากำลังยืนอยู่หน้ากระดานดำ
+<0587> เธอหลับตาลง มือทั้งสองข้างกุมไว้ตรงหน้าอก แล้วพึมพำอะไรบางอย่างออกมา
+<0588> ผมมองไม่เห็นใครที่เธอน่าจะคุยด้วยเลยสักคน
+<0589> ซึ่งหมายความว่า... เธอกำลังฝึกซ้อมการแสดงอยู่คนเดียวสินะ
+<0590> แถมยังอยู่คนเดียวซะด้วย แปลกจังแฮะ
+<0591> \{\m{B}}(หลังจากนี้พวกนั้นอาจจะมารวมตัวกันที่นี่หรือเปล่านะ...?)
+<0592> เด็กสาวคนนั้นลดมือลงแล้วลืมตาขึ้น
+<0593> สายตาของเธอประสานเข้ากับผมผ่านช่องประตูพอดี
 <0594> \{女生徒}...
-<0595> She nods toward me.
-<0596> I reply by raising my hand.
-<0597> She might think that I'm here for something if I keep standing around. I start to leave, so not to bother her practice.
+<0595> เธอพยักหน้าทักทายผม
+<0596> ผมตอบรับด้วยการยกมือขึ้นเบาๆ
+<0597> ขืนยืนเก้ๆ กังๆ อยู่ตรงนี้ต่อไป เธออาจจะคิดว่าผมมีธุระอะไรก็ได้ ผมจึงเริ่มเดินเลี่ยงออกมา เพื่อไม่ให้เป็นการรบกวนเวลาซ้อมของเธอ

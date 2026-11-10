@@ -6,541 +6,541 @@
 #character '古河'
 #character '男子生徒'
 
-<0000> Morning.
-<0001> I've been awake for a bit, but I'm just lazing around in my bed.
-<0002> I wonder if Furukawa's fever has gotten any better.
-<0003> Is she waiting for me on the path to school again?
-<0004> But what happened this weekend drove a bit of a wedge between the two of us.
-<0005> If I can feel it, then I'm certain she can too. She's even more perceptive than I am when it comes to relationship stuff.
-<0006> She worked hard for two days, but all she accomplished was to hurt someone else.
-<0007> Once she realized that, she called herself stupid.
-<0008> And what did I say in reply?
-<0009> \{\m{B}}("You really are an idiot...")
-<0010> It'd be one thing if she was thick-skinned, but...
-<0011> She's unusually delicate about these things.
-<0012> In the end, I was no different from all her other classmates that do nothing but hurt her.
-<0013> She must have realized that too.
-<0014> ...I'll go to school once it's noon.
-<0015> After making the decision, I bury my face back into my futon.
-<0016> I leave the house so as to arrive at school during lunch.
+<0000> ตอนเช้า
+<0001> ผมตื่นนอนมาระยะหนึ่งแล้ว แต่ก็ยังคงนอนเกียจคร้านอยู่บนฟูก
+<0002> ไม่รู้ว่าอาการไข้ของฟุรุคาวะจะดีขึ้นบ้างหรือยังนะ
+<0003> วันนี้เธอจะไปยืนรอผมตรงทางเดินไปโรงเรียนเหมือนเดิมอีกหรือเปล่า?
+<0004> แต่เรื่องที่เกิดขึ้นเมื่อสุดสัปดาห์ มันทำให้เกิดช่องว่างระหว่างพวกเราสองคนขึ้นมาซะแล้ว
+<0005> ถ้าแม้แต่ผมยังรู้สึกได้ เธอก็คงรู้สึกได้เหมือนกันแน่นอน ในเรื่องความสัมพันธ์ของคนเรา ยัยนั่นเป็นคนที่ละเอียดอ่อนกว่าผมตั้งเยอะ
+<0006> เธอพยายามทุ่มเทอย่างหนักมาตลอดสองวัน แต่สิ่งที่ได้รับตอบแทนกลับเป็นการทำร้ายคนอื่นโดยไม่ตั้งใจ
+<0007> พอรู้ตัว เธอก็ด่าว่าตัวเองว่าโง่เง่า
+<0008> แล้วผมตอบกลับเธอไปว่ายังไงล่ะ?
+<0009> \{\m{B}}("เธอนี่มันบื้อจริงๆ เลยนะ...")
+<0010> ถ้าเธอเป็นคนหน้าหนาใจแข็งก็ว่าไปอย่าง แต่ทว่า...
+<0011> เธอกลับเป็นคนที่เปราะบางกับเรื่องพวกนี้อย่างผิดหูผิดตา
+<0012> สุดท้ายแล้ว ตัวผมเองก็ไม่ได้ต่างอะไรกับเพื่อนร่วมห้องคนอื่นๆ ที่คอยแต่จะทำร้ายจิตใจเธอเลยสักนิด
+<0013> เธอเองก็คงรู้ตัวในเรื่องนั้นเหมือนกัน
+<0014> ...รอให้ถึงตอนเที่ยงก่อนแล้วค่อยไปโรงเรียนดีกว่า
+<0015> หลังจากตัดสินใจได้ ผมก็มุดหน้ากลับเข้าไปใต้ผ้าห่มอีกครั้ง
+<0016> ผมออกจากบ้านโดยกะเวลาให้ไปถึงโรงเรียนตอนพักเที่ยงพอดี
 <0017> \{声}
 <0018> !
-<0019> Just as I go to start climbing the hill, someone calls out to stop me.
-<0020> ...I know that voice.
-<0021> \{春原}Yo, what a coincidence.
-<0022> It's Sunohara.
-<0023> He too, seems to be heading to school late.
-<0024> \{春原}Let's go together.
-<0025> You know...
-<0026> This all started with what he said in the first place.
-<0027> He probably didn't have any ill intent, but... it was a reckless thing to say all the same.
-<0028> \{\m{B}}(No, but... you could say the same thing about me...)
-<0029> I'm also the kind of person who'd easily let something like that slip out of his mouth.
-<0030> If you insert yourself into a conversation between two people like that...
-<0031> It's not my problem if you end up getting your feelings hurt.
-<0032> I'd already warned her from the beginning.
-<0033> Bah, I really am a worthless delinquent of a student.
-<0034> \{春原}Looks like all the cherry blossom petals have fallen.
-<0035> Yeah, but...
-<0036> She knew that and still decided to butt in.
-<0037> She's the only person I know who'd do something like that.
-<0038> \{春原}You eat?
-<0039> \{\m{B}}I haven't had a thing.
-<0040> \{春原}Then let's go to the cafeteria after we put our bags down.
-<0041> \{\m{B}}Yeah, sounds good.
-<0042> \{春原}We'd better hurry, then. We won't have any time to eat otherwise.
-<0043> Hurry to the cafeteria
-<0044> Look out the window
-<0045> \{春原}You know, it's been a while since we've eaten together in here like this.
-<0046> \{\m{B}}I guess so.
-<0047> \{春原}Hm? You don't sound very enthusiastic.
-<0048> \{\m{B}}Really? Aren't I always like this?
-<0049> Thinking back on it...
-<0050> It was an odd week.
-<0051> I became friends with a girl just after meeting her...
-<0052> Someone who's older than me and had to repeat a year...
-<0053> Who still likes the Big 
-<0054> \ Family in this day and age...
-<0055> And...
+<0019> จังหวะที่ผมกำลังจะเริ่มเดินขึ้นเนิน ก็มีเสียงใครบางคนตะโกนเรียกให้ผมหยุด
+<0020> ...ผมจำเสียงนั้นได้ดี
+<0021> \{春原}โย่ว ช่างบังเอิญอะไรขนาดนี้
+<0022> สึโนฮาระนั่นเอง
+<0023> ดูเหมือนหมอนี่เองก็มาโรงเรียนสายโด่งเหมือนกัน
+<0024> \{春原}เดินไปด้วยกันสิ
+<0025> จะว่าไปแล้ว...
+<0026> เรื่องทั้งหมดมันเริ่มต้นมาจากคำพูดของหมอนี่ตั้งแต่แรกแท้ๆ
+<0027> หมอนี่คงไม่ได้มีเจตนาร้ายอะไรหรอก แต่ถึงอย่างนั้น... มันก็เป็นคำพูดที่ไม่คิดหน้าคิดหลังอยู่ดี
+<0028> \{\m{B}}(ไม่สิ แต่ว่า... เรื่องนั้นตัวเราเองก็ไม่ได้ต่างกันสักเท่าไหร่เลยนี่นา...)
+<0029> ผมเองก็เป็นคนประเภทที่ชอบพลั้งปากพูดจาแบบนั้นออกไปได้ง่ายๆ เหมือนกัน
+<0030> ถ้าดันเอาตัวเองเข้ามาแทรกกลางบทสนทนาระหว่างคนสองคนแบบนั้น...
+<0031> ถ้าจิตใจต้องมาบอบช้ำทีหลัง มันก็ไม่ใช่กงการอะไรของผมสักหน่อย
+<0032> ผมเองก็เตือนเธอไปตั้งแต่แรกแล้วด้วย
+<0033> โธ่เอ๊ย ผมนี่มันเป็นแค่นักเรียนเกเรไร้ค่าคนหนึ่งจริงๆ ด้วย
+<0034> \{春原}ดูเหมือนกลีบดอกซากุระจะร่วงโรยไปหมดแล้วแฮะ
+<0035> ก็จริงอยู่ แต่ว่า...
+<0036> ทั้งที่รู้แบบนั้น เธอก็ยังเลือกที่จะยื่นมือเข้ามาช่วยอยู่ดี
+<0037> เธอเป็นคนเพียงคนเดียวที่ผมรู้จัก ที่ยอมทำเรื่องแบบนั้น
+<0038> \{春原}นายกินข้าวมาหรือยัง?
+<0039> \{\m{B}}ยังไม่ได้กินอะไรเลยสักอย่าง
+<0040> \{春原}งั้นหลังจากเอาของไปเก็บที่ห้องแล้ว ไปโรงอาหารกันเถอะ
+<0041> \{\m{B}}เออ เอาสิ
+<0042> \{春原}งั้นต้องรีบหน่อยแล้วล่ะ ไม่งั้นเดี๋ยวจะไม่มีเวลากิน
+<0043> รีบไปโรงอาหาร
+<0044> มองออกไปนอกหน้าต่าง
+<0045> \{春原}จะว่าไป ไม่ได้มานั่งกินข้าวด้วยกันในโรงอาหารแบบนี้นานแล้วนะ
+<0046> \{\m{B}}คงงั้นมั้ง
+<0047> \{春原}หืม? ดูไม่ค่อยกระตือรือร้นเลยนะนาย
+<0048> \{\m{B}}จริงเหรอ? ปกติฉันก็เป็นแบบนี้อยู่แล้วไม่ใช่หรือไง?
+<0049> พอลองคิดย้อนกลับไปดู...
+<0050> มันเป็นหนึ่งสัปดาห์ที่แปลกประหลาดจริงๆ
+<0051> ผมกลายมาเป็นเพื่อนสนิทกับผู้หญิงคนหนึ่งทันทีหลังจากที่เพิ่งพบหน้ากัน...
+<0052> คนที่อายุมากกว่าผม แถมยังต้องเรียนซ้ำชั้น...
+<0053> คนที่ยุคนี้สมัยนี้ยังชื่นชอบ
+<0054> \ ครอบครัวดังโงะอยู่อีก...
+<0055> แล้วก็...
 <0056> ......
-<0057> \{\m{B}}(Agh, I should stop thinking about this...)
-<0058> \{春原}Okay, lunch is on me today.
-<0059> \{春原}So cheer up, okay?
-<0060> \{\m{B}}I told you, I'm fine.
-<0061> \{春原}You were spacing out just now.
-<0062> \{\m{B}}And like I told you, I'm always like this.
-<0063> \{春原}Take a look.
-<0064> He takes out a 10,000 yen bill.
-<0065> \{春原}Cafeteria food is like chump change to me. Get whatever you want.
-<0066> He inserts the bill into the ticket machine.
-<0067> \{\m{B}}Are you sure?
-<0068> \{春原}Go and get the pork cutlet bowl, or even the special lunch.
-<0069> \{\m{B}}AAAA-TATATATATA!
-<0070> I start from the top and go quickly down the machine, hitting every button.
-<0071> \{春原}Whoa, st-stop! Stoooop!
-<0072> \{\m{B}}Pickles, pickles, pickles!!!
-<0073> I mash the button for pickles, the least popular item on the menu.
-<0074> ...The entire bill has been turned into food tickets.
+<0057> \{\m{B}}(ช่างเถอะ เลิกคิดเรื่องนี้ดีกว่า...)
+<0058> \{春原}เอาล่ะ วันนี้มื้อเที่ยงฉันเลี้ยงเอง
+<0059> \{春原}เพราะงั้นร่าเริงหน่อยสิเพื่อน โอเคไหม?
+<0060> \{\m{B}}ก็บอกแล้วไงว่าฉันสบายดี
+<0061> \{春原}เมื่อกี้แกยืนเหม่อลอยเห็นๆ เลยนะ
+<0062> \{\m{B}}ก็บอกไปแล้วไงล่ะ ว่าปกติฉันก็เป็นแบบนี้อยู่แล้ว
+<0063> \{春原}ดูนี่ซะก่อน
+<0064> เขาหยิบธนบัตรใบละหนึ่งหมื่นเยนออกมา
+<0065> \{春原}อาหารในโรงอาหารเนี่ย สำหรับฉันมันแค่เศษเงินเว้ย อยากกินอะไรสั่งได้ตามสบายเลย
+<0066> เขาสอดธนบัตรเข้าไปในตู้ขายคูปองอาหารอัตโนมัติ
+<0067> \{\m{B}}แน่ใจนะ?
+<0068> \{春原}ไปกดคัตสึด้งมาเลย หรือจะเอาชุดอาหารกลางวันพิเศษก็ได้นะ
+<0069> \{\m{B}}ย้ากกกกก-ต๊าต๊าต๊าต๊าต๊า!
+<0070> ผมเริ่มกดตั้งแต่ปุ่มบนสุด ไล่ลงมาตามแถวของตู้อย่างรวดเร็วไม่ยั้งมือ
+<0071> \{春原}เหวอ ย-หยุดนะ! หยุดเดี๋ยวเน้!
+<0072> \{\m{B}}ผักดอง ผักดอง ผักดองงง!!!
+<0073> ผมรัวนิ้วใส่ปุ่มผักดอง เมนูที่ได้รับความนิยมน้อยที่สุดในบรรดาอาหารทั้งหมด
+<0074> ...เงินทั้งหมื่นเยนถูกเปลี่ยนเป็นคูปองอาหารจนเกลี้ยง
 <0075> \{春原}...
-<0076> Sunohara's hands are now full of tickets.
-<0077> \{春原}Do you hate me or something?
-<0078> \{\m{B}}No, I think you're the best. You'll just laugh this off and forgive me like you always do anyway, so calm down.
-<0079> \{春原}Heh, yeah.
-<0080> \{春原}─Hold on, who said anything about forgiving you?!?!
-<0081> \{春原}You've just turned my entire food budget for next month into pickles, you asshole!!
-<0082> \{\m{B}}There's some normal items in there too. Take a closer look.
-<0083> \{春原}Pickles, pickles, pickles, pickles, pickles, pickles, 
-<0084> , pickles...
-<0085> \{春原}Pickles, pickles, pickles, pickles, pickles, pickles, pickles, egg, pickles...
-<0086> \{春原}Pickles, pickles, pickles, pickles, pickles, flavored seaweed, pickles...
-<0087> He grows sadder and sadder by the item.
-<0088> When I see Sunohara in this hilariously priceless situation, a thought comes to mind.
-<0089> Yeah... This is how my normal life goes.
-<0090> I take a casual glance out the window.
-<0091> I see nothing but contrasting blues and greens at first, then I move my eyes down.
-<0092> She's there.
-<0093> \{\m{B}}(Furukawa...)
-<0094> \{\m{B}}(You came...)
-<0095> She's eating some bread in a way that I can only describe as vigorously.
-<0096> ...It's just like the first time I saw her.
+<0076> สองมือของสึโนฮาระตอนนี้เต็มไปด้วยกองคูปองผักดองพะเนินเทินทึก
+<0077> \{春原}แกแค้นอะไรฉันหรือเปล่าวะเนี่ย?
+<0078> \{\m{B}}เปล่าสักหน่อย ฉันว่านายนี่แหละเจ๋งสุดๆ ยังไงเดี๋ยวนายก็หัวเราะแล้วยกโทษให้ฉันเหมือนทุกทีอยู่ดีนั่นแหละ ใจเย็นๆ น่า
+<0079> \{春原}เหอะๆ เออว่ะ
+<0080> \{春原}─เดี๋ยวก่อน ใครบอกว่าฉันจะยกโทษให้แกฟะ?!?!
+<0081> \{春原}แกเพิ่งเปลี่ยนงบค่าอาหารตลอดทั้งเดือนหน้าของฉันให้กลายเป็นผักดองไปหมดเลยนะเว้ย ไอ้สารเลวเอ๊ย!!
+<0082> \{\m{B}}มีเมนูปกติปนอยู่ด้วยนะ ลองดูดีๆ สิ
+<0083> \{春原}ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง 
+<0084> , ผักดอง...
+<0085> \{春原}ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง ไข่ไก่ ผักดอง...
+<0086> \{春原}ผักดอง ผักดอง ผักดอง ผักดอง ผักดอง สาหร่ายปรุงรส ผักดอง...
+<0087> น้ำเสียงของเขาฟังดูหดหู่ลงเรื่อยๆ ตามรายชื่อเมนูที่อ่าน
+<0088> พอเห็นสภาพของสึโนฮาระที่ตลกจนประเมินค่าไม่ได้แบบนี้ ความคิดหนึ่งก็ผุดขึ้นมาในหัว
+<0089> นั่นสินะ... นี่แหละคือชีวิตประจำวันตามปกติของผม
+<0090> ผมทอดสายตามองออกไปนอกหน้าต่างอย่างเลื่อนลอย
+<0091> ตอนแรกผมเห็นเพียงแค่สีฟ้าของท้องฟ้าตัดกับสีเขียวของต้นไม้ แต่พอเลื่อนสายตาต่ำลงมา
+<0092> เธอก็ยืนอยู่ตรงนั้น
+<0093> \{\m{B}}(ฟุรุคาวะ...)
+<0094> \{\m{B}}(เธอมาจริงๆ ด้วย...)
+<0095> เธอกำลังก้มหน้าก้มตากินขนมปังในลักษณะที่เรียกได้ว่ากระตือรือร้นสุดชีวิต
+<0096> ...เหมือนกับตอนที่ผมได้พบเธอครั้งแรกไม่มีผิด
 <0097> \{\m{B}}(...)
-<0098> Last week, I was down there next to her.
-<0099> But now I'm on the side of those students who look down at her.
-<0100> \{春原}Hey, 
-<0101> . Let's hurry. Lunch is gonna end.
-<0102> I hear Sunohara's voice.
-<0103> \{\m{B}}Oh, yeah.
-<0104> Just then, Furukawa notices me.
-<0105> I wonder if she can tell that it's me.
-<0106> She takes the bread away from her mouth and puts it on top of her lap.
-<0107> She's gazing in my direction with a face that looks like it's on the verge of tears.
-<0108> I wonder if she's thinking about Saturday...
-<0109> She shifts her eyes down to the ground.
-<0110> \{\m{B}}(Furukawa...)
-<0111> I should leave. I can tell she doesn't want to see me for any longer than she already has.
-<0112> And yet, I can't move.
-<0113> Sunohara keeps on calling out to me.
-<0114> But... \p
-<0115> I just stay there.
+<0098> เมื่อสัปดาห์ที่แล้ว ผมยังได้ลงไปนั่งอยู่เคียงข้างเธอตรงนั้นแท้ๆ
+<0099> แต่ตอนนี้ ผมกลับมายืนอยู่ฝั่งเดียวกับเหล่านักเรียนที่มองลงไปที่เธอจากเบื้องบน
+<0100> \{春原}เฮ้ย 
+<0101> รีบหน่อยสิ เดี๋ยวก็หมดเวลาพักเที่ยงหรอก
+<0102> เสียงของสึโนฮาระแว่วเข้ามาในโสตประสาท
+<0103> \{\m{B}}อ้อ เออ
+<0104> ในจังหวะนั้นเอง ฟุรุคาวะก็สังเกตเห็นผมเข้าพอดี
+<0105> ไม่รู้ว่าเธอจะดูออกไหมนะ ว่านั่นคือผม
+<0106> เธอละขนมปังออกจากปาก แล้ววางมันลงบนตักของตัวเอง
+<0107> เธอมองขึ้นมาทางผมด้วยสีหน้าราวกับพร้อมจะร้องไห้ออกมาได้ทุกเมื่อ
+<0108> เธอกำลังคิดถึงเรื่องเมื่อวันเสาร์อยู่หรือเปล่านะ...
+<0109> เธอหลุบสายตาลงต่ำมองพื้น
+<0110> \{\m{B}}(ฟุรุคาวะ...)
+<0111> ผมควรจะเดินจากไปซะ เธอคงไม่อยากเห็นหน้าผมไปมากกว่านี้อีกแล้วล่ะ
+<0112> แต่ถึงอย่างนั้น ขาของผมกลับก้าวไม่ออก
+<0113> สึโนฮาระยังคงส่งเสียงตะโกนเรียกผมอยู่ด้านหลัง
+<0114> แต่ว่า... \p
+<0115> ผมกลับยังคงยืนนิ่งอยู่ที่เดิม
 <0116> ......
-<0117> Furukawa peers back up again.
-<0118> And then...
-<0119> She raises a hand...
-<0120> And waves it in my direction.
-<0121> She's making an effort to smile at me.
+<0117> ฟุรุคาวะค่อยๆ ช้อนสายตาเงยหน้าขึ้นมามองอีกครั้ง
+<0118> และแล้ว...
+<0119> เธอก็ค่อยๆ ยกมือข้างหนึ่งขึ้นมา...
+<0120> แล้วโบกมือมาทางผม
+<0121> เธอพยายามฝืนยิ้มส่งมาให้ผมอย่างสุดความสามารถ
 <0122> ......
-<0123> ...I want to repay her.
-<0124> For putting everything she can into making herself do that.
-<0125> If she still needs me, that is.
-<0126> \{\m{B}}Take this, Sunohara.
-<0127> I toss my bag to Sunohara and run down the hall.
-<0128> I'm serious about this too.
-<0129> Furukawa has gone back to eating by the time I get there.
-<0130> I sit down next to her.
-<0131> \{\m{B}}*Sigh*
-<0132> I don't have anything to eat, so I'll just have to wait.
+<0123> ...ผมอยากจะตอบแทนเธอเหลือเกิน
+<0124> ตอบแทนความพยายามทั้งหมดที่เธอรวบรวมความกล้าเพื่อทำเรื่องนั้น
+<0125> ถ้าเธอยังคงต้องการผมอยู่ล่ะก็นะ
+<0126> \{\m{B}}ฝากนี่ด้วยนะ สึโนฮาระ
+<0127> ผมโยนกระเป๋านักเรียนใส่สึโนฮาระ แล้ววิ่งลงบันไดไปตามทางเดินทันที
+<0128> เพราะตัวผมเองก็จริงจังกับเรื่องนี้เหมือนกัน
+<0129> ตอนที่ผมวิ่งลงมาถึง ฟุรุคาวะก็ก้มหน้ากลับไปกินขนมปังต่อแล้ว
+<0130> ผมนั่งลงข้างๆ เธอ
+<0131> \{\m{B}}*เฮ้อ*
+<0132> ผมไม่มีอะไรกินสักอย่าง ก็เลยได้แต่นั่งรอเฉยๆ
 <0133> \{古河}...
-<0134> \{古河}I'm glad...
-<0135> \{古河}I worked up the courage...
-<0136> When I wasn't looking, Furukawa had taken the bread away from her mouth.
-<0137> \{古河}I'm glad I made myself wave.
-<0138> \{古河}It got you to come down here, 
-<0139> -san.
-<0140> \{\m{B}}Yeah, don't worry. Didn't I tell you that if you called for me, I'd come?
-<0141> \{古河}But then all of that happened over the weekend...
-<0142> \{古河}I hurt you, 
-<0143> -san, so...
-<0144> \{\m{B}}None of that matters. You were about to cry, and I couldn't let that happen.
-<0145> \{\m{B}}You were about to cry just now, weren't you...?
-<0146> \{古河}Yes, I was.
-<0147> \{\m{B}}Then I'm glad I'm here. Now you don't have to, right?
-<0148> \{古河}Yes, I'm glad too. I was feeling so uncertain about everything, but now I don't at all.
-<0149> I hear her sniffle.
-<0150> When I look over, she's crying.
-<0151> Tears are dripping down her face and off her jaw. The bitten-off part of the bread she's holding soaks them up like a sponge.
-<0152> She must have been bracing herself the whole while.
-<0153> ...Probably worried all this time; and having the whole weekend to just think about things likely made matters worse.
-<0154> I curse myself for being so damn insensitive.
-<0155> I snatch the bread away from her hands and tear off the part wet with her tears.
-<0156> I toss it into my mouth.
-<0157> \{古河}Ah─
-<0158> I'm not sure what she thinks after seeing that...
-<0159> It's just, I felt like drinking her tears, that's all.
-<0160> I guess it's because it's my fault she was crying them in the first place.
-<0161> \{\m{B}}Y'know, you might be an idiot, but... that's fine.
-<0162> \{古河}How is that fine...?
-<0163> \{\m{B}}Because I'm an idiot too.
-<0164> \{\m{B}}We're in the same place...
-<0165> \{\m{B}}A place far away from all those people who are good at getting on in the world and playing politics.
-<0166> I chew on the bread.
-<0167> For some reason, her tears remind me of something I tasted long ago.
-<0168> It's the same taste as the tears I once cried as a kid.
-<0169> It happened after school...
-<0170> Actually, it probably happened before that, but we were too wrapped up in ourselves to notice.
-<0171> \{古河}
-<0172> -san!
-<0173> Furukawa comes running my way, flustered. She's probably been looking for me for a while. 
-<0174> \{\m{B}}What is it?
-<0175> \{古河}The Big 
-<0176> \ Families in school... they're all...
-<0177> I can't make out what she's trying to tell me.
-<0178> I take a guess based on the words.
-<0179> The Big 
-<0180> \ Families... \p
-<0181> School... \p
-<0182> occupied.\size{}
-<0183> \{\m{B}}The Big 
-<0184> \ Family has occupied the school?!
-<0185> That really would be something to get worked up about.
-<0186> \{古河}No... Dangos would never do something like that.
-<0187> \{古河}Dangos are too busy making things work out for themselves.
-<0188> \{古河}They're a big family, so it's tough. It really is...
-<0189> \{古河}Their fights between siblings never stop.
-<0190> \{\m{B}}Okay, putting aside the question of whether dangos would do that or not...
-<0191> \{古河}I'm not putting it aside. They wouldn't do it.
-<0192> \{\m{B}}Okay, I get it. They wouldn't do that.
+<0134> \{古河}ดีใจจังเลยค่ะ...
+<0135> \{古河}ที่ฉันรวบรวมความกล้าได้...
+<0136> ตอนที่ผมไม่ได้มอง ฟุรุคาวะก็ละขนมปังออกจากปากแล้ว
+<0137> \{古河}ดีใจจริงๆ ที่ฉันตัดสินใจโบกมือออกไป
+<0138> \{古河}เพราะมันทำให้คุณ
+<0139> ยอมลงมาหาไงคะ
+<0140> \{\m{B}}อืม ไม่ต้องกังวลหรอก ฉันไม่ได้บอกเธอไปแล้วหรือไงว่าถ้าเธอเรียกเมื่อไหร่ ฉันก็จะมาหาน่ะ?
+<0141> \{古河}แต่ว่า เรื่องทั้งหมดนั้นมันเกิดขึ้นเมื่อวันหยุดสุดสัปดาห์นี่คะ...
+<0142> \{古河}ฉันทำให้คุณ
+<0143> เจ็บปวด เพราะงั้น...
+<0144> \{\m{B}}เรื่องพวกนั้นช่างมันเถอะน่า เมื่อกี้เธอทำท่าเหมือนจะร้องไห้อยู่รอมร่อ ฉันจะปล่อยให้เป็นแบบนั้นได้ยังไงกันเล่า
+<0145> \{\m{B}}เมื่อกี้เธอเกือบจะร้องไห้แล้วใช่ไหมล่ะ...?
+<0146> \{古河}ค่ะ เกือบแล้วจริงๆ ค่ะ
+<0147> \{\m{B}}งั้นฉันก็ดีใจที่ได้ลงมาหา ทีนี้เธอก็ไม่ต้องร้องแล้วใช่ไหมล่ะ?
+<0148> \{古河}ค่ะ ฉันเองก็ดีใจเหมือนกัน เมื่อกี้ฉันยังรู้สึกไม่มั่นใจและกังวลไปหมดเลย แต่ตอนนี้ไม่เป็นแบบนั้นแล้วค่ะ
+<0149> ผมได้ยินเสียงเธอสูดน้ำมูกเบาๆ
+<0150> พอหันไปมอง เธอก็กำลังร้องไห้อยู่จริงๆ
+<0151> หยดน้ำตาไหลรินอาบสองแก้มและหยดลงจากคาง ขนมปังส่วนที่ถูกกัดแหว่งไปในมือเธอ ซึมซับหยาดน้ำตาพวกนั้นเข้าไปราวกับฟองน้ำ
+<0152> เธอคงจะฝืนกลั้นอารมณ์มาตลอดเวลาแน่ๆ
+<0153> ...คงจะคอยกังวลใจมาตลอดทั้งวันหยุดสุดสัปดาห์ และการที่ต้องอยู่คนเดียวคิดมากไปเรื่อยๆ ก็คงยิ่งทำให้สถานการณ์แย่ลงเข้าไปใหญ่
+<0154> ผมก่นด่าตัวเองในใจที่ดันเป็นคนไร้ความรู้สึกและไม่รู้ประสีประสาขนาดนี้
+<0155> ผมแย่งขนมปังออกมาจากมือเธอ แล้วบิส่วนที่เปียกชุ่มไปด้วยคราบน้ำตาของเธอออกมา
+<0156> แล้วโยนมันเข้าปากตัวเอง
+<0157> \{古河}อ๊ะ─
+<0158> ผมไม่รู้หรอกว่าเธอจะคิดยังไงที่เห็นผมทำแบบนั้น...
+<0159> ผมแค่รู้สึกว่าอยากจะกลืนกินหยาดน้ำตาของเธอเข้าไป ก็แค่นั้นเอง
+<0160> คงเป็นเพราะมันเป็นความผิดของผมเองที่ทำให้เธอต้องร้องไห้ตั้งแต่แรกล่ะมั้ง
+<0161> \{\m{B}}จะว่าไปนะ ถึงเธอจะบื้อไปหน่อย... แต่มันก็ไม่เห็นเป็นไรเลยนี่
+<0162> \{古河}จะไม่เป็นไรได้ยังไงกันล่ะคะ...?
+<0163> \{\m{B}}ก็เพราะว่าฉันเองก็บื้อเหมือนกันไงล่ะ
+<0164> \{\m{B}}พวกเราอยู่ในระดับเดียวกัน...
+<0165> \{\m{B}}ในที่ที่ห่างไกลจากพวกคนที่เอาตัวรอดในสังคมเก่ง หรือพวกที่ชอบเล่นพรรคเล่นพวกชิงดีชิงเด่นกัน
+<0166> ผมเคี้ยวขนมปังในปากตุ้ยๆ
+<0167> ไม่รู้ทำไม รสชาติของหยาดน้ำตาของเธอ ถึงทำให้ผมนึกถึงรสชาติที่ผมเคยลิ้มลองเมื่อนานมาแล้ว
+<0168> มันเป็นรสชาติเดียวกับน้ำตาที่ผมเคยร้องไห้ออกมาในวัยเด็กไม่มีผิดเพี้ยน
+<0169> เรื่องราวมันเกิดขึ้นหลังเลิกเรียน...
+<0170> ความจริงแล้ว มันคงเริ่มเกิดขึ้นก่อนหน้านั้นแล้วล่ะ เพียงแต่พวกเรามัวแต่หมกมุ่นอยู่กับเรื่องของตัวเองจนไม่ได้สังเกตเห็น
+<0171> \{古河}คุณ
+<0172> !
+<0173> ฟุรุคาวะวิ่งหน้าตื่นกระหืดกระหอบตรงมาหาผม ดูเหมือนเธอคงจะออกตามหาผมอยู่นานแล้ว
+<0174> \{\m{B}}มีอะไรเหรอ?
+<0175> \{古河}ครอบครัว
+<0176> \ ดังโงะในโรงเรียน... ทั้งหมด...
+<0177> ผมจับใจความไม่ได้เลยว่าเธอกำลังพยายามจะบอกอะไร
+<0178> ผมจึงลองเดาความหมายจากคำพูดที่หลุดออกมา
+<0179> ครอบครัว
+<0180> \ ดังโงะ... \p
+<0181> โรงเรียน... \p
+<0182> ถูกยึดครอง\size{}
+<0183> \{\m{B}}ครอบครัว
+<0184> \ ดังโงะบุกยึดโรงเรียนไปแล้วเนี่ยนะ?!
+<0185> ถ้าเป็นเรื่องจริงขึ้นมา คงได้เป็นเรื่องใหญ่ระดับชาติแน่ๆ
+<0186> \{古河}ไม่ใช่นะคะ... พวกดังโงะไม่มีทางทำเรื่องแบบนั้นหรอกค่ะ
+<0187> \{古河}ลำพังแค่พวกดังโงะต้องพยายามเอาตัวรอดกันเองในแต่ละวันก็เหนื่อยจะแย่อยู่แล้วค่ะ
+<0188> \{古河}เพราะเป็นครอบครัวใหญ่ เรื่องมันก็เลยลำบากมาก ลำบากจริงๆ นะคะ...
+<0189> \{古河}การทะเลาะเบาะแว้งระหว่างพี่น้องไม่มีวันสิ้นสุดเลยค่ะ
+<0190> \{\m{B}}เอาล่ะ พักเรื่องที่ว่าพวกดังโงะจะทำหรือไม่ทำเอาไว้ก่อนเถอะนะ...
+<0191> \{古河}ไม่พักค่ะ พวกเขาไม่มีทางทำแน่นอนค่ะ
+<0192> \{\m{B}}โอเค เข้าใจแล้ว พวกเขาไม่ทำหรอก
 <0193> \{古河}...
-<0194> Furukawa holds her hands to her chest and goes silent for a bit.
-<0195> She does this to try to calm herself down.
-<0196> I sit there quietly as well.
-<0197> \{古河}The Big 
-<0198> \ Family fliers... have all been taken down.
-<0199> When she says that, I finally understand the situation.
-<0200> \{古河}How could this happen...?
-<0201> I think I can take a good guess.
-<0202> There's something I never told Furukawa because I didn't want to worry her too much.
-<0203> The period for club recruitment has already ended.
-<0204> \{\m{B}}(You know, I really thought they'd overlook it, but...)
-<0205> Not only that, the drama club had been disbanded. It didn't have an advisor or club members.
-<0206> If they're going to be this harsh cracking down on these kinds of violations, it might be hard to get them to recognize the club's activities too.
+<0194> ฟุรุคาวะเอามือกุมหน้าอกตัวเองแล้วยืนเงียบไปครู่หนึ่ง
+<0195> เธอทำแบบนั้นเพื่อพยายามสงบสติอารมณ์ของตัวเองลง
+<0196> ผมเองก็นั่งรออยู่เงียบๆ เช่นกัน
+<0197> \{古河}ใบปลิวครอบครัว
+<0198> \ ดังโงะ... ถูกปลดลงมาจนหมดเกลี้ยงเลยค่ะ
+<0199> พอเธอพูดคำนั้นออกมา ผมก็เข้าใจสถานการณ์ได้ในทันที
+<0200> \{古河}ทำไมถึงเป็นแบบนี้ไปได้กันนะคะ...?
+<0201> ผมคิดว่าผมพอจะเดาสาเหตุได้ดีเลยล่ะ
+<0202> มีเรื่องหนึ่งที่ผมไม่เคยบอกฟุรุคาวะ เพราะไม่อยากให้เธอต้องกังวลใจมากเกินไป
+<0203> กำหนดการเปิดรับสมัครสมาชิกชมรมใหม่น่ะ มันหมดเขตไปตั้งนานแล้ว
+<0204> \{\m{B}}(ก็นึกว่าพวกนั้นจะทำเป็นมองไม่เห็นหยวนๆ ให้ซะอีกนะ แต่ก็นั่นแหละ...)
+<0205> ไม่เพียงแค่นั้น ชมรมการละครก็ถูกยุบไปแล้ว ไม่มีทั้งอาจารย์ที่ปรึกษาและไม่มีทั้งสมาชิกชมรม
+<0206> ถ้าพวกนั้นลงมือกวาดล้างการละเมิดกฎอย่างเข้มงวดขนาดนี้ การจะทำให้พวกเขายอมรับกิจกรรมของชมรมก็คงเป็นเรื่องยากลำบากแสนเข็ญเช่นกัน
 <0207> \{古河}...
-<0208> A wave of dejection has washed over Furukawa.
-<0209> Just then, an announcement comes over the school's PA system. I hear Furukawa's name.
-<0210> "...Please come to the student council room immediately."
-<0211> The announcement ends.
-<0212> \{古河}What could it be?
-<0213> Furukawa rotates around to look at me.
-<0214> There isn't a single trace of concern on her face. She just tilts her head to the side, as if she has no idea what it is she could have done.
-<0215> She doesn't have an inkling that she's about to be chewed out.
-<0216> \{\m{B}}(Wasn't I supposed to be here so that this didn't happen...?)
-<0217> But it's too late for regrets.
-<0218> I should probably give her the truth right here.
-<0219> \{\m{B}}Listen, Furukawa.
-<0220> \{古河}Huh?
-<0221> I give her a simple explanation about how bad the current situation is.
-<0222> \{古河}I see, so that's what happened.
-<0223> \{\m{B}}Yeah. I didn't think they'd be so strict. Sorry.
-<0224> \{古河}No, you didn't do anything wrong, 
-<0225> -san.
-<0226> \{古河}The responsibility for this lies solely with me, the club president.
-<0227> \{\m{B}}You might not be able to be club president, you know.
+<0208> ความรู้สึกท้อแท้สิ้นหวังแผ่ซ่านปกคลุมไปทั่วร่างของฟุรุคาวะ
+<0209> ในจังหวะนั้นเอง เสียงประกาศตามสายของโรงเรียนก็ดังขึ้น และผมก็ได้ยินชื่อของฟุรุคาวะ
+<0210> "...กรุณามาที่ห้องสภานักเรียนในทันทีด้วยค่ะ"
+<0211> เสียงประกาศจบลง
+<0212> \{古河}มีเรื่องอะไรกันเหรอคะ?
+<0213> ฟุรุคาวะหันขวับกลับมามองผม
+<0214> บนใบหน้าของเธอไม่มีร่องรอยของความกังวลเลยแม้แต่น้อย เธอแค่เอียงคอด้วยความสงสัย ราวกับไม่รู้เลยว่าตัวเองทำความผิดอะไรไว้
+<0215> เธอไม่เฉลียวใจเลยสักนิดว่าตัวเองกำลังจะโดนเรียกไปเทศน์ชุดใหญ่
+<0216> \{\m{B}}(ไม่ใช่ว่าฉันควรจะอยู่ตรงนี้เพื่อไม่ให้เกิดเรื่องแบบนี้ขึ้นหรอกเรอะ...?)
+<0217> แต่จะมานั่งนึกเสียใจตอนนี้มันก็สายเกินไปแล้ว
+<0218> ผมคงต้องบอกความจริงกับเธอตรงนี้เลย
+<0219> \{\m{B}}ฟังนะ ฟุรุคาวะ
+<0220> \{古河}คะ?
+<0221> ผมอธิบายสถานการณ์อันเลวร้ายในตอนนี้ให้เธอฟังอย่างเข้าใจง่าย
+<0222> \{古河}เข้าใจแล้วค่ะ เรื่องมันเป็นแบบนี้นี่เองสินะคะ
+<0223> \{\m{B}}อืม ฉันไม่นึกเลยว่าพวกนั้นจะเคร่งครัดขนาดนี้ ขอโทษด้วยนะ
+<0224> \{古河}ไม่หรอกค่ะ คุณ
+<0225> ไม่ได้ทำอะไรผิดเลยนะคะ
+<0226> \{古河}ความรับผิดชอบในเรื่องนี้เป็นของฉันคนเดียว ในฐานะประธานชมรมค่ะ
+<0227> \{\m{B}}เธออาจจะไม่ได้เป็นประธานชมรมแล้วก็ได้นะ รู้หรือเปล่า
 <0228> \{古河}...
-<0229> She freezes.
-<0230> \{古河}No, it's okay. I'm sure they'll understand if I just explain everything.
-<0231> \{\m{B}}I sure hope so...
-<0232> \{\m{B}}The announcement said to go to the student council's room, which must mean they're overseeing this case.
-<0233> \{\m{B}}I hope they're the kind of student council that actually listens.
-<0234> \{古河}They must be good people. They were chosen to represent the entire student body.
-<0235> \{\m{B}}Sure.
-<0236> I shouldn't make her any more worried.
-<0237> I should just be optimistic, like she is.
-<0238> \{\m{B}}Oh yeah... I wonder if the school store is still open.
-<0239> \{古河}Why is that?
-<0240> \{\m{B}}Just come with me.
-<0241> I buy out all the store's remaining 
-<0242> .
-<0243> \{古河}
+<0229> เธอหยุดชะงักแข็งทื่อไปทันที
+<0230> \{古河}ไม่เป็นไรหรอกค่ะ ฉันมั่นใจว่าถ้าฉันอธิบายเรื่องทั้งหมดให้ฟังอย่างชัดเจน พวกเขาจะต้องเข้าใจแน่นอนค่ะ
+<0231> \{\m{B}}ฉันก็หวังให้เป็นแบบนั้นนะ...
+<0232> \{\m{B}}เสียงประกาศบอกให้ไปที่ห้องสภานักเรียน ก็แปลว่าพวกนั้นเป็นคนดูแลเรื่องนี้โดยตรง
+<0233> \{\m{B}}หวังว่าสภานักเรียนพวกนั้นจะเป็นพวกที่ยอมรับฟังเหตุผลของคนอื่นบ้างนะ
+<0234> \{古河}พวกเขาต้องเป็นคนดีแน่นอนค่ะ เพราะพวกเขาได้รับเลือกตั้งให้เป็นตัวแทนของนักเรียนทุกคนนี่นา
+<0235> \{\m{B}}ก็นะ
+<0236> ผมไม่ควรทำให้เธอต้องกังวลใจไปมากกว่านี้
+<0237> ผมควรมองโลกในแง่ดีเหมือนที่เธอทำอยู่ดีกว่า
+<0238> \{\m{B}}จริงสิ... ไม่รู้ว่าร้านค้าสหกรณ์ยังเปิดอยู่หรือเปล่านะ
+<0239> \{古河}ทำไมเหรอคะ?
+<0240> \{\m{B}}ตามฉันมาเถอะน่า
+<0241> ผมเหมาขนมปังที่เหลือทั้งหมดของร้านค้าสหกรณ์
+<0242> มาจนเกลี้ยง
+<0243> \{古河}ขนมปัง
 <0244> ...?
-<0245> \{\m{B}}Bring these with you when you go.
-<0246> I hand them to Furukawa.
-<0247> \{\m{B}}Use these to do your best.
-<0248> \{古河}I'm starting to feel incredibly nervous.
-<0249> \{\m{B}}It's fine. Just go.
-<0250> When I push her forward, one of the 
-<0251> \ falls to the floor.
-<0252> She bends over to pick it up, only to cause another to fall out of her hands.
-<0253> \{古河}Um... I can't hold this many.
-<0254> \{\m{B}}I'll pick up the ones you drop. Now go.
-<0255> \{古河}Okay, please do.
-<0256> She shuffles off.
-<0257> As she does, multiple pieces of bread tumble to the floor.
+<0245> \{\m{B}}เอาพวกนี้ติดตัวไปด้วยสิ
+<0246> ผมยื่นมันให้ฟุรุคาวะ
+<0247> \{\m{B}}ใช้เจ้านี่ช่วยให้เต็มที่ล่ะ
+<0248> \{古河}เริ่มรู้สึกประหม่าขึ้นมาชอบกลแล้วสิคะ
+<0249> \{\m{B}}ไม่เป็นไรหรอก รีบไปเถอะ
+<0250> พอผมดันหลังเธอให้เดินไปข้างหน้า ขนมปังชิ้นหนึ่ง
+<0251> \ ก็ร่วงลงไปกองกับพื้น
+<0252> พอเธอก้มลงเก็บ อีกชิ้นก็ร่วงหลุดมือตามไปอีก
+<0253> \{古河}คือว่า... ถือไม่หมดหรอกค่ะ เยอะขนาดนี้
+<0254> \{\m{B}}ชิ้นไหนที่เธอทำตก เดี๋ยวฉันเก็บให้เอง ไปได้แล้ว
+<0255> \{古河}ค่ะ ฝากด้วยนะคะ
+<0256> เธอค่อยๆ ซอยเท้าเดินกระย่องกระแย่งจากไป
+<0257> และในระหว่างที่เดิน ขนมปังอีกหลายชิ้นก็ร่วงหล่นลงพื้นอย่างต่อเนื่อง
 <0258> \{\m{B}}...
-<0259> ...Maybe I'm worrying too much.
-<0260> I stand there, waiting for Furukawa to return.
-<0261> After about ten minutes, she comes back.
-<0262> \{\m{B}}That was fast.
-<0263> \{古河}Yes.
-<0264> \{\m{B}}So, how was it?
-<0265> \{古河}There was a problem.
-<0266> \{\m{B}}What'd they tell you?
-<0267> \{古河}That all drama club recruitment and activities are forbidden.
-<0268> ...That's not a "problem," that's being totally shut down.
-<0269> \{\m{B}}And did you just nod and say okay when they told you that?
-<0270> \{古河}No, I said I'd go speak to someone to get advice.
-<0271> \{\m{B}}Who?
-<0272> \{古河}You, 
-<0273> -san.
-<0274> ...And what am I supposed to do for her?
-<0275> Go to negotiate in her place
-<0276> Make Furukawa go again
-<0277> \{\m{B}}I'll go over there for you.
-<0278> \{古河}What...? Are you sure?
-<0279> \{\m{B}}Yeah. We seem to be dealing with a bunch of hard-heads here, so it's time to fight fire with fire.
-<0280> \{古河}I'm sorry...
-<0281> \{\m{B}}It's fine.
-<0282> I leave Furukawa behind and head to the student council room.
-<0283> I'm standing in front of a doorplate that reads "Student Council Room."
-<0284> The student council and lazy good-for-nothings like me normally operate in totally different worlds.
-<0285> I don't know what the student council president looks like, nor do I know when they were voted in.
-<0286> \{\m{B}}*Sigh*
-<0287> I feel a little reluctant. I would have preferred staying uninvolved with these people.
-<0288> \{\m{B}}(But I need to get back those Big 
-<0289> \ Families she made...)
-<0290> I throw the door open without knocking.
-<0291> Long meeting tables have been placed against each other to make a square.
-<0292> There's a boy by himself in the very back. He's on a word processor.
-<0293> There's a mountain of 
-<0294> \ next to him. Furukawa must have shared with him the ones she couldn't eat herself.
-<0295> \{男子生徒}Who is it now?
-<0296> \{男子生徒}Hm? Who are you?
-<0297> The boy looks up.
-<0298> He has the face of someone who looks as though he came out of the womb already in the student council.
-<0299> \{\m{B}}I'm here in place of Nagisa Furukawa, the girl who was just here.
-<0300> \{男子生徒}In her place?
-<0301> \{\m{B}}Yeah. I'll talk on her behalf.
-<0302> \{男子生徒}What's your name?
+<0259> ...บางทีผมอาจจะกังวลมากเกินไปเองมั้ง
+<0260> ผมยืนรอให้ฟุรุคาวะกลับมา
+<0261> ผ่านไปประมาณสิบนาที เธอก็เดินกลับมา
+<0262> \{\m{B}}เร็วดีนี่
+<0263> \{古河}ค่ะ
+<0264> \{\m{B}}แล้ว เป็นยังไงบ้างล่ะ?
+<0265> \{古河}เกิดปัญหาขึ้นแล้วค่ะ
+<0266> \{\m{B}}พวกนั้นว่ายังไงบ้าง?
+<0267> \{古河}พวกเขาบอกว่าห้ามเปิดรับสมัครสมาชิกและห้ามทำกิจกรรมชมรมการละครเด็ดขาดค่ะ
+<0268> ...นั่นไม่เรียกว่า "ปัญหา" แล้ว นั่นมันโดนสั่งแบนอย่างเด็ดขาดเลยต่างหาก
+<0269> \{\m{B}}แล้วเธอแค่พยักหน้ารับคำแล้วบอกตกลงตอนที่พวกเขาพูดแบบนั้นใส่เนี่ยนะ?
+<0270> \{古河}เปล่าค่ะ ฉันบอกพวกเขาไปว่าจะขอไปปรึกษาใครบางคนก่อนค่ะ
+<0271> \{\m{B}}ใครล่ะ?
+<0272> \{古河}คุณ
+<0273> ไงคะ
+<0274> ...แล้วจะให้ฉันช่วยทำอะไรให้เธอได้ล่ะเนี่ย?
+<0275> ไปเจรจาแทนเธอ
+<0276> สั่งให้ฟุรุคาวะกลับไปคุยอีกรอบ
+<0277> \{\m{B}}เดี๋ยวฉันไปคุยให้เอง
+<0278> \{古河}เอ๊ะ...? แน่ใจเหรอคะ?
+<0279> \{\m{B}}อืม ดูเหมือนเราจะเจอกับพวกหัวแข็งเข้าให้แล้วสิ เพราะงั้นมันต้องตาต่อตาฟันต่อฟัน
+<0280> \{古河}ขอโทษด้วยนะคะ...
+<0281> \{\m{B}}ไม่เป็นไรหรอกน่า
+<0282> ผมทิ้งฟุรุคาวะไว้ข้างหลัง แล้วมุ่งหน้าไปยังห้องสภานักเรียน
+<0283> ผมมายืนอยู่หน้าป้ายประตูที่เขียนว่า "ห้องสภานักเรียน"
+<0284> สภานักเรียนกับพวกคนขี้เกียจไม่ได้เรื่องอย่างผม ปกติแล้วอาศัยอยู่คนละโลกกันอย่างสิ้นเชิง
+<0285> ผมไม่รู้ด้วยซ้ำว่าหน้าตาของประธานสภานักเรียนเป็นยังไง หรือพวกเขาได้รับเลือกตั้งเข้ามาตั้งแต่เมื่อไหร่
+<0286> \{\m{B}}*เฮ้อ*
+<0287> รู้สึกไม่อยากเข้าไปเลยแฮะ ถ้าเป็นไปได้ผมก็ไม่อยากจะมายุ่งเกี่ยวกับคนพวกนี้สักนิด
+<0288> \{\m{B}}(แต่ฉันต้องเอาครอบครัว
+<0289> \ ดังโงะที่เธออุตส่าห์วาดขึ้นมาคืนให้ได้...)
+<0290> ผมผลักประตูเปิดเข้าไปโดยไม่แม้แต่จะเคาะ
+<0291> โต๊ะประชุมขนาดยาวถูกนำมาเรียงชิดติดกันจนกลายเป็นรูปสี่เหลี่ยมจัตุรัส
+<0292> มีนักเรียนชายนั่งอยู่คนเดียวตรงโต๊ะด้านในสุด เขากำลังพิมพ์อะไรบางอย่างลงบนเครื่องเวิร์ดโปรเซสเซอร์
+<0293> ข้างตัวเขามีภูเขาขนมปัง
+<0294> \ กองพะเนินอยู่ ฟุรุคาวะคงแบ่งอันที่ตัวเองกินไม่หมดให้เขาไปแน่ๆ
+<0295> \{男子生徒}คราวนี้ใครอีกล่ะครับ?
+<0296> \{男子生徒}หืม? นายเป็นใครกัน?
+<0297> เด็กหนุ่มคนนั้นเงยหน้าขึ้นมามอง
+<0298> ใบหน้าของเขาดูเหมือนคนที่คลอดออกมาจากท้องแม่แล้วได้เป็นสมาชิกสภานักเรียนทันทีไม่มีผิด
+<0299> \{\m{B}}ฉันมาแทนฟุรุคาวะ นางิสะ ผู้หญิงที่เพิ่งมาที่นี่เมื่อกี้น่ะ
+<0300> \{男子生徒}มาแทนงั้นเหรอ?
+<0301> \{\m{B}}เออ ฉันจะคุยในฐานะตัวแทนของเธอเอง
+<0302> \{男子生徒}นายชื่ออะไร?
 <0303> \{\m{B}}
-<0304> .
-<0305> \{男子生徒}Please wait.
-<0306> He picks up one of the fliers from the table and looks it over from corner to corner.
-<0307> \{男子生徒}The only name listed on this is "President: Nagisa Furukawa."
-<0308> \{\m{B}}That's right.
-<0309> \{男子生徒}In other words, Nagisa Furukawa is the student responsible for this matter.
-<0310> \{\m{B}}That's right.
-<0311> \{男子生徒}Please leave.
-<0312> He looks back at his word processor's screen.
-<0313> \{\m{B}}Hey, hold on.
-<0314> \{\m{B}}I came all the way here for this, and that's how you're gonna treat me, punk?
-<0315> \{男子生徒}Regardless of how much work it took you to get here, I don't recall ever asking for you.
-<0316> \{\m{B}}Like I said, I'm here in place of Nagisa Furukawa.
-<0317> \{男子生徒}We do not recognize alternates.
-<0318> \{\m{B}}Why not?
-<0319> \{男子生徒}Because it will complicate any discussions.
-<0320> \{男子生徒}That is how discussions work. The more people that get in the middle, the more complicated they get and the more time you waste.
-<0321> He continues to respond to me in a calm manner, even after I start to act threatening.
-<0322> Dealing with guys like this takes a lot of work...
-<0323> \{\m{B}}Fine, then I'll bring her with me. Will that make you happy?
-<0324> \{男子生徒}You don't have the right to be present in these discussions.
-<0325> \{\m{B}}Why not?!
-<0326> \{男子生徒}Ugh... fine, whatever. Go get her if you must.
-<0327> \{男子生徒}But I will not allow you to make any comments.
-<0328> \{\m{B}}What's the difference, then?
-<0329> \{男子生徒}We have a rule that we will only speak to individuals responsible for any given situation.
-<0330> \{男子生徒}Club presidents should gather any opinions that their members have ahead of time and present those to us in a summarized fashion.
-<0331> \{\m{B}}She's not good at talking.
-<0332> \{男子生徒}That is none of my concern.
+<0304> ครับ
+<0305> \{男子生徒}กรุณารอสักครู่
+<0306> เขาหยิบใบปลิวแผ่นหนึ่งขึ้นมาจากโต๊ะ แล้วกวาดสายตาตรวจดูตั้งแต่หัวจรดท้ายอย่างละเอียด
+<0307> \{男子生徒}ชื่อเดียวที่ปรากฏอยู่บนเอกสารนี้ คือ "ประธานชมรม: ฟุรุคาวะ นางิสะ"
+<0308> \{\m{B}}ก็ใช่น่ะสิ
+<0309> \{男子生徒}พูดอีกอย่างก็คือ ฟุรุคาวะ นางิสะ เป็นนักเรียนเพียงคนเดียวที่มีหน้าที่รับผิดชอบในเรื่องนี้
+<0310> \{\m{B}}ก็ใช่น่ะสิ
+<0311> \{男子生徒}เชิญออกไปได้แล้วครับ
+<0312> เขาหันสายตากลับไปมองหน้าจอเครื่องเวิร์ดโปรเซสเซอร์ตามเดิม
+<0313> \{\m{B}}เฮ้ย เดี๋ยวก่อนสิวะ
+<0314> \{\m{B}}ฉันอุตส่าห์ถ่อมาถึงนี่ แล้วแกมาทำมารยาททรามใส่แบบนี้เรอะ ไอ้หนู?
+<0315> \{男子生徒}ไม่ว่านายจะลำบากยากเข็ญแค่ไหนในการมาที่นี่ ฉันก็จำไม่ได้ว่าเคยเรียกหานายสักคำ
+<0316> \{\m{B}}ก็บอกไปแล้วไงว่าฉันมาแทนฟุรุคาวะ นางิสะ น่ะ
+<0317> \{男子生徒}ทางเราไม่ยอมรับตัวแทนครับ
+<0318> \{\m{B}}ทำไมถึงไม่ยอมรับวะ?
+<0319> \{男子生徒}เพราะมันจะทำให้การเจรจายุ่งยากซับซ้อนขึ้น
+<0320> \{男子生徒}การเจรจามันก็เป็นแบบนี้แหละ ยิ่งมีคนเข้ามาสอดแทรกตรงกลางมากเท่าไหร่ เรื่องมันก็ยิ่งซับซ้อนและเสียเวลามากขึ้นเท่านั้น
+<0321> เขายังคงตอบกลับมาด้วยท่าทีสงบนิ่ง แม้ว่าผมจะเริ่มแสดงท่าทางคุกคามใส่แล้วก็ตาม
+<0322> การรับมือกับคนพรรค์นี้นี่มันเหนื่อยแรงชะมัดเลย...
+<0323> \{\m{B}}เออได้ งั้นเดี๋ยวฉันไปพาตัวยัยนั่นมาคุยเอง ทีนี้พอใจหรือยัง?
+<0324> \{男子生徒}นายไม่มีสิทธิ์เข้ามานั่งร่วมในการเจรจานี้ครับ
+<0325> \{\m{B}}ทำไมจะไม่มีสิทธิ์วะ?!
+<0326> \{男子生徒}เฮ้อ... ก็ได้ ช่างเถอะ ถ้านายจำเป็นต้องพานายก็ไปพามา
+<0327> \{男子生徒}แต่ฉันจะไม่อนุญาตให้นายออกความคิดเห็นใดๆ ทั้งสิ้น
+<0328> \{\m{B}}แล้วมันจะต่างกันตรงไหนวะ?
+<0329> \{男子生徒}ทางเรามีกฎระเบียบอยู่ว่า เราจะพูดคุยเฉพาะกับบุคคลที่มีหน้าที่รับผิดชอบโดยตรงเท่านั้น
+<0330> \{男子生徒}ประธานชมรมควรจะรวบรวมความคิดเห็นของสมาชิกชมรมมาล่วงหน้า แล้วนำมาสรุปรายงานต่อพวกเราอย่างเป็นทางการ
+<0331> \{\m{B}}ยัยนั่นเป็นคนพูดจาไม่เก่ง
+<0332> \{男子生徒}นั่นไม่ใช่เรื่องที่ฉันต้องใส่ใจครับ
 <0333> \{\m{B}}...
-<0334> I get the feeling that I won't be able to out-argue him.
-<0335> \{\m{B}}Tch...
-<0336> \{\m{B}}...I never knew.
-<0337> \{男子生徒}You never knew what?
-<0338> \{\m{B}}That this school's student council was being run by a cold-hearted jerk like you.
-<0339> \{男子生徒}Indeed.
-<0340> He admits it.
-<0341> \{男子生徒}It's unfortunate, but I can't help it if some portion of the student body thinks of us in that way.
-<0342> In other words, he's saying that the vast majority of students supports the student council.
-<0343> Fine, I give up.
-<0344> I deftly turn around.
-<0345> \{\m{B}}Oh, and...
-<0346> I remember something and shift back toward him.
-<0347> \{\m{B}}You'd better not let those 
-<0348> \ go to waste.
-<0349> Having gotten in the last word, I leave the room.
-<0350> Once I return to the courtyard, Furukawa comes running up to me.
-<0351> \{古河}How was it?
-<0352> \{\m{B}}Sorry, I was mistaken.
-<0353> \{\m{B}}He's not the kind of person who'd make decisions based on his emotions.
-<0354> \{\m{B}}So, Furukawa...
-<0355> \{\m{B}}Listen, Furukawa.
-<0356> \{古河}Yes.
-<0357> \{\m{B}}Just ignore him and do it.
-<0358> \{古河}Ignore him? I don't think we should do that.
-<0359> \{\m{B}}Probably not, but the student council doesn't deserve our respect either.
-<0360> \{古河}But if the student council told us not to...
-<0361> \{\m{B}}I'm saying I don't accept their judgment.
-<0362> \{\m{B}}They don't understand who it is they really oughta be helping.
-<0363> \{\m{B}}Do we really have to follow the orders of an unjust student council?
-<0364> \{\m{B}}And, Furukawa.
-<0365> \{\m{B}}We're delinquents, remember?
-<0366> After that, we go around re-posting the recruitment fliers throughout the school before leaving.
-<0367> \{\m{B}}If they say you can't do it, argue with them until they say you can.
-<0368> \{古河}But these seem to be the rules.
-<0369> \{\m{B}}If rules get in the way, you just have to use people's emotions to bend them.
-<0370> \{古河}Is that really the case...?
-<0371> \{\m{B}}So go out there and try one more time.
-<0372> \{古河}O-Okay...
-<0373> I push her forward, and she walks off with unsteady footsteps.
-<0374> She turns around to look at me from afar one last time before leaving.
+<0334> ผมรู้สึกได้เลยว่าผมคงไม่มีทางเถียงเอาชนะไอ้หมอนี่ได้แน่ๆ
+<0335> \{\m{B}}ชิ...
+<0336> \{\m{B}}...ฉันไม่เคยรู้มาก่อนเลยนะ
+<0337> \{男子生徒}ไม่เคยรู้อะไรเหรอครับ?
+<0338> \{\m{B}}ว่าสภานักเรียนของโรงเรียนนี้ ถูกควบคุมดูแลโดยไอ้พวกเลือดเย็นไร้หัวใจแบบแกเนี่ย
+<0339> \{男子生徒}ถูกต้องตามนั้นครับ
+<0340> เขายอมรับหน้าตาเฉย
+<0341> \{男子生徒}มันน่าเสียดายนะ แต่ฉันคงช่วยอะไรไม่ได้ ถ้านักเรียนบางกลุ่มจะมองพวกเราแบบนั้น
+<0342> พูดอีกอย่างก็คือ เขากำลังบอกว่านักเรียนส่วนใหญ่ยังคงให้การสนับสนุนสภานักเรียนอยู่นั่นเอง
+<0343> เอาเถอะ ฉันยอมแพ้แกแล้ว
+<0344> ผมหมุนตัวหันหลังกลับอย่างคล่องแคล่ว
+<0345> \{\m{B}}อ้อ แล้วก็อีกอย่าง...
+<0346> ผมนึกอะไรขึ้นมาได้ ก็เลยหันกลับไปหาเขาอีกรอบ
+<0347> \{\m{B}}อย่าปล่อยให้ขนมปังพวกนั้น
+<0348> \ ต้องเสียเปล่าล่ะ
+<0349> หลังจากทิ้งท้ายคำพูดไว้ ผมก็เดินออกจากห้องไป
+<0350> พอผมกลับมาถึงลานกว้าง ฟุรุคาวะก็รีบวิ่งกระหืดกระหอบตรงเข้ามาหาผมทันที
+<0351> \{古河}เป็นยังไงบ้างคะ?
+<0352> \{\m{B}}โทษที ฉันประเมินผิดไปหน่อย
+<0353> \{\m{B}}หมอนั่นไม่ใช่คนประเภทที่จะตัดสินอะไรด้วยอารมณ์ความรู้สึกเลยสักนิด
+<0354> \{\m{B}}เพราะงั้น ฟุรุคาวะ...
+<0355> \{\m{B}}ฟังนะ ฟุรุคาวะ
+<0356> \{古河}ค่ะ
+<0357> \{\m{B}}เมินคำพูดหมอนั่นไปซะ แล้วทำต่อไปเลย
+<0358> \{古河}เมินเหรอคะ? ฉันคิดว่าเราไม่ควรทำแบบนั้นนะคะ
+<0359> \{\m{B}}ก็อาจจะจริง แต่สภานักเรียนพรรค์นั้นก็ไม่ควรค่าแก่การเคารพเหมือนกันนั่นแหละ
+<0360> \{古河}แต่ถ้าสภานักเรียนสั่งห้ามล่ะก็...
+<0361> \{\m{B}}ฉันกำลังบอกว่าฉันไม่ยอมรับการตัดสินของพวกนั้นต่างหากล่ะ
+<0362> \{\m{B}}พวกนั้นไม่เข้าใจเลยสักนิดว่าใครกันแน่ที่พวกเขาควรจะยื่นมือเข้าช่วยเหลือจริงๆ
+<0363> \{\m{B}}พวกเราจำเป็นต้องก้มหัวทำตามคำสั่งของสภานักเรียนที่ไร้ความยุติธรรมแบบนั้นด้วยเหรอ?
+<0364> \{\m{B}}แล้วก็นะ ฟุรุคาวะ
+<0365> \{\m{B}}พวกเราเป็นเด็กเกเรไม่ใช่หรือไง อย่าลืมสิ?
+<0366> หลังจากนั้น พวกเราก็พากันเดินตระเวนไปทั่วโรงเรียนเพื่อติดใบปลิวรับสมัครใหม่อีกครั้ง ก่อนจะเดินออกจากโรงเรียนไป
+<0367> \{\m{B}}ถ้าพวกนั้นบอกว่าไม่ได้ ก็ต้องเถียงจนกว่าพวกนั้นจะยอมบอกว่าได้สิวะ
+<0368> \{古河}แต่ดูเหมือนว่ามันจะเป็นกฎระเบียบของโรงเรียนนะคะ
+<0369> \{\m{B}}ถ้ากฎระเบียบมันขวางทาง เธอก็แค่ต้องใช้อารมณ์ความรู้สึกของผู้คนในการดัดกฎพวกนั้นซะสิ
+<0370> \{古河}มันเป็นแบบนั้นจริงๆ เหรอคะ...?
+<0371> \{\m{B}}เพราะงั้น จงเดินหน้ากลับไปลองดูอีกสักรอบซะ
+<0372> \{古河}ค-ค่ะ...
+<0373> ผมดันหลังเธอให้เดินไปข้างหน้า แล้วเธอก็ค่อยๆ ซอยเท้าเดินจากไปด้วยฝีเท้าที่ไม่มั่นคง
+<0374> เธอหันกลับมามองผมจากระยะไกลอีกครั้งเป็นครั้งสุดท้ายก่อนจะเดินลับตาไป
 <0375> \{古河}...
-<0376> \{\m{B}}You can do it.
-<0377> \{古河}O-Okay!
-<0378> She replies, then vanishes from sight.
-<0379> Five minutes later...
-<0380> \{古河}It was no good...
-<0381> \{\m{B}}You give up too easily.
-<0382> \{古河}He won't even respond to me anymore...
-<0383> \{古河}It's like he's just turning me away at the door...
+<0376> \{\m{B}}เธอทำได้น่า
+<0377> \{古河}ค-ค่ะ!
+<0378> เธอขานรับ ก่อนจะหายลับไปจากสายตา
+<0379> ห้านาทีต่อมา...
+<0380> \{古河}ไม่ได้ผลเลยค่ะ...
+<0381> \{\m{B}}เธอยอมแพ้ง่ายเกินไปแล้ว
+<0382> \{古河}เขาไม่แม้แต่จะยอมคุยกับฉันด้วยซ้ำค่ะ...
+<0383> \{古河}เหมือนกับว่าเขาไล่ตะเพิดฉันออกมาตั้งแต่หน้าประตูเลยค่ะ...
 <0384> \{\m{B}}...
-<0385> I'm starting to think that it'd be mean to force Furukawa to try any harder right now, but...
-<0386> Make her try again
-<0387> Go in her place
-<0388> \{\m{B}}Even so, you need to keep trying.
-<0389> \{古河}Wha...?
-<0390> \{\m{B}}If you can't overcome this, you won't be able to re-form the drama club, you know.
-<0391> \{\m{B}}And are you just gonna let them steal away your Big 
-<0392> \ Family like that?
-<0393> \{古河}It's... not all right, but...
-<0394> \{\m{B}}What's important is your enthusiasm, your passion.
-<0395> \{\m{B}}Keep arguing with him until he gives in.
+<0385> ผมเริ่มรู้สึกว่าการไปเคี่ยวเข็ญบังคับให้ฟุรุคาวะต้องพยายามมากกว่านี้ในตอนนี้ มันอาจจะเป็นการใจร้ายเกินไปแล้วก็ได้ แต่ทว่า...
+<0386> บังคับให้เธอลองใหม่อีกครั้ง
+<0387> ไปเจรจาแทนเธอ
+<0388> \{\m{B}}ถึงอย่างนั้น เธอก็ยังต้องพยายามต่อไปอยู่ดีนะ
+<0389> \{古河}เอ๊ะ...?
+<0390> \{\m{B}}ถ้าเธอผ่านอุปสรรคแค่นี้ไปไม่ได้ เธอก็ไม่มีทางฟื้นฟูชมรมการละครขึ้นมาใหม่ได้หรอก รู้ใช่ไหมล่ะ
+<0391> \{\m{B}}แล้วเธอจะยอมปล่อยให้พวกเขาขโมยครอบครัว
+<0392> \ ดังโงะของเธอไปเฉยๆ แบบนี้น่ะเหรอ?
+<0393> \{古河}มัน... ไม่ยอมหรอกค่ะ แต่ว่า...
+<0394> \{\m{B}}สิ่งที่สำคัญที่สุดในตอนนี้ คือความกระตือรือร้นและความมุ่งมั่นของเธอนะ
+<0395> \{\m{B}}จงเถียงกับหมอนั่นไปเรื่อยๆ จนกว่าหมอนั่นจะเป็นฝ่ายยอมแพ้ไปเองสิ
 <0396> \{古河}...
-<0397> \{\m{B}}C'mon.
-<0398> I push her forward until she starts walking.
-<0399> What's more important than anything else for her right now is to keep trying without getting discouraged.
-<0400> If she stops in her tracks every time something gets in her way, she'll never be able to move forward.
-<0401> While I think it's a cruel way of doing things, I just watch her, not lending a hand.
+<0397> \{\m{B}}เอาน่า ไปได้แล้ว
+<0398> ผมดันหลังเธอจนเธอยอมก้าวเท้าเดินออกไป
+<0399> สิ่งที่สำคัญยิ่งกว่าสิ่งอื่นใดสำหรับเธอในตอนนี้ คือการก้าวต่อไปข้างหน้าโดยไม่ย่อท้อต่ออุปสรรค
+<0400> ถ้าเธอต้องหยุดชะงักอยู่กับที่ทุกครั้งที่มีอะไรมาขวางทาง เธอก็จะไม่มีวันก้าวไปข้างหน้าได้เลย
+<0401> แม้ผมจะรู้ดีว่านี่เป็นวิธีที่โหดร้ายและใจดำ แต่ผมก็ทำได้แค่ยืนเฝ้ามองดูเธออยู่ตรงนี้ โดยไม่ยื่นมือเข้าไปช่วยเหลือ
 <0402> ......
-<0403> No matter how long I wait, she doesn't come back.
-<0404> \{\m{B}}(She's taking too much time...)
-<0405> I grow gradually more worried.
-<0406> \{\m{B}}(Guess I'll go...)
-<0407> I try going up to the student council room.
-<0408> Furukawa is there, rooted in front of it.
-<0409> Just like the first time I met her one week ago.
-<0410> She can't fight, but she can't run away... She's just standing there and worrying, stuck between a rock and a hard place.
-<0411> \{\m{B}}(I overdid it...)
-<0412> I realize that I made a mistake.
-<0413> All I did was take away her confidence, causing her to revert back to the way she was.
-<0414> \{\m{B}}Furukawa...
-<0415> When she pivots around, I plunk my hand on her head.
-<0416> \{古河}Oh... I didn't know you were there.
-<0417> \{\m{B}}Yeah... my bad.
-<0418> \{古河}...What's the matter?
-<0419> \{\m{B}}Well... you've done enough. Let's just go home.
-<0420> \{古河}Are you sure?
-<0421> \{\m{B}}Yeah. You tried your best. It's okay now.
-<0422> \{古河}I wasn't able to do much of anything at all...
-<0423> \{\m{B}}You looked like you were trying hard to me.
-<0424> \{古河}How is that fine...?
-<0425> After that, we go re-posting the recruitment fliers around school before leaving.
-<0426> The two of us walk down the hill side-by-side. I see a yellow-headed someone ahead of us.
-<0427> \{古河}Isn't that... your friend, 
-<0428> -san?
-<0429> \{\m{B}}It is...
-<0430> He approaches us.
-<0431> \{春原}What're you doing, 
+<0403> ไม่ว่าจะยืนรอนานแค่ไหน เธอก็ไม่ยอมกลับมาสักที
+<0404> \{\m{B}}(ยัยนี่ใช้เวลานานเกินไปแล้วนะ...)
+<0405> ผมเริ่มรู้สึกกระวนกระวายใจและเป็นห่วงขึ้นมาทีละน้อย
+<0406> \{\m{B}}(ไปดูหน่อยดีกว่า...)
+<0407> ผมลองเดินขึ้นไปที่ห้องสภานักเรียน
+<0408> ฟุรุคาวะยืนอยู่ตรงนั้น ยืนแข็งทื่ออยู่หน้าประตูห้อง
+<0409> เหมือนกับตอนที่ผมได้พบเธอครั้งแรกเมื่อหนึ่งสัปดาห์ก่อนไม่มีผิด
+<0410> เธอสู้ไม่ไหว แต่เธอก็หนีไม่รอด... เธอได้แต่ยืนกังวลอยู่ตรงนั้น ติดแหง็กอยู่ระหว่างทางเลือกอันยากลำบาก
+<0411> \{\m{B}}(ฉันทำเกินไปแล้วสิ...)
+<0412> ผมเพิ่งตระหนักได้ว่าตัวเองทำพลาดไปอย่างมหันต์
+<0413> สิ่งที่ผมทำลงไป มันมีแต่จะพรากเอาความมั่นใจของเธอไป และทำให้เธอย้อนกลับไปเป็นคนเดิมที่หวาดกลัวอีกครั้ง
+<0414> \{\m{B}}ฟุรุคาวะ...
+<0415> พอเธอหันขวับกลับมา ผมก็วางมือลงบนศีรษะของเธอเบาๆ
+<0416> \{古河}อ๊ะ... ไม่รู้ตัวเลยค่ะ ว่าคุณมาอยู่ตรงนี้
+<0417> \{\m{B}}อืม... ฉันขอโทษนะ
+<0418> \{古河}...มีเรื่องอะไรเหรอคะ?
+<0419> \{\m{B}}เอาเถอะ... เธอพยายามมามากพอแล้วล่ะ พวกเรากลับบ้านกันเถอะ
+<0420> \{古河}แน่ใจเหรอคะ?
+<0421> \{\m{B}}อืม เธอทำดีที่สุดแล้วล่ะ ไม่เป็นไรแล้วนะ
+<0422> \{古河}ฉันยังแทบไม่ได้ทำอะไรเป็นชิ้นเป็นอันเลยนะคะ...
+<0423> \{\m{B}}ในสายตาฉัน เธอก็พยายามอย่างเต็มที่แล้วล่ะนะ
+<0424> \{古河}จะไม่เป็นไรจริงๆ เหรอคะ...?
+<0425> หลังจากนั้น พวกเราก็พากันเดินตระเวนติดใบปลิวรับสมัครใหม่อีกครั้งรอบโรงเรียน ก่อนจะกลับบ้าน
+<0426> พวกเราสองคนเดินเคียงข้างกันลงมาจากเนินเขา แล้วผมก็สังเกตเห็นคนหัวสีเหลืองคนหนึ่งยืนอยู่ข้างหน้า
+<0427> \{古河}นั่นใช่เพื่อนของคุณ
+<0428> หรือเปล่าคะ?
+<0429> \{\m{B}}ใช่แล้วล่ะ...
+<0430> เขาเดินตรงเข้ามาหาพวกเรา
+<0431> \{春原}ทำอะไรอยู่น่ะ 
 <0432> ?
-<0433> \{\m{B}}What is it now...?
-<0434> \{古河}Good afternoon.
-<0435> \{春原}Here, just take a look at this.
-<0436> He ignores Furukawa's greeting and points to something hanging off his shoulder.
-<0437> It's an electric guitar.
-<0438> He even has a mini-amp attached to his strap.
-<0439> \{春原}I borrowed it from someone I know.
-<0440> \{\m{B}}So you can do what?
-<0441> \{春原}...Did you forget about our conversation yesterday?
-<0442> \{春原}Yusuke Yoshino said he'd listen to me play guitar, remember?
-<0443> \{\m{B}}Oh yeah, I guess you did say that...
-<0444> \{\m{B}}But even if you do show up with the thing on your shoulder... it'll be obvious that you can't play.
-<0445> \{春原}That's where you're wrong... The guy who owns this showed me a little trick.
-<0446> \{春原}He said that even an amateur like me could pull it off.
-<0447> \{\m{B}}Huh, really? Show me, then.
-<0448> \{春原}Sure. Just one second...
-<0449> Sunohara flips the switch and tests the sound on the amp.
-<0450> \{春原}Here goes...
-<0451> \{\m{B}}That's right.
-<0452> \{春原}Secret technique... Guitar Skiratch!!
-<0453> Sunohara presses his pick against the guitar's strings, then slides it up toward the neck.
-<0454> *SKREEEEE*
-<0455> \{春原}What do you think? I sound just like a real guitar player, right?
-<0456> \{\m{B}}Well, a little, but... I wouldn't call that playing the guitar.
-<0457> \{\m{B}}Also, it's pronounced "scratch," not "skiratch."
-<0458> \{春原}Hah... I've planned it all out. As soon as I do this move, you need to say the following:
-<0459> \{\m{B}}Why do I have to help?
-<0460> \{春原}"...Wow, Sunohara. You're as good as I expected. But you should stop now. Save the rest for your fans."
-<0461> \{春原}Got that?
-<0462> \{春原}What do you think? It'd totally make me look like someone who's really good but doesn't play for small crowds because it'd be a waste. Right?
-<0463> \{\m{B}}It'd be nice if it did.
-<0464> Would this plan actually work...?
-<0465> \{春原}Come on, let's go!
-<0466> With that, Sunohara tugs on my hand.
-<0467> \{\m{B}}Hey, hold on a second!
-<0468> I turn around toward Furukawa.
-<0469> \{古河}Do your best.
-<0470> \{\m{B}}Oh, yeah.
-<0471> Furukawa watches as I'm dragged off by Sunohara.
-<0472> Another night in Sunohara's room.
-<0473> \{\m{B}}Phew, I'm exhausted after today...
-<0474> \{春原}Hey, don't come in here acting like this is your room or something.
-<0475> \{\m{B}}What's wrong with that? It just means I feel like I can relax in here. It's practically a compliment.
-<0476> \{春原}Well, I guess that's true...
-<0477> \{\m{B}}It'd be perfect if you weren't here, though.
-<0478> \{春原}That's funny, I was thinking the exact same thing.
-<0479> After we glare at each other for a bit...
-<0480> I lie down and Sunohara begins to read some magazines.
-<0481> Sprawled out on the floor, I start reading one myself.
-<0482> \{春原}Man, I got so pumped. That was so exciting!
-<0483> Sunohara practices playing the guitar, silently twanging away.
-<0484> \{春原}Oh yeah...
-<0485> \{\m{B}}That's right.
-<0486> \{春原}So are you and that drama club girl going out?
-<0487> \{\m{B}}Wait.
-<0488> I jerk my body off the floor.
-<0489> \{\m{B}}What did you see that would make you think that?
-<0490> \{春原}What did I see...? You dashed off at lunch today.
-<0491> \{春原}And when I saw you next, you were meeting her in the courtyard.
-<0492> \{\m{B}}Don't let that be enough to mix you up, you idiot.
-<0493> \{春原}She was crying, wasn't she?
-<0494> \{春原}You were trying desperately to comfort her, and you were splitting a piece of bread.
-<0495> \{春原}If she's not your girlfriend, then what kind of relationship DO you have?
-<0496> \{\m{B}}She's the drama club president, and I'm her helper.
-<0497> \{春原}Yeah right.
-<0498> \{春原}I'm telling you, it looked like something was going on between you two.
-<0499> \{春原}And now that I think about it, you were going off with her when you said you had business you had to take care of after school, weren't you?
-<0500> \{春原}Plus, you were with her after school.
-<0501> \{春原}Now that I think about it, you were going off with that girl when you said you had business you had to take care of after school, weren't you?
-<0502> \{春原}I always thought it was strange that you were getting so involved in club activities.
-<0503> There's nothing I can say back to him.
-<0504> Of course, the actual situation is a lot more complicated.
-<0505> For example, I'm not just helping her...
-<0506> Her very existence is saving me. Stuff like that.
-<0507> Even if I tried to explain all those things to Sunohara, I doubt he'd be convinced.
-<0508> So I decide to lie.
-<0509> \{\m{B}}Well, actually...
-<0510> \{春原}What is it?
-<0511> \{\m{B}}Her family runs a bakery.
-<0512> \{春原}And?
-<0513> \{\m{B}}Well, it's a ridiculously cool bakery.
-<0514> \{\m{B}}It's been in magazines and on TV and stuff. They even have customers come in from far off just to buy their stuff.
-<0515> \{\m{B}}I tried some of their bread for myself, and wow. It was delicious.
-<0516> \{春原}Huh.
-<0517> \{\m{B}}And if you become friends with her, it's an all-the-bread-you-can-eat kinda deal.
-<0518> \{春原}Are you serious...?
-<0519> \{\m{B}}Yeah. Her parents are super nice. They let her friends eat their bread totally for free.
-<0520> \{春原}Wow... so that's what was going on.
-<0521> \{春原}That does make sense. I never saw you as the type to be interested in a boring girl like that...
-<0522> \{\m{B}}Eh, yeah. I basically see her as a walking piece of bread.
-<0523> \{春原}Hmm, I see...
-<0524> \{春原}So, you think you can let me in on this one?
-<0525> ...Oh no. I made it sound too appealing!
-<0526> \{春原}It's cool, right? I want to get a piece of this.
-<0527> \{\m{B}}Sorry, that's not happening. She hates you.
-<0528> \{春原}Seriously? I barely met her!
-<0529> \{\m{B}}I know, right? Apparently the only thing she hates more than blond hair is cockroaches. So...
-<0530> \{春原}So it was this...
-<0531> He pulls on his bleached bangs.
-<0532> \{\m{B}}Also, she gets incredibly annoyed at hard-to-read names like "Sunohara."
-<0533> \{春原}Oh, just leave me alone!
-<0534> \{\m{B}}Either way, that's what's going on.
-<0535> \{春原}Hmph... So I need to start by getting her to like me...
-<0536> It seems like he hasn't given up yet.
-<0537> I just hope this doesn't backfire on me...
+<0433> \{\m{B}}มีอะไรอีกล่ะคราวนี้...?
+<0434> \{古河}สวัสดีตอนบ่ายค่ะ
+<0435> \{春原}นี่ ดูเจ้านี่ซะก่อนสิ
+<0436> เขาเมินคำทักทายของฟุรุคาวะ แล้วชี้ไปที่อะไรบางอย่างที่สะพายอยู่บนไหล่ของเขา
+<0437> มันคือกีตาร์ไฟฟ้านั่นเอง
+<0438> แถมยังมีแอมป์ขนาดจิ๋วติดอยู่กับสายสะพายของเขาด้วย
+<0439> \{春原}ฉันไปยืมมาจากคนรู้จักน่ะ
+<0440> \{\m{B}}เอามาทำอะไรของแก?
+<0441> \{春原}...แกจำเรื่องที่เราคุยกันเมื่อวานไม่ได้แล้วเรอะ?
+<0442> \{春原}คุณโยชิโนะ ยูสึเกะ เขาบอกว่าจะยอมฟังฉันเล่นกีตาร์ไง จำได้ไหมล่ะ?
+<0443> \{\m{B}}อ๋อ เออ เหมือนแกจะเคยพูดไว้แบบนั้นจริงๆ แฮะ...
+<0444> \{\m{B}}แต่ถึงแกจะสะพายไอ้ของแบบนั้นมาอวด... คนอื่นเขาก็ดูออกอยู่ดีว่าแกเล่นไม่เป็นสักกะติ๊ด
+<0445> \{春原}แกคิดผิดแล้วเพื่อน... เจ้าของกีตาร์ตัวนี้เขาสอนเคล็ดลับเด็ดๆ ให้ฉันมาด้วยเว้ย
+<0446> \{春原}เขาบอกว่าต่อให้เป็นมือสมัครเล่นอย่างฉัน ก็ทำตามได้สบายมาก
+<0447> \{\m{B}}เหรอ จริงดิ? งั้นลองเล่นให้ดูหน่อยสิ
+<0448> \{春原}ได้เลย รอแป๊บเดียวนะ...
+<0449> สึโนฮาระเปิดสวิตช์แล้วทดสอบเสียงผ่านแอมป์
+<0450> \{春原}เอาล่ะนะ...
+<0451> \{\m{B}}เอาเลย
+<0452> \{春原}ท่าไม้ตายลับ... กีตาร์สคิแรตช์!!
+<0453> สึโนฮาระกดปิ๊กแนบลงบนสายกีตาร์ แล้วรูดมันขึ้นไปทางคอกีตาร์อย่างรวดเร็ว
+<0454> *เอี๊ยดดดดด*
+<0455> \{春原}เป็นไงล่ะ? ฟังดูเหมือนมือกีตาร์ตัวจริงเสียงจริงเลยใช่ไหมล่ะ?
+<0456> \{\m{B}}ก็นิดหน่อยนะ แต่... ฉันคงไม่เรียกไอ้นั่นว่าการเล่นกีตาร์หรอกนะ
+<0457> \{\m{B}}แล้วเขาก็ออกเสียงว่า "สแครตช์" เว้ย ไม่ใช่ "สคิแรตช์"
+<0458> \{春原}หึหึ... ฉันวางแผนไว้หมดแล้ว ทันทีที่ฉันทำท่านั้น แกต้องพูดประโยคนี้ตามนะเว้ย:
+<0459> \{\m{B}}ทำไมฉันต้องช่วยแกด้วยวะ?
+<0460> \{春原}"...ว้าว สุดยอดไปเลย สึโนฮาระ แกเล่นได้เก่งเหมือนอย่างที่ฉันคิดไว้จริงๆ ด้วย แต่พอแค่นี้ก่อนเถอะ เก็บฝีมือที่เหลือไว้ให้แฟนคลับของแกฟังดีกว่า"
+<0461> \{春原}จำได้หรือยัง?
+<0462> \{春原}เป็นไงบ้างล่ะ? มันจะทำให้ฉันดูเหมือนนักดนตรีระดับเทพที่ไม่ยอมเล่นพร่ำเพรื่อให้ผู้ชมกลุ่มเล็กๆ ฟัง เพราะมันจะดูเป็นการเสียของยังไงล่ะ ใช่ไหมล่ะ?
+<0463> \{\m{B}}ถ้าทำได้แบบนั้นก็คงดีหรอกนะ
+<0464> แผนการงี่เง่าแบบนี้มันจะได้ผลจริงๆ เหรอเนี่ย...?
+<0465> \{春原}เอาน่า รีบไปกันเถอะ!
+<0466> พูดจบ สึโนฮาระก็ดึงมือผมให้เดินตามไป
+<0467> \{\m{B}}เฮ้ย รอก่อนสิวะ!
+<0468> ผมหันกลับไปมองฟุรุคาวะ
+<0469> \{古河}พยายามเข้านะคะ
+<0470> \{\m{B}}อ้อ เออ
+<0471> ฟุรุคาวะยืนมองส่งผมที่กำลังโดนสึโนฮาระลากตัวไป
+<0472> และอีกค่ำคืนหนึ่งในห้องของสึโนฮาระ
+<0473> \{\m{B}}ฟู่ วันนี้เหนื่อยเป็นบ้าเลย...
+<0474> \{春原}เฮ้ย อย่ามาทำตัวเนียนเหมือนห้องนี้เป็นห้องของแกเองจะได้ไหมวะ
+<0475> \{\m{B}}มันเสียหายตรงไหนกันเล่า? นั่นแปลว่าฉันรู้สึกสบายใจเวลาอยู่ที่นี่ต่างหากล่ะ ถือว่าเป็นคำชมเลยนะเนี่ย
+<0476> \{春原}ก็นะ มันก็จริงของแก...
+<0477> \{\m{B}}แต่มันจะสมบูรณ์แบบกว่านี้มาก ถ้าแกไม่ได้อยู่ที่นี่ด้วยน่ะนะ
+<0478> \{春原}ตลกดีแฮะ ฉันเองก็กำลังคิดแบบเดียวกันเป๊ะเลยว่ะ
+<0479> หลังจากที่พวกเราจ้องหน้าเขม็งใส่กันครู่หนึ่ง...
+<0480> ผมก็นอนแผ่หลาลงบนพื้น ส่วนสึโนฮาระก็หยิบนิตยสารขึ้นมาอ่าน
+<0481> พอนอนเล่นบนพื้น ผมเองก็หยิบขึ้นมาเปิดอ่านเล่นเล่มหนึ่งเหมือนกัน
+<0482> \{春原}ให้ตายสิ เลือดร้อนชะมัดเลยวันนี้ โคตรน่าตื่นเต้นเลยว่ะ!
+<0483> สึโนฮาระฝึกดีดกีตาร์ไปเรื่อยๆ พลางดีดสายเบาๆ แบบไร้เสียง
+<0484> \{春原}จะว่าไปแล้ว...
+<0485> \{\m{B}}อะไรล่ะ?
+<0486> \{春原}แกกับยัยเด็กชมรมการละครคนนั้นกำลังคบกันอยู่เหรอวะ?
+<0487> \{\m{B}}เดี๋ยวสิ
+<0488> ผมเด้งตัวลุกขึ้นมาจากพื้นทันที
+<0489> \{\m{B}}แกไปเห็นอะไรมา ถึงได้คิดไปไกลขนาดนั้นฟะ?
+<0490> \{春原}เห็นอะไรน่ะเรอะ...? ก็ตอนพักเที่ยงวันนี้แกวิ่งแจ้นออกไปหน้าตาตื่น
+<0491> \{春原}แล้วพอฉันเห็นแกอีกที แกก็ไปนั่งคุยอยู่กับยัยนั่นตรงลานกว้างแล้ว
+<0492> \{\m{B}}แค่นั้นมันยังไม่พอจะเอามาสรุปมั่วๆ หรอกนะโว้ย ไอ้บื้อ
+<0493> \{春原}ยัยนั่นกำลังร้องไห้อยู่ไม่ใช่เรอะ?
+<0494> \{春原}แถมแกยังพยายามปลอบใจยัยนั่นอย่างเอาเป็นเอาตาย แล้วยังบิขนมปังแบ่งกันกินอีกต่างหาก
+<0495> \{春原}ถ้ายัยนั่นไม่ใช่แฟนแก แล้วพวกแกมีความสัมพันธ์แบบไหนกันแน่วะ?
+<0496> \{\m{B}}เธอเป็นประธานชมรมการละคร ส่วนฉันเป็นผู้ช่วยของเธอ
+<0497> \{春原}เชื่อก็บ้าแล้ว
+<0498> \{春原}ฉันบอกเลยนะ ท่าทางของพวกแกมันดูเหมือนมีซัมติงกันชัดๆ
+<0499> \{春原}แล้วพอนึกย้อนดู ตอนหลังเลิกเรียนที่แกบอกว่ามีธุระต้องไปจัดการ แกก็แอบไปกับยัยนั่นใช่ไหมล่ะ?
+<0500> \{春原}แถมหลังเลิกเรียนแกก็อยู่กับยัยนั่นตลอดเลยด้วย
+<0501> \{春原}พอนึกดูดีๆ ตอนที่แกบอกว่ามีธุระหลังเลิกเรียน แกก็ออกไปกับยัยคนนั้นตลอดเลยไม่ใช่หรือไง?
+<0502> \{春原}ฉันก็ว่าอยู่แล้วเชียว ว่ามันแปลกๆ ที่แกดันไปกระตือรือร้นกับกิจกรรมชมรมขนาดนั้น
+<0503> ไม่มีคำพูดไหนที่ผมจะเถียงเขากลับได้เลย
+<0504> แน่นอนว่าสถานการณ์จริงมันซับซ้อนกว่านั้นเยอะมาก
+<0505> อย่างเช่น ผมไม่ได้แค่คอยช่วยเหลือเธอฝ่ายเดียว...
+<0506> แต่การมีอยู่ของเธอ กลับเป็นสิ่งที่คอยช่วยเยียวยาจิตใจผมด้วย อะไรทำนองนั้น
+<0507> แต่ต่อให้ผมพยายามอธิบายเรื่องพวกนั้นให้สึโนฮาระฟัง ผมก็สงสัยว่าหมอนี่จะยอมเชื่อหรือเปล่า
+<0508> ผมก็เลยตัดสินใจแต่งเรื่องโกหกขึ้นมา
+<0509> \{\m{B}}คือว่านะ จริงๆ แล้ว...
+<0510> \{春原}อะไรวะ?
+<0511> \{\m{B}}บ้านของยัยนั่นเปิดร้านเบเกอรี่น่ะ
+<0512> \{春原}แล้วไงต่อ?
+<0513> \{\m{B}}ก็มันเป็นร้านเบเกอรี่ที่โคตรจะหรูหราอลังการเลยน่ะสิ
+<0514> \{\m{B}}เคยออกทั้งนิตยสาร ทั้งรายการทีวีสารพัด ถึงขนาดมีลูกค้าจากต่างเมืองดั้นด้นเดินทางมาเพื่อซื้อขนมปังร้านนี้โดยเฉพาะเลยนะ
+<0515> \{\m{B}}ฉันเองก็ลองชิมขนมปังของร้านนั้นมาแล้วด้วย บอกเลยว่า โคตรอร่อยเหาะ
+<0516> \{春原}เหรอวะ
+<0517> \{\m{B}}แล้วถ้าได้เป็นเพื่อนสนิทกับยัยนั่นล่ะก็ มันเหมือนได้โปรบุฟเฟต์กินขนมปังไม่อั้นฟรีตลอดชีพเลยนะเว้ย
+<0518> \{春原}แกพูดจริงดิ...?
+<0519> \{\m{B}}เออสิ พ่อแม่ของยัยนั่นใจดีสุดๆ ยอมให้เพื่อนของลูกสาวกินขนมปังในร้านได้ฟรีไม่อั้นเลยล่ะ
+<0520> \{春原}ว้าว... เรื่องมันเป็นแบบนี้นี่เองเรอะ
+<0521> \{春原}แบบนี้ค่อยสมเหตุสมผลหน่อย ฉันไม่เคยมองว่าแกจะเป็นพวกที่สนใจผู้หญิงจืดชืดไร้เสน่ห์แบบนั้นสักนิด...
+<0522> \{\m{B}}ก็นะ ฉันมองยัยนั่นเป็นแค่ก้อนขนมปังเดินได้แค่นั้นแหละ
+<0523> \{春原}อืม เข้าใจละ...
+<0524> \{春原}แล้วแบบว่า... แกช่วยแนะนำฉันให้รู้จักบ้างได้ไหมวะ?
+<0525> ...ฉิบหายแล้ว ดันโม้ซะจนน่าดึงดูดใจเกินไปแล้วสิเรา!
+<0526> \{春原}เจ๋งเป้งเลยใช่ไหมล่ะ? ฉันอยากมีเอี่ยวกับดีลนี้ด้วยว่ะเพื่อน
+<0527> \{\m{B}}เสียใจด้วย ไม่มีทางเป็นไปได้หรอก ยัยนั่นเกลียดขี้หน้าแกจะตายชัก
+<0528> \{春原}จริงดิ?! ฉันเพิ่งเคยคุยกับยัยนั่นแค่ไม่กี่คำเองนะเว้ย!
+<0529> \{\m{B}}ก็จริง แต่ดูเหมือนว่าสิ่งเดียวบนโลกที่ยัยนั่นเกลียดมากกว่าคนผมทอง ก็คือแมลงสาบน่ะนะ เพราะงั้น...
+<0530> \{春原}ที่แท้ก็เพราะไอ้นี่เองเรอะ...
+<0531> เขาดึงผมหน้าม้าที่ย้อมสีบลอนด์ของตัวเองเบาๆ
+<0532> \{\m{B}}แล้วยัยนั่นก็ยังรำคาญพวกที่มีนามสกุลอ่านยากๆ อย่าง "สึโนฮาระ" แบบสุดๆ อีกด้วยนะ
+<0533> \{春原}โธ่เว้ย เลิกซ้ำเติมฉันสักทีจะได้ไหม!
+<0534> \{\m{B}}เอาเป็นว่า เรื่องมันก็เป็นแบบนี้นี่แหละ
+<0535> \{春原}ฮึ่ม... แปลว่าฉันต้องเริ่มจากการทำให้ยัยนั่นประทับใจก่อนสินะ...
+<0536> ดูเหมือนหมอนี่จะยังไม่ยอมถอดใจง่ายๆ แฮะ
+<0537> หวังว่าเรื่องโกหกนี้มันจะไม่ย้อนกลับมาทิ่มแทงตัวเองทีหลังนะ...\n

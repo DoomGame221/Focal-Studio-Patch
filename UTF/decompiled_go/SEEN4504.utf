@@ -10,799 +10,799 @@
 #character '全員'
 #character '渚＆椋＆杏'
 
-<0000> May 4 (Sun.)
-<0001> I wake up disoriented.
-<0002> Seems like I was having a dream.
-<0003> Was it really just a dream...?
-<0004> The details are fuzzy.
-<0005> Something was burning.
-<0006> I tried to put out the fire.
-<0007> No matter how hard I tried, I couldn't put it out.
-<0008> That's the kind of dream it was.
-<0009> With my mind still jumbled up, I try to clear my head of the lingering traces of the dream.
-<0010> My eyes focus on my surroundings.
-<0011> The usual room. The usual ceiling.
-<0012> I try to think through the haze clouding my blood-deprived brain.
-<0013> My name is 
+<0000> 4 พฤษภาคม (อาทิตย์)
+<0001> ฉันตื่นขึ้นมาด้วยความงัวเงียสับสน
+<0002> ดูเหมือนฉันจะฝันอะไรบางอย่าง
+<0003> มันเป็นแค่ความฝันจริงๆ น่ะเหรอ...?
+<0004> รายละเอียดต่างๆ มันช่างเลือนราง
+<0005> มีบางอย่างกำลังลุกไหม้
+<0006> ฉันพยายามจะดับไฟนั้น
+<0007> แต่ไม่ว่าจะพยายามแค่ไหน ฉันก็ดับมันไม่ได้
+<0008> มันเป็นความฝันแบบนั้นแหละ
+<0009> ในขณะที่สติยังปะติดปะต่อไม่ค่อยติด ฉันพยายามสลัดร่องรอยความฝันที่ยังตกค้างอยู่ออกไปจากหัว
+<0010> สายตาเริ่มโฟกัสกับสภาพรอบตัวได้ชัดขึ้น
+<0011> ห้องเดิม เพดานเดิม
+<0012> ฉันพยายามเค้นสมองที่ยังขาดเลือดไปเลี้ยงให้เริ่มคิด
+<0013> ฉันชื่อ 
 <0014> \ 
-<0015> . Today is May 4th and I'm meeting up with Kotomi at 10:00 am.
-<0016> I glance at the clock by my bed.
-<0017> My face goes pale.
-<0018> 10:15.
-<0019> \{\m{B}}I overslept...
-<0020> \{\m{B}}*Huff* *Huff* *Huff*
-<0021> By the time I approach the meeting spot, I'm drenched in sweat.
-<0022> I'm forty minutes late.
-<0023> But Kotomi is waiting for me.
-<0024> \{ことみ}Oh.
-<0025> She's standing in a sunny spot with her head down, but her face lights up when she sees me.
-<0026> \{ことみ}Hello, 
-<0027> -kun.
-<0028> \{\m{B}}Yeah...
-<0029> I try to catch my breath.
-<0030> \{\m{B}}Sorry I'm late.
-<0031> \{ことみ}It's okay.
-<0032> \{ことみ}I only got here one hour and ten minutes ago.
-<0033> \{\m{B}}I can't tell if that's a joke, sarcasm, or a mindless comment.
+<0015>  วันนี้คือวันที่ 4 พฤษภาคม และฉันมีนัดเจอกับโคโตมิตอนสิบโมงเช้า
+<0016> ฉันเหลือบมองนาฬิกาข้างเตียง
+<0017> หน้าฉันซีดเผือดลงทันตา
+<0018> 10:15
+<0019> \{\m{B}}ตื่นสายจนได้...
+<0020> \{\m{B}}*แฮ่ก* *แฮ่ก* *แฮ่ก*
+<0021> ตอนที่ฉันวิ่งมาใกล้ถึงจุดนัดพบ ตัวฉันก็เปียกโชกไปด้วยเหงื่อ
+<0022> ฉันมาสายไปสี่สิบนาที
+<0023> แต่โคโตมิก็ยังคงยืนรอฉันอยู่
+<0024> \{ことみ}อ๊ะ
+<0025> เธอยืนก้มหน้าอยู่กลางแดด แต่ใบหน้าก็พลันสว่างสดใสขึ้นมาทันทีที่เห็นฉัน
+<0026> \{ことみ}สวัสดีจ้ะ คุณ 
+<0027>  คุง
+<0028> \{\m{B}}อืม...
+<0029> ฉันพยายามสูดหายใจกอบโกยอากาศเข้าปอด
+<0030> \{\m{B}}โทษทีนะที่มาสาย
+<0031> \{ことみ}ไม่เป็นไรหรอกจ้ะ
+<0032> \{ことみ}ฉันเพิ่งมาถึงก่อนเวลาแค่ชั่วโมงกับสิบนาทีเอง
+<0033> \{\m{B}}ฟังไม่ออกเลยแฮะว่ามุก ประชด หรือพูดลอยๆ กันแน่
 <0034> \{ことみ}??
-<0035> Looks like it's mindless.
-<0036> If she got here an hour and ten minutes ago, that means she's been waiting since 9:30.
-<0037> \{\m{B}}I'm really sorry.
-<0038> \{ことみ}It's okay. I'm just glad you came.
-<0039> The way Kotomi daintily smiles makes her seem more mature than usual.
-<0040> \{\m{B}}This is the first time I've seen you in regular clothes.
-<0041> She's wearing a black dress with a low neckline.
-<0042> I expected her to wear something more childish or plain, so this is really surprising.
+<0035> ดูทรงแล้วคงพูดลอยๆ จริงๆ
+<0036> ถ้าเธอมาถึงก่อนตั้งชั่วโมงสิบนาที ก็แปลว่าเธอยืนรอมาตั้งแต่เก้าโมงครึ่งแล้วสิ
+<0037> \{\m{B}}ฉันขอโทษจริงๆ นะ
+<0038> \{ことみ}ไม่เป็นไรจริงๆ จ้ะ แค่เธอมาฉันก็ดีใจมากแล้ว
+<0039> รอยยิ้มอันแสนอ่อนโยนของโคโตมิทำให้เธอดูเป็นผู้ใหญ่กว่าปกติ
+<0040> \{\m{B}}นี่เป็นครั้งแรกเลยนะเนี่ยที่เห็นเธอใส่ชุดไปรเวทแบบนี้
+<0041> เธอสวมชุดเดรสสีดำคอกว้าง
+<0042> ฉันนึกว่าเธอจะใส่ชุดที่ดูเด็กๆ หรือชุดเรียบๆ กว่านี้ซะอีก เห็นแบบนี้เลยประหลาดใจจริงๆ
 <0043> \{ことみ}...?
-<0044> \{\m{B}}Nothing. You just look... a little different today.
-<0045> \{ことみ}Is it strange?
-<0046> \{\m{B}}No, it looks good on you.
-<0047> \{\m{B}}You look a lot more mature than usual.
-<0048> \{ことみ}Um...
-<0049> \{ことみ}
-<0050> -kun, do you prefer more childish looks?
-<0051> \{\m{B}}Well...
-<0052> \{\m{B}}Childish or mature, it doesn't matter to me as long as it's you.
+<0044> \{\m{B}}เปล่าหรอก แค่วันนี้เธอดู... แปลกตาไปหน่อยน่ะ
+<0045> \{ことみ}มันดูแปลกเหรอจ๊ะ?
+<0046> \{\m{B}}เปล่า เหมาะกับเธอดีออก
+<0047> \{\m{B}}ดูเป็นผู้ใหญ่กว่าปกติตั้งเยอะ
+<0048> \{ことみ}เอ่อ...
+<0049> \{ことみ}คุณ 
+<0050>  คุง ชอบแบบเด็กๆ มากกว่าเหรอจ๊ะ?
+<0051> \{\m{B}}คือ...
+<0052> \{\m{B}}จะเด็กหรือผู้ใหญ่ สำหรับฉันแล้วขอแค่เป็นเธอก็ไม่เกี่ยงทั้งนั้นแหละ
 <0053> \{ことみ}??
-<0054> She thinks about it.
+<0054> เธอยืนคิดตามคำพูดนั้น
 <0055> \{ことみ}...
-<0056> She silently blushes.
-<0057> \{\m{B}}I'll carry your stuff.
-<0058> I take her cloth bag containing the lunch boxes.
-<0059> It seems kind of large for two people, but it's lighter than it looks.
-<0060> \{\m{B}}Sandwiches?
-<0061> \{ことみ}Yes. Sandwiches.
-<0062> \{ことみ}It's the first time I've made them, so I'm worried about how they turned out.
-<0063> \{\m{B}}You can't really mess up a sandwich.
-<0064> \{ことみ}And...
-<0065> \{ことみ}I've been in the sun, so I'm worried that the food may have gone bad.
-<0066> \{\m{B}}You stood right here without moving?
-<0067> She could have moved into the shade.
-<0068> \{ことみ}You said we'd meet "right here on Sunday, the day after tomorrow, at 10 am."
-<0069> \{ことみ}I came thirty minutes early, but I'm at the exact spot.
-<0070> She states it matter-of-factly.
-<0071> \{\m{B}}I get it. I pointed here and said we'd be meeting here, huh?
-<0072> The familiar feeling I get from being with Kotomi starts to overtake me.
-<0073> It's the feeling of a few drops of guilt dispersing through the air of a child's room.
-<0074> But that isn't Kotomi's fault. All she did was wait for me.
-<0075> \{\m{B}}Let's make up for my lateness and just have fun.
-<0076> \{ことみ}Yes. I'm looking forward to it very, very much.
-<0077> Kotomi smiles innocently as if she's relieved.
-<0078> I suddenly realize that we haven't even decided what to do today.
-<0079> \{\m{B}}Is there anywhere you want to go?
-<0080> \{ことみ}Um...
-<0081> \{ことみ}I know a very wonderful place.
-<0082> \{ことみ}I'm sure you'd like it too, 
-<0083> -kun.
-<0084> She must have already decided because her eyes glitter as she says that.
-<0085> \{\m{B}}I don't mind if it's somewhere you want to go.
-<0086> \{\m{B}}Is it far? The bus station is up ahead, but we'll need to go into town if we have to take a train.
-<0087> \{ことみ}No, it's a short walk from here.
-<0088> \{\m{B}}Oh? There's a place like that in the neighborhood? I didn't know that...
-<0089> \{ことみ}No, that's not it.
-<0090> \{ことみ}It's somewhere you're familiar with, 
-<0091> -kun.
-<0092> \{\m{B}}Is it?
-<0093> I think about it again.
-<0094> There isn't a large park or amusement park nearby.
-<0095> So why is Kotomi so sure that I've seen it?
-<0096> \{\m{B}}Sorry. I don't know where it is.
-<0097> A vague sense of worry creeps over me, as if I'm feeling echoes of my dream.
-<0098> \{ことみ}Um...
-<0099> Still confused, Kotomi puts her lips close to my ear.
-<0100> \{ことみ}It's the school library.
-<0101> \{杏}Why\shake{7}
-<0102> \ the\shake{4}
-<0103> \ hell\shake{3}
-<0104> \ would you go there?!\shake{0}
-<0105> \{杏}Don't you understand? This is your first date!
-<0106> \{杏}You got excited, dressed up, and even made lunch!
-<0107> \{杏}So why would you go to school?
-<0108> \{杏}Even if God allows it, I won't!
+<0056> แล้วหน้าเธอก็แดงระเรื่อขึ้นมาเงียบๆ
+<0057> \{\m{B}}เดี๋ยวฉันช่วยถือของให้นะ
+<0058> ฉันรับถุงผ้าที่ใส่กล่องข้าวเที่ยงมาจากมือเธอ
+<0059> มันดูใบใหญ่ไปหน่อยสำหรับสองคน แต่กลับเบากว่าที่คิดไว้เยอะ
+<0060> \{\m{B}}แซนด์วิชเหรอ?
+<0061> \{ことみ}จ้ะ แซนด์วิชจ้ะ
+<0062> \{ことみ}เพิ่งเคยทำเป็นครั้งแรก ก็เลยกังวลว่าจะออกมาเป็นยังไงบ้างน่ะ
+<0063> \{\m{B}}แซนด์วิชมันคงไม่มีทางทำพังได้หรอกน่า
+<0064> \{ことみ}แล้วก็...
+<0065> \{ことみ}ฉันยืนตากแดดอยู่ตั้งนาน กลัวว่าอาหารจะเสียเอาได้น่ะสิ
+<0066> \{\m{B}}เธอยืนรอตรงนี้โดยไม่ขยับไปไหนเลยเรอะ?
+<0067> หลบเข้าไปในร่มหน่อยก็ได้แท้ๆ
+<0068> \{ことみ}ก็เธอบอกเองนี่นาว่า เจอกัน ตรงนี้ วันอาทิตย์ มะรืนนี้ ตอนสิบโมงเช้า
+<0069> \{ことみ}ฉันมาก่อนเวลาสามสิบนาที แต่ก็ยืนตรงจุดเป๊ะๆ เลยนะ
+<0070> เธอพูดออกมาอย่างเป็นเรื่องธรรมดาสามัญที่สุด
+<0071> \{\m{B}}เข้าใจล่ะ ตอนนั้นฉันชี้ตรงนี้แล้วบอกว่าจะเจอกันตรงนี้สินะ...
+<0072> ความรู้สึกที่คุ้นเคยเวลาอยู่กับโคโตมิเริ่มแผ่ซ่านเข้ามาในใจฉัน
+<0073> มันคือความรู้สึกเหมือนมีความรู้สึกผิดสองสามหยดลอยเจืออยู่ในอากาศของห้องเด็ก
+<0074> แต่นั่นไม่ใช่ความผิดของโคโตมิเลยสักนิด เธอแค่ยืนรอฉันเท่านั้นเอง
+<0075> \{\m{B}}ชดเชยที่ฉันมาสาย แล้วไปสนุกกันให้เต็มที่เถอะ
+<0076> \{ことみ}จ้ะ ฉันตั้งตารอมากๆๆๆ เลยล่ะ
+<0077> โคโตมิยิ้มออกมาอย่างไร้เดียงสาราวกับโล่งอก
+<0078> ฉันเพิ่งนึกขึ้นได้ว่าพวกเรายังไม่ได้ตกลงกันเลยว่าจะไปทำอะไรกันวันนี้
+<0079> \{\m{B}}มีที่ไหนที่เธออยากไปไหม?
+<0080> \{ことみ}เอ่อ...
+<0081> \{ことみ}ฉันรู้จักที่ที่วิเศษมากๆ อยู่ที่หนึ่งจ้ะ
+<0082> \{ことみ}ฉันมั่นใจว่าต้องถูกใจคุณ 
+<0083>  คุง แน่ๆ เลยจ้ะ
+<0084> เธอคงวางแผนไว้เรียบร้อยแล้วแน่ๆ ดวงตาถึงได้เป็นประกายวิบวับตอนพูดออกมา
+<0085> \{\m{B}}ถ้าเป็นที่ที่เธออยากไป ฉันก็ไม่เกี่ยงอยู่แล้ว
+<0086> \{\m{B}}ไกลไหมล่ะ? ข้างหน้านี้มีป้ายรถเมล์อยู่ แต่ถ้านั่งรถไฟก็ต้องเดินเข้าไปในเมืองนะ
+<0087> \{ことみ}เปล่าจ้ะ เดินไปแป๊บเดียวจากตรงนี้เอง
+<0088> \{\m{B}}เห? แถวนี้มีที่แบบนั้นด้วยเหรอ? ฉันไม่ยักกะรู้แฮะ...
+<0089> \{ことみ}ไม่ใช่หรอกจ้ะ
+<0090> \{ことみ}เป็นที่ที่คุณ 
+<0091>  คุง คุ้นเคยดีจ้ะ
+<0092> \{\m{B}}งั้นเหรอ?
+<0093> ฉันลองคิดทบทวนดูอีกที
+<0094> แถวนี้ไม่มีทั้งสวนสาธารณะใหญ่ๆ หรือสวนสนุกสักหน่อย
+<0095> แล้วทำไมโคโตมิถึงมั่นใจนักหนาว่าฉันต้องเคยเห็น?
+<0096> \{\m{B}}ยอมแพ้แฮะ ฉันนึกไม่ออกจริงๆ ว่าที่ไหน
+<0097> ความกังวลจางๆ เริ่มเกาะกุมจิตใจฉัน ราวกับเป็นเสียงสะท้อนจากความฝันเมื่อเช้า
+<0098> \{ことみ}คือว่านะ...
+<0099> โคโตมิยังคงมีสีหน้าเขินอายแล้วยื่นริมฝีปากเข้ามาใกล้หูฉัน
+<0100> \{ことみ}ห้องสมุดของโรงเรียนไงล่ะจ๊ะ
+<0101> \{杏}จะไปที่นั่น\shake{7}
+<0102> \ หาพระแสง\shake{4}
+<0103> \ หอกอะไร\shake{3}
+<0104> \ กันยะ?!\shake{0}
+<0105> \{杏}พวกแกไม่เข้าใจอะไรเลยเรอะ?! นี่มันเดตแรกนะยะ!
+<0106> \{杏}อุตส่าห์ตื่นเต้น แต่งตัวสวย แถมยังทำข้าวกล่องมาอีกต่างหาก!
+<0107> \{杏}แล้วทำไมถึงต้องไปโรงเรียนด้วยเล่า?
+<0108> \{杏}ต่อให้พระเจ้าจะยอม แต่ฉันไม่มียอมเด็ดขาด!
 <0109> \{\m{B}}...
 <0110> \{ことみ}...
-<0111> \{杏}Whoops...
-<0112> \{\m{B}}What are you doing here?
-<0113> \{杏}Huh? Um... you know...
-<0114> \{杏}I'm just an ordinary passerby. Don't mind me. Heart mark.
-<0115> \{\m{B}}Don't give me a heart mark! You were planning on following us today, weren't you?!
-<0116> \{杏}Ugh. Her statement was so dumb that I couldn't help but point it out.
-<0117> She must also be excited. She seems strangely high-strung.
-<0118> \{\m{B}}Geez...
-<0119> She must really have nothing to do if she's coming here in the morning right smack in the middle of the long weekend.
-<0120> Wait, hold on...
-<0121> Something's strange.
-<0122> How did she know where and when we were meeting?
-<0123> \{\m{B}}Kotomi, did you...
+<0111> \{杏}อุ๊บ...
+<0112> \{\m{B}}เธอมาทำอะไรที่นี่ฟะ?
+<0113> \{杏}หา? เอ่อ... ก็แบบว่านะ...
+<0114> \{杏}ฉันเป็นแค่คนเดินผ่านไปผ่านมาแถวนี้เอง อย่าใส่ใจเลยน่า ปิ๊งๆ หัวใจ
+<0115> \{\m{B}}ไม่ต้องมาปิ๊งหัวใจเลยเฟ้ย! กะจะแอบตามพวกเรามาตั้งแต่แรกแล้วใช่มั้ยล่ะ?!
+<0116> \{杏}เชอะ ก็ยัยนี่ดันพูดอะไรซื่อบื้อออกมา ฉันเลยอดทักไม่ได้น่ะสิ
+<0117> เธอก็คงตื่นเต้นเหมือนกัน ถึงได้ดูไฮเปอร์ผิดปกติแบบนี้
+<0118> \{\m{B}}ให้ตายสิ...
+<0119> คงว่างจัดจริงๆ สินะ ถึงได้ถ่อมาแต่เช้าตรู่กลางวันหยุดยาวแบบนี้เนี่ย
+<0120> เดี๋ยว ก่อนนะ...
+<0121> มีบางอย่างแปลกๆ
+<0122> ยัยนี่รู้ได้ยังไงว่าพวกเรานัดเจอกันที่ไหนเมื่อไหร่?
+<0123> \{\m{B}}โคโตมิ เธอเป็นคน...
 <0124> \{ことみ}?!?!
-<0125> She's even more confused than I am.
-<0126> It doesn't seem like she babbled about it in her excitement.
-<0127> That leaves only one possibility.
-<0128> \{\m{B}}Kyou, you followed us last Friday and eavesdropped on us.
-<0129> \{杏}Me? I would never do something as unladylike as that.
-<0130> \{\m{B}}Actually, you're the ONLY one who would do that.
-<0131> \{杏}You're as naive as always.
-<0132> \{杏}Ryou! Club Prez! Get out here!
-<0133> \{椋}Ugh... I told you we shouldn't do this...
-<0134> \{古河}Um... hello, 
-<0135> -san. We're having such nice weather today.
-<0136> The usual members come out from behind a corner.
-<0137> Facepalm.
-<0138> \{\m{B}}Please explain how this happened...
-<0139> \{杏}It's divine retribution. Yeah.
+<0125> เธอดูกลืนไม่เข้าคายไม่ออกยิ่งกว่าฉันซะอีก
+<0126> ดูท่าคงไม่ใช่เพราะเธอเผลอหลุดปากเล่าไปด้วยความตื่นเต้นแน่ๆ
+<0127> ถ้าอย่างนั้นก็เหลือความเป็นไปได้แค่ทางเดียว
+<0128> \{\m{B}}เคียว เมื่อวันศุกร์เธอแอบสะกดรอยตามพวกเราแล้วดักฟังสินะ
+<0129> \{杏}ฉันเนี่ยนะ? กุลสตรีอย่างฉันไม่มีวันทำเรื่องพรรค์นั้นเด็ดขาด
+<0130> \{\m{B}}เอาจริงๆ ในนี้มีแค่เธอนี่แหละที่จะทำเรื่องแบบนั้นน่ะ
+<0131> \{杏}นายยังไร้เดียงสาเหมือนเดิมเลยนะ
+<0132> \{杏}เรียว! ท่านประธานชมรม! ออกมาได้แล้ว!
+<0133> \{椋}โธ่... บอกแล้วแท้ๆ ว่าอย่าทำแบบนี้...
+<0134> \{古河}เอ่อ... สวัสดีค่ะ คุณ 
+<0135>  ซัง วันนี้อากาศดีจังเลยนะคะ
+<0136> เหล่าสมาชิกหน้าคุ้นโผล่ออกมาจากหลังหัวมุมถนน
+<0137> เอามือกุมขมับ
+<0138> \{\m{B}}ช่วยอธิบายทีซิว่านี่มันเรื่องอะไรกัน...
+<0139> \{杏}ผลกรรมตามสนองไงล่ะ ใช่แล้ว
 <0140> \{\m{B}}...
-<0141> \{ことみ}Oh, Nagisa-chan. Hello.
-<0142> \{古河}Kotomi-chan, hello.
-<0143> \{ことみ}Ryou-chan, too. Hello.
-<0144> \{椋}Kotomi-chan, hello.
-<0145> \{椋}Um... sorry for bothering you two...
-<0146> They make their usual heartwarming exchanges.
-<0147> \{ことみ}Is that your lunch?
-<0148> \{古河}Yes. Ryou-chan, Kyou-chan, and I woke up early to make it together.
-<0149> \{椋}Tomorrow is a 
-<0150> , so I wanted to make rice dumplings.
-<0151> \{ことみ}I've never made them before.
-<0152> \{ことみ}Are rice dumplings hard to make?
-<0153> \{椋}You have to prepare the ingredients the day before, but Onee-chan did that for me.
-<0154> \{\m{B}}...Meaning you prepared the ingredients yesterday and got up early this morning just to interfere with our date.
-<0155> \{ことみ}I want to try making them.
-<0156> And my partner over here is getting won over by her funny-man friends.
-<0157> At this rate, our date is going to turn into a comedy sketch.
-<0158> Get rid of the others
-<0159> Just keep things the way they are
-<0160> \{\m{B}}Hey, hold up.
-<0161> I pull Kotomi to one side as she's having this easy-going conversation.
-<0162> \{\m{B}}We decided in the beginning that it'd just be the two of us today.
-<0163> \{\m{B}}Don't interfere. Please.
-<0164> \{\m{B}}Right, Kotomi?
+<0141> \{ことみ}อ๊ะ นากิสะชัง สวัสดีจ้ะ
+<0142> \{古河}โคโตมิชัง สวัสดีค่ะ
+<0143> \{ことみ}เรียวชังด้วย สวัสดีจ้ะ
+<0144> \{椋}โคโตมิชัง สวัสดีจ้ะ
+<0145> \{椋}เอ่อ... ขอโทษด้วยนะคะที่พวกเรามารบกวน...
+<0146> พวกเธอทักทายกันอย่างอบอุ่นตามปกติ
+<0147> \{ことみ}นั่นข้าวกล่องเหรอจ๊ะ?
+<0148> \{古河}ใช่ค่ะ เรียวชัง เคียวชัง แล้วก็ฉันตื่นแต่เช้ามาช่วยกันทำด้วยกันค่ะ
+<0149> \{椋}เพราะว่าพรุ่งนี้เป็น 
+<0150> \ ก็เลยอยากลองทำขนมจิมากิดูน่ะค่ะ
+<0151> \{ことみ}ฉันไม่เคยทำมาก่อนเลยจ้ะ
+<0152> \{ことみ}ขนมจิมากินี่ทำยากไหมจ๊ะ?
+<0153> \{椋}ต้องเตรียมวัตถุดิบไว้ล่วงหน้าตั้งแต่วันก่อนน่ะค่ะ แต่พี่ช่วยเตรียมให้ฉันแล้ว
+<0154> \{\m{B}}...แปลว่าเตรียมวัตถุดิบตั้งแต่เมื่อวาน แล้วก็ตื่นแต่เช้าวันนี้ เพื่อมาขัดจังหวะการเดตของพวกเราเนี่ยนะ
+<0155> \{ことみ}ฉันอยากลองทำบ้างจัง
+<0156> แล้วคู่เดตของฉันคนนี้ก็โดนเพื่อนๆ สายตลกกลืนเข้าพวกไปเรียบร้อย
+<0157> ถ้าขืนเป็นแบบนี้ต่อไป การเดตของเราคงกลายเป็นละครตลกไปแน่ๆ
+<0158> ไล่พวกที่เหลือกลับไป
+<0159> ปล่อยให้เป็นไปตามนี้
+<0160> \{\m{B}}เฮ้ เดี๋ยวก่อนสิ
+<0161> ฉันดึงตัวโคโตมิออกมาด้านข้างตอนที่เธอกำลังคุยอย่างสบายอกสบายใจ
+<0162> \{\m{B}}ตอนแรกพวกเราตกลงกันไว้แล้วนี่นาว่าจะมากันแค่สองคนน่ะ
+<0163> \{\m{B}}อย่ามาขวางสิ ขอร้องล่ะ
+<0164> \{\m{B}}เนอะ โคโตมิ?
 <0165> \{ことみ}???
 <0166> \{\m{B}}...
-<0167> Do you really want to go on a date with me?
+<0167> เธออยากไปเดตกับฉันจริงๆ รึเปล่าเนี่ย?
 <0168> \{ことみ}...?
-<0169> \{ことみ}Oh...
-<0170> Her face turns bright red.
-<0171> \{\m{B}}Your reaction is fatally slow!
-<0172> \{杏}Uh-huh...
-<0173> Kyou grins at us when she sees how naive we're acting.
-<0174> \{杏}I totally understand. You want to do this and that to Kotomi when you're alone.
-<0175> \{\m{B}}What do you mean by "this and that"?
-<0176> \{杏}Oh, I can't say that on the air. It's censored.
-<0177> \{杏}Right, Kotomi?
+<0169> \{ことみ}อ๊ะ...
+<0170> ใบหน้าของเธอพลันแดงแจ๋ขึ้นมาทันที
+<0171> \{\m{B}}ปฏิกิริยาตอบสนองช้าเกินเยียวยาจริงๆ!
+<0172> \{杏}เหรอจ๊ะ...
+<0173> เคียวยิ้มกริ่มเมื่อเห็นท่าทางไร้เดียงสาของพวกเรา
+<0174> \{杏}เข้าใจทะลุปรุโปร่งเลย อยากจะทำเรื่อง อย่างว่า กับโคโตมิตอนอยู่กันสองคนสินะ
+<0175> \{\m{B}}เรื่อง อย่างว่า ที่ว่านี่มันเรื่องอะไรของเธอวะ?
+<0176> \{杏}แหม ออกอากาศไม่ได้หรอก โดนเซนเซอร์ย่ะ
+<0177> \{杏}จริงไหมล่ะจ๊ะ โคโตมิ?
 <0178> \{ことみ}???
 <0179> \{ことみ}...?
-<0180> \{ことみ}Oh...
-<0181> Her face turns bright red.
-<0182> \{杏}Setting aside her extremely slow reaction time...
-<0183> After making a "setting this aside" gesture, Kyou turns back to me.
-<0184> \{杏}Do you really think you have the right to say anything, Mr. Late-to-the-Meetup?
-<0185> \{\m{B}}Ugh...
-<0186> I don't have a response to that.
-<0187> \{杏}I know. Why don't we let Kotomi decide?
-<0188> Kyou pulls Kotomi against her and snuggles her from behind.
-<0189> \{杏}Well, Kotomi? Would you rather have a date with just the two of you or with everyone?
-<0190> \{\m{B}}If you're positioning yourself to fondle her breasts at any time, I consider that a threat.
-<0191> \{杏}You shut up.
-<0192> \{ことみ}Um...
+<0180> \{ことみ}อ๊ะ...
+<0181> หน้าของเธอกลายเป็นสีแดงก่ำอีกรอบ
+<0182> \{杏}ถ้ามองข้ามเรื่องที่ยัยนี่ตอบสนองโคตรช้าไปล่ะก็นะ...
+<0183> หลังจากทำท่าปัดเรื่องนั้นทิ้ง เคียวก็หันกลับมาจ้องฉัน
+<0184> \{杏}นายคิดว่าคนที่มาสายโด่งแบบนายมีสิทธิ์พูดอะไรด้วยเรอะ คุณคนมาสาย?
+<0185> \{\m{B}}อึก...
+<0186> เจอไม้นี้เข้าไปฉันเถียงไม่ออกเลย
+<0187> \{杏}เอาอย่างนี้ดีกว่า ให้โคโตมิเป็นคนตัดสินใจดีมั้ย?
+<0188> เคยวดึงตัวโคโตมิเข้าไปกอดไว้จากข้างหลัง
+<0189> \{杏}ว่าไงจ๊ะ โคโตมิ? อยากไปเดตกันแค่สองคน หรืออยากไปกันหมดทุกคนล่ะ?
+<0190> \{\m{B}}ไอ้ท่าทางที่พร้อมจะขยำหน้าอกเขาได้ทุกเมื่อแบบนั้น ฉันถือว่าเป็นการข่มขู่นะเฟ้ย
+<0191> \{杏}นายหุบปากไป
+<0192> \{ことみ}เอ่อ...
 <0193> \{ことみ}...
-<0194> Kotomi is torn.
-<0195> \{ことみ}They both sound like fun.
+<0194> โคโตมิรู้สึกลังเลใจ
+<0195> \{ことみ}ฟังดูน่าสนุกทั้งสองแบบเลยจ้ะ
 <0196> \{\m{B}}...
-<0197> Force your way into a date with just Kotomi
-<0198> Just keep things the way they are
-<0199> It's time for drastic measures.
-<0200> \{\m{B}}Kyou.
-<0201> I turn to face her head-on.
-<0202> \{杏}Wh-What...?
-<0203> Kyou flinches, but I move in and whisper into her ear.
-<0204> I say the magic words.
-<0205> \{\m{B}}Let us go and I'll treat you to something.
+<0197> ดึงดันจะไปเดตกับโคโตมิแค่สองคนให้ได้
+<0198> ปล่อยให้เป็นไปตามนี้
+<0199> ถึงเวลาต้องใช้ไม้เด็ดแล้ว
+<0200> \{\m{B}}เคียว
+<0201> ฉันหันไปประจันหน้ากับเธอตรงๆ
+<0202> \{杏}อะ อะไรยะ...?
+<0203> เคียวผงะถอยไปเล็กน้อย แต่ฉันขยับเข้าไปใกล้แล้วกระซิบที่ข้างหูเธอ
+<0204> ฉันเอ่ยคาถาเวทมนตร์ออกไป
+<0205> \{\m{B}}ถ้าเธอยอมปล่อยพวกเราไป เดี๋ยวฉันเลี้ยงอะไรสักอย่าง
 <0206> \{杏}...
-<0207> \{杏}Something like what?
-<0208> \{\m{B}}Fruit milk.
-<0209> \{杏}For how many months?
-<0210> \{\m{B}}How about a few days?
-<0211> \{杏}A hundred days.
-<0212> I curse at her in my mind, but I don't want this deal to fall through.
-<0213> \{\m{B}}How about ten days?
-<0214> \{杏}Thirty days.
-<0215> \{\m{B}}Fifteen days.
-<0216> \{杏}Twenty days.
-<0217> \{\m{B}}Deal.
-<0218> Our confidential negotiations have concluded.
-<0219> \{杏}*Cough*
-<0220> Kyou fakes a cough and stands up straight.
-<0221> \{杏}I guess we shouldn't get in the way of two lovebirds.
-<0222> \{杏}Well, we'll be going our separate ways here. Good luck.
-<0223> While Kyou makes that upstanding statement with a straight face, Fujibayashi and Furukawa sigh with relief.
-<0224> Kotomi is the only one confused by the sudden turn of events.
-<0225> \{\m{B}}Well, that's that, Kotomi.
-<0226> \{\m{B}}I'll take you to a really fun place that only I know about.
-<0227> I take her hand as I say that.
-<0228> \{\m{B}}Let's run to the station!
+<0207> \{杏}เลี้ยงอะไรล่ะ?
+<0208> \{\m{B}}นมรสผลไม้
+<0209> \{杏}กี่เดือนล่ะ?
+<0210> \{\m{B}}สักสองสามวันเป็นไง?
+<0211> \{杏}ร้อยวันย่ะ
+<0212> ฉันแอบก่นด่าเธอในใจ แต่ก็ไม่อยากให้ดีลนี้ล่ม
+<0213> \{\m{B}}สิบวันเป็นไง?
+<0214> \{杏}สามสิบวัน
+<0215> \{\m{B}}สิบห้าวัน
+<0216> \{杏}ยี่สิบวัน
+<0217> \{\m{B}}ดีล
+<0218> การเจรจาลับของพวกเราได้ข้อสรุปเป็นที่เรียบร้อย
+<0219> \{杏}*แค่ก*
+<0220> เคียวแกล้งกระแอมไอแล้วยืดตัวขึ้นตรง
+<0221> \{杏}พวกเราคงไม่ควรไปเป็นก้างขวางคอคนกำลังจีบกันสินะ
+<0222> \{杏}งั้นพวกเราขอตัวแยกไปทางนี้ละกันนะ โชคดีล่ะ
+<0223> ขณะที่เคียวพูดจาดูเป็นผู้เป็นคนด้วยสีหน้าเรียบเฉย ฟูจิบายาชิกับฟุรุคาวะก็ถอนหายใจออกมาอย่างโล่งอก
+<0224> มีเพียงโคโตมิคนเดียวที่ยังงุนงงกับสถานการณ์ที่พลิกผันกะทันหัน
+<0225> \{\m{B}}ตามนั้นแหละ โคโตมิ
+<0226> \{\m{B}}เดี๋ยวฉันจะพาเธอไปที่ที่สนุกมากๆ ที่มีแค่ฉันคนเดียวที่รู้
+<0227> ฉันจับมือเธอไว้ขณะพูดแบบนั้น
+<0228> \{\m{B}}วิ่งไปที่สถานีกันเถอะ!
 <0229> \{ことみ}?!?!
-<0230> We run down the street hand-in-hand.
-<0231> Even Kyou didn't expect this.
-<0232> \{杏}What are you doing?! After them! Hurry!
-<0233> \{椋}Huh? But...
-<0234> \{古河}Didn't you just say you wouldn't interfere?
-<0235> \{杏}I was lying!
+<0230> พวกเราจูงมือกันวิ่งไปตามถนน
+<0231> แม้แต่เคียวก็ยังคาดไม่ถึงว่าจะมาไม้นี้
+<0232> \{杏}ทำอะไรของพวกแกน่ะ?! ตามไปเร็ว! รีบเข้า!
+<0233> \{椋}เอ๊ะ? แต่ว่า...
+<0234> \{古河}เมื่อกี้ยังบอกว่าจะไม่ขัดจังหวะอยู่เลยนี่คะ?
+<0235> \{杏}ฉันโกหกย่ะ!
 <0236> \{椋＆渚}...
-<0237> I hear that conversation in the distance.
-<0238> Everything is happening exactly as I expected.
-<0239> We duck out of sight behind a corner before they can catch up.
-<0240> \{杏}We'll be done for if they get on the train! Hurry!
-<0241> The three of them run past without noticing us.
-<0242> \{\m{B}}Looks like we're good.
+<0237> ฉันได้ยินบทสนทนานั้นแว่วมาจากที่ไกลๆ
+<0238> ทุกอย่างเป็นไปตามแผนที่ฉันคิดไว้เป๊ะ
+<0239> พวกเราเลี้ยวหลบเข้ามุมตึกก่อนที่พวกนั้นจะตามมาทัน
+<0240> \{杏}ถ้าพวกนั้นขึ้นรถไฟไปได้พวกเราแย่แน่! รีบเข้าเร็ว!
+<0241> ทั้งสามคนวิ่งผ่านไปโดยไม่ทันสังเกตเห็นพวกเรา
+<0242> \{\m{B}}ดูเหมือนจะรอดแล้วนะ
 <0243> \{ことみ}...?
-<0244> \{\m{B}}Let's go, Kotomi.
-<0245> \{ことみ}Um... but the train station isn't this way.
-<0246> \{\m{B}}You wanted to go to the library, didn't you?
-<0247> \{\m{B}}I like being at the library when you're there.
-<0248> She looks back at me, confused.
-<0249> It feels like her expression darkens for an instant.
-<0250> \{\m{B}}You don't look too happy.
-<0251> \{ことみ}That's not true.
-<0252> \{ことみ}I also wanted to spend time together with you today.
-<0253> She says that with her usual reserved smile.
-<0254> We enter the library and experience the familiar fragrances.
-<0255> We were just here on Friday, but it feels like we left it behind long ago.
-<0256> Kotomi mops the floor and sheds her socks.
-<0257> Naturally, she takes out her usual cushion.
-<0258> \{\m{B}}You really love the library, don't you?
-<0259> \{ことみ}Yes. I love it.
-<0260> \{ことみ}I feel so happy being surrounded by books again today.
-<0261> She says that with the same smile as always.
-<0262> \{\m{B}}And you're going to start reading right now?
-<0263> \{ことみ}Yes.
-<0264> She smiles from ear to ear.
-<0265> \{\m{B}}Then I'll watch you as you read.
-<0266> \{ことみ}Okay.
-<0267> \{ことみ}I feel happy when you watch me, 
-<0268> -kun...
-<0269> She laughs a little.
-<0270> I feel guilt deep inside my heart.
-<0271> Right when I'm about to say something, my stomach growls.
-<0272> \{ことみ}
-<0273> -kun, are you hungry?
-<0274> \{\m{B}}Yeah. We got some totally unnecessary exercise this morning.
-<0275> \{ことみ}Then let's have lunch.
-<0276> Kotomi starts preparing.
-<0277> I sit down and wait for the lunch table to be ready.
-<0278> \{\m{B}}All right. I'm fine with it this way.
-<0279> \{\m{B}}Well, I guess we can go together.
-<0280> I mumble that in a self-deprecating way.
-<0281> The mission failed the moment these guys sniffed us out.
-<0282> The only good thing is that Kotomi seems really happy to see them.
-<0283> \{杏}You finally know your place.
-<0284> \{杏}It's still too soon for you two to go on a date together.
-<0285> Kyou is smug in victory.
-<0286> \{杏}Oh yeah, I'll teach you everything about going on a date.
-<0287> \{杏}Got it, Kotomi? Say no and I'll fondle you everywhere~
+<0244> \{\m{B}}ไปกันเถอะ โคโตมิ
+<0245> \{ことみ}เอ่อ... แต่สถานีรถไฟไม่ได้ไปทางนี้นี่จ๊ะ
+<0246> \{\m{B}}เธออยากไปห้องสมุดไม่ใช่เหรอ?
+<0247> \{\m{B}}ฉันชอบเวลาที่ได้อยู่ในห้องสมุดตอนที่มีเธออยู่นะ
+<0248> เธอมองกลับมาที่ฉันด้วยความสับสน
+<0249> รู้สึกเหมือนสีหน้าของเธอหม่นหมองลงไปชั่วพริบตาหนึ่ง
+<0250> \{\m{B}}ดูเธอไม่ค่อยดีใจเท่าไหร่เลยนะ
+<0251> \{ことみ}ไม่ใช่อย่างนั้นหรอกจ้ะ
+<0252> \{ことみ}ฉันเองก็อยากใช้เวลาอยู่ด้วยกันกับเธอในวันนี้เหมือนกันนะจ๊ะ
+<0253> เธอพูดพร้อมกับรอยยิ้มสงวนท่าทีตามปกติ
+<0254> พวกเราเดินเข้ามาในห้องสมุดและได้กลิ่นหอมที่คุ้นเคย
+<0255> พวกเราเพิ่งจะอยู่ที่นี่เมื่อวันศุกร์แท้ๆ แต่กลับรู้สึกเหมือนจากมันมานานแสนนาน
+<0256> โคโตมิถูพื้นและถอดถุงเท้าออก
+<0257> แล้วเธอก็หยิบเบาะรองนั่งประจำตัวออกมาอย่างเป็นธรรมชาติ
+<0258> \{\m{B}}เธอชอบห้องสมุดมากจริงๆ สินะ?
+<0259> \{ことみ}จ้ะ ฉันชอบมากเลย
+<0260> \{ことみ}วันนี้ได้อยู่ท่ามกลางหนังสืออีกครั้ง รู้สึกมีความสุขจังเลย
+<0261> เธอพูดด้วยรอยยิ้มเหมือนอย่างเคย
+<0262> \{\m{B}}แล้วเธอจะเริ่มอ่านหนังสือเลยเหรอ?
+<0263> \{ことみ}จ้ะ
+<0264> เธอยิ้มจนแก้มแทบปริ
+<0265> \{\m{B}}งั้นฉันขอนั่งมองเธอนอนอ่านหนังสือละกันนะ
+<0266> \{ことみ}ได้สิจ๊ะ
+<0267> \{ことみ}เวลาที่คุณ 
+<0268>  คุง คอยมอง ฉันมีความสุขมากเลยนะจ๊ะ...
+<0269> เธอหัวเราะเบาๆ
+<0270> ฉันรู้สึกผิดขึ้นมาลึกๆ ในใจ
+<0271> พอฉันกำลังจะอ้าปากพูดอะไร ท้องก็ดันร้องขึ้นมาซะก่อน
+<0272> \{ことみ}คุณ 
+<0273>  คุง หิวแล้วเหรอจ๊ะ?
+<0274> \{\m{B}}อืม เช้านี้ออกกำลังกายแบบไม่จำเป็นไปเยอะน่ะสิ
+<0275> \{ことみ}งั้นเรามาทานมื้อเที่ยงกันเถอะจ้ะ
+<0276> โคโตมิเริ่มจัดเตรียมของ
+<0277> ฉันนั่งลงรอให้โต๊ะอาหารกลางวันพร้อม
+<0278> \{\m{B}}เอาเถอะ ฉันยอมแบบนี้ก็ได้
+<0279> \{\m{B}}งั้นพวกเราก็ไปด้วยกันหมดนี่แหละ
+<0280> ฉันพึมพำออกมาอย่างยอมรับชะตากรรม
+<0281> ภารกิจล่มสลายตั้งแต่ตอนที่ยัยพวกนี้ตามกลิ่นพวกเราเจอแล้วล่ะ
+<0282> ข้อดีเพียงอย่างเดียวคือโคโตมิดูจะมีความสุขมากจริงๆ ที่ได้เจอทุกคน
+<0283> \{杏}ในที่สุดก็รู้สถานะของตัวเองสักทีนะ
+<0284> \{杏}สำหรับพวกแกสองคนน่ะ มันยังเร็วไปร้อยปีที่จะมาออกเดตด้วยกันย่ะ
+<0285> เคียวทำหน้ากระหยิ่มใจในชัยชนะ
+<0286> \{杏}จริงสิ เดี๋ยวฉันจะสอนวิชาออกเดตให้ตั้งแต่ต้นจนจบเลย
+<0287> \{杏}เข้าใจมั้ย โคโตมิ? ถ้าปฏิเสธล่ะก็ แม่จะจับขยำให้ทั่วตัวเลยคอยดู~
 <0288> \{ことみ}~~~~~~?!
-<0289> *Shake* *Shake* *Shake* *Shake*\shake{3}
-<0290> My date is shaking her head furiously.
-<0291> \{\m{B}}Hold on! Not only are you getting in the way of our date, but you're starting to boss us around too?!
-<0292> \{杏}Oh, you can go home now. I'll take it from here.
-<0293> \{\m{B}}This woman is horrible! Arrrgh!
+<0289> *ส่าย* *ส่าย* *ส่าย* *ส่าย*\shake{3}
+<0290> คู่เดตของฉันส่ายหัวดุ๊กดิ๊กอย่างเอาเป็นเอาตาย
+<0291> \{\m{B}}เดี๋ยวเซ่! นอกจากจะมาขัดจังหวะการเดตแล้ว ยังจะมาทำตัวเป็นเจ้าชีวิตสั่งนู่นสั่งนี่อีกเรอะ?!
+<0292> \{杏}อ้าว นายจะกลับบ้านไปก่อนก็ได้นะ เดี๋ยวฉันดูแลต่อเอง
+<0293> \{\m{B}}ยัยผู้หญิงบ้าคนนี้นี่มันร้ายกาจจริงๆ! โว้ยยยย!
 <0294> .........
 <0295> ......
 <0296> ...
-<0297> \{杏}It's pretty crowded...
-<0298> We came to the usual bustling shopping arcade.
-<0299> \{杏}You look grumpy.
-<0300> \{\m{B}}I was just here yesterday wandering around on my own.
-<0301> \{杏}And how is that my problem?
-<0302> \{杏}Right, Kotomi?
+<0297> \{杏}คนแน่นเอาเรื่องเลยแฮะ...
+<0298> พวกเรามาถึงย่านการค้าอันแสนคึกคักตามปกติ
+<0299> \{杏}ทำไมทำหน้าบอกบุญไม่รับแบบนั้นล่ะ?
+<0300> \{\m{B}}เมื่อวานฉันเพิ่งจะมาเดินเตร็ดเตร่อยู่คนเดียวแถวนี้เองนะเฟ้ย
+<0301> \{杏}แล้วมันเกี่ยวอะไรกับฉันไม่ทราบ?
+<0302> \{杏}เนอะ โคโตมิ?
 <0303> \{ことみ}...
-<0304> Kotomi looks exhausted from the usual crowd and Kyou's excited state.
-<0305> Next to her are Fujibayashi and Furukawa who have resolved to just go with the flow.
-<0306> \{\m{B}}Hey, isn't there a better place we can go...?
-<0307> \{杏}I don't mind going to an amusement park or a movie theater, but can you pay for five people?
-<0308> \{\m{B}}Why do I have to pay for you all?!
-<0309> \{杏}I'm being considerate to you, so shut up.
-<0310> \{\m{B}}And I'm telling you that the parts you're being considerate about don't make any sense!
-<0311> \{杏}Say, isn't everyone hungry?
-<0312> \{\m{B}}Don't ignore me!
-<0313> \{古河}I don't think there are many places where we can eat our lunch boxes...
-<0314> \{椋}O-Onee-chan, maybe we should go somewhere else...
-<0315> \{杏}Hey, look. There's a spot over there.
-<0316> She points at the open terrace of a hamburger shop reserved for weekends and holidays.
-<0317> \{椋}But...
-<0318> \{杏}It's fine. Just go and sit down.
-<0319> After saying that, Kyou goes inside the hamburger shop.
-<0320> \{杏}Sorry for the wait.
-<0321> Three minutes later, Kyou returns with a tray.
-<0322> She quickly places five coffee cups in front of everyone.
-<0323> \{杏}I ordered hot coffees for everyone. You don't mind treating everyone, right?
-<0324> Kyou sits down while saying that.
-<0325> \{\m{B}}So we're just taking a break...
-<0326> I sip the coffee. Hot coffee on an empty stomach is harsh...
-<0327> \{杏}Let's eat.
-<0328> \{\m{B}}Hey!
-<0329> Kyou starts setting up the rice dumplings and sandwiches on the table.
-<0330> \{杏}What's wrong?
-<0331> \{杏}I don't see a sign that says "no outside food or drink."
-<0332> \{\m{B}}Of course they wouldn't put up a sign like that.
-<0333> \{杏}Being sneaky about it would just attract more attention.
-<0334> She lowers her voice for the other members who are not-so-subtly uncomfortable at the situation.
-<0335> \{杏}Listen. This is their new menu.
-<0336> \{杏}The shop specially made these homemade rice dumplings and homemade sandwiches.
-<0337> \{\m{B}}I think you're mistaking "homemade" for something else.
-<0338> \{椋}O-Onee-chan... Onee-chan... behind you...
-<0339> \{杏}Shut your trap!
-<0340> \{椋}But... um... look...
+<0304> โคโตมิดูท่าทางเหนื่อยล้าจากฝูงชนตามปกติและอาการตื่นเต้นเกินเหตุของเคียว
+<0305> ข้างๆ เธอคือฟูจิบายาชิกับฟุรุคาวะที่ทำใจยอมไหลตามน้ำไปแล้ว
+<0306> \{\m{B}}นี่ ไม่มีที่อื่นที่ดีกว่านี้ให้ไปแล้วเหรอ...?
+<0307> \{杏}ฉันไม่เกี่ยงหรอกนะถ้าจะไปสวนสนุกหรือโรงหนังน่ะ แต่นายมีปัญญาจ่ายให้ทั้งห้าคนรึเปล่าล่ะ?
+<0308> \{\m{B}}ทำไมฉันต้องจ่ายให้พวกเธอทุกคนด้วยฟะ?!
+<0309> \{杏}ฉันอุตส่าห์เกรงใจนายนะยะ หุบปากไปเลย
+<0310> \{\m{B}}แล้วฉันก็กำลังบอกอยู่นี่ไงว่าไอ้จุดที่เธอเกรงใจน่ะมันไม่เข้าท่าเอาซะเลย!
+<0311> \{杏}ว่าแต่ ทุกคนไม่หิวกันเหรอ?
+<0312> \{\m{B}}อย่ามาเปลี่ยนเรื่องเฉยๆ นะเฟ้ย!
+<0313> \{古河}แถวนี้คงไม่มีที่ให้นั่งทานข้าวกล่องได้สักเท่าไหร่ด้วยสิคะ...
+<0314> \{椋}พ-พี่คะ บางทีพวกเราน่าจะไปที่อื่นกันดีกว่า...
+<0315> \{杏}นี่ไง ดูสิ ตรงนั้นมีที่ว่างอยู่พอดีเลย
+<0316> เธอชี้ไปที่ระเบียงเปิดโล่งของร้านแฮมเบอร์เกอร์ที่เปิดรับเฉพาะช่วงวันหยุดสุดสัปดาห์
+<0317> \{椋}แต่ว่า...
+<0318> \{杏}เอาน่า ช่างมันเถอะ เข้าไปนั่งกันก่อนเลย
+<0319> พูดจบเคียวก็เดินดุ่มๆ เข้าไปในร้านแฮมเบอร์เกอร์
+<0320> \{杏}ขอโทษที่ให้รอนะ
+<0321> สามนาทีต่อมา เคียวก็กลับมาพร้อมกับถาดอาหาร
+<0322> เธอรีบวางแก้วกาแฟห้าใบลงตรงหน้าทุกคนอย่างรวดเร็ว
+<0323> \{杏}ฉันสั่งกาแฟร้อนมาให้ทุกคนแล้ว นายคงไม่รังเกียจที่จะเลี้ยงทุกคนหรอกเนอะ?
+<0324> เคียวนั่งลงพลางพูดไปด้วย
+<0325> \{\m{B}}สรุปว่าแค่มานั่งพักเหนื่อยสินะ...
+<0326> ฉันจิบกาแฟ กาแฟร้อนในตอนท้องว่างนี่มันบาดคอชะมัด...
+<0327> \{杏}กินกันเถอะ
+<0328> \{\m{B}}เฮ้ย!
+<0329> เคียวเริ่มจัดแจงวางขนมจิมากิกับแซนด์วิชลงบนโต๊ะ
+<0330> \{杏}มีปัญหาอะไรยะ?
+<0331> \{杏}ฉันไม่เห็นป้ายที่เขียนว่า ห้ามนำอาหารและเครื่องดื่มภายนอกเข้ามารับประทาน สักหน่อย
+<0332> \{\m{B}}ก็ใครมันจะไปติดป้ายโจ่งแจ้งแบบนั้นกันเล่า
+<0333> \{杏}ถ้ามัวแต่ทำตัวลับๆ ล่อๆ มันจะยิ่งสะดุดตาน่ะสิ
+<0334> เธอลดเสียงลงเพื่อคุยกับสมาชิกคนอื่นที่เริ่มนั่งกระสับกระส่ายด้วยความอึดอัด
+<0335> \{杏}ฟังนะ นี่คือเมนูใหม่ของทางร้านย่ะ
+<0336> \{杏}ทางร้านภูมิใจนำเสนอขนมจิมากิโฮมเมดกับแซนด์วิชโฮมเมดสูตรพิเศษนี้
+<0337> \{\m{B}}ฉันว่าเธอเข้าใจความหมายของคำว่า โฮมเมด ผิดไปคนละทิศละทางแล้วล่ะ
+<0338> \{椋}พ-พี่คะ... พี่... ข้างหลัง...
+<0339> \{杏}หุบปากไปน่า!
+<0340> \{椋}แต่... เอ่อ... ดูสิคะ...
 <0341> \{店員}...
-<0342> An employee who has come to take the trays away is looking at us with a twitchy smile.
-<0343> \{店員}Um... Ma'am?
-<0344> \{杏}Yes?
-<0345> Kyou answers her briskly.
+<0342> พนักงานที่เดินมาเก็บถาดอาหารกำลังยืนมองพวกเราด้วยรอยยิ้มที่กระตุกเกร็ง
+<0343> \{店員}เอ่อ... คุณลูกค้าคะ?
+<0344> \{杏}มีอะไรเหรอคะ?
+<0345> เคียวตอบกลับไปอย่างฉะฉานทันควัน
 <0346> \{店員}...
 <0347> \{杏}...
-<0348> The employee turns around as if nothing happened and goes back to work.
-<0349> She must be telling herself that she didn't see anything.
-<0350> \{杏}See? Justice prevails.
-<0351> \{\m{B}}She probably thinks you're a weird psycho.
-<0352> \{杏}Oh yeah, I almost forgot.
-<0353> She holds out her palm to me.
-<0354> \{杏}That'll be 945 yen for the five coffees.
-<0355> What a wonderful saleswoman's smile.
-<0356> We're eating handmade rice dumplings and sandwiches on a burger shop's table.
-<0357> The situation leaves a lot to be desired, but everything tastes great.
-<0358> I'm self-conscious at first, but feel a lot better once I start ignoring the surrounding people.
-<0359> We finish eating and I see that Kotomi's starting to get used to this.
-<0360> She's having her usual fun conversation with Furukawa and the others.
-<0361> As I finish my coffee, I think to myself that maybe it's better this way.
-<0362> \{杏}Phew. That was a good meal.
-<0363> \{杏}But we gotta have something sweet to top it off.
-<0364> \{杏}I'm gonna make another order.
-<0365> After saying that selfish statement, the dessert-eating monster goes back into the shop.
-<0366> \{古河}Um, what are we going to do now?
-<0367> Furukawa asks timidly.
-<0368> \{椋}I think we should go our separate ways this afternoon.
-<0369> Fujibayashi secretly agrees now that her sister is away.
-<0370> \{\m{B}}Don't worry about it. This is fun in its own way.
-<0371> \{\m{B}}Right, Kotomi?
-<0372> \{ことみ}Yes.
-<0373> \{ことみ}Being with everyone is fun.
-<0374> I hate to admit it, but that's how she really feels.
-<0375> \{\m{B}}What do you want to do? Is there somewhere you want to go?
-<0376> \{ことみ}Um...
-<0377> \{杏}This is the best time to ask for a present.
-<0378> \{\m{B}}That was fast.
-<0379> \{杏}They had some new stuff, so I bought it. It's your treat so it's okay, right?
-<0380> She passes around five lemon jelly cups to everyone.
-<0381> \{杏}It was 787 yen in all. You can just give me 800 yen.
-<0382> \{\m{B}}You're rounding up?! \p
-<0383> And why is it my treat again?!
-<0384> \{杏}Listen carefully, Kotomi.
-<0385> \{\m{B}}You listen to me!
-<0386> \{杏}The price of the present your boyfriend gives you is directly proportional to his love for you. That's why you have to get him to go as expensive as possible.
-<0387> \{ことみ}Oh, really...
-<0388> \{\m{B}}That's not true! Don't teach her dangerous lies!!
-<0389> \{杏}Oh, you're being shy again.
-<0390> \{\m{B}}Besides, I won't give you presents when it's not even your birthday.
-<0391> \{椋}By the way, when is your birthday, Kotomi-chan?
-<0392> \{ことみ}Um...
-<0393> She glances at me and whispers.
-<0394> \{ことみ}May 13th.
-<0395> \{椋}Oh really. So since today is May 4th...
-<0396> \{古河}It's almost your birthday.
-<0397> Fujibayashi and Furukawa throw me into the grave I dug for myself.
-<0398> \{杏}Then it's set. Let's look for your birthday present this afternoon!
+<0348> พนักงานคนนั้นหันหลังกลับทำเหมือนไม่มีอะไรเกิดขึ้น แล้วเดินไปทำงานต่อ
+<0349> เธอคงกำลังสะกดจิตตัวเองว่าไม่เห็นอะไรทั้งนั้นอยู่แน่ๆ
+<0350> \{杏}เห็นมั้ยล่ะ? ความยุติธรรมย่อมชนะเสมอ
+<0351> \{\m{B}}เขามองว่าเธอเป็นคนสติไม่ดีไปแล้วต่างหากเฟ้ย
+<0352> \{杏}จริงสิ เกือบลืมไปเลย
+<0353> เธอยื่นฝ่ามือมาทางฉัน
+<0354> \{杏}ค่ากาแฟห้าแก้ว ทั้งหมด 945 เยนย่ะ
+<0355> ช่างเป็นรอยยิ้มของพนักงานขายที่งดงามจริงๆ
+<0356> พวกเรานั่งกินขนมจิมากิทำเองกับแซนด์วิชอยู่บนโต๊ะของร้านเบอร์เกอร์
+<0357> แม้สถานการณ์จะดูพิลึกพิลั่นไปหน่อย แต่รสชาติอาหารยอดเยี่ยมมากจริงๆ
+<0358> ตอนแรกฉันก็รู้สึกประหม่าอยู่หรอก แต่พอเริ่มไม่สนใจสายตาคนรอบข้าง ก็รู้สึกสบายใจขึ้นเยอะ
+<0359> พอกินเสร็จ ฉันก็เห็นว่าโคโตมิเริ่มจะคุ้นชินกับบรรยากาศแบบนี้แล้ว
+<0360> เธอกำลังคุยเล่นกับพวกฟุรุคาวะอย่างสนุกสนานตามปกติ
+<0361> ขณะดื่มกาแฟที่เหลือจนหมด ฉันก็คิดในใจว่าบางทีแบบนี้มันอาจจะดีกว่าก็ได้
+<0362> \{杏}ฟู่ อิ่มจังเลย
+<0363> \{杏}แต่มันต้องตบท้ายด้วยของหวานสิถึงจะครบสูตร
+<0364> \{杏}เดี๋ยวฉันไปสั่งเพิ่มก่อนนะ
+<0365> พอประกาศความต้องการอันเอาแต่ใจเสร็จ เจ้าสัตว์ประหลาดกินขนมหวานก็มุ่งหน้ากลับเข้าไปในร้านอีกรอบ
+<0366> \{古河}เอ่อ แล้วหลังจากนี้พวกเราจะทำอะไรกันต่อดีคะ?
+<0367> ฟุรุคาวะเอ่ยถามอย่างกล้าๆ กลัวๆ
+<0368> \{椋}ฉันว่าช่วงบ่ายนี้พวกเราควรแยกย้ายกันดีกว่านะคะ
+<0369> ฟูจิบายาชิแอบเห็นด้วยเงียบๆ ในจังหวะที่พี่สาวไม่อยู่
+<0370> \{\m{B}}ไม่ต้องกังวลไปหรอก แบบนี้มันก็สนุกไปอีกแบบนะ
+<0371> \{\m{B}}เนอะ โคโตมิ?
+<0372> \{ことみ}จ้ะ
+<0373> \{ことみ}ได้อยู่กับทุกคนสนุกมากเลย
+<0374> ถึงจะไม่อยากยอมรับเท่าไหร่ แต่นั่นคือความรู้สึกจริงๆ ของเธอ
+<0375> \{\m{B}}เธออยากทำอะไรล่ะ? มีที่ไหนที่อยากไปไหม?
+<0376> \{ことみ}เอ่อ...
+<0377> \{杏}จังหวะนี้แหละเหมาะที่สุดในการขอของขวัญ
+<0378> \{\m{B}}จะเร็วเกินไปแล้วเฟ้ย
+<0379> \{杏}พอดีเห็นมีของใหม่ออกมาเลยซื้อมาน่ะ นายเป็นคนเลี้ยงก็คงไม่ว่าอะไรเนอะ?
+<0380> เธอแจกจ่ายเยลลี่มะนาวห้าถ้วยให้ทุกคน
+<0381> \{杏}ทั้งหมด 787 เยน นายให้มา 800 เยนถ้วนละกัน
+<0382> \{\m{B}}มีปัดเศษขึ้นด้วยเรอะ?! \p
+<0383> แล้วทำไมฉันต้องเป็นคนเลี้ยงอีกแล้วฟะ?!
+<0384> \{杏}ฟังให้ดีนะ โคโตมิ
+<0385> \{\m{B}}เธอหัดฟังฉันบ้างสิเฟ้ย!
+<0386> \{杏}ราคาของขวัญที่แฟนซื้อให้จะแปรผันตรงกับความรักที่เขามีต่อเธอ เพราะงั้นต้องให้เขาซื้อของที่แพงที่สุดเท่าที่จะทำได้นะยะ
+<0387> \{ことみ}เห จริงเหรอจ๊ะ...
+<0388> \{\m{B}}ไม่จริงสักนิด! อย่าไปสอนเรื่องอันตรายๆ แบบนั้นให้เธอนะเว้ย!!
+<0389> \{杏}แหม ทำเป็นเขินไปได้
+<0390> \{\m{B}}อีกอย่าง ถ้าไม่ใช่วันเกิด ฉันก็ไม่ให้ของขวัญหรอกนะ
+<0391> \{椋}ว่าแต่วันเกิดของโคโตมิชังคือวันไหนเหรอคะ?
+<0392> \{ことみ}เอ่อ...
+<0393> เธอเหลือบมองฉันแล้วกระซิบตอบ
+<0394> \{ことみ}13 พฤษภาคมจ้ะ
+<0395> \{椋}อ๊ะ งั้นเหรอคะ ถ้างั้นวันนี้ก็วันที่ 4 พฤษภาคมแล้ว...
+<0396> \{古河}ใกล้จะถึงวันเกิดแล้วนี่คะ
+<0397> ฟูจิบายาชิกับฟุรุคาวะช่วยกันผลักฉันลงหลุมที่ตัวเองขุดไว้เรียบร้อย
+<0398> \{杏}งั้นก็ตกลงตามนี้ บ่ายนี้พวกเราไปหาของขวัญวันเกิดให้ยัยนี่กันเถอะ!
 <0399> \{\m{B}}...
-<0400> \{\m{B}}Oh, fine...
-<0401> I was hoping to do this alone.
-<0402> \{杏}Did you say something?
-<0403> \{\m{B}}No, it's fine.
-<0404> \{杏}No, it's not fine. Give me 800 yen!
-<0405> She shoves her hand in my face and I have no choice but to give her a 1,000 yen bill.
-<0406> \{杏}Thanks!
-<0407> \{\m{B}}Where's my change?
-<0408> \{杏}You don't get any!
+<0400> \{\m{B}}เออๆ ก็ได้...
+<0401> ฉันอุตส่าห์อยากทำเรื่องนี้ด้วยตัวเองคนเดียวแท้ๆ
+<0402> \{杏}เมื่อกี้แกบ่นอะไรนะ?
+<0403> \{\m{B}}เปล่า ไม่มีอะไร
+<0404> \{杏}ไม่มีอะไรก็เอามาแปดร้อยเยนสิยะ!
+<0405> เธอยื่นมือมาจ่อตรงหน้าฉัน ฉันเลยไม่มีทางเลือกนอกจากควักแบงก์พันส่งให้เธอไป
+<0406> \{杏}ขอบใจ!
+<0407> \{\m{B}}เงินทอนฉันล่ะ?
+<0408> \{杏}ไม่มีทอนย่ะ!
 <0409> \{\m{B}}...
-<0410> She's like a countryside vending machine.
+<0410> ยัยนี่ทำตัวเหมือนตู้ขายของอัตโนมัติตามบ้านนอกชะมัด
 <0411> .........
 <0412> ......
 <0413> ...
-<0414> Furukawa and Fujibayashi seem to enjoy window shopping the most out of all of us.
-<0415> They stop at almost every window and use Kotomi as a model for the choices on display.
-<0416> All I can do is follow behind.
-<0417> \{古河}
-<0418> -san, this outfit is cute.
-<0419> Furukawa points at something as she says that.
-<0420> A trendy mannequin made from planks is wearing a white dress.
-<0421> It has ribbons and frills; a puffy, childish dress.
-<0422> It's the exact opposite of what Kotomi is wearing right now.
-<0423> \{古河}I think it'd look good on her.
-<0424> \{椋}The size is just right, too.
-<0425> \{古河}How is it?
-<0426> \{椋}What do you think?
-<0427> \{\m{B}}Don't gang up on me.
-<0428> I really don't know what to do.
-<0429> Kotomi looks at the dress as if it were a tropical fish in an aquarium.
-<0430> \{\m{B}}What does she think?
+<0414> ดูเหมือนฟุรุคาวะกับฟูจิบายาชิจะสนุกกับการเดินดูของตามตู้กระจกมากที่สุดในบรรดาพวกเรา
+<0415> พวกเธอหยุดดูแทบจะทุกร้าน และจินตนาการให้โคโตมิเป็นหุ่นลองชุดที่โชว์อยู่
+<0416> สิ่งที่ฉันทำได้มีเพียงแค่เดินตามหลังไปเงียบๆ
+<0417> \{古河}คุณ 
+<0418>  ซัง ชุดนี้น่ารักจังเลยนะคะ
+<0419> ฟุรุคาวะชี้ไปที่บางอย่างพลางพูดขึ้นมา
+<0420> หุ่นโชว์เสื้อผ้าสุดอินเทรนด์ที่ทำจากไม้แผ่นสวมชุดเดรสสีขาวอยู่
+<0421> เป็นชุดเดรสฟูฟ่องติดริบบิ้นและระบายลูกไม้สไตล์เด็กผู้หญิง
+<0422> มันตรงกันข้ามกับชุดที่โคโตมิใส่อยู่ตอนนี้อย่างสิ้นเชิง
+<0423> \{古河}ฉันคิดว่าน่าจะเหมาะกับเธอนะคะ
+<0424> \{椋}ขนาดก็ดูพอดีเป๊ะเลยด้วยค่ะ
+<0425> \{古河}เป็นยังไงบ้างคะ?
+<0426> \{椋}คิดว่าไงเหรอคะ?
+<0427> \{\m{B}}อย่าเพิ่งรุมฉันสิเฟ้ย
+<0428> ฉันไม่รู้จะทำตัวยังไงจริงๆ
+<0429> โคโตมิจ้องมองชุดเดรสนั้นราวกับกำลังดูปลาเขตร้อนในพิพิธภัณฑ์สัตว์น้ำ
+<0430> \{\m{B}}แล้วเจ้าตัวว่าไงล่ะ?
 <0431> \{ことみ}??
-<0432> \{ことみ}Um...
-<0433> \{ことみ}I've only been to bookstores around here...
-<0434> \{\m{B}}That information doesn't matter right now.
-<0435> \{椋}Um... is it not good enough?
-<0436> \{\m{B}}That's not what I meant...
-<0437> \{\m{B}}Just looking might not be enough, you know.
-<0438> \{椋}Then why don't we go inside and try it on?
-<0439> \{\m{B}}Hold it right there.
-<0440> That'd be embarrassing. Way too embarrassing.
+<0432> \{ことみ}เอ่อ...
+<0433> \{ことみ}แถวนี้ฉันเคยไปแต่ร้านหนังสือเองนะจ๊ะ...
+<0434> \{\m{B}}ข้อมูลนั้นไม่เกี่ยวกับตอนนี้เลยสักนิด
+<0435> \{椋}เอ่อ... ยังไม่ค่อยถูกใจเหรอคะ?
+<0436> \{\m{B}}ฉันไม่ได้หมายความแบบนั้น...
+<0437> \{\m{B}}แค่ดูเฉยๆ มันอาจจะยังบอกอะไรไม่ได้น่ะ
+<0438> \{椋}งั้นพวกเราเข้าไปลองข้างในกันดีไหมคะ?
+<0439> \{\m{B}}หยุดอยู่ตรงนั้นเลยนะ
+<0440> มันจะน่าอายเกินไปแล้ว น่าอายเกินไปจริงๆ
 <0441> \{ことみ}...
-<0442> The girl next to me is already blushing.
-<0443> \{古河}These shoes are really cute too.
-<0444> I hear Furukawa calling out from a few stores down.
-<0445> Fujibayashi and Kotomi run over to her.
-<0446> I start to follow them, but something on the other side of the street catches my eye.
-<0447> It's a small musical instrument store.
-<0448> There's a shiny violin in the corner of the window.
-<0449> I walk over and take a look at the price tag.
-<0450> "Sale price: 140,000 yen"
+<0442> เด็กสาวข้างๆ ฉันหน้าแดงแจ๋ไปเรียบร้อยแล้ว
+<0443> \{古河}รองเท้าคู่นี้ก็น่ารักมากเหมือนกันนะคะ
+<0444> ฉันได้ยินเสียงฟุรุคาวะตะโกนเรียกมาจากร้านถัดไปสองสามห้อง
+<0445> ฟูจิบายาชิกับโคโตมิรีบวิ่งกรูเข้าไปหาเธอทันที
+<0446> ฉันกำลังจะเดินตามไป แต่สายตาดันเหลือบไปเห็นบางอย่างที่อยู่อีกฝั่งของถนน
+<0447> มันเป็นร้านขายเครื่องดนตรีเล็กๆ ร้านหนึ่ง
+<0448> มีไวโอลินขึ้นเงาวับตัวหนึ่งวางเด่นอยู่ที่มุมกระจกหน้าร้าน
+<0449> ฉันเดินข้ามไปแล้วลองก้มดูป้ายราคา
+<0450>  ราคาพิเศษ: 140,000 เยน 
 <0451> \{\m{B}}...
-<0452> I'll pretend I didn't see that.
-<0453> \{杏}Uh-huh. I get it.
-<0454> Out of nowhere, Kyou is peering over my shoulder.
-<0455> \{\m{B}}What?
-<0456> \{杏}That's expensive, even though it's the same kind of thing she was playing the other day.
-<0457> \{\m{B}}Even if they look the same, this one's probably high class.
-<0458> \{杏}You just don't get it.
-<0459> \{\m{B}}What don't I get?
-<0460> \{杏}Presents aren't about the price.
-<0461> \{\m{B}}I heard the exact opposite thing come out of your mouth earlier.
-<0462> \{杏}That's totally different.
-<0463> She laughs suggestively for some reason.
-<0464> \{杏}Just watch. I'll show you what a real present is.
-<0465> Two hours later.
-<0466> We're out front of an arcade.
-<0467> \{杏}Dammit! It's not budging!
-<0468> \{杏}Hey, Mister! This thing is stuck again! It won't work like this!
-<0469> An arcade employee frantically runs over as he hears the sound of someone banging on the crane game.
-<0470> \{店員}Again?
-<0471> He opens the glass case with a key and resets the position of the stuffed animal.
-<0472> She's aiming for a giant stuffed beagle with a white body and black ears and nose... \p
-<0473> It's over a meter tall.
-<0474> \{椋}No matter how many times I look, it's surprisingly big.
-<0475> \{古河}What do you think of a stuffed animal larger than the real thing?
-<0476> \{\m{B}}Dunno...
-<0477> \{杏}Make it so it's close to falling right off and... 
-<0478> yeah, that's right. That's good.
-<0479> \{店員}There. All done.
-<0480> \{杏}Thanks!
-<0481> After setting the stuffed animal in a super easy spot, the exasperated employee walks away.
-<0482> An audience is gathering in front of the arcade because we've spent so much time at the machine.
-<0483> Are they crazy?
-<0484> It's too big to fit down the chute anyway.
-<0485> That's not a prize. Isn't it just a decoration?
-<0486> Kyou ignores the background chatter and makes a declaration.
-<0487> \{杏}This is my 34th challenge!
-<0488> \{\m{B}}It's faster to just ask them to sell it to you.
-<0489> \{杏}What are you saying?! It wouldn't be a present from the heart that way!
-<0490> \{\m{B}}What you're doing is pretty close to cheating anyway!
-<0491> \{杏}No more excuses! Put the money in!
-<0492> \{\m{B}}Yeah, yeah.
-<0493> *Plink* *Plink*
-<0494> Two of my few remaining 100 yen coins are ruthlessly snatched from my hand.
-<0495> \{杏}Let's go, Club Prez!
-<0496> \{古河}Okaaay!
-<0497> Furukawa lets out a weird shout as she places her fingers on the two buttons.
-<0498> The crane moves.
-<0499> *Vreen*
-<0500> *Vreeeeeeeeeen*
-<0501> *Vreeeeeen*
-<0502> *Slip*
-<0503> \{古河}Sorry. I wasn't even close.
-<0504> Furukawa loses in six seconds.
-<0505> That's a rate of 100 yen per three seconds.
-<0506> It makes me want to cry.
-<0507> \{杏}Ryou, you're next! Get it right!
-<0508> \{椋}I-I'll try!
-<0509> \{杏}Hurry up and put the money in!
-<0510> \{\m{B}}Blah. In for a penny...
-<0511> *Plink* *Plink*
-<0512> *Vreen*
-<0513> *Vreeeeeeeeeen*
-<0514> *Vreeeeeen*
-<0515> *Tug*
-<0516> \{全員}Whoa!
-<0517> The crane catches onto the loop of the product tag.
-<0518> The stuffed animal slowly moves to the prize chute.
-<0519> *Plop*
-<0520> \{全員}Oh...
-<0521> The crane shakes a little and drops the stuffed animal off to the side.
-<0522> \{椋}Awwww... that was so close...
-<0523> \{ことみ}That was very close.
-<0524> \{古河}Big 
-<0525> \ Family...
-<0526> \{杏}Hey! Don't go for that puny local craze!
-<0527> \{杏}Our goal is to get the globally strategic dog from that comic strip named after a legume!
-<0528> \{椋}But...
-<0529> \{古河}The Big 
-<0530> \ Family isn't just a local craze...
-<0531> \{杏}Whatever! Next!
-<0532> \{\m{B}}Sorry to interrupt while you're having fun, Kyou...
-<0533> \{杏}What?
-<0534> \{\m{B}}I'm out of money, so that was the last one.
-<0535> \{杏}Get more change!
-<0536> \{\m{B}}I don't have any more bills or coins.
+<0452> ทำเป็นไม่เห็นละกัน
+<0453> \{杏}ฮั่นแน่ รู้นะคิดอะไรอยู่
+<0454> อยู่ๆ เคียวก็โผล่มาชะโงกหน้าข้ามไหล่ฉัน
+<0455> \{\m{B}}อะไรของเธอ?
+<0456> \{杏}แพงเอาเรื่องเลยนะ ทั้งที่เป็นของประเภทเดียวกับที่ยัยนั่นสีเมื่อวันก่อนแท้ๆ
+<0457> \{\m{B}}ถึงจะดูเหมือนกัน แต่อันนี้น่าจะเป็นของเกรดพรีเมียมล่ะมั้ง
+<0458> \{杏}นายไม่เข้าใจอะไรเลยจริงๆ
+<0459> \{\m{B}}ไม่เข้าใจอะไรฟะ?
+<0460> \{杏}ของขวัญน่ะมันไม่ได้วัดกันที่ราคาหรอกย่ะ
+<0461> \{\m{B}}เมื่อกี้ฉันเพิ่งได้ยินคำพูดตรงกันข้ามหลุดออกมาจากปากเธอเองแท้ๆ นะ
+<0462> \{杏}นั่นมันคนละเรื่องกันย่ะ
+<0463> เธอหัวเราะอย่างมีเลศนัยแปลกๆ
+<0464> \{杏}คอยดูละกัน เดี๋ยวฉันจะแสดงให้เห็นเองว่าของขวัญที่แท้จริงน่ะเป็นยังไง
+<0465> สองชั่วโมงต่อมา
+<0466> พวกเรามายืนอยู่หน้าร้านเกมเซ็นเตอร์
+<0467> \{杏}บ้าเอ๊ย! ไม่ขยับเลยสักนิด!
+<0468> \{杏}นี่ พี่ชาย! เจ้านี่มันติดอีกแล้วนะ! แบบนี้มันจะไปคีบได้ยังไงเล่า!
+<0469> พนักงานร้านเกมรีบวิ่งกระหืดกระหอบมาเมื่อได้ยินเสียงคนทุบตู้คีบตุ๊กตา
+<0470> \{店員}อีกแล้วเหรอครับ?
+<0471> เขาใช้กุญแจไขเปิดตู้กระจกแล้วจัดตำแหน่งตุ๊กตาใหม่
+<0472> สิ่งที่เธอเล็งไว้คือตุ๊กตาสุนัขบีเกิลยักษ์ตัวสีขาวที่มีหูกับจมูกสีดำ... \p
+<0473> ความสูงของมันเกินกว่าหนึ่งเมตรแน่ๆ
+<0474> \{椋}มองกี่ทีก็รู้สึกว่ามันใหญ่จนน่าตกใจจริงๆ นะคะ
+<0475> \{古河}คิดยังไงกับตุ๊กตาที่ตัวใหญ่กว่าของจริงเหรอคะ?
+<0476> \{\m{B}}ไม่รู้สิ...
+<0477> \{杏}จัดให้อยู่ในมุมที่ใกล้จะตกที่สุดเลยนะ แล้วก็... 
+<0478> ใช่ๆ ตรงนั้นแหละ เยี่ยมไปเลย
+<0479> \{店員}เรียบร้อยแล้วครับ
+<0480> \{杏}ขอบใจจ้า!
+<0481> หลังจากจัดตุ๊กตาไว้ในจุดที่คีบง่ายสุดๆ แล้ว พนักงานที่ดูเหนื่อยหน่ายใจก็เดินจากไป
+<0482> เริ่มมีคนมายืนมุงดูหน้าร้านเกมมากขึ้นเรื่อยๆ เพราะพวกเราปักหลักอยู่หน้าตู้นี้นานเกินไปแล้ว
+<0483> พวกนี้บ้ากันไปแล้วรึไง?
+<0484> ยังไงมันก็ตัวใหญ่เกินกว่าจะหล่นลงช่องรับของอยู่ดีไม่ใช่เรอะ
+<0485> นั่นมันไม่ใช่ของรางวัลแล้วมั้ง เอาไว้ตั้งโชว์ชัดๆ
+<0486> เคียวไม่สนใจเสียงซุบซิบข้างหลังแล้วประกาศกร้าว
+<0487> \{杏}นี่คือความท้าทายครั้งที่ 34 ของฉัน!
+<0488> \{\m{B}}ขอซื้อตรงๆ จากร้านเลยยังจะไวกว่าอีกนะ
+<0489> \{杏}พูดอะไรของนายน่ะ?! ทำแบบนั้นมันก็ไม่ใช่ของขวัญที่มาจากใจน่ะสิ!
+<0490> \{\m{B}}แต่ไอ้ที่เธอทำอยู่เนี่ยมันก็แทบจะไม่ต่างอะไรกับการโกงเลยนะเฟ้ย!
+<0491> \{杏}ไม่ต้องมาแก้ตัวเลย! หยอดเหรียญลงไปเดี๋ยวนี้!
+<0492> \{\m{B}}เออๆ รู้แล้วน่า
+<0493> *กริ๊ง* *กริ๊ง*
+<0494> เหรียญ 100 เยนอันน้อยนิดที่เหลืออยู่ของฉันถูกแย่งไปจากมืออย่างไร้ความปรานี
+<0495> \{杏}ลุยเลย ท่านประธานชมรม!
+<0496> \{古河}รับทราบค่า!
+<0497> ฟุรุคาวะส่งเสียงร้องแปลกๆ ออกมาพลางวางนิ้วลงบนปุ่มทั้งสอง
+<0498> เครนเริ่มขยับ
+<0499> *ครืด*
+<0500> *ครืดดดดดดดด*
+<0501> *ครืดดด*
+<0502> *วืด*
+<0503> \{古河}ขอโทษด้วยนะคะ ไม่เฉียดเลยแม้แต่นิดเดียว
+<0504> ฟุรุคาวะแพ้ราบคาบภายในหกวินาที
+<0505> คิดเป็นอัตราเผาผลาญเงิน 100 เยนต่อสามวินาที
+<0506> เห็นแล้วอยากจะร้องไห้ชะมัด
+<0507> \{杏}เรียว คราวนี้ตานายแล้ว! เอาให้โดนนะ!
+<0508> \{椋}จ-จะพยายามค่ะ!
+<0509> \{杏}รีบหยอดเหรียญเร็วเข้าสิยะ!
+<0510> \{\m{B}}โธ่เอ๊ย ถลำมาขนาดนี้แล้วนี่...
+<0511> *กริ๊ง* *กริ๊ง*
+<0512> *ครืด*
+<0513> *ครืดดดดดดดด*
+<0514> *ครืดดด*
+<0515> *กึก*
+<0516> \{全員}ว้าว!
+<0517> ขาเครนเกี่ยวเข้ากับห่วงของป้ายสินค้าได้พอดี
+<0518> ตุ๊กตาตัวยักษ์ค่อยๆ เคลื่อนตัวไปทางช่องรับของอย่างช้าๆ
+<0519> *ตุ้บ*
+<0520> \{全員}อ้าว...
+<0521> เครนสั่นกระตุกเล็กน้อยและทำตุ๊กตาหลุดร่วงลงข้างๆ ช่องรับของ
+<0522> \{椋}โธ่... อีกแค่นิดเดียวแท้ๆ...
+<0523> \{ことみ}เฉียดฉิวมากเลยนะจ๊ะ
+<0524> \{古河}ครอบครัวใหญ่ 
+<0525> \ แท้ๆ...
+<0526> \{杏}นี่! อย่าไปเล็งไอ้ของฮิตเฉพาะกลุ่มแบบนั้นสิยะ!
+<0527> \{杏}เป้าหมายของเราคือหมากลยุทธ์ระดับโลกจากการ์ตูนสี่ช่องที่มีชื่อเป็นพืชตระกูลถั่วต่างหาก!
+<0528> \{椋}แต่ว่า...
+<0529> \{古河}ครอบครัวใหญ่ 
+<0530> \ ไม่ได้เป็นแค่กระแสเฉพาะกลุ่มสักหน่อยนะคะ...
+<0531> \{杏}ช่างเถอะน่า! คนต่อไป!
+<0532> \{\m{B}}ขอโทษที่ขัดจังหวะความสนุกนะ เคียว...
+<0533> \{杏}อะไรอีกล่ะ?
+<0534> \{\m{B}}เงินฉันหมดเกลี้ยงแล้ว นั่นตาเมื่อกี้คือเหรียญสุดท้าย
+<0535> \{杏}ก็ไปแลกเหรียญเพิ่มสิ!
+<0536> \{\m{B}}ไม่มีทั้งแบงก์ทั้งเหรียญติดตัวแล้วเฟ้ย
 <0537> \{杏}...
-<0538> \{\m{B}}Why are you looking at me like that?
-<0539> \{杏}You're a horrible breadwinner.
-<0540> \{\m{B}}Maybe you shouldn't have kept extorting me!
-<0541> \{杏}This calls for desperate measures.
-<0542> She takes out her own wallet and rustles around.
-<0543> \{杏}My last two 100 yen coins.
-<0544> \{\m{B}}Wait, wait, wait. When I gave you that 1,000 yen bill for the 800 yen tab, I thought you said you didn't have any change.
-<0545> \{杏}That was totally different.
+<0538> \{\m{B}}ทำไมต้องมองฉันด้วยสายตาแบบนั้นด้วยฟะ?
+<0539> \{杏}เป็นหัวหน้าครอบครัวที่ไม่ได้เรื่องเอาซะเลย
+<0540> \{\m{B}}ก็ใครล่ะที่คอยรีดไถเงินฉันไม่หยุดน่ะหือ!
+<0541> \{杏}ช่วยไม่ได้ คงต้องใช้มาตรการฉุกเฉินแล้วสิ
+<0542> เธอควักกระเป๋าสตางค์ของตัวเองออกมาค้นดูกุกกัก
+<0543> \{杏}เหรียญ 100 เยนสองเหรียญสุดท้ายของฉัน
+<0544> \{\m{B}}เดี๋ยวๆๆ ตอนที่ฉันให้แบงก์พันค่าอาหารแปดร้อยเยนไป เธอเพิ่งบอกเองไม่ใช่เหรอว่าไม่มีเงินทอนน่ะ
+<0545> \{杏}นั่นมันคนละเรื่องกันย่ะ
 <0546> \{\m{B}}...
-<0547> Logic apparently doesn't mean much here.
-<0548> \{杏}You're the last challenger, Kotomi. Get it!
+<0547> ดูท่าตรรกะคงไม่มีความหมายอะไรแถวนี้จริงๆ
+<0548> \{杏}โคโตมิ ผู้ท้าชิงคนสุดท้ายคือเธอแล้วนะ! คว้ามาให้ได้ล่ะ!
 <0549> \{ことみ}???
-<0550> Question marks pop out of Kotomi as she's suddenly nominated.
-<0551> Speaking of which, Kotomi hasn't even tried this once.
-<0552> Kyou herself firmly asserted that it wouldn't be a present anymore if the recipient did this.
-<0553> However, I get the feeling that the only one who can get us out of this situation is Kotomi.
-<0554> The person in question looks like she's really anticipating the challenge.
-<0555> \{\m{B}}Do you want to give it a shot?
-<0556> Kotomi doesn't answer. She's just staring at the crane game.
-<0557> \{ことみ}This requires an elaborate calculation of the center of gravity.
-<0558> \{ことみ}Because the target's internal density is inconsistent, the calculation becomes more complex.
-<0559> \{ことみ}The natural descent location to aim for will change depending on the load weight of the crane's arm, too.
-<0560> \{ことみ}I also have to take into account the delay of the crane stopping after releasing the button.
-<0561> \{ことみ}Parallax from the controller location must also be considered.
-<0562> \{\m{B}}I don't think you need to do all that.
-<0563> \{ことみ}I'll try to calculate what I have to do to win...
+<0550> เครื่องหมายคำถามลอยฟุ้งออกมาจากหัวโคโตมิเมื่อถูกเสนอชื่อกะทันหัน
+<0551> ว่าไปแล้ว โคโตมิยังไม่ได้ลองเล่นเลยสักตาเดียวนี่นา
+<0552> ทั้งที่เคียวเป็นคนยืนกรานอย่างหนักแน่นเองว่า ถ้าเจ้าของวันเกิดคีบเองมันจะไม่ถือว่าเป็นของขวัญ
+<0553> แต่ถึงอย่างนั้น ฉันก็รู้สึกว่าคนเดียวที่จะพาพวกเราหลุดพ้นจากสถานการณ์นี้ได้คงมีแค่โคโตมิเท่านั้นแหละ
+<0554> แถมเจ้าตัวยังดูมีความกระตือรือร้นและคาดหวังกับความท้าทายนี้เอามากๆ ซะด้วย
+<0555> \{\m{B}}เธออยากลองดูสักตาไหมล่ะ?
+<0556> โคโตมิไม่ตอบ เธอเอาแต่จ้องมองตู้คีบตุ๊กตาตาไม่กะพริบ
+<0557> \{ことみ}นี่จำเป็นต้องคำนวณจุดศูนย์ถ่วงอย่างละเอียดถี่ถ้วนจ้ะ
+<0558> \{ことみ}เนื่องจากความหนาแน่นภายในของเป้าหมายไม่สม่ำเสมอ การคำนวณจึงซับซ้อนยิ่งขึ้น
+<0559> \{ことみ}ตำแหน่งการตกตามธรรมชาติที่จะเล็งก็จะเปลี่ยนไปตามน้ำหนักสัมภาระของแขนเครนด้วยเช่นกันจ้ะ
+<0560> \{ことみ}แล้วก็ต้องคำนวณระยะหน่วงเวลาที่เครนจะหยุดหลังจากปล่อยปุ่มด้วย
+<0561> \{ことみ}พารัลแลกซ์จากตำแหน่งมุมมองแผงควบคุมก็ต้องนำมาพิจารณาด้วยเหมือนกันจ้ะ
+<0562> \{\m{B}}ฉันคิดว่าคงไม่ต้องทำถึงขนาดนั้นหรอกมั้ง
+<0563> \{ことみ}จะลองคำนวณดูนะจ๊ะว่าจะต้องทำยังไงถึงจะชนะได้...
 <0564> \{ことみ}...
 <0565> \{ことみ}......
 <0566> \{ことみ}.........
-<0567> \{ことみ}I've got it.
-<0568> Her confident statement gets the audience murmuring.
-<0569> *Plink* *Plink*
-<0570> Kyou's two 100 yen coins are inserted into the undefeatable machine.
-<0571> \{杏}Go for it, Kotomi!
-<0572> \{椋}Kotomi-chan, you can do it!
-<0573> \{古河}Good luck!
-<0574> The crane moves, carrying the hopes and dreams of everyone with it.
-<0575> *Vreeeeeen*
-<0576> \{ことみ}I have to stop it right here on the x-axis.
-<0577> *Vreeeeeeeeeeeeen*
-<0578> \{ことみ}And right here on the y-axis.
-<0579> After selecting the drop location, the crane automatically descends.
-<0580> *Vreeeeeen*
-<0581> *Slip*
+<0567> \{ことみ}เข้าใจแล้วจ้ะ
+<0568> คำประกาศอันมั่นใจของเธอทำให้ผู้คนที่ยืนมุงเริ่มส่งเสียงพึมพำ
+<0569> *กริ๊ง* *กริ๊ง*
+<0570> เหรียญ 100 เยนสองเหรียญของเคียวถูกหยอดลงไปในเครื่องจักรไร้พ่าย
+<0571> \{杏}เอาเลย โคโตมิ!
+<0572> \{椋}โคโตมิชัง สู้ๆ นะคะ!
+<0573> \{古河}พยายามเข้านะคะ!
+<0574> เครนเคลื่อนตัวไปข้างหน้า พร้อมกับแบกความหวังและความฝันของทุกคนเอาไว้
+<0575> *ครืดดด*
+<0576> \{ことみ}ตรงแกน X ต้องหยุดตรงนี้จ้ะ
+<0577> *ครืดดดดดดดดดด*
+<0578> \{ことみ}และตรงแกน Y ต้องหยุดตรงนี้
+<0579> หลังจากเลือกพิกัดจุดทิ้งเรียบร้อย เครนก็เลื่อนตัวลงมาโดยอัตโนมัติ
+<0580> *ครืดดด*
+<0581> *วืด*
 <0582> \{全員}...
-<0583> \{ことみ}It's very, very hard.
-<0584> The high point of the date has ended.
+<0583> \{ことみ}มันยากมากๆๆๆ เลยล่ะจ้ะ
+<0584> ช่วงไคลแมกซ์ของการเดตสิ้นสุดลงแล้ว
 <0585> .........
 <0586> ......
 <0587> ...
-<0588> The wind has died down quite a bit.
-<0589> The orange sunshine paints the familiar town a different color.
-<0590> We find a small bench, and Kotomi and the others race to sit on it.
-<0591> The bench is practically overflowing. The girls are still enjoying the afterglow of today's events, their hair fluttering from side to side.
-<0592> \{古河}I think there's enough room for you if we bunch up some more, 
-<0593> -san.
-<0594> \{\m{B}}No, I'm fine.
-<0595> I answer with a wry smile and simply lean against a utility pole.
-<0596> I can feel the heat of the whole day radiating from my shirt. All of a sudden, I realize how exhausted I am.
-<0597> Kotomi is still excited from the day's events.
-<0598> Next to her, Furukawa and Fujibayashi are whispering to each other.
-<0599> \{古河}Um, 
-<0600> -san, would you like some ice cream?
-<0601> I look where Furukawa is pointing. An ice cream truck is by the side of the road.
-<0602> There aren't many customers around, so maybe it's past the ice cream rush hour.
-<0603> \{\m{B}}Sure, but I don't have any more money.
-<0604> \{椋}Nagisa-chan and I will treat you because of all the trouble we caused.
-<0605> Fujibayashi joins in the conversation.
-<0606> These two were trying to avoid giving us any trouble the whole day.
-<0607> \{\m{B}}Then sure, if you don't mind.
-<0608> \{古河}Okay. Kotomi-chan, do you like ice cream?
-<0609> \{ことみ}Yes. I love it.
-<0610> \{椋}Then we'll go buy some.
-<0611> They stand up and run off.
-<0612> \{杏}...That dog was glued in there.
-<0613> Kyou is still mulling over what happened at the arcade.
-<0614> \{\m{B}}The arcade guy moved it multiple times at your request. Did I imagine that?
-<0615> \{杏}I'm just saying, I hate that we put so much effort into it and still couldn't get it. Don't you feel the same way?
-<0616> \{\m{B}}It does hurt, considering how much we spent with nothing to show for it.
-<0617> \{\m{B}}What about you?
-<0618> I look down at Kotomi's hair decoration as I ask her.
-<0619> \{ことみ}It's the first time I've played the crane game.
-<0620> \{ことみ}It's much, much harder than I expected.
-<0621> \{杏}Now do you understand that your knowledge and calculations don't matter in the real world?
-<0622> \{ことみ}Yes.
-<0623> She happily agrees for some reason.
-<0624> \{ことみ}I have to practice much, much more.
-<0625> \{\m{B}}And who's going to pay for it?
-<0626> \{杏}Not me.
-<0627> Arms overflowing with soft serves, Furukawa and Fujibayashi return.
-<0628> They're walking as if they might trip at any moment, but they manage to make it back safely.
-<0629> \{古河}Thank you for waiting. Here you go, Kotomi-chan.
-<0630> \{ことみ}Nagisa-chan, thank you.
-<0631> \{椋}I wanted to buy different flavors, but they only had vanilla soft serve left...
-<0632> \{\m{B}}No, it's fine. Thanks.
-<0633> \{杏}Time out!
-<0634> \{\m{B}}What's with you all of a sudden?
-<0635> \{杏}That one's a little bigger.
-<0636> \{\m{B}}Whatever...
-<0637> I trade mine with Kyou's.
-<0638> \{椋}Wow... It's so cold and delicious...
-<0639> \{古河}The texture is a little rough, but the flavor is really strong.
-<0640> \{杏}It's not bad for coming from an ice cream truck.
-<0641> They all express their thoughts as they eat.
-<0642> As for Kotomi... she's staring at me for some reason.
-<0643> \{ことみ}Halfsies.
-<0644> She holds out her half-eaten soft serve to me.
-<0645> \{\m{B}}It's okay. I have my own.
-<0646> \{ことみ}Halfsies?
-<0647> \{\m{B}}You know, doing halfsies with this is really bad in a lot of ways...
-<0648> \{ことみ}Halfsies...
+<0588> ลมเริ่มสงบลงไปมากแล้ว
+<0589> แสงแดดสีส้มยามเย็นย้อมเมืองที่คุ้นตาให้กลายเป็นอีกสีหนึ่ง
+<0590> พวกเราเจอม้านั่งตัวเล็กๆ ตัวหนึ่ง โคโตมิกับพวกสาวๆ พากันวิ่งกรูกันไปนั่ง
+<0591> ม้านั่งแทบจะล้น พวกสาวๆ ยังคงเพลิดเพลินกับความรู้สึกสนุกสนานที่หลงเหลือจากเหตุการณ์ในวันนี้ เส้นผมพลิ้วไหวไปมา
+<0592> \{古河}ถ้าพวกเราขยับเบียดเข้าไปอีกนิด ก็น่าจะมีที่พอให้คุณ 
+<0593>  ซัง นั่งได้อยู่นะคะ
+<0594> \{\m{B}}ไม่เป็นไร ฉันยืนได้
+<0595> ฉันตอบกลับไปด้วยรอยยิ้มเจื่อนๆ แล้วยืนพิงเสาไฟแถวนั้นแทน
+<0596> ฉันรู้สึกได้ถึงความร้อนอบอ้าวตลอดทั้งวันที่แผ่ออกมาจากเสื้อเชิ้ต และอยู่ๆ ก็ตระหนักได้ว่าตัวเองเหนื่อยล้าขนาดไหน
+<0597> โคโตมิยังคงตื่นเต้นกับเหตุการณ์ในวันนี้ไม่หาย
+<0598> ข้างๆ เธอ ฟุรุคาวะกับฟูจิบายาชิกำลังกระซิบกระซาบอะไรบางอย่างกันอยู่
+<0599> \{古河}เอ่อ คุณ 
+<0600>  ซัง อยากทานไอศกรีมไหมคะ?
+<0601> ฉันมองตามที่ฟุรุคาวะชี้ รถขายไอศกรีมคันหนึ่งจอดอยู่ริมถนน
+<0602> ไม่ค่อยมีลูกค้าอยู่แถวนั้นแล้ว คงเลยช่วงพีคของร้านไอศกรีมมาแล้วล่ะมั้ง
+<0603> \{\m{B}}ก็อยากอยู่หรอก แต่ฉันไม่มีเงินเหลือแล้วนี่สิ
+<0604> \{椋}พวกฉันกับนากิสะชังจะเลี้ยงเองค่ะ ชดเชยที่พวกเราสร้างความวุ่นวายให้นะคะ
+<0605> ฟูจิบายาชิร่วมวงสนทนาด้วย
+<0606> สองคนนี้พยายามทำตัวไม่ให้เป็นภาระพวกเรามาตลอดทั้งวันเลย
+<0607> \{\m{B}}งั้นก็ไม่เกรงใจละนะ ขอบใจมาก
+<0608> \{古河}ค่ะ โคโตมิชังชอบไอศกรีมไหมคะ?
+<0609> \{ことみ}จ้ะ ฉันชอบมากเลย
+<0610> \{椋}งั้นพวกเราไปซื้อก่อนนะคะ
+<0611> ทั้งสองคนลุกขึ้นแล้ววิ่งเหยาะๆ ออกไป
+<0612> \{杏}...ไอ้หมาตัวนั้นมันต้องทากาวติดไว้แน่ๆ เลย
+<0613> เคียวยังคงเก็บเรื่องตู้คีบตุ๊กตามานั่งคิดแค้นไม่เลิก
+<0614> \{\m{B}}พนักงานร้านอุตส่าห์มาขยับให้ตั้งหลายรอบตามที่เธอขอ ฉันคงไม่ได้ฝันไปใช่ไหม?
+<0615> \{杏}ฉันแค่จะบอกว่า พยายามทุ่มเทไปตั้งขนาดนั้นแล้วยังไม่ได้เนี่ยมันน่าเจ็บใจจะตายไป นายไม่รู้สึกแบบนั้นบ้างเรอะ?
+<0616> \{\m{B}}มันก็เจ็บใจอยู่หรอก เมื่อคิดถึงเงินที่เสียไปโดยไม่ได้อะไรกลับมาเลยสักนิดเนี่ย
+<0617> \{\m{B}}แล้วเธอล่ะว่าไง?
+<0618> ฉันก้มลงมองเครื่องประดับผมของโคโตมิพลางเอ่ยถามเธอ
+<0619> \{ことみ}เพิ่งเคยเล่นตู้คีบตุ๊กตาเป็นครั้งแรกในชีวิตเลยจ้ะ
+<0620> \{ことみ}มันยากกว่าที่คิดไว้มากๆๆๆ เลยนะจ๊ะ
+<0621> \{杏}เข้าใจแล้วใช่ไหมล่ะว่าในโลกแห่งความเป็นจริงน่ะ ความรู้กับการคำนวณมันช่วยอะไรไม่ได้หรอกย่ะ
+<0622> \{ことみ}จ้ะ
+<0623> เธอพยักหน้าเห็นด้วยอย่างมีความสุขเฉยเลย
+<0624> \{ことみ}ฉันต้องฝึกฝนให้มากกว่านี้มากๆๆๆ แล้วสิ
+<0625> \{\m{B}}แล้วใครจะเป็นคนจ่ายค่าฝึกให้เธอล่ะนั่น?
+<0626> \{杏}ไม่ใช่ฉันแน่ๆ ย่ะ
+<0627> ฟุรุคาวะกับฟูจิบายาชิเดินถือซอฟต์ครีมเต็มสองมือกลับมา
+<0628> พวกเธอเดินตัวเซเหมือนพร้อมจะสะดุดล้มได้ทุกเมื่อ แต่สุดท้ายก็กลับมาถึงได้อย่างปลอดภัย
+<0629> \{古河}ขอโทษที่ให้รอนะคะ นี่จ้ะ โคโตมิชัง
+<0630> \{ことみ}นากิสะชัง ขอบคุณมากนะจ๊ะ
+<0631> \{椋}ใจจริงอยากซื้อหลายๆ รสมาให้ลองนะคะ แต่เหลือแค่รสวนิลาอย่างเดียวแล้ว...
+<0632> \{\m{B}}ไม่เป็นไรหรอก ขอบใจมากนะ
+<0633> \{杏}เวลานอก!
+<0634> \{\m{B}}เป็นบ้าอะไรขึ้นมาอีกล่ะ?
+<0635> \{杏}อันนั้นมันดูใหญ่กว่านิดนึงย่ะ
+<0636> \{\m{B}}ตามใจ...
+<0637> ฉันสลับโคนของฉันกับเคียว
+<0638> \{椋}ว้าว... เย็นฉ่ำแล้วก็อร่อยมากเลยค่ะ...
+<0639> \{古河}เนื้อไอศกรีมอาจจะหยาบไปนิด แต่รสนมเข้มข้นมากเลยนะคะ
+<0640> \{杏}ก็ไม่เลวนะสำหรับไอศกรีมจากรถขายแบบนี้
+<0641> แต่ละคนต่างพากันบอกความรู้สึกขณะที่กินอย่างเอร็ดอร่อย
+<0642> ส่วนโคโตมินั้น... ไม่รู้ทำไมถึงเอาแต่จ้องหน้าฉันตาแป๋ว
+<0643> \{ことみ}คนละครึ่งจ้ะ
+<0644> เธอยื่นซอฟต์ครีมที่กินไปครึ่งหนึ่งมาตรงหน้าฉัน
+<0645> \{\m{B}}ไม่เป็นไรหรอก ฉันมีของฉันแล้ว
+<0646> \{ことみ}คนละครึ่งไงจ๊ะ?
+<0647> \{\m{B}}คือว่านะ การแบ่งไอศกรีมกินคนละครึ่งแบบนี้มันดูไม่ค่อยดีหลายๆ อย่างเลยนะ...
+<0648> \{ことみ}คนละครึ่งสิจ๊ะ...
 <0649> \{\m{B}}...
-<0650> Left with no choice, I quickly take a lick of the cone she's holding out.
+<0650> เมื่อไม่มีทางเลือก ฉันจึงรีบก้มลงไปเลียไอศกรีมโคนนั้นเบาๆ ทีหนึ่ง
 <0651> \{渚＆椋＆杏}...
-<0652> Everyone witnesses it.
-<0653> \{\m{B}}Oh, fine. Say whatever you want.
-<0654> \{古河}Oh...
-<0655> Furukawa suddenly looks up at the sky.
-<0656> I follow suit.
-<0657> There's a contrail.
-<0658> A vast gradation shifting from blue to azure to indigo, something that no one could recreate on a canvas.
-<0659> Puffs of clouds tinted red by the sunset are layered and floating in silence.
-<0660> As if to cut it all in half, a golden belt stretches across it.
-<0661> \{椋}A contrail...
-<0662> \{杏}That's rare.
-<0663> Kyou is looking up, her left hand cupping her face.
-<0664> Furukawa and Fujibayashi stare at the large arc drawn grandly in the sky.
-<0665> \{古河}It's beautiful...
-<0666> \{椋}Yeah...
-<0667> They resemble twin sunflowers so much that I have to hold back my laughter.
-<0668> \{\m{B}}Hey, Kotomi...
-<0669> I return my gaze to Kotomi to talk to her.
-<0670> But Kotomi is the only one not looking at the sky.
-<0671> She's staring at her half-eaten ice cream.
-<0672> \{\m{B}}Kotomi?
-<0673> \{\m{B}}The contrail is beautiful. See?
+<0652> ทุกคนเห็นเหตุการณ์นั้นเต็มสองตา
+<0653> \{\m{B}}เออๆ อยากจะพูดอะไรก็พูดมาเลยเหอะ
+<0654> \{古河}อ๊ะ...
+<0655> จู่ๆ ฟุรุคาวะก็เงยหน้าขึ้นมองท้องฟ้า
+<0656> ฉันเลยมองตามเธอไป
+<0657> มีเมฆหางเครื่องบินลากเป็นทางยาว
+<0658> การไล่เฉดสีอันกว้างใหญ่จากสีฟ้าคราม สู่สีน้ำเงินเข้ม ไปจนถึงสีครามเข้ม เป็นความงดงามที่ไม่มีจิตรกรคนไหนถ่ายทอดลงบนผืนผ้าใบได้
+<0659> ก้อนเมฆที่ย้อมไปด้วยสีแดงชาดยามพระอาทิตย์อัสดง ลอยซ้อนทับกันอยู่อย่างเงียบสงบ
+<0660> ราวกับจะผ่าครึ่งฟากฟ้านั้น แถบสายรุ้งสีทองสายหนึ่งพาดผ่านไปทั่วท้องฟ้า
+<0661> \{椋}เมฆหางเครื่องบิน...
+<0662> \{杏}หาดูได้ยากนะเนี่ย
+<0663> เคียวเงยหน้ามองพลางเอามือซ้ายเท้าคาง
+<0664> ฟุรุคาวะกับฟูจิบายาชิยืนจ้องเส้นโค้งขนาดใหญ่ที่วาดผ่านฟากฟ้าอย่างอลังการ
+<0665> \{古河}สวยจังเลยนะคะ...
+<0666> \{椋}นั่นสิคะ...
+<0667> ท่าทางของทั้งสองคนเหมือนดอกทานตะวันคู่กันจนฉันแทบจะกลั้นขำไว้ไม่อยู่
+<0668> \{\m{B}}นี่ โคโตมิ...
+<0669> ฉันหันกลับมามองโคโตมิเพื่อจะชวนคุย
+<0670> แต่โคโตมิเป็นคนเดียวที่ไม่ได้มองขึ้นไปบนท้องฟ้า
+<0671> เธอกำลังก้มมองไอศกรีมที่กินเหลืออยู่ครึ่งหนึ่งในมือ
+<0672> \{\m{B}}โคโตมิ?
+<0673> \{\m{B}}เมฆหางเครื่องบินสวยมากเลยนะ ดูสิ
 <0674> \{ことみ}...
-<0675> No answer.
-<0676> A sharp pain stabs at my chest.
-<0677> \{\m{B}}Um... \p
-<0678> what do you want for your birthday?
-<0679> Still no answer.
-<0680> I reword the question and ask again.
-<0681> I can see my reflection in Kotomi's dilating pupils.
-<0682> \{ことみ}I'm sure I'll be happy with anything as long as it's from you, 
-<0683> -kun.
-<0684> As twilight draws near, her childish hair decoration quivers.
-<0685> \{\m{B}}But if you had to choose, what would you want the most?
-<0686> \{ことみ}I'm kind of scared to get what I really want.
-<0687> She turns her head and gives me the usual smile.
-<0688> Then she takes a bite of the cone.
-<0689> \{杏}Something doesn't seem right. Are you feeling okay?
-<0690> The keen-eyed Kyou asks right away.
-<0691> \{ことみ}I'm fine.
-<0692> \{杏}I keep telling you not to keep things bottled up.
-<0693> \{ことみ}Um...
-<0694> \{ことみ}I might be a little tired right now.
-<0695> \{杏}I don't blame you. Lots of stuff happened today.
-<0696> \{\m{B}}It sure did, but hearing it from you ticks me off.
-<0697> \{杏}Let's call it a day.
-<0698> \{杏}Ryou, Club Prez...
+<0675> ไม่มีคำตอบ
+<0676> ความเจ็บแปลบแล่นวาบเข้ามาในอกฉัน
+<0677> \{\m{B}}คือว่า... \p
+<0678> วันเกิดปีนี้เธออยากได้อะไรเหรอ?
+<0679> ก็ยังคงไม่มีเสียงตอบรับ
+<0680> ฉันเปลี่ยนคำถามแล้วเอ่ยถามเธออีกครั้ง
+<0681> ฉันมองเห็นเงาสะท้อนของตัวเองในม่านตาที่กำลังขยายกว้างของโคโตมิ
+<0682> \{ことみ}ถ้าเป็นของที่คุณ 
+<0683>  คุง ให้มาล่ะก็ ไม่ว่าอะไรฉันก็ดีใจทั้งนั้นแหละจ้ะ
+<0684> ขณะที่ความมืดสลัวเริ่มคืบคลานเข้ามา เครื่องประดับผมที่ดูไร้เดียงสาของเธอก็สั่นไหวน้อยๆ
+<0685> \{\m{B}}แต่ถ้าให้เลือกจริงๆ สิ่งที่เธออยากได้มากที่สุดคืออะไรล่ะ?
+<0686> \{ことみ}ฉันแอบกลัวนิดหน่อยน่ะจ้ะ ถ้าต้องได้ของที่อยากได้จริงๆ ขึ้นมา
+<0687> เธอหันหน้ามาส่งยิ้มให้ฉันเหมือนอย่างเคย
+<0688> แล้วเธอก็กัดโคนไอศกรีมไปอีกคำ
+<0689> \{杏}ดูท่าทางแปลกๆ นะ เป็นอะไรรึเปล่า?
+<0690> เคียวผู้ตาไวเอ่ยถามขึ้นมาทันที
+<0691> \{ことみ}ไม่เป็นไรจ้ะ
+<0692> \{杏}ฉันบอกตั้งกี่ครั้งแล้วว่าอย่าเก็บเรื่องกลุ้มใจไว้คนเดียวน่ะ
+<0693> \{ことみ}เอ่อ...
+<0694> \{ことみ}ตอนนี้คงแค่เหนื่อยไปหน่อยน่ะจ้ะ
+<0695> \{杏}ก็ไม่แปลกหรอก วันนี้มีเรื่องเกิดขึ้นตั้งเยอะแยะนี่นา
+<0696> \{\m{B}}มันก็จริง แต่พอได้ยินจากปากเธอมันชวนให้หงุดหงิดชะมัด
+<0697> \{杏}งั้นวันนี้พอแค่นี้เถอะ
+<0698> \{杏}เรียว ท่านประธานชมรม...
 <0699> \{椋＆渚}...
-<0700> They're still looking at the contrail.
-<0701> \{杏}Hey! Your ice cream is melting!
-<0702> \{古河}Huh?! Oh! Oh...
-<0703> \{椋}Oh no... I think I got some on my clothes...
-<0704> \{杏}Oh, geez. What am I gonna do with you? Come on, there's a water fountain over there.
-<0705> While taking care of the careless duo, she turns to me.
-<0706> \{杏}We're going home from here. You guys go on, okay?
-<0707> \{\m{B}}Are you sure? We'll walk with you all a bit more.
-<0708> \{杏}You just need to go with Kotomi.
-<0709> She says that matter-of-factly, deciding to be considerate in the end.
-<0710> \{杏}Well Kotomi, see you at school the day after tomorrow.
-<0711> \{ことみ}Yes. Kyou-chan, see you the day after tomorrow.
-<0712> \{古河}Kotomi-chan, 
-<0713> -san, see you the day after tomorrow.
-<0714> \{ことみ}Nagisa-chan, see you the day after tomorrow.
-<0715> \{ことみ}Ryou-chan, see you the day after tomorrow.
-<0716> \{椋}Um... Kotomi-chan, I'm so sorry for today.
-<0717> \{ことみ}No, it was really fun playing with everyone.
-<0718> \{杏}Yeah, yeah. This concludes the fun date!
-<0719> Kyou barks out the order and the five of us split into two groups.
-<0720> \{\m{B}}Kyou...
-<0721> \{杏}Yeah?
-<0722> \{\m{B}}Don't follow us this time.
-<0723> \{杏}Of course not. Bye~
-<0724> She walks away, waving at us without turning around.
-<0725> \{杏}And why are you still eating? It's all melted, so throw it away!
-<0726> \{椋}But I don't want to waste food...
-<0727> \{古河}Yes, and the bottom part is still crunchy...
-<0728> They soon vanish into the crowd of people.
+<0700> ทั้งสองคนยังคงแหงนหน้ามองเมฆหางเครื่องบินอยู่
+<0701> \{杏}นี่! ไอศกรีมละลายหมดแล้วนะยะ!
+<0702> \{古河}เอ๊ะ?! ว้าย! อะ...
+<0703> \{椋}แย่แล้ว... ดูเหมือนจะหยดใส่เสื้อผ้าด้วยค่ะ...
+<0704> \{杏}โธ่เอ๊ย ให้มันได้อย่างนี้สิพวกเธอนี่ มานี่เลย ตรงโน้นมีก๊อกน้ำอยู่
+<0705> ขณะที่คอยดูแลคู่หูจอมซุ่มซ่าม เธอก็หันมาพูดกับฉัน
+<0706> \{杏}พวกเราจะกลับจากตรงนี้เลยนะ พวกนายล่วงหน้าไปก่อนได้เลย
+<0707> \{\m{B}}เอาจริงเหรอ? เดี๋ยวฉันเดินไปส่งด้วยอีกหน่อยก็ได้นะ
+<0708> \{杏}นายแค่ไปส่งโคโตมิคนเดียวก็พอแล้วย่ะ
+<0709> เธอพูดออกมาอย่างเป็นเรื่องธรรมดา สุดท้ายก็ยังอุตส่าห์มีความเกรงอกเกรงใจอยู่เหมือนกัน
+<0710> \{杏}งั้นโคโตมิ เจอกันที่โรงเรียนวันมะรืนนี้นะ
+<0711> \{ことみ}จ้ะ เคียวชัง เจอกันวันมะรืนนี้นะจ๊ะ
+<0712> \{古河}โคโตมิชัง คุณ 
+<0713>  ซัง เจอกันมะรืนนี้นะคะ
+<0714> \{ことみ}นากิสะชัง เจอกันวันมะรืนนี้นะจ๊ะ
+<0715> \{ことみ}เรียวชัง เจอกันวันมะรืนนี้นะจ๊ะ
+<0716> \{椋}เอ่อ... โคโตมิชัง วันนี้ต้องขอโทษจริงๆ นะคะ
+<0717> \{ことみ}ไม่เป็นไรหรอกจ้ะ วันนี้ได้เล่นกับทุกคนสนุกมากๆ เลย
+<0718> \{杏}เอาล่ะๆ การเดตสุดหรรษาจบลงเพียงเท่านี้นะยะ!
+<0719> เคียวออกคำสั่งเสียงใส แล้วพวกเราทั้งห้าคนก็แยกกันเป็นสองกลุ่ม
+<0720> \{\m{B}}เคียว...
+<0721> \{杏}อะไรอีกล่ะ?
+<0722> \{\m{B}}คราวนี้อย่าแอบตามมาอีกล่ะ
+<0723> \{杏}ไม่อยู่แล้วย่ะ บ๊ายบาย~
+<0724> เธอเดินโบกมือลาไปโดยไม่หันกลับมามอง
+<0725> \{杏}แล้วทำไมพวกเธอยังจะกินอยู่อีกล่ะเนี่ย? มันละลายหมดแล้วก็ทิ้งไปสิยะ!
+<0726> \{椋}แต่ฉันไม่อยากทิ้งของกินให้เสียของนี่คะ...
+<0727> \{古河}ใช่ค่ะ แล้วตรงก้นโคนมันยังกรอบอยู่นะคะ...
+<0728> ในไม่ช้าพวกเธอก็กลืนหายไปในฝูงชน
 <0729> \{\m{B}}...
 <0730> \{ことみ}...
-<0731> \{\m{B}}Phew...
-<0732> I'm tired.
-<0733> \{\m{B}}Now then, shall we go?
-<0734> \{ことみ}Yes.
-<0735> Holding the lightened cloth bag, Kotomi nods.
-<0736> We arrive at the usual place without talking much.
-<0737> It's almost nighttime.
-<0738> The light has faded and the darkness grows moment by moment.
-<0739> Her mature black dress seems to blend into the background.
-<0740> We stand there together, neither able to speak nor part ways.
-<0741> As the bustle of the town fades, it's replaced with an empty silence conveyed by the distant autumn.
-<0742> \{\m{B}}Uhh...
-<0743> \{\m{B}}Did you have fun today?
-<0744> \{ことみ}It was very, very fun.
-<0745> A bright smile pierces the twilight.
-<0746> \{ことみ}But...
-<0747> \{\m{B}}But?
-<0748> \{ことみ}No, it's nothing...
-<0749> \{\m{B}}All right.
-<0750> We go silent again. The conversation doesn't lead anywhere.
-<0751> I'm sure we're both tired due to having so much fun.
-<0752> Using my peripheral vision, I steal a glance at Kotomi.
-<0753> She looks cold because of the exposed skin near her shoulders.
-<0754> \{\m{B}}Hey...
-<0755> \{ことみ}Um...
-<0756> We speak at almost the same moment.
-<0757> \{ことみ}Um... go ahead, 
-<0758> -kun.
-<0759> \{\m{B}}Okay...
-<0760> \{\m{B}}If you'd like...
-<0761> It's embarrassing, so I make it quick.
-<0762> \{\m{B}}Do you want to go somewhere tomorrow? Just the two of us, for real this time.
-<0763> As usual, Kotomi tilts her head to the side, looking slightly confused.
-<0764> Then she turns to me again.
-<0765> \{ことみ}I was just about to ask the same thing.
-<0766> \{\m{B}}Then tomorrow... the same time and place as today?
-<0767> \{ことみ}Yes. 10:00 am, right here.
-<0768> \{\m{B}}Oh, and "right here" means "anywhere around this intersection." Wherever it's most comfortable.
+<0731> \{\m{B}}เฮ้อ...
+<0732> เหนื่อยเป็นบ้า
+<0733> \{\m{B}}เอาล่ะ พวกเราไปกันบ้างดีกว่ามั้ย?
+<0734> \{ことみ}จ้ะ
+<0735> โคโตมิถือถุงผ้าที่เบาลงไปมากแล้วพยักหน้ารับ
+<0736> พวกเรามาถึงที่เดิมโดยแทบจะไม่ได้คุยอะไรกันเลย
+<0737> ใกล้จะค่ำแล้ว
+<0738> แสงสว่างเริ่มจางหายไป และความมืดก็โรยตัวหนาแน่นขึ้นทีละนิด
+<0739> ชุดเดรสสีดำที่ดูเป็นผู้ใหญ่ของเธอดูกลมกลืนไปกับบรรยากาศรอบข้าง
+<0740> พวกเรายืนอยู่ด้วยกันตรงนั้น โดยที่ต่างฝ่ายต่างพูดอะไรไม่ออกและยังไม่อยากแยกย้าย
+<0741> เมื่อความวุ่นวายของตัวเมืองจางหายไป ความเงียบงันอันว่างเปล่าราวกับฤดูใบไม้ร่วงที่อยู่ห่างไกลก็เข้ามาแทนที่
+<0742> \{\m{B}}เอ่อ...
+<0743> \{\m{B}}วันนี้สนุกไหม?
+<0744> \{ことみ}สนุกมากๆๆๆ เลยจ้ะ
+<0745> รอยยิ้มสดใสส่องประกายฝ่าความมืดสลัว
+<0746> \{ことみ}แต่ว่า...
+<0747> \{\m{B}}แต่ว่าอะไรเหรอ?
+<0748> \{ことみ}เปล่าจ้ะ ไม่มีอะไรหรอก...
+<0749> \{\m{B}}งั้นเหรอ
+<0750> พวกเราเงียบกันไปอีกครั้ง บทสนทนาไม่ได้นำพาไปสู่ที่ไหนต่อ
+<0751> ฉันมั่นใจว่าพวกเราคงเหนื่อยด้วยกันทั้งคู่จากการเที่ยวเล่นอย่างเต็มที่ในวันนี้
+<0752> ฉันใช้หางตาเหลือบมองโคโตมิ
+<0753> เธอดูน่าจะหนาวเพราะช่วงหัวไหล่ที่เปิดโล่งของชุดเดรส
+<0754> \{\m{B}}นี่...
+<0755> \{ことみ}คือว่า...
+<0756> พวกเราเอ่ยปากขึ้นมาพร้อมกันพอดี
+<0757> \{ことみ}เอ่อ... คุณ 
+<0758>  คุง พูดก่อนสิจ๊ะ
+<0759> \{\m{B}}ก็ได้...
+<0760> \{\m{B}}ถ้าเธอไม่รังเกียจล่ะก็นะ...
+<0761> มันน่าอายชะมัด ฉันเลยรีบพูดให้มันจบๆ ไป
+<0762> \{\m{B}}พรุ่งนี้เธออยากไปไหนด้วยกันอีกไหม? คราวนี้ไปกันแค่สองคนจริงๆ นะ
+<0763> โคโตมิเอียงคอเล็กน้อยอย่างที่ชอบทำ ดูเหมือนจะสับสนนิดๆ
+<0764> แล้วเธอก็หันกลับมามองฉัน
+<0765> \{ことみ}ฉันก็กำลังจะถามแบบนั้นพอดีเลยจ้ะ
+<0766> \{\m{B}}งั้นพรุ่งนี้... เวลาเดิมที่เดิมเหมือนวันนี้นะ?
+<0767> \{ことみ}จ้ะ สิบโมงเช้า ตรงนี้เลยนะ
+<0768> \{\m{B}}อ้อ แล้วที่ว่า ตรงนี้ น่ะ หมายถึง แถวๆ สี่แยกนี้ตรงไหนก็ได้นะ เอาที่ที่ยืนสบายที่สุดนั่นแหละ
 <0769> \{ことみ}?
-<0770> \{\m{B}}Well, I just have to make sure I'm not late.
-<0771> \{ことみ}Um... to tell you the truth...
-<0772> \{ことみ}I was really, really worried this morning.
-<0773> \{ことみ}I thought that if I was even a little off from this location, you wouldn't come...
-<0774> I remember that I was forty minutes late.
-<0775> I'm not Kyou, but making a woman wait is definitely the worst.
-<0776> \{\m{B}}Thank you for waiting for me.
-<0777> I place my right hand on Kotomi's head.
-<0778> \{\m{B}}I'll make sure I'm not late tomorrow, so don't worry.
-<0779> I brush her hair with my hand.
-<0780> \{ことみ}Yes.
-<0781> \{ことみ}I'll be waiting.
-<0782> After a second's hesitation, she gives a relieved smile.
-<0783> \{ことみ}I'll be waiting...
-<0784> She repeats it quietly.
-<0785> A wind blows down the street as if bringing new darkness to us.
-<0786> It's the signal for us to part ways.
-<0787> \{ことみ}
-<0788> -kun, see you tomorrow.
-<0789> \{\m{B}}Yeah. See you tomorrow.
-<0790> I watch the familiar sight as she walks off alone.
-<0791> She's slouching slightly, but she's walking surprisingly fast...
-<0792> Silver stars are already shining in the western sky.
-<0793> \{\m{B}}The first stars of the evening, huh?
-<0794> Kotomi probably won't notice them all the way home.
-<0795> I don't know why I'm thinking about this.
+<0770> \{\m{B}}เอาเป็นว่า คราวนี้ฉันจะระวังไม่ให้มาสายเด็ดขาดก็แล้วกัน
+<0771> \{ことみ}เอ่อ... จะบอกความจริงให้นะจ๊ะ...
+<0772> \{ことみ}เมื่อเช้านี้ฉันกังวลมากๆๆๆ เลยล่ะ
+<0773> \{ことみ}ฉันกลัวว่าถ้าคลาดสายตาหรือยืนห่างจากตรงนี้ไปแค่นิดเดียว เธออาจจะไม่มาน่ะสิ...
+<0774> ฉันนึกขึ้นได้ว่าเมื่อเช้าตัวเองมาสายไปตั้งสี่สิบนาที
+<0775> ถึงฉันจะไม่ใช่เคียว แต่การปล่อยให้ผู้หญิงต้องยืนรอมันเป็นเรื่องที่แย่ที่สุดจริงๆ นั่นแหละ
+<0776> \{\m{B}}ขอบคุณที่ยืนรอฉันนะ
+<0777> ฉันวางมือขวาลงบนศีรษะของโคโตมิ
+<0778> \{\m{B}}พรุ่งนี้ฉันจะไม่มาสายแน่นอน ไม่ต้องกังวลนะ
+<0779> ฉันลูบผมเธอเบาๆ ด้วยมือของฉัน
+<0780> \{ことみ}จ้ะ
+<0781> \{ことみ}ฉันจะรอนะจ๊ะ
+<0782> หลังจากลังเลไปชั่วครู่ เธอก็แย้มยิ้มออกมาอย่างโล่งอก
+<0783> \{ことみ}ฉันจะรอ...
+<0784> เธอเอ่ยทวนคำนั้นซ้ำเบาๆ
+<0785> สายลมพัดผ่านถนนมาราวกับจะพาความมืดมิดชุดใหม่มาสู่พวกเรา
+<0786> มันคือสัญญาณบอกเวลาที่พวกเราต้องแยกย้ายกันกลับบ้าน
+<0787> \{ことみ}คุณ 
+<0788>  คุง เจอกันพรุ่งนี้นะจ๊ะ
+<0789> \{\m{B}}อืม เจอกันพรุ่งนี้นะ
+<0790> ฉันยืนมองแผ่นหลังที่คุ้นตาขณะที่เธอเดินจากไปตามลำพัง
+<0791> เธอเดินหลังค่อมนิดๆ แต่ก้าวเท้าฉับๆ ไวอย่างน่าประหลาดใจ...
+<0792> ดวงดาวสีเงินเริ่มส่องประกายระยิบระยับอยู่บนท้องฟ้าทิศตะวันตกแล้ว
+<0793> \{\m{B}}ดาวดวงแรกของค่ำคืนนี้สินะ
+<0794> โคโตมิคงจะไม่ทันสังเกตเห็นมันไปตลอดทางกลับบ้านแน่ๆ
+<0795> ฉันก็ไม่รู้เหมือนกันว่าทำไมตัวเองถึงคิดแบบนั้นขึ้นมา

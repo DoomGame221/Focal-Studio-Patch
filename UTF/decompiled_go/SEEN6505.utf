@@ -8,364 +8,364 @@
 #character '秋生'
 #character '早苗'
 
-<0000> May 5 (Mon.)
-<0001> The next morning, I'm in a room I'm used to hanging out in.
-<0002> \{春原}*Sigh*
-<0003> \{\m{B}}Welcome back.
-<0004> \{春原}I'm home!
-<0005> \{春原}Whoa, hold on! Someone's here?!
-<0006> \{\m{B}}It's me, idiot. And talk about a delayed reaction.
+<0000> วันที่ 5 พฤษภาคม (จันทร์)
+<0001> เช้าวันต่อมา ฉันมาอยู่ที่ห้องที่ฉันคุ้นเคยกับการแวะมาขลุกอยู่เป็นประจำ
+<0002> \{春原}*เฮ้อ*
+<0003> \{\m{B}}ยินดีต้อนรับกลับนะ
+<0004> \{春原}กลับมาแล้วคร้าบ!
+<0005> \{春原}หวา เดี๋ยวดิ! มีคนอื่นอยู่ในห้องด้วยเรอะ?!
+<0006> \{\m{B}}ฉันเองแหละ ไอ้ทึ่ม ตอบสนองช้าชะมัด
 <0007> \{春原}
 <0008> ...
-<0009> \{春原}I'd believed... that mornings were the one time of day I could count on some peace and quiet...
-<0010> \{春原}When I could eat my breakfast, make myself some coffee, and come back to my room...
-<0011> \{\m{B}}Pour me some coffee too.
-<0012> \{春原}And then I'd be able to sip on my morning joe as I listen to the birds chirp away...
-<0013> \{\m{B}}Again, pour me some!
-<0014> \{春原}I'd thought that these laid-back, easy-going mornings would never end...
-<0015> \{\m{B}}You know what? Just give me yours.
-<0016> I snatch the coffee cup out of Sunohara's hands as he grumbles away.
-<0017> *Siiiip*
-<0018> \{\m{B}}Huh, this is better than I thought it'd be.
+<0009> \{春原}ฉันหลงเชื่อมาตลอดเลยนะ... ว่าช่วงเช้าจะเป็นช่วงเวลาเดียวในแต่ละวัน ที่ฉันจะได้สัมผัสกับความเงียบสงบ...
+<0010> \{春原}ตอนที่ฉันได้กินอาหารเช้า ชงกาแฟดื่ม แล้วกลับเข้ามาในห้อง...
+<0011> \{\m{B}}รินกาแฟให้ฉันด้วยแก้วสิ
+<0012> \{春原}แล้วจากนั้น ฉันก็จะได้จิบกาแฟยามเช้าพลางสดับฟังเสียงนกร้องเจื้อยแจ้ว...
+<0013> \{\m{B}}บอกว่ารินให้มั่งไงเล่า!
+<0014> \{春原}ฉันนึกว่าช่วงเวลาเช้าอันแสนผ่อนคลายสบายอารมณ์แบบนี้จะไม่มีวันสิ้นสุดแท้ ๆ...
+<0015> \{\m{B}}ช่างมันเถอะ เอาแก้วของแกมานี่
+<0016> ฉันแย่งถ้วยกาแฟมาจากมือของสุโนะฮาระที่กำลังบ่นพึมพำไม่หยุด
+<0017> *ซู้ดดด*
+<0018> \{\m{B}}หืม อร่อยกว่าที่คิดไว้แฮะ
 <0019> \{春原}...
 <0020> \{春原}
-<0021> , I'm putting an end to your life right here and right now!!
-<0022> \{\m{B}}Now now, just calm down.
-<0023> \{春原}Give me back my days of peace and quiet!!
-<0024> \{\m{B}}Hey, if you keep yelling like that, then those rugby team guys will...
-<0025> \{声}So it's you making all this noise first thing in the morning?!?!
-<0026> *BAM*\shake{4}
-<0027> The door is kicked open, revealing a threatening-looking man.
-<0028> \{男}Which one of you was it?
-<0029> \{\m{B}}This guy.
-<0030> I quickly thumb at Sunohara.
-<0031> \{男}All right, you're coming with me.
-<0032> \{春原}Ee-Eeek...
-<0033> \{春原}Agh...
-<0034> AAAAAAAAaaaaagh...
-<0035> Sunohara is dragged away from the room.
-<0036> *Chirp* *Tweet*
-<0037> I sip on my coffee while listening to the birds chirp away the morning.
-<0038> It's a quiet morning, actually. Haven't had one of these in a while. Think I'd nearly forgotten what they felt like.
-<0039> \{春原}Oww... So, 
-<0040> ... What brings you here today?
-<0041> Sunohara asks the question as he ices down his swelling cheek with a cold can of juice.
-<0042> He seems to have lost even the will to argue.
-<0043> \{\m{B}}Nothing, really.
-<0044> \{春原}Even on school days, you don't normally wake up this early.
-<0045> \{\m{B}}Same goes for you.
-<0046> \{春原}Oh, I'm not up early. I haven't even slept yet.
-<0047> \{春原}*Yawn*
-<0048> \{春原}In fact, I think I'm at my limit...
-<0049> \{\m{B}}If you're gonna go to sleep, can I have your lunch?
-<0050> \{春原}Umm...
+<0021> \ ฉันจะปลิดชีพแกตรงนี้เดี๋ยวนี้เลย!!
+<0022> \{\m{B}}เอาน่า ๆ ใจเย็นลงก่อนสิ
+<0023> \{春原}เอาวันเวลาอันแสนสงบสุขของฉันคืนมานะโว้ย!!
+<0024> \{\m{B}}เฮ้ย ถ้าแกมัวแต่โวยวายเสียงดังแบบนั้น เดี๋ยวพวกชมรมรักบี้ก็...
+<0025> \{声}ไอ้ตัวที่แหกปากโวยวายแต่เช้าตรู่มันคือแกเองเรอะ?!?!
+<0026> *ตึง*\shake{4}
+<0027> ประตูถูกถีบเปิดออก เผยให้เห็นชายหนุ่มหน้าตาน่ากลัวยืนอยู่
+<0028> \{男}คนไหนวะ?
+<0029> \{\m{B}}หมอนี่ครับ
+<0030> ฉันรีบชี้นิ้วโป้งไปที่สุโนะฮาระทันควัน
+<0031> \{男}ดีมาก ตามฉันมานี่
+<0032> \{春原}จ๊ากกก...
+<0033> \{春原}อั้ก...
+<0034> อ๊ากกกกกกกกกกกกกกก...
+<0035> สุโนะฮาระถูกลากตัวออกไปจากห้อง
+<0036> *จิ๊บ* *จิ๊บ*
+<0037> ฉันจิบกาแฟพลางฟังเสียงนกร้องเจื้อยแจ้วยามเช้า
+<0038> เป็นเช้าที่เงียบสงบดีจริง ๆ ไม่ได้สัมผัสบรรยากาศแบบนี้มานานแล้วแฮะ เกือบจะลืมความรู้สึกนี้ไปแล้วเชียว
+<0039> \{春原}โอ๊ยยย... ว่าแต่นะ 
+<0040> \ วันนี้มีธุระอะไรถึงโผล่หัวมาได้ล่ะ?
+<0041> สุโนะฮาระถามขึ้นพลางเอากระป๋องน้ำผลไม้เย็น ๆ ประคบแก้มที่บวมเป่งของตัวเอง
+<0042> ดูเหมือนเขาจะหมดเรี่ยวแรงแม้แต่จะเถียงด้วยซ้ำ
+<0043> \{\m{B}}ไม่มีอะไรเป็นพิเศษหรอก
+<0044> \{春原}ขนาดวันที่มีเรียน ปรกติแกยังไม่ตื่นเช้าขนาดนี้เลยแท้ ๆ
+<0045> \{\m{B}}แกเองก็เหมือนกันนั่นแหละ
+<0046> \{春原}อ๋อ ฉันไม่ได้ตื่นเช้าหรอกเว้ย แต่ยังไม่ได้นอนเลยต่างหาก
+<0047> \{春原}*หง่าว*
+<0048> \{春原}ความจริง ตอนนี้ฉันแทบจะถึงขีดจำกัดแล้วเนี่ย...
+<0049> \{\m{B}}ถ้าจะนอน ฉันขอกินข้าวกลางวันของแกได้ป่ะ?
+<0050> \{春原}อืม...
 <0051> \{春原}...
-<0052> Sunohara already has his eyes closed.
-<0053> \{\m{B}}Hey, go to sleep after you tell me yes.
+<0052> สุโนะฮาระหลับตาลงเรียบร้อยแล้ว
+<0053> \{\m{B}}เฮ้ย ตอบตกลงก่อนแล้วค่อยหลับสิวะ
 <0054> \{春原}...
-<0055> No reply. 
+<0055> ไม่มีเสียงตอบรับ
 <0056> ......
-<0057> Being alone in a quiet room with another guy makes me feel uncomfortable too.
+<0057> การที่ต้องมานั่งอยู่ในห้องเงียบ ๆ กับผู้ชายอีกคนตามลำพัง มันก็ทำให้รู้สึกอึดอัดอยู่เหมือนกันแฮะ
 <0058> \{\m{B}}...
-<0059> But this is a place where I've already spent so much time before.
-<0060> ...Until I met her.
-<0061> The word "family" conjures up nothing but negative images for me.
-<0062> But how do I explain today, then?
-<0063> The last day of our break...
-<0064> I decided to leave Furukawa's early in the morning by myself so that the family could spend time together without any outsiders around.
-<0065> I decided to be considerate to someone else's family.
-<0066> Even I think my own actions are strange.
-<0067> I want to be with Nagisa.
-<0068> In that case, I should've been with her.
-<0069> I should've acted selfishly, like I always do.
-<0070> But I'm starting to faintly notice something.
-<0071> It's not just Nagisa who I like... I'm starting to like the entire Furukawa family.
-<0072> I never knew a family could be like that.
-<0073> Humans only act according to their self-interests, and families have an unspoken agreement to ignore that fact as they live together.
-<0074> ...That's what I used to think anyhow.
-<0075> But...
-<0076> I feel so calm when I'm with them.
-<0077> I feel like I don't want to leave their side to go anywhere else.
-<0078> How pathetic, really.
-<0079> Me, of all people, affected by family.
+<0059> แต่ที่นี่ ก็เป็นสถานที่ที่ฉันเคยใช้เวลาอยู่ด้วยบ่อยที่สุดมาก่อน
+<0060> ...จนกระทั่งฉันได้พบกับเธอ
+<0061> คำว่า "ครอบครัว" สำหรับฉันแล้ว มันไม่มีภาพลักษณ์ที่ดีเลยสักนิด
+<0062> แต่ถ้าอย่างนั้น แล้ววันนี้ฉันจะอธิบายการกระทำของตัวเองว่ายังไงดีล่ะ?
+<0063> วันสุดท้ายของช่วงวันหยุดยาว...
+<0064> ฉันตัดสินใจออกจากบ้านฟุรุคาวะแต่เช้าตรู่เพียงลำพัง เพื่อให้คนในครอบครัวได้ใช้เวลาร่วมกันโดยไม่มีคนนอกอยู่ขัดคอ
+<0065> ฉันเลือกที่จะเกรงใจครอบครัวของคนอื่น
+<0066> แม้แต่ตัวฉันเองยังรู้สึกว่าการกระทำของตัวเองมันแปลกพิลึก
+<0067> ฉันอยากอยู่กับนางิสะ
+<0068> ถ้าเป็นแบบนั้น ฉันก็ควรจะอยู่กับเธอสิ
+<0069> ฉันควรจะทำตัวเห็นแก่ตัวเหมือนอย่างที่เคยทำมาตลอด
+<0070> แต่ฉันก็เริ่มตระหนักถึงบางสิ่งขึ้นมาอย่างราง ๆ
+<0071> ไม่ใช่แค่นางิสะเท่านั้นที่ฉันชอบ... แต่ฉันเริ่มจะชอบครอบครัวฟุรุคาวะทั้งครอบครัวแล้วต่างหาก
+<0072> ฉันไม่เคยรู้มาก่อนเลยว่า ครอบครัวสามารถเป็นแบบนี้ได้ด้วย
+<0073> มนุษย์เราต่างทำเพื่อผลประโยชน์ของตัวเองทั้งนั้น และครอบครัวก็เป็นแค่ข้อตกลงที่รับรู้กันเงียบ ๆ ว่าจะมองข้ามความจริงข้อนั้นแล้วใช้ชีวิตอยู่ร่วมกัน
+<0074> ...นั่นคือสิ่งที่ฉันเคยคิดมาตลอด
+<0075> แต่ว่า...
+<0076> เวลาที่ฉันอยู่กับพวกเขา ฉันกลับรู้สึกสงบใจอย่างบอกไม่ถูก
+<0077> รู้สึกเหมือนไม่อยากจะจากพวกเขาไปไหนเลย
+<0078> น่าสมเพชตัวเองจริง ๆ
+<0079> คนอย่างฉันเนี่ยนะ จะมารู้สึกหวั่นไหวกับเรื่องครอบครัวแบบนี้
 <0080> \{春原}
-<0081> , what're you smiling at?
-<0082> Sunohara's voice.
-<0083> \{\m{B}}Hunh?
-<0084> \{春原}Is there something fun going on?
-<0085> \{春原}Tell me! I'm bored.
-<0086> \{\m{B}}No, nothing really.
-<0087> \{春原}Tch... Just when I thought that Nagisa had dumped you and you were here to cry on my shoulder...
-<0088> \{\m{B}}Like that would ever happen...
-<0089> \{\m{B}}I'm just here because I ran away.
-<0090> \{\m{B}}I felt like I might get in the way of their familial love.
-<0091> \{春原}Familial love?
-<0092> \{\m{B}}They're having a picnic, and they invited me along even though I'm not part of the family.
-<0093> \{春原}Isn't that because you're Nagisa-chan's boyfriend?
-<0094> \{\m{B}}No, I don't think her parents have figured it out yet.
-<0095> \{春原}Well, even if you're just friends, it's probably all the same to them.
-<0096> \{春原}Don't you think that Nagisa-chan's going to take this pretty hard, though?
-<0097> \{\m{B}}I left her a note. It says that I had something come up, so that they should go on their own.
-<0098> \{春原}Still...
-<0099> \{春原}Won't Nagisa-chan think that you're avoiding her?
-<0100> \{\m{B}}At this point in time?
-<0101> \{\m{B}}I understand how she works, you know.
-<0102> \{春原}I wonder... Are you sure you're not just being conceited?
-<0103> \{\m{B}}Yeah, right. Your jealousy's showing now.
-<0104> \{春原}No, it's not that. Nagisa-chan is always feeling anxious.
-<0105> \{春原}She doesn't have any confidence.
-<0106> \{春原}At least, that's how I see it.
-<0107> \{\m{B}}No. She's become a lot more confident thanks to me. She'll tell you the same thing.
-<0108> \{春原}Right? Exactly.
-<0109> \{\m{B}}Wh... Huh? What're you trying to say...?
-<0110> \{春原}She's more confident now because of you.
-<0111> \{春原}That's because you're by her side, right?
-<0112> \{春原}So what's going to happen when you aren't?
-<0113> \{春原}She might be confident about a lot of things, sure, but...
-<0114> \{春原}The question of how long you'll love her...
-<0115> \{春原}Is the one thing she'll probably never feel confident about.
-<0116> \{春原}I can't explain it in any simpler terms. 
-<0117> \{春原}Then again, if you don't get that, I'm not sure you two are gonna be together for very long.
+<0081> \ แกยิ้มอะไรของแกฟะ?
+<0082> เสียงของสุโนะฮาระดังขึ้น
+<0083> \{\m{B}}หือ?
+<0084> \{春原}มีเรื่องอะไรสนุก ๆ งั้นเหรอ?
+<0085> \{春原}บอกฉันมั่งสิ! ฉันกำลังเบื่ออยู่พอดีเลย
+<0086> \{\m{B}}เปล่า ไม่มีอะไรสักหน่อย
+<0087> \{春原}ชิ... อุตส่าห์นึกว่าโดนนางิสะจังทิ้งมา แล้วกะจะมาซบไหล่ร้องไห้กับฉันซะอีก...
+<0088> \{\m{B}}ใครมันจะไปโดนแบบนั้นกันเล่า...
+<0089> \{\m{B}}ฉันแค่หนีออกมาเฉย ๆ ต่างหาก
+<0090> \{\m{B}}รู้สึกว่าตัวเองอาจจะไปเป็นก้างขวางคอความอบอุ่นในครอบครัวของพวกเขาน่ะ
+<0091> \{春原}ความอบอุ่นในครอบครัว?
+<0092> \{\m{B}}พวกเขากำลังจะไปปิกนิกกัน แล้วก็มาชวนฉันไปด้วย ทั้ง ๆ ที่ฉันไม่ใช่คนในครอบครัวแท้ ๆ
+<0093> \{春原}นั่นก็เพราะแกเป็นแฟนนางิสะจังไม่ใช่รึไง?
+<0094> \{\m{B}}เปล่า พ่อแม่ของเธอยังไม่รู้เรื่องนั้นหรอก
+<0095> \{春原}เอาน่า ถึงจะเป็นแค่เพื่อน สำหรับพวกเขามันก็คงไม่ต่างกันหรอก
+<0096> \{春原}แต่แกไม่คิดบ้างเหรอว่า นางิสะจังจะคิดมากกับเรื่องนี้น่ะ?
+<0097> \{\m{B}}ฉันเขียนโน้ตทิ้งไว้แล้วล่ะ บอกว่ามีธุระด่วนเข้ามา ให้พวกเขาล่วงหน้าไปกันเองเลย
+<0098> \{春原}ถึงงั้นก็เถอะ...
+<0099> \{春原}นางิสะจังจะไม่คิดว่าแกกำลังพยายามหลบหน้าเธออยู่เหรอ?
+<0100> \{\m{B}}มาถึงป่านนี้แล้วเนี่ยนะ?
+<0101> \{\m{B}}ฉันเข้าใจนิสัยใจคอของเธอดีน่า
+<0102> \{春原}จะจริงเหรอ... แน่ใจนะว่าไม่ได้คิดเข้าข้างตัวเองไปเองน่ะ?
+<0103> \{\m{B}}พูดมากน่า อาการขี้อิจฉาของแกมันออกนอกหน้าแล้วนะ
+<0104> \{春原}เปล่า ฉันไม่ได้อิจฉาสักหน่อย แต่นางิสะจังน่ะเป็นพวกขี้กังวลตลอดเวลานะเว้ย
+<0105> \{春原}เธอไม่มีความมั่นใจในตัวเองเลยสักนิด
+<0106> \{春原}อย่างน้อย ในสายตาของฉันก็มองเห็นแบบนั้นแหละ
+<0107> \{\m{B}}ไม่จริงหรอก เพราะมีฉันอยู่ เธอถึงได้มีความมั่นใจขึ้นเยอะแล้วต่างหาก เธอเองก็พูดแบบนั้นเหมือนกัน
+<0108> \{春原}เห็นไหมล่ะ? ใช่เลยล่ะ
+<0109> \{\m{B}}หา... อะไรของแก? หมายความว่าไง...?
+<0110> \{春原}ตอนนี้เธอมีความมั่นใจขึ้นมาได้ ก็เพราะมีแกอยู่ไม่ใช่เหรอ?
+<0111> \{春原}นั่นมันก็เป็นเพราะแกคอยอยู่เคียงข้างเธอไม่ใช่รึไงล่ะ?
+<0112> \{春原}แล้วถ้าวันไหนที่แกไม่ได้อยู่ข้าง ๆ เธอล่ะ มันจะเป็นยังไง?
+<0113> \{春原}เธออาจจะมีความมั่นใจในเรื่องหลาย ๆ เรื่องก็จริง แต่ว่านะ...
+<0114> \{春原}คำถามที่ว่า แกจะรักเธอไปได้นานแค่ไหน...
+<0115> \{春原}มันเป็นเรื่องเดียวที่เธอคงไม่มีวันมั่นใจได้เลยต่างหากล่ะ
+<0116> \{春原}ฉันอธิบายให้เข้าใจง่ายกว่านี้ไม่ได้แล้วนะเนี่ย
+<0117> \{春原}แต่ถ้าแกยังไม่เข้าใจเรื่องแค่นี้ล่ะก็ ฉันก็ไม่แน่ใจเหมือนกันว่าพวกแกสองคนจะคบกันไปได้นานแค่ไหน
 <0118> \{\m{B}}...
-<0119> \{春原}*Yawn* ...Man, I really am about to pass out...
-<0120> \{春原}Can I go to sleep?
-<0121> \{\m{B}}Sure.
-<0122> With his feet still in the 
-<0123> , Sunohara falls on his back.
-<0124> Within moments, I can hear him sleeping.
-<0125> I leave the dorm.
-<0126> ──"But as long as I'm with you, 
-<0127> -kun..."
-<0128> ──"...I feel like I can keep trying."
-<0129> Does that mean...
-<0130> That if I'm not there, she won't be able to...?
-<0131> Were those words her way of clinging on to me?
-<0132> If so, what a reserved way of saying it... Then again, that's exactly how Nagisa is.
-<0133> I see a girl on her own in the park.
-<0134> She has her hands to her chest and is glancing from side to side with an anxious look.
-<0135> I approach her.
-<0136> \{渚}Oh...
-<0137> After a moment of surprise, Nagisa's expression turns into one of relief.
-<0138> \{渚}I was looking for you, 
-<0139> -kun.
-<0140> \{渚}Today's the picnic.
-<0141> \{渚}Had you forgotten?
-<0142> I catch my breath.
-<0143> Then I begin to speak, trying my best to act calm.
-<0144> \{\m{B}}I thought I left you a note... It said that I suddenly remembered something I had to do, so I was going home.
-<0145> \{渚}No... I didn't see that.
-<0146> \{渚}My dad said to go look for you, 
-<0147> -kun.
-<0148> I sigh, then hang my head.
-<0149> \{\m{B}}Dammit, old man...
-<0150> I say the words to the ground.
+<0119> \{春原}*หง่าว* ...ให้ตายสิ ฉันไม่ไหวจะหลับแล้วจริง ๆ...
+<0120> \{春原}ฉันขอนอนก่อนได้ป่ะ?
+<0121> \{\m{B}}เออ เอาสิ
+<0122> ทั้งที่ขาทั้งสองข้างยังสอดอยู่ใน 
+<0123> \ สุโนะฮาระก็ทิ้งตัวนอนหงายไปทั้งอย่างนั้น
+<0124> เพียงชั่วพริบตาเดียว ฉันก็ได้ยินเสียงเขาหลับสนิทไปแล้ว
+<0125> ฉันเดินออกจากหอพัก
+<0126> ──\"แต่ขอแค่มี 
+<0127> \ คุงอยู่ด้วย...\"
+<0128> ──"...ฉันก็รู้สึกว่าตัวเองยังพยายามต่อไปได้ค่ะ"
+<0129> นั่นหมายความว่า...
+<0130> ถ้าไม่มีฉันอยู่ด้วย เธอจะไม่สามารถทำได้งั้นเหรอ...?
+<0131> คำพูดเหล่านั้น เป็นวิธีที่เธอใช้เหนี่ยวรั้งฉันไว้หรือเปล่านะ?
+<0132> ถ้าเป็นแบบนั้นจริง ช่างเป็นการพูดที่เกรงอกเกรงใจอะไรขนาดนี้นะ... แต่ก็นั่นแหละ นางิสะก็เป็นคนแบบนั้นเสมอมา
+<0133> ฉันมองเห็นเด็กสาวคนหนึ่งยืนอยู่ตามลำพังในสวนสาธารณะ
+<0134> เธอกุมมือทั้งสองข้างไว้ที่หน้าอก พลางหันมองซ้ายมองขวาด้วยแววตาเป็นกังวล
+<0135> ฉันเดินเข้าไปหาเธอ
+<0136> \{渚}อ๊ะ...
+<0137> หลังจากประหลาดใจอยู่ครู่หนึ่ง สีหน้าของนางิสะก็เปลี่ยนเป็นโล่งอก
+<0138> \{渚}ฉันตามหาตัวเธออยู่เลยค่ะ 
+<0139> \ คุง
+<0140> \{渚}วันนี้เป็นวันปิกนิกนะคะ
+<0141> \{渚}เธอลืมไปแล้วเหรอคะ?
+<0142> ฉันชะงักหายใจไปชั่วขณะ
+<0143> จากนั้นจึงเริ่มเอ่ยปาก พยายามทำตัวให้ดูสงบนิ่งที่สุด
+<0144> \{\m{B}}ฉันนึกว่าเขียนโน้ตทิ้งไว้แล้วซะอีก... บอกว่านึกขึ้นได้ว่ามีธุระต้องทำ ก็เลยกลับก่อนน่ะ
+<0145> \{渚}ไม่นะคะ... ฉันไม่เห็นเลยค่ะ
+<0146> \{渚}คุณพ่อบอกให้ฉันออกมาตามหา 
+<0147> \ คุงน่ะค่ะ
+<0148> ฉันถอนหายใจแล้วก้มหน้าลง
+<0149> \{\m{B}}ตาแก่บ้าเอ๊ย...
+<0150> ฉันสบถเบา ๆ ลงกับพื้นดิน
 <0151> \{\m{B}}...
-<0152> \{\m{B}}Um... Nagisa...
-<0153> I slowly raise my head.
-<0154> \{\m{B}}Are you...
-<0155> \{渚}Yes?
-<0156> \{\m{B}}Still feeling anxious...?
-<0157> \{渚}About what?
-<0158> \{\m{B}}That I might not like you anymore some day...
-<0159> \{渚}What...?
-<0160> \{渚}No... not at all.
-<0161> She stumbles over her own words.
-<0162> \{渚}I'll... do my best so that you won't hate me.
-<0163> \{\m{B}}"Do your best"...?
-<0164> \{\m{B}}You don't need to give it any kind of special effort...
-<0165> \{渚}Why is that?
-<0166> \{\m{B}}Because I'm not going to stop liking you.
-<0167> \{\m{B}}You can just be the way you are. You don't need to try.
-<0168> \{渚}But I'm worried.
-<0169> \{\m{B}}Listen...
-<0170> \{\m{B}}You must not have any idea how much I like you, do you?
+<0152> \{\m{B}}คือว่า... นางิสะ...
+<0153> ฉันค่อย ๆ เงยหน้าขึ้น
+<0154> \{\m{B}}เธอยัง...
+<0155> \{渚}คะ?
+<0156> \{\m{B}}ยังรู้สึกกังวลอยู่เหรอ...?
+<0157> \{渚}กังวลเรื่องอะไรเหรอคะ?
+<0158> \{\m{B}}เรื่องที่ว่า สักวันหนึ่งฉันอาจจะไม่ได้ชอบเธออีกต่อไปแล้วน่ะ...
+<0159> \{渚}เอ๊ะ...?
+<0160> \{渚}ไม่ค่ะ... ไม่ใช่แบบนั้นสักนิดเลยนะคะ
+<0161> เธอพูดตะกุกตะกักจนลิ้นพันกัน
+<0162> \{渚}ฉันจะ... พยายามทำให้ดีที่สุด เพื่อไม่ให้เธอเกลียดฉันค่ะ
+<0163> \{\m{B}}\"พยายามงั้นเหรอ\"...?
+<0164> \{\m{B}}เธอไม่จำเป็นต้องพยายามทำอะไรเป็นพิเศษเพื่อฉันหรอกนะ...
+<0165> \{渚}ทำไมล่ะคะ?
+<0166> \{\m{B}}ก็เพราะฉันไม่มีวันเลิกชอบเธออยู่แล้วนี่นา
+<0167> \{\m{B}}เธอเป็นตัวของตัวเองแบบนี้ก็พอแล้ว ไม่จำเป็นต้องฝืนพยายามอะไรเลย
+<0168> \{渚}แต่ฉันเป็นห่วงนี่คะ
+<0169> \{\m{B}}ฟังนะ...
+<0170> \{\m{B}}เธอคงไม่รู้เลยสินะว่าฉันชอบเธอมากแค่ไหนน่ะ?
 <0171> \{渚}...
-<0172> \{\m{B}}You like me... right?
-<0173> \{渚}Yes, of course I do.
-<0174> \{\m{B}}But you know...
-<0175> \{\m{B}}I think I like you even more than that.
-<0176> \{渚}Is that... really true?
-<0177> \{\m{B}}Yeah.
-<0178> \{渚}If that was true... then you'd be feeling so many things.
-<0179> \{渚}Your heart would be beating, you'd be happy, you'd be embarrassed...
-<0180> \{渚}But you'd also be uncertain and worried...
-<0181> \{渚}...And in pain...
-<0182> \{渚}It must be hard for you, 
-<0183> -kun...
-<0184> She's talking about herself.
-<0185> It's how SHE'S feeling.
-<0186> It's how SHE feels about me.
-<0187> ...I can't even express how happy that makes me.
-<0188> There's someone in this world who loves me so much that they worry about me.
-<0189> When we're apart. On nights when we're alone. She thinks about me from afar.
-<0190> I exist within another person.
-<0191> I couldn't ask for any greater form of support.
-<0192> It's enough to make me strong.
-<0193> And I love her right back.
-<0194> \{渚}But I don't think it's true.
-<0195> \{\m{B}}Believe me.
-<0196> \{渚}I don't believe it.
-<0197> In that case, I just have to prove it to her.
-<0198> \{\m{B}}...Then let's have a contest.
-<0199> \{渚}How would we do that?
-<0200> \{\m{B}}We'll hold hands.
-<0201> \{渚}Okay.
-<0202> \{\m{B}}We'll grasp each other's hands hard.
-<0203> \{渚}Okay.
-<0204> \{\m{B}}Whoever tries to let go first loses.
-<0205> \{\m{B}}Okay?
-<0206> \{渚}Okay!
-<0207> She gives me an enthusiastic answer and holds her hands out.
-<0208> I grab them.
-<0209> We're in a park on a day off.
-<0210> Around us are families with children, old folks on walks...
-<0211> More and more people show up as time goes by.
-<0212> And we're among them, sitting on a bench, holding hands.
-<0213> This is pretty embarrassing...
-<0214> But if I keep a hold of her like this...
-<0215> She'll feel more confident.
-<0216> She'll worry less.
-<0217> Honestly... I don't really care one bit about this contest.
-<0218> I went out of my way to be considerate and left out early this morning.
-<0219> But I should've been with her like this from the start.
-<0220> I'll do what I feel like doing from now on.
-<0221> That's what's best.
-<0222> \{渚}Oh.
-<0223> Nagisa suddenly makes a noise.
-<0224> \{渚}It's my dad.
-<0225> \{\m{B}}Gah... seriously?
-<0226> Ahead of us, I see her old man swaggering over.
-<0227> \{渚}A formidable enemy.
-<0228> Nagisa holds my hand even tighter.
-<0229> \{秋生}What're you two doing?
-<0230> \{秋生}If you found him, then bring him back to the house... Tch... look at the time already...!
-<0231> \{渚}I'm sorry. We got caught up talking.
-<0232> \{秋生}I guess we can't go far now...
+<0172> \{\m{B}}เธอชอบฉัน... ใช่ไหมล่ะ?
+<0173> \{渚}ค่ะ ชอบสิคะ ชอบแน่นอนอยู่แล้วค่ะ
+<0174> \{\m{B}}แต่ว่านะ...
+<0175> \{\m{B}}ฉันคิดว่าฉันชอบเธอมากกว่านั้นอีกเยอะเลยล่ะ
+<0176> \{渚}เรื่องนั้น... จริงเหรอคะ?
+<0177> \{\m{B}}อื้ม จริงสิ
+<0178> \{渚}ถ้ามันเป็นเรื่องจริงล่ะก็... เธอก็คงจะรู้สึกหลากหลายอย่างมากเลยสินะคะ
+<0179> \{渚}หัวใจจะเต้นแรง มีความสุข เขินอาย...
+<0180> \{渚}แต่ในขณะเดียวกัน ก็จะรู้สึกไม่มั่นคงและเป็นกังวล...
+<0181> \{渚}...แล้วก็ทรมานใจด้วย...
+<0182> \{渚}เธอเองก็คงจะทรมานใจมากเหมือนกันสินะคะ 
+<0183> \ คุง...
+<0184> สิ่งที่เธอพูดมา ทั้งหมดมันคือเรื่องของตัวเธอเองต่างหาก
+<0185> นั่นคือสิ่งที่เธอเองกำลังรู้สึกอยู่
+<0186> นั่นคือความรู้สึกที่เธอมีต่อฉัน
+<0187> ...ฉันไม่อาจบรรยายได้เลยว่ามันทำให้ฉันมีความสุขมากแค่ไหน
+<0188> มีคนในโลกใบนี้ที่รักฉันมาก จนถึงขนาดต้องคอยกระวนกระวายใจเพราะฉัน
+<0189> แม้ในเวลาที่เราอยู่ห่างกัน ในค่ำคืนที่ต้องอยู่ตามลำพัง เธอก็ยังคงเฝ้าคิดถึงฉันอยู่จากแดนไกล
+<0190> ฉันมีตัวตนอยู่ภายในหัวใจของคนอื่น
+<0191> ฉันไม่อาจเรียกร้องสิ่งค้ำจุนจิตใจใดที่ยิ่งใหญ่ไปกว่านี้ได้อีกแล้ว
+<0192> สิ่งนี้มันมากพอที่จะทำให้ฉันเข้มแข็งขึ้นมาได้
+<0193> และฉันเองก็รักเธอตอบกลับไปหมดทั้งหัวใจเช่นกัน
+<0194> \{渚}แต่ฉันคิดว่ามันไม่จริงหรอกค่ะ
+<0195> \{\m{B}}เชื่อฉันสิ
+<0196> \{渚}ฉันไม่เชื่อหรอกค่ะ
+<0197> ถ้าอย่างนั้น ฉันก็คงต้องพิสูจน์ให้เธอเห็นแล้วล่ะ
+<0198> \{\m{B}}...งั้นเรามาประลองกันไหมล่ะ
+<0199> \{渚}ประลองยังไงเหรอคะ?
+<0200> \{\m{B}}พวกเราจะจับมือกัน
+<0201> \{渚}ค่ะ
+<0202> \{\m{B}}พวกเราจะบีบมือของกันและกันไว้แน่น ๆ
+<0203> \{渚}ค่ะ
+<0204> \{\m{B}}ใครที่ยอมปล่อยมือก่อน เป็นฝ่ายแพ้
+<0205> \{\m{B}}ตกลงไหม?
+<0206> \{渚}ตกลงค่ะ!
+<0207> เธอขานรับอย่างกระตือรือร้นและยื่นมือทั้งสองข้างออกมาข้างหน้า
+<0208> ฉันกุมมือคู่นั้นไว้
+<0209> พวกเราอยู่ในสวนสาธารณะในวันหยุด
+<0210> รอบตัวพวกเรามีทั้งครอบครัวที่พาลูกหลานมาเที่ยว คนแก่ที่ออกมาเดินเล่น...
+<0211> เมื่อเวลาผ่านไป ผู้คนก็เริ่มทยอยกันมามากขึ้นเรื่อย ๆ
+<0212> และท่ามกลางผู้คนเหล่านั้น พวกเราก็นั่งอยู่บนม้านั่งพลางจับมือกันไว้แน่น
+<0213> มันค่อนข้างจะน่าอายอยู่เหมือนกันแฮะ...
+<0214> แต่ถ้าฉันจับมือเธอไว้แบบนี้ต่อไป...
+<0215> เธอจะรู้สึกมั่นใจในตัวเองมากขึ้น
+<0216> เธอจะได้ไม่ต้องคอยกังวลอีก
+<0217> พูดตรง ๆ... ฉันไม่ได้สนเรื่องผลแพ้ชนะของการประลองนี้เลยแม้แต่น้อย
+<0218> ฉันอุตส่าห์เกรงอกเกรงใจจนยอมเดินออกมาแต่เช้าตรู่แท้ ๆ
+<0219> แต่ความจริงแล้ว ฉันควรจะอยู่เคียงข้างเธอแบบนี้มาตั้งแต่แรกแล้วต่างหาก
+<0220> ต่อจากนี้ไป ฉันจะทำตามที่ใจฉันอยากทำ
+<0221> แบบนั้นแหละคือสิ่งที่ดีที่สุด
+<0222> \{渚}อ๊ะ
+<0223> จู่ ๆ นางิสะก็ส่งเสียงขึ้นมา
+<0224> \{渚}คุณพ่อมาค่ะ
+<0225> \{\m{B}}หา... เอาจริงดิ?
+<0226> เบื้องหน้าของพวกเรา ฉันเห็นตาแก่กำลังเดินอาด ๆ เข้ามาหา
+<0227> \{渚}ศัตรูตัวฉกาจมาแล้วค่ะ
+<0228> นางิสะยิ่งบีบมือฉันแน่นขึ้นไปอีก
+<0229> \{秋生}พวกแกสองคนกำลังทำอะไรกันอยู่วะ?
+<0230> \{秋生}ถ้าหาตัวมันเจอแล้วก็พามันกลับบ้านสิวะ... ชิ... ดูเวลาก่อนสิป่านนี้แล้วเนี่ย...!
+<0231> \{渚}ขอโทษค่ะ พอดีพวกเราคุยกันเพลินไปหน่อย
+<0232> \{秋生}แบบนี้ก็คงไปไหนไกลไม่ได้แล้วล่ะสิเนี่ย...
 <0233> \{秋生}...
-<0234> He gives me a piercing glare.
-<0235> \{\m{B}}E-Er... I feel bad about this, I really do...
-<0236> The old man grabs both of our arms...
-<0237> \{秋生}Hmph!
-<0238> ...And yanks them apart.
-<0239> \{渚}Oh...
-<0240> \{\m{B}}What're you doing?!
-<0241> I feel something hard being plopped into my hands instead.
-<0242> It's the handle of a baseball bat.
-<0243> \{秋生}We can't go on the picnic because of you, so this is payback.
-<0244> \{秋生}You're playing baseball with me.
-<0245> \{\m{B}}Baseball?
-<0246> \{秋生}Yep, now let me gather up the brats.
-<0247> He swaggers off just the way he came.
-<0248> \{渚}It's my dad's hobby.
-<0249> \{\m{B}}Hunh?
-<0250> \{渚}He likes to play baseball with the kids in the neighborhood.
-<0251> \{\m{B}}Against kids...?
-<0252> \{渚}Yes. Dad is really popular with them, in fact.
-<0253> \{\m{B}}Is that so...
-<0254> \{\m{B}}Yeah... I'd heard before.
-<0255> \{渚}And, um... What about our contest...?
-<0256> \{\m{B}}It's a tie.
-<0257> \{渚}So we like each other about the same amount?
-<0258> \{\m{B}}I guess so...
-<0259> \{渚}I'm kind of glad to hear that, actually.
-<0260> \{\m{B}}Yeah.
-<0261> \{渚}We're both feeling equally happy and equally pained.
-<0262> She sounds truly delighted when she says it.
-<0263> It makes me feel the same way.
-<0264> \{渚}...Ehehe.
-<0265> I have a feeling we're going to keep working hard so as not to lose to the other.
-<0266> We'll each be doing everything we can to make sure the other can still love us.
-<0267> I have a feeling that this is a great way for a relationship to be.
-<0268> \{声}Here you two go.
-<0269> I hear a voice from below us.
-<0270> \{\m{B}}Gah... Sanae-san...
-<0271> I look down to see Sanae-san sitting on top of a picnic blanket she had put out.
-<0272> Not only that, she's brought a treasure chest of boxed lunches...
-<0273> \{\m{B}}So we're having our picnic here...?
-<0274> \{早苗}That's right!
-<0275> \{渚}I helped make these too, 
-<0276> -kun. I want you to try eating one.
-<0277> \{渚}Do you like your rolled omelettes to be sweet?
-<0278> \{\m{B}}Uh, yeah...
-<0279> She pulls my arm down to sit.
-<0280> \{早苗}Please make yourself at home.
-<0281> \{\m{B}}It's kind of hard for me to relax, considering how much we stand out...
-<0282> \{早苗}You'll get used to it quickly.
-<0283> \{\m{B}}Is that so...
-<0284> She pours tea into the cup sitting in front of me.
-<0285> Farther away, the old man is playing rock-paper-scissors with some kids.
-<0286> It seems like they have enough players, so he doesn't bother asking me to play after all.
-<0287> I'm no good at baseball, anyway.
-<0288> \{\m{B}}(Ah... How do I put it...)
-<0289> \{\m{B}}(This really takes me back...)
-<0290> I'd forgotten what the world looks like from down here.
-<0291> The weeds sprouting from the ground cover the world around me like a lawn.
-<0292> The kids trampling them underfoot look huge.
-<0293> I rest my hands behind my back and look up, only to see the silhouette of an airplane high in the sky.
-<0294> \{\m{B}}(Man, this feels... really good.)
-<0295> I stare at the sky through squinted eyes.
-<0296> As I do, I end up holding Nagisa's hand without realizing it.
-<0297> \{渚}Are we going to start our contest again?
-<0298> \{\m{B}}This doesn't have anything to do with any contest...
-<0299> I just feel like holding her hand.
-<0300> \{渚}Okay...
-<0301> Nagisa brings her body close to mine.
-<0302> The old man is standing in the batter's box. 
-<0303> Sanae-san is loudly cheering for him.
-<0304> We sit behind her, as if hiding...
-<0305> ...while we have our first kiss.
-<0306> Midnight rolls around. Just as I lay out my futon...
-<0307> \{秋生}Yo, you still awake?
-<0308> The old man peeks his head in through my half-opened door.
-<0309> \{\m{B}}Yeah, but I was just about to head to bed.
-<0310> \{秋生}In that case, I'll help you out. So come with me.
-<0311> \{\m{B}}Hunh?
-<0312> \{秋生}You're looking for something, aren't you?
-<0313> \{\m{B}}Oh, right.
-<0314> \{秋生}Be quiet when you walk. It's bad news if Nagisa wakes up...
-<0315> \{\m{B}}Okay...
-<0316> \{秋生}Don't complain to me if we can't find it.
-<0317> \{\m{B}}I won't. I don't have my hopes up, to begin with.
-<0318> \{秋生}Tch... I still don't get why you're looking for this, though.
-<0319> \{\m{B}}For what?
-<0320> \{秋生}The potty that Nagisa used when she was little, right?
-<0321> \{\m{B}}No, that's not what I'm looking for...
-<0322> \{秋生}You were tearing up the place looking for that thing!
-<0323> \{\m{B}}I'm not looking for it! I thought we were just calling it "Codename: Potty" despite what I'm actually looking for!
-<0324> \{秋生}What do you mean? That doesn't make any sense! If it's "Codename: Potty," then of course you'd be looking for a potty!
-<0325> \{\m{B}}It's a CODE name!
-<0326> \{秋生}Whaa? A codename?! What's that supposed to mean? Are you making fun of me, kid?!
-<0327> \{\m{B}}You're the one who named it that, old man!
-<0328> \{秋生}You're really going to piss me off at this rate, punk!!!
-<0329> \{声}It's late at night, boys. Please keep your voices down, okay?
-<0330> Sanae-san's words float to our ears.
-<0331> \{秋生}Be quiet, stupid! You'll wake Nagisa up.
-<0332> \{\m{B}}You're one to talk...
-<0333> It'd be a miracle if she didn't wake up after all of that.
-<0334> The old man walks down the hallway in a meaningless tiptoe.
-<0335> I follow after him.
-<0336> \{秋生}Phew. We're here.
-<0337> \{秋生}Time to put Codename: Potty into action!
-<0338> He seems to have remembered giving this plan its codename.
-<0339> \{\m{B}}Just so we're clear, I'm not looking for a toddler toilet.
-<0340> \{秋生}Wait, really?
-<0341> \{\m{B}}I told you earlier. There's a story that Nagisa heard when she was little that she barely remembers.
-<0342> \{\m{B}}There's a chance that it's in a book somewhere, so that's what I'm looking for.
-<0343> \{秋生}A book...? I've got a lot of books. That's gonna be annoying.
-<0344> \{秋生}I wouldn't say I have ten thousand books, but I probably have nearly a thousand.
-<0345> \{\m{B}}A thousand what?
-<0346> \{秋生}Porno magazines.
+<0234> ตาแก่ส่งสายตาจ้องเขม็งมาที่ฉันอย่างดุดัน
+<0235> \{\m{B}}ค-คือว่า... ผมรู้สึกผิดจริง ๆ นะครับ ขอโทษจริง ๆ...
+<0236> ตาแก่คว้าแขนของพวกเราทั้งสองคน...
+<0237> \{秋生}ฮึ่ม!
+<0238> ...แล้วดึงแยกออกจากกันทันควัน
+<0239> \{渚}อ๊ะ...
+<0240> \{\m{B}}ทำอะไรเนี่ย?!
+<0241> ฉันรู้สึกว่ามีของแข็งบางอย่างถูกยัดเข้ามาในมือของฉันแทน
+<0242> มันคือด้ามจับของไม้เบสบอล
+<0243> \{秋生}เพราะแกทำให้พวกเราอดไปปิกนิก นี่คือการเอาคืนเว้ย
+<0244> \{秋生}แกต้องมาเล่นเบสบอลกับข้า
+<0245> \{\m{B}}เบสบอลเหรอครับ?
+<0246> \{秋生}เออสิวะ เดี๋ยวข้าขอไปต้อนพวกเด็ก ๆ มาก่อน
+<0247> ตาแก่เดินอาด ๆ กลับไปทางเดิมที่เพิ่งเดินมา
+<0248> \{渚}มันเป็นงานอดิเรกของคุณพ่อน่ะค่ะ
+<0249> \{\m{B}}หา?
+<0250> \{渚}เขาชอบเล่นเบสบอลกับพวกเด็ก ๆ แถวบ้านน่ะค่ะ
+<0251> \{\m{B}}แข่งกับพวกเด็ก ๆ เนี่ยนะ...?
+<0252> \{渚}ค่ะ คุณพ่อเป็นที่นิยมในหมู่เด็ก ๆ มากเลยล่ะค่ะ
+<0253> \{\m{B}}งั้นเหรอ...
+<0254> \{\m{B}}อื้ม... ฉันเคยได้ยินมาบ้างแล้วล่ะ
+<0255> \{渚}แล้วก็ เอ่อ... เรื่องการประลองของพวกเราล่ะคะ...?
+<0256> \{\m{B}}เสมอกันน่ะ
+<0257> \{渚}งั้นก็แสดงว่า พวกเราชอบกันมากพอ ๆ กันสินะคะ?
+<0258> \{\m{B}}ก็คงงั้นมั้ง...
+<0259> \{渚}พอได้ยินแบบนั้นแล้ว ฉันก็แอบดีใจเหมือนกันนะคะเนี่ย
+<0260> \{\m{B}}อื้ม
+<0261> \{渚}พวกเราต่างมีความสุขพอ ๆ กัน แล้วก็ทรมานใจพอ ๆ กันเลยนะคะ
+<0262> น้ำเสียงของเธอดูดีอกดีใจอย่างแท้จริงตอนที่พูดประโยคนั้นออกมา
+<0263> มันทำให้ฉันพลอยรู้สึกแบบเดียวกันไปด้วย
+<0264> \{渚}...เอะเฮะ
+<0265> ฉันมีความรู้สึกว่าพวกเราคงจะต้องพยายามอย่างเต็มที่ต่อไป เพื่อที่จะไม่ยอมแพ้ให้อีกฝ่าย
+<0266> พวกเราต่างจะทำทุกวิถีทางเพื่อให้อีกฝ่ายยังคงรักเราต่อไปได้
+<0267> ฉันรู้สึกว่าความสัมพันธ์แบบนี้แหละคือสิ่งที่ดีจริง ๆ
+<0268> \{声}นี่จ้า ทั้งสองคน
+<0269> ฉันได้ยินเสียงดังขึ้นมาจากข้างใต้พวกเรา
+<0270> \{\m{B}}หวา... คุณซานาเอะ...
+<0271> ฉันก้มมองลงไป เห็นคุณซานาเอะกำลังนั่งอยู่บนเสื่อปิกนิกที่เธอปูเอาไว้
+<0272> ยิ่งไปกว่านั้น เธอยังนำกล่องข้าวเบนโตะขนาดยักษ์มาราวกับหีบสมบัติอีกด้วย...
+<0273> \{\m{B}}นี่พวกเราจะปิกนิกกันตรงนี้เหรอครับ...?
+<0274> \{早苗}ถูกต้องแล้วจ้ะ!
+<0275> \{渚}ฉันก็ช่วยทำด้วยเหมือนกันนะคะ 
+<0276> \ คุง อยากให้เธอลองชิมดูจังค่ะ
+<0277> \{渚}เธอชอบไข่ม้วนรสหวานไหมคะ?
+<0278> \{\m{B}}เอ่อ อื้ม...
+<0279> เธอดึงแขนฉันให้นั่งลงข้าง ๆ
+<0280> \{早苗}ตามสบายเลยนะจ๊ะ ไม่ต้องเกรงใจ
+<0281> \{\m{B}}มันค่อนข้างยากที่จะทำตัวตามสบายนะครับ ในเมื่อพวกเราเด่นสะดุดตาขนาดนี้...
+<0282> \{早苗}เดี๋ยวก็ชินไปเองจ้ะ
+<0283> \{\m{B}}งั้นเหรอครับ...
+<0284> เธอรินน้ำชาใส่ถ้วยที่วางอยู่ตรงหน้าฉัน
+<0285> ห่างออกไป ตาแก่กำลังเป่ายิ้งฉุบอยู่กับพวกเด็ก ๆ
+<0286> ดูเหมือนว่าฝั่งนั้นจะมีคนเล่นครบแล้ว เขาก็เลยไม่คิดจะเรียกฉันไปเล่นด้วยจริง ๆ
+<0287> ยังไงซะ ฉันก็เล่นเบสบอลไม่เก่งอยู่แล้วด้วย
+<0288> \{\m{B}}(อ่า... จะพูดยังไงดีนะ...)
+<0289> \{\m{B}}(มันชวนให้หวนนึกถึงอดีตจริง ๆ เลย...)
+<0290> ฉันเกือบลืมไปแล้วว่าทิวทัศน์ของโลกที่มองจากพื้นราบแบบนี้มันเป็นยังไง
+<0291> วัชพืชที่ผุดขึ้นมาจากพื้นดินปกคลุมโลกเบื้องล่างนี้ไว้ราวกับสนามหญ้า
+<0292> พวกเด็ก ๆ ที่วิ่งเหยียบย่ำพวกมันดูตัวใหญ่โตเหลือเกิน
+<0293> ฉันเอามือเท้าไปข้างหลังแล้วแหงนหน้ามองฟ้า ก็เห็นเพียงเงาของเครื่องบินลำหนึ่งบินอยู่สูงลิบ
+<0294> \{\m{B}}(ให้ตายสิ มันรู้สึก... ดีจริง ๆ เลยแฮะ)
+<0295> ฉันหรี่ตามองท้องฟ้าอันกว้างใหญ่
+<0296> ในขณะที่ทำเช่นนั้น ฉันก็เผลอไปกุมมือนางิสะไว้โดยไม่รู้ตัว
+<0297> \{渚}พวกเราจะเริ่มการประลองกันใหม่อีกรอบเหรอคะ?
+<0298> \{\m{B}}เรื่องนี้ไม่เกี่ยวกับผลการประลองอะไรหรอก...
+<0299> ฉันแค่อยากจับมือเธอไว้เฉย ๆ เท่านั้นเอง
+<0300> \{渚}ค่ะ...
+<0301> นางิสะขยับตัวเข้ามาแนบชิดกับฉัน
+<0302> ตาแก่กำลังยืนอยู่ในกรอบแบทเทอร์บ็อกซ์
+<0303> คุณซานาเอะกำลังส่งเสียงเชียร์เขาอย่างสุดเสียง
+<0304> พวกเราสองคนนั่งอยู่ข้างหลังเธอราวกับกำลังแอบซ่อนตัว...
+<0305> ...ในขณะที่พวกเรามีจูบแรกด้วยกัน
+<0306> เวลาล่วงเลยมาจนถึงเที่ยงคืน ในตอนที่ฉันกำลังปูฟูกนอนอยู่นั้น...
+<0307> \{秋生}เฮ้ย ยังตื่นอยู่รึเปล่าวะ?
+<0308> ตาแก่ชะโงกหน้าเข้ามาทางประตูที่เปิดแง้มไว้
+<0309> \{\m{B}}ครับ แต่กำลังจะนอนแล้วล่ะ
+<0310> \{秋生}งั้นก็ดีเลย ข้าจะช่วยแกเอง ตามข้ามานี่
+<0311> \{\m{B}}หา?
+<0312> \{秋生}แกกำลังตามหาของบางอย่างอยู่ไม่ใช่รึไงวะ?
+<0313> \{\m{B}}อ๊ะ จริงด้วย
+<0314> \{秋生}เดินเบา ๆ ด้วยล่ะ ถ้านางิสะตื่นขึ้นมาล่ะเป็นเรื่องแน่...
+<0315> \{\m{B}}เข้าใจแล้วครับ...
+<0316> \{秋生}ถ้าหาไม่เจอก็อย่ามาบ่นกับข้าล่ะ
+<0317> \{\m{B}}ไม่บ่นหรอกครับ ตั้งแต่แรกผมก็ไม่ได้ตั้งความหวังไว้อยู่แล้วด้วย
+<0318> \{秋生}ชิ... แต่ข้าก็ยังไม่เข้าใจอยู่ดีว่าแกจะตามหาไอ้นั่นไปทำไมวะ
+<0319> \{\m{B}}ตามหาอะไรครับ?
+<0320> \{秋生}กระโถนที่นางิสะเคยใช้ตอนเด็ก ๆ ไงล่ะวะ?
+<0321> \{\m{B}}ไม่ใช่ครับ ผมไม่ได้ตามหาของพรรค์นั้นสักหน่อย...
+<0322> \{秋生}ก็แกเล่นรื้อห้องซะกระจุยกระจายเพื่อตามหาไอ้นั่นไม่ใช่รึไงวะ!
+<0323> \{\m{B}}ไม่ได้ตามหาของแบบนั้นซะหน่อย! ผมนึกว่าลุงแค่ตั้งชื่อว่า \"โค้ดเนม: กระโถน\" เพื่ออำพรางสิ่งที่ผมตามหาจริง ๆ ซะอีก!
+<0324> \{秋生}หมายความว่าไงวะ? ฟังไม่เห็นจะเข้าใจเลยสักนิด! ถ้าชื่อ \"โค้ดเนม: กระโถน\" มันก็ต้องตามหากระโถนสิวะ!
+<0325> \{\m{B}}มันเป็น \"โค้ดเนม\" ไงเล่าครับ!
+<0326> \{秋生}หาาา? โค้ดเนมเรอะ?! มันหมายความว่ายังไงวะ? แกกวนประสาทข้าเหรอวะ ไอ้หนู?!
+<0327> \{\m{B}}ลุงเป็นคนตั้งชื่อนั้นเองไม่ใช่รึไงเล่า ตาแก่!
+<0328> \{秋生}แกชักจะทำให้ข้าโมโหขึ้นมาจริง ๆ แล้วนะเว้ย ไอ้เด็กเปรต!!!
+<0329> \{声}ดึกดื่นป่านนี้แล้วนะจ๊ะทั้งสองคน ช่วยเบาเสียงกันหน่อยได้ไหมเอ่ย?
+<0330> เสียงของคุณซานาเอะลอยแว่วเข้ามาในหูของพวกเรา
+<0331> \{秋生}เงียบ ๆ หน่อยสิวะ ไอ้โง่! เดี๋ยวนางิสะก็ตื่นกันพอดี
+<0332> \{\m{B}}ลุงนั่นแหละพูดไม่ดูตัวเองเลย...
+<0333> ถ้าหลังจากเอะอะขนาดนี้แล้วเธอยังไม่ตื่น ก็คงเป็นปาฏิหาริย์แล้วล่ะ
+<0334> ตาแก่เขย่งปลายเท้าเดินย่องไปตามโถงทางเดินอย่างไม่มีความหมาย
+<0335> ฉันเดินย่องตามหลังเขาไป
+<0336> \{秋生}ฟู่ ถึงสักที
+<0337> \{秋生}ได้เวลาเริ่มปฏิบัติการ โค้ดเนม: กระโถน แล้วเว้ย!
+<0338> ดูเหมือนเขาจะจำได้แล้วว่าตัวเองเป็นคนตั้งโค้ดเนมให้กับแผนการนี้
+<0339> \{\m{B}}เพื่อความเข้าใจที่ตรงกันนะ ผมไม่ได้ตามหากระโถนสำหรับเด็กหัดเดินนะครับ
+<0340> \{秋生}อ้าว จริงดิ?
+<0341> \{\m{B}}ผมบอกลุงไปแล้วไงครับ มีนิทานเรื่องหนึ่งที่นางิสะเคยได้ยินตอนเด็ก ๆ แต่เธอจำแทบไม่ได้แล้ว
+<0342> \{\m{B}}มันอาจจะมีบันทึกอยู่ในหนังสือเล่มไหนสักเล่ม ผมก็เลยอยากจะตามหามันดูน่ะครับ
+<0343> \{秋生}หนังสือเรอะ...? ข้ามีหนังสืออยู่เยอะซะด้วยสิ แบบนี้ก็น่ารำคาญแย่เลย
+<0344> \{秋生}ถึงจะไม่ถึงหมื่นเล่ม แต่ก็น่าจะเกือบ ๆ พันเล่มได้ล่ะมั้ง
+<0345> \{\m{B}}หนึ่งพันอะไรครับ?
+<0346> \{秋生}นิตยสารโป๊เว้ย
 <0347> \{\m{B}}...
-<0348> \{秋生}You'd better keep that a secret from Sanae, punk.
-<0349> The two of us search until it's nearly dawn, but in the end, we can't find a single picture book.
-<0350> \{秋生}You know what it probably is? It was probably taking up space, so I threw it out.
-<0351> It feels like he had plenty of other things that took up space that were less important, though.
-<0352> Then again, I don't know how many families actually take good care of their children's picture books.
-<0353> \{秋生}Are you happy now?
+<0348> \{秋生}แกต้องเหยียบเรื่องนี้ไว้ให้มิด อย่าให้ซานาเอะรู้เด็ดขาดเลยนะ ไอ้หนู
+<0349> พวกเราสองคนช่วยกันค้นหาจนเกือบจะรุ่งสาง แต่สุดท้ายแล้วก็ไม่พบหนังสือนิทานภาพแม้แต่เล่มเดียว
+<0350> \{秋生}แกรู้ไหมว่าน่าจะเป็นเพราะอะไร? มันคงรกหูรกตา ข้าก็เลยโยนทิ้งไปแล้วมั้ง
+<0351> แต่ฉันรู้สึกว่าเขาน่าจะมีสิ่งของอย่างอื่นที่ไร้สาระและกินที่มากกว่านั้นเยอะแยะเลยนะ
+<0352> แต่ก็นะ ฉันเองก็ไม่รู้เหมือนกันว่าจะมีสักกี่ครอบครัวที่เก็บรักษานิทานภาพของลูก ๆ ไว้เป็นอย่างดีจริง ๆ
+<0353> \{秋生}พอใจแกแล้วรึยังล่ะ?
 <0354> \{\m{B}}...
-<0355> \{秋生}Cheer up. I'll give you some of those porno mags I was telling you about.
-<0356> \{\m{B}}I don't want them...
-<0357> \{秋生}Tsk... You sure are ungrateful, you know that?
-<0358> \{秋生}In any case, let's go to bed for now. You've got school tomorrow, don't you? You're going to oversleep at this rate.
-<0359> \{\m{B}}Oh, I guess I do...
-<0360> With no other option, I'm forced to give up for the night.
+<0355> \{秋生}เอาน่า ร่าเริงหน่อย เดี๋ยวข้าแบ่งไอ้นิตยสารโป๊พวกนั้นให้แกเอาไปดูสักสองสามเล่มแล้วกัน
+<0356> \{\m{B}}ผมไม่เอาหรอกครับ...
+<0357> \{秋生}ชิ... แกนี่มันไม่รู้จักบุญคุณคนเอาซะเลยนะ รู้ตัวบ้างไหม?
+<0358> \{秋生}ช่างเถอะ ตอนนี้ไปนอนกันก่อนดีกว่า พรุ่งนี้แกต้องไปโรงเรียนไม่ใช่รึไง? ขืนเป็นแบบนี้ต่อไปแกได้นอนตื่นสายแน่
+<0359> \{\m{B}}อ๊ะ นั่นสินะครับ...
+<0360> ในเมื่อไม่มีทางเลือกอื่น ฉันจึงจำใจต้องยอมแพ้สำหรับคืนนี้ไป

@@ -4,344 +4,344 @@
 #character 'ことみ'
 #character '声'
 
-<0000> It's raining as I go to the shopping arcade.
-<0001> Gray clouds cover the sky.
-<0002> The humid air darkens the store windows and the trees lining the street.
-<0003> \{\m{B}}(I should've brought an umbrella.)
-<0004> I noticed the rain when I set out, but kept going anyway because I didn't feel like going back.
-<0005> Just as I'm about to go into a store to avoid getting wet, something happens.
-<0006> \{\m{B}}Huh?
-<0007> I see a familiar face walking down the opposite side of the street.
-<0008> It's the mistress of the library, Kotomi Ichinose.
-<0009> This might be the first time I've seen her outside of school.
-<0010> Not noticing me, she enters a bookstore alone.
-<0011> Follow her into the bookstore
-<0012> Leave her alone
-<0013> I decide to follow her.
-<0014> The automatic doors open and I hear soothing music playing.
-<0015> It's been a while since I've been to a bookstore.
-<0016> I have time to kill anyway.
-<0017> Something about her is bugging me.
-<0018> I hope she isn't planning what I think she is...
-<0019> I glance around the partially crowded store.
-<0020> There she is.
-<0021> She's standing in front of a shelf full of complex books.
-<0022> She starts reading one.
-<0023> As usual, her reading speed is insane.
-<0024> Suddenly, her fingers stop turning the pages.
-<0025> She's lost in thought.
-<0026> Then she takes out a pair of scissors.
-<0027> Just as I thought.
-<0028> \{\m{B}}Are you serious?!
-<0029> \{\m{B}}Hey! \shake{0}
-<0030> Stop it!\shake{3}
-<0031> There's no time to waste.
-<0032> I grab her shoulder and swing her around to face me.
+<0000> ตอนที่ฉันเดินมาถึงย่านการค้า ฝนก็กำลังตกพอดี
+<0001> เมฆสีเทาปกคลุมไปทั่วท้องฟ้า
+<0002> ไอน้ำชื้นแฉะในอากาศทำให้กระจกหน้าร้านและทิวไม้ริมทางดูมืดครึ้มลง
+<0003> \{\m{B}}(รู้งี้พกร่มมาด้วยก็ดีหรอก)
+<0004> ตอนออกจากบ้านฉันก็สังเกตเห็นฝนอยู่หรอก แต่ขี้เกียจเดินกลับไปเอาร่มก็เลยเลยตามเลย
+<0005> ในจังหวะที่ฉันกำลังจะแวะเข้าไปหลบฝนในร้านแห่งหนึ่ง เหตุการณ์บางอย่างก็เกิดขึ้น
+<0006> \{\m{B}}หือ?
+<0007> ฉันเห็นคนที่คุ้นหน้าคุ้นตากำลังเดินอยู่อีกฟากหนึ่งของถนน
+<0008> เจ้าถิ่นประจำห้องสมุด อิจิโนเสะ โคโตมิ นั่นเอง
+<0009> นี่อาจจะเป็นครั้งแรกเลยก็ได้ที่ฉันได้เห็นเธอนอกรั้วโรงเรียน
+<0010> เธอไม่ทันสังเกตเห็นฉัน และเดินเข้าไปในร้านหนังสือเพียงลำพัง
+<0011> เดินตามเธอเข้าไปในร้านหนังสือ
+<0012> ปล่อยเธอไปดีกว่า
+<0013> ฉันตัดสินใจเดินตามเธอไป
+<0014> ประตูอัตโนมัติเปิดออกพร้อมกับเสียงเพลงบรรเลงอันแสนผ่อนคลาย
+<0015> ไม่ได้เข้าร้านหนังสือมาตั้งนานแล้วแฮะ
+<0016> ยังไงซะ ตอนนี้ฉันก็มีเวลาว่างเหลือเฟืออยู่แล้ว
+<0017> มีบางอย่างเกี่ยวกับเธอที่ทำให้ฉันรู้สึกตะขิดตะขวงใจ
+<0018> หวังว่าเธอคงไม่ได้กำลังวางแผนทำอย่างที่ฉันคิดหรอกนะ...
+<0019> ฉันกวาดสายตามองไปรอบ ๆ ร้านที่มีลูกค้าอยู่ประปราย
+<0020> อยู่นั่นไงล่ะ
+<0021> เธอกำลังยืนอยู่หน้าชั้นวางที่เต็มไปด้วยหนังสือเนื้อหายาก ๆ
+<0022> เธอเริ่มเปิดอ่านเล่มหนึ่ง
+<0023> ความเร็วในการอ่านของเธอยังคงเร็วอย่างบ้าคลั่งเหมือนเคย
+<0024> ทันใดนั้น ปลายนิ้วของเธอก็หยุดพลิกหน้ากระดาษ
+<0025> เธอจมดิ่งลงสู่ห้วงความคิด
+<0026> แล้วเธอก็หยิบกรรไกรเล่มหนึ่งออกมา
+<0027> กะไว้แล้วเชียว
+<0028> \{\m{B}}เอาจริงดิ?!
+<0029> \{\m{B}}เฮ้ย! \shake{0}
+<0030> หยุดเดี๋ยวนี้นะ!\shake{3}
+<0031> ไม่มีเวลาให้มัวลังเลแล้ว
+<0032> ฉันคว้าไหล่ของเธอแล้วดึงให้หันกลับมาประจันหน้ากับฉัน
 <0033> \{ことみ}...???
-<0034> She looks at my face.
+<0034> เธอมองหน้าฉัน
 <0035> \{ことみ}...
-<0036> No, she doesn't see me.
-<0037> It takes some time to return from her book world, it seems.
-<0038> Fine, I'll wait.
+<0036> ไม่สิ สายตาของเธอไม่ได้มองฉันอยู่เลย
+<0037> ดูเหมือนว่าเธอต้องใช้เวลาสักพักเพื่อกลับมาจากโลกแห่งหนังสือสินะ
+<0038> เอาเถอะ ฉันจะยอมรอแล้วกัน
 <0039> \{ことみ}...
-<0040> \{ことみ}Oh.
-<0041> She finally comes to her senses.
+<0040> \{ことみ}อ๊ะ
+<0041> ในที่สุดเธอก็ได้สติกลับมาสักที
 <0042> \{ことみ}
-<0043> -kun, good afternoon.
-<0044> An ordinary greeting.
-<0045> She doesn't seem to understand the situation.
-<0046> \{\m{B}}Don't give me that "good afternoon"!
+<0043> \ คุง สวัสดีค่ะ
+<0044> คำทักทายตามปกติธรรมดา
+<0045> ดูเหมือนเธอจะไม่เข้าใจสถานการณ์เอาซะเลย
+<0046> \{\m{B}}ไม่ต้องมา \"สวัสดีค่ะ\" เลยนะเฟ้ย!
 <0047> \{ことみ}???
-<0048> She looks at the clock on the wall.
-<0049> She tilts her head to the side.
-<0050> She seems unsure as she says...
-<0051> \{ことみ}Good evening...?
-<0052> \{\m{B}}It's not that late yet. Actually, that isn't the problem here.
-<0053> \{\m{B}}What's that you're holding?
-<0054> I point at the scissors and press for an answer.
+<0048> เธอมองไปที่นาฬิกาบนฝาผนัง
+<0049> เธอเอียงคอไปข้างหนึ่ง
+<0050> เธอพูดด้วยน้ำเสียงที่ไม่ค่อยมั่นใจเท่าไรว่า...
+<0051> \{ことみ}สวัสดีตอนเย็น... หรือเปล่าคะ?
+<0052> \{\m{B}}มันยังไม่ค่ำขนาดนั้นสักหน่อย แล้วประเด็นมันไม่ได้อยู่ตรงนั้นด้วย
+<0053> \{\m{B}}ไอ้ที่ถืออยู่ในมือนั่นมันอะไรน่ะ?
+<0054> ฉันชี้ไปที่กรรไกรแล้วเค้นเอาคำตอบ
 <0055> \{ことみ}?
-<0056> She looks down and sees what she's holding in her right hand.
-<0057> \{ことみ}Scissors.
-<0058> \{ことみ}It's a tool used to cut paper or cloth.
-<0059> \{\m{B}}I know that.
-<0060> \{ことみ}The blade is made of stainless steel and the handle is made of plastic.
-<0061> \{\m{B}}I can tell by looking.
-<0062> \{ことみ}In English, it's scissors. In French, it's ciseaux. In Italian, it's forbici.
-<0063> \{\m{B}}I don't care about the English, French, or Italian words for it.
-<0064> \{ことみ}In Latin, it's forfex.
-<0065> \{\m{B}}What good is it to be able to say scissors in Latin?
-<0066> \{ことみ}Um...
-<0067> \{ことみ}You'll feel like you gained something.
-<0068> \{\m{B}}I won't!
-<0069> \{ことみ}If you ever own a scissors store, you'll have an advantage in business meetings...
-<0070> \{\m{B}}That won't happen... ever.
-<0071> Wait, could a scissors store even survive?
+<0056> เธอก้มมองลงไปดูสิ่งที่ถืออยู่ในมือขวา
+<0057> \{ことみ}กรรไกรค่ะ
+<0058> \{ことみ}เป็นอุปกรณ์ที่ใช้สำหรับตัดกระดาษหรือผ้าค่ะ
+<0059> \{\m{B}}เรื่องนั้นฉันรู้อยู่แล้วเฟ้ย
+<0060> \{ことみ}ใบมีดทำจากสแตนเลส ส่วนด้ามจับทำจากพลาสติกค่ะ
+<0061> \{\m{B}}ดูก็รู้แล้วน่า
+<0062> \{ことみ}ในภาษาอังกฤษเรียกว่า scissors ภาษาฝรั่งเศสเรียกว่า ciseaux ภาษาอิตาลีเรียกว่า forbici ค่ะ
+<0063> \{\m{B}}ฉันไม่ได้อยากรู้คำศัพท์ภาษาอังกฤษ ฝรั่งเศส หรืออิตาลีสักหน่อย
+<0064> \{ことみ}ในภาษาละติน เรียกว่า forfex ค่ะ
+<0065> \{\m{B}}แล้วรู้ว่ากรรไกรในภาษาละตินเรียกว่าอะไร มันจะมีประโยชน์ตรงไหนฟะ?
+<0066> \{ことみ}คือว่า...
+<0067> \{ことみ}จะรู้สึกเหมือนได้อะไรเพิ่มขึ้นมาค่ะ
+<0068> \{\m{B}}ไม่เห็นจะรู้สึกสักนิด!
+<0069> \{ことみ}ถ้าหากวันไหนได้เปิดร้านขายกรรไกร ก็จะได้เปรียบเวลาเจรจาธุรกิจไงคะ...
+<0070> \{\m{B}}ไม่มีวันนั้นหรอกเฟ้ย... ชาตินี้ก็ไม่มี
+<0071> เดี๋ยวสิ แล้วร้านขายกรรไกรเนี่ย มันจะไปรอดจริง ๆ เหรอฟะ?
 <0072> \{ことみ}...
-<0073> \{\m{B}}Don't look at me with that sad face.
-<0074> \{ことみ}What should I do...?
-<0075> \{\m{B}}How should I know?
+<0073> \{\m{B}}อย่ามามองฉันด้วยสายตาเศร้าสร้อยแบบนั้นนะ
+<0074> \{ことみ}แล้วฉันควรทำยังไงดีล่ะคะ...?
+<0075> \{\m{B}}ฉันจะไปรู้เรอะ?
 <0076> \{ことみ}...
 <0077> \{ことみ}
-<0078> -kun, are you a bully?
-<0079> \{\m{B}}Don't say stuff like that! People will get the wrong idea.
-<0080> Our pointless conversation continues.
-<0081> Wait, can you even call this a conversation?
-<0082> Maybe I'm just pointing out what's wrong with what she's saying.
-<0083> It's like a part of my brain rarely used in everyday conversation is overheating and melting.
-<0084> I try to get the original subject back on track.
-<0085> \{\m{B}}Just listen to me.
-<0086> I lower my voice and turn to face her.
-<0087> \{\m{B}}Cutting up library books is one thing. Doing it here is a crime.
-<0088> \{\m{B}}Can't you just take notes or take a picture or something?
-<0089> Those might not be the best suggestions, but I press on with my useless lecture.
-<0090> *Snip* *Snip*
-<0091> \{\m{B}}Stop cutting!
-<0092> \{ことみ}I was only pretending to cut.
-<0093> She says that while moving the scissors up and down.
-<0094> \{\m{B}}Why did you do that?
-<0095> \{ことみ}It's a novel joke.
-<0096> She says that proudly.
+<0078> \ คุง เป็นพวกชอบรังแกคนอื่นเหรอคะ?
+<0079> \{\m{B}}อย่าพูดจาชวนให้คนอื่นเข้าใจผิดแบบนั้นสิเฟ้ย!
+<0080> บทสนทนาอันไร้สาระของพวกเรายังคงดำเนินต่อไป
+<0081> เดี๋ยวนะ แบบนี้ยังเรียกว่าบทสนทนาได้อยู่อีกเหรอ?
+<0082> บางทีฉันอาจจะแค่คอยตามตบมุกสิ่งที่เธอพูดเฉย ๆ ก็ได้
+<0083> รู้สึกเหมือนสมองส่วนที่ไม่ค่อยได้ใช้งานในชีวิตประจำวันกำลังร้อนจัดจนแทบจะละลาย
+<0084> ฉันพยายามดึงเรื่องกลับเข้าสู่ประเด็นเดิม
+<0085> \{\m{B}}ฟังฉันให้ดี ๆ นะ
+<0086> ฉันลดเสียงให้เบาลงแล้วหันไปเผชิญหน้ากับเธอ
+<0087> \{\m{B}}ตัดหนังสือในห้องสมุดก็เรื่องหนึ่ง แต่นี่มันร้านค้านะ ทำแบบนี้มันผิดกฎหมายเฟ้ย
+<0088> \{\m{B}}จดโน้ตเอาหรือถ่ายรูปไว้แทนไม่ได้รึไง?
+<0089> คำแนะนำพวกนั้นอาจจะไม่ใช่ทางออกที่ดีที่สุดเท่าไร แต่ฉันก็ยังคงเทศนาเธอต่อไป
+<0090> *ฉับ* *ฉับ*
+<0091> \{\m{B}}หยุดตัดเดี๋ยวนี้นะ!
+<0092> \{ことみ}แค่ทำท่าตัดเฉย ๆ ค่ะ
+<0093> เธอพูดพลางขยับกรรไกรขึ้นลงไปมา
+<0094> \{\m{B}}ทำแบบนั้นไปเพื่ออะไรเนี่ย?
+<0095> \{ことみ}เป็นมุกตลกแปลกใหม่ค่ะ
+<0096> เธอพูดด้วยสีหน้าภาคภูมิใจ
 <0097> \{\m{B}}...
-<0098> \{ことみ}Huh...?
-<0099> She doesn't get the reaction she's looking for and tilts her head to the side.
-<0100> \{ことみ}My use of the adjective "novel" is meant to be a pun on the noun "novel."
-<0101> \{ことみ}It's a highly advanced...
-<0102> She seems to be trying her best to explain.
-<0103> \{\m{B}}*Sigh*
-<0104> I'm exhausted in more ways than one.
-<0105> She's supposed to be a top ten national mock exam honor student.
-<0106> In other words, she's one of the elite who will shoulder the future of Japan.
-<0107> I don't know what to believe anymore.
-<0108> That's when I notice a nearby customer peevishly glancing at us.
-<0109> \{\m{B}}Put those scissors away right now.
-<0110> *Nod*
-<0111> She nods obediently and does as I say.
-<0112> \{\m{B}}Do you always talk to people like that?
-<0113> \{ことみ}I don't talk to others very often.
-<0114> This is going nowhere.
-<0115> \{\m{B}}I had a feeling that was the case.
-<0116> Now that I've interacted with her a few times, I realize something.
-<0117> Her weird conversation methods are partly to blame for her lack of experience with talking to others.
-<0118> It's not because she's book smart or because she receives special treatment.
-<0119> I get the feeling she's the type who won't open up to others unless they spend a long time with her.
-<0120> So why did she act that way toward me from the beginning?
-<0121> \{\m{B}}I'm also a stranger to you.
-<0122> She looks at me, confused.
+<0098> \{ことみ}เอ๊ะ...?
+<0099> พอไม่ได้ผลตอบรับตามที่หวังไว้ เธอก็เอียงคอสงสัย
+<0100> \{ことみ}คำว่า novel ที่แปลว่าแปลกใหม่ เป็นการเล่นคำกับ novel ที่แปลว่าหนังสือนิยายค่ะ
+<0101> \{ことみ}เป็นมุกตลกชั้นสูงมาก ๆ...
+<0102> ดูเหมือนเธอจะพยายามอธิบายอย่างสุดความสามารถ
+<0103> \{\m{B}}*เฮ้อ*
+<0104> ฉันรู้สึกเหนื่อยล้าในหลาย ๆ ความหมายจริง ๆ
+<0105> ยัยนี่อุตส่าห์เป็นนักเรียนระดับท็อปเท็นจากการสอบจำลองระดับประเทศเชียวนะ
+<0106> พูดอีกอย่างก็คือ เธอเป็นหนึ่งในหัวกะทิที่จะแบกรับอนาคตของประเทศญี่ปุ่นไว้บนบ่า
+<0107> ฉันไม่รู้ว่าจะเชื่ออะไรได้อีกต่อไปแล้ว
+<0108> ในตอนนั้นเอง ฉันก็สังเกตเห็นลูกค้าคนอื่นที่อยู่ใกล้ ๆ กำลังมองมาทางพวกเราด้วยสายตารำคาญ
+<0109> \{\m{B}}เก็บกรรไกรนั่นลงไปเดี๋ยวนี้เลย
+<0110> *พยักหน้า*
+<0111> เธอพยักหน้ารับอย่างว่าง่ายและทำตามที่ฉันบอก
+<0112> \{\m{B}}ปกติเธอคุยกับคนอื่นแบบนี้ตลอดเลยเหรอ?
+<0113> \{ことみ}ปกติฉันไม่ค่อยได้คุยกับคนอื่นเท่าไรค่ะ
+<0114> คุยไปก็ไม่คืบหน้าเลยแฮะ
+<0115> \{\m{B}}กะไว้แล้วเชียวว่าต้องเป็นงั้น
+<0116> หลังจากที่ได้มีปฏิสัมพันธ์กับเธอมาสองสามครั้ง ฉันก็เริ่มตระหนักถึงบางสิ่ง
+<0117> วิธีพูดจาแปลกประหลาดของเธอ ส่วนหนึ่งเป็นเพราะเธอขาดประสบการณ์ในการพูดคุยกับคนอื่น
+<0118> ไม่ได้เป็นเพราะเธอฉลาดรอบรู้เรื่องหนังสือ หรือเพราะเธอได้รับสิทธิพิเศษอะไรหรอก
+<0119> ฉันรู้สึกว่าเธอเป็นคนประเภทที่จะไม่ยอมเปิดใจให้ใคร จนกว่าจะได้ใช้เวลาร่วมกันเป็นเวลานาน ๆ
+<0120> แล้วทำไมเธอถึงทำตัวแบบนั้นกับฉันมาตั้งแต่แรกกันล่ะ?
+<0121> \{\m{B}}สำหรับเธอแล้ว ฉันเองก็เป็นคนแปลกหน้าเหมือนกันไม่ใช่เหรอ
+<0122> เธอมองหน้าฉันด้วยความสับสนงุนงง
 <0123> \{ことみ}
-<0124> -kun...
-<0125> \{ことみ}You're you.
-<0126> \{\m{B}}You're not answering my question.
+<0124> \ คุง...
+<0125> \{ことみ}เธอก็คือเธอค่ะ
+<0126> \{\m{B}}เธอตอบไม่ตรงคำถามนะ
 <0127> \{ことみ}???
-<0128> She's really surprised.
+<0128> เธอประหลาดใจจริง ๆ
 <0129> \{ことみ}
-<0130> -kun, aren't you you?
+<0130> \ คุง ไม่ใช่เธองั้นเหรอคะ?
 <0131> \{\m{B}}...
-<0132> I don't get what's going on anymore.
-<0133> \{\m{B}}Whatever. I don't care.
-<0134> \{ことみ}That's not good.
-<0135> This is rare. She's not backing down.
-<0136> \{\m{B}}It's okay. I'm me.
-<0137> I agree without knowing what I'm talking about.
-<0138> \{ことみ}Okay...
-<0139> She says that while peeking at my face.
-<0140> She's smiling so happily that I don't know how to react.
-<0141> There's something about her that makes her difficult.
-<0142> \{\m{B}}Anyway, I'm changing the subject.
-<0143> \{ことみ}Okay.
-<0144> I say that, but I doubt we have anything in common to discuss.
-<0145> I look around.
-<0146> This section is for technical books on science and physics.
-<0147> It's much less popular than the magazine and comics sections.
-<0148> I've been to this bookstore before, but I didn't even know this section existed.
-<0149> \{\m{B}}Are these types of books all you read?
-<0150> \{ことみ}No.
-<0151> \{ことみ}I'm actually here to buy a cookbook.
-<0152> \{ことみ}I'm just taking a side trip.
-<0153> \{\m{B}}Is that so...
-<0154> I didn't expect her to be looking for a cookbook.
-<0155> It's good to know that studying isn't her only interest.
-<0156> \{\m{B}}Where were you before this store? The school?
-<0157> \{ことみ}No, I was at another bookstore.
-<0158> \{\m{B}}And before that?
-<0159> \{ことみ}Another bookstore.
-<0160> \{\m{B}}And before that?
-<0161> \{ことみ}Another bookstore.
-<0162> \{\m{B}}And before that?
-<0163> \{ことみ}Another...\wait{400}
-<0164> \{\m{B}}Okay, I get it.
-<0165> I stop her before I get sucked into an infinite loop.
-<0166> \{\m{B}}Were you making your rounds to all the bookstores in town?
-<0167> \{ことみ}Yes.
-<0168> She confirms it as if it were nothing.
-<0169> \{\m{B}}When did you start going around to each bookstore?
-<0170> \{ことみ}Um...
-<0171> \{ことみ}Around 1 o'clock.
-<0172> \{\m{B}}You've been at it that long?
-<0173> She nods.
-<0174> \{ことみ}But this is the last bookstore.
-<0175> \{ことみ}This one is the largest, so I saved it for last.
-<0176> She talks about it like a child talking about a cake they'll have for a snack.
-<0177> There aren't that many bookstores in town. This must pass as a luxury for her.
-<0178> \{ことみ}I have to go soon.
-<0179> \{\m{B}}You're going home?
-<0180> \{ことみ}I want to see the other shelves.
-<0181> \{\m{B}}Well, now...
-<0182> In the end...
-<0183> I decide to tag along with her.
-<0184> She knows what she's looking for, and goes to each shelf briskly.
-<0185> And here I am, following closely behind.
-<0186> \{ことみ}Today's the day I can buy as many books as I want.
-<0187> \{ことみ}As many as I have money for, that is.
-<0188> \{\m{B}}Well, yeah...
-<0189> If it were up to her, she'd buy the whole bookstore.
-<0190> \{ことみ}I do this once a month.
-<0191> \{ことみ}It's a very, very happy day.
-<0192> \{\m{B}}Good for you.
-<0193> \{ことみ}Yeah...
-<0194> In the end, she picks about ten books.
-<0195> There are novels, technical books, and even magazines.
-<0196> The book she spends the most time choosing is "How to Make Great Boxed Lunches."
-<0197> Out of the many similarly thin picture books, she's determined to find the right one.
-<0198> She seems happiest while selecting it.
-<0199> I remember my promise.
-<0200> We're going to eat lunch together starting Monday.
-<0201> \{\m{B}}Are you...
+<0132> ฉันไม่เข้าใจอะไรอีกต่อไปแล้ว
+<0133> \{\m{B}}ช่างมันเถอะ ฉันไม่สนแล้ว
+<0134> \{ことみ}แบบนั้นไม่ดีนะคะ
+<0135> แปลกแฮะ คราวนี้เธอไม่ยอมถอยง่าย ๆ
+<0136> \{\m{B}}เข้าใจแล้ว ฉันก็คือฉันนั่นแหละ
+<0137> ฉันเออออตามไปทั้งที่ไม่รู้ว่าตัวเองพูดเรื่องอะไรอยู่
+<0138> \{ことみ}ค่ะ...
+<0139> เธอพูดพลางชำเลืองมองดูสีหน้าของฉัน
+<0140> เธอยิ้มออกมาอย่างมีความสุขจนฉันไม่รู้ว่าจะต้องทำหน้ายังไงดี
+<0141> มีบางอย่างในตัวเธอที่ทำให้รับมือได้ยากจริง ๆ
+<0142> \{\m{B}}เอาเถอะ ฉันขอเปลี่ยนเรื่องแล้วกัน
+<0143> \{ことみ}ค่ะ
+<0144> ถึงจะพูดแบบนั้นออกไป แต่ฉันก็สงสัยว่าพวกเราจะมีเรื่องอะไรที่คุยเข้าขากันได้งั้นเหรอ
+<0145> ฉันมองไปรอบ ๆ
+<0146> โซนนี้เป็นโซนหนังสือเฉพาะทางด้านวิทยาศาสตร์และฟิสิกส์
+<0147> มันได้รับความนิยมน้อยกว่าโซนนิตยสารและหนังสือการ์ตูนเยอะมาก
+<0148> ฉันเคยมาที่ร้านหนังสือแห่งนี้มาก่อน แต่ไม่เคยรู้เลยว่ามีโซนนี้อยู่ด้วย
+<0149> \{\m{B}}เธออ่านแต่หนังสือประเภทนี้อย่างเดียวเลยเหรอ?
+<0150> \{ことみ}เปล่าค่ะ
+<0151> \{ことみ}จริง ๆ แล้ว วันนี้ฉันตั้งใจจะมาซื้อหนังสือสอนทำอาหารค่ะ
+<0152> \{ことみ}แค่แวะมาดูตรงนี้เฉย ๆ
+<0153> \{\m{B}}งั้นเหรอ...
+<0154> ฉันไม่คิดเลยว่าเธอจะมาตามหาหนังสือสอนทำอาหาร
+<0155> ดีแล้วล่ะที่รู้ว่าเธอไม่ได้สนใจแต่เรื่องเรียนเพียงอย่างเดียว
+<0156> \{\m{B}}ก่อนจะมาร้านนี้ เธออยู่ที่ไหนเหรอ? โรงเรียนงั้นเหรอ?
+<0157> \{ことみ}เปล่าค่ะ อยู่ที่ร้านหนังสืออีกร้านหนึ่งค่ะ
+<0158> \{\m{B}}แล้วก่อนหน้านั้นล่ะ?
+<0159> \{ことみ}ร้านหนังสืออีกร้านค่ะ
+<0160> \{\m{B}}แล้วก่อนหน้านั้นล่ะ?
+<0161> \{ことみ}ร้านหนังสืออีกร้านค่ะ
+<0162> \{\m{B}}แล้วก่อนหน้านั้นอีกล่ะ?
+<0163> \{ことみ}อีกร้าน...\wait{400}
+<0164> \{\m{B}}โอเค พอเข้าใจแล้ว
+<0165> ฉันรีบหยุดเธอก่อนที่จะโดนดูดเข้าไปในลูปไร้ที่สิ้นสุด
+<0166> \{\m{B}}นี่เธอเดินตระเวนเข้าร้านหนังสือทั่วเมืองเลยเหรอเนี่ย?
+<0167> \{ことみ}ค่ะ
+<0168> เธอยืนยันหน้าระรื่นเหมือนเป็นเรื่องปกติธรรมดา
+<0169> \{\m{B}}แล้วเธอเริ่มเดินตระเวนไปตามร้านหนังสือตั้งแต่กี่โมงล่ะ?
+<0170> \{ことみ}เอ่อ...
+<0171> \{ことみ}ประมาณบ่ายโมงค่ะ
+<0172> \{\m{B}}ตระเวนมานานขนาดนั้นเลยเหรอเนี่ย?
+<0173> เธอพยักหน้า
+<0174> \{ことみ}แต่ที่นี่เป็นร้านหนังสือร้านสุดท้ายแล้วค่ะ
+<0175> \{ことみ}ร้านนี้ใหญ่ที่สุด ก็เลยเก็บไว้เป็นร้านสุดท้ายค่ะ
+<0176> เธอเล่าเรื่องนี้ด้วยท่าทางเหมือนเด็กที่กำลังพูดถึงเค้กที่จะได้กินเป็นของว่าง
+<0177> ในเมืองนี้ไม่ได้มีร้านหนังสือเยอะขนาดนั้น สำหรับเธอมันคงถือเป็นความหรูหราอย่างหนึ่งสินะ
+<0178> \{ことみ}ใกล้ได้เวลาที่ฉันต้องไปแล้วค่ะ
+<0179> \{\m{B}}จะกลับบ้านแล้วเหรอ?
+<0180> \{ことみ}อยากไปดูชั้นวางอื่น ๆ ต่อน่ะค่ะ
+<0181> \{\m{B}}เอาล่ะสิ...
+<0182> ท้ายที่สุดแล้ว...
+<0183> ฉันก็ตัดสินใจเดินตามติดเธอไปด้วย
+<0184> เธอรู้ว่าตัวเองกำลังมองหาอะไร และเดินตรงไปยังแต่ละชั้นวางอย่างคล่องแคล่ว
+<0185> และฉันเองก็เดินตามหลังเธอไปติด ๆ
+<0186> \{ことみ}วันนี้เป็นวันที่ฉันจะซื้อหนังสือได้มากเท่าที่ต้องการค่ะ
+<0187> \{ことみ}เท่าที่เงินของฉันจะพอซื้อได้น่ะนะคะ
+<0188> \{\m{B}}ก็นะ...
+<0189> ถ้าปล่อยให้เธอตามใจตัวเอง คงเหมาหมดทั้งร้านหนังสือไปแล้ว
+<0190> \{ことみ}ฉันจะทำแบบนี้เดือนละครั้งค่ะ
+<0191> \{ことみ}เป็นวันที่มีความสุขมาก ๆ เลยค่ะ
+<0192> \{\m{B}}ดีใจด้วยนะ
+<0193> \{ことみ}ค่ะ...
+<0194> ในที่สุด เธอก็เลือกหนังสือได้ประมาณสิบเล่ม
+<0195> มีทั้งหนังสือนิยาย หนังสือเฉพาะทาง และแม้กระทั่งนิตยสาร
+<0196> หนังสือที่เธอใช้เวลาเลือกนานที่สุดคือ "วิธีทำข้าวกล่องเบนโตะให้อร่อย"
+<0197> ท่ามกลางหนังสือภาพเล่มบาง ๆ ที่คล้ายคลึงกันหลายเล่ม เธอตั้งใจเลือกเล่มที่เหมาะสมที่สุดอย่างพิถีพิถัน
+<0198> เธอดูมีความสุขที่สุดตอนที่กำลังเลือกหนังสือเล่มนี้
+<0199> ฉันนึกถึงสัญญาของพวกเราขึ้นมาได้
+<0200> พวกเราจะเริ่มกินข้าวกลางวันด้วยกันตั้งแต่วันจันทร์เป็นต้นไป
+<0201> \{\m{B}}เธอคงไม่ได้...
 <0202> \{ことみ}?
-<0203> \{\m{B}}Well, whatever.
-<0204> My hunch is probably right.
-<0205> Her confused look feels a bit embarrassing.
-<0206> About an hour has passed by the time she's done paying for her books.
-<0207> As the automatic doors open, I hear raindrops pattering on the pavement.
-<0208> It's coming down hard now.
-<0209> The clear drops fall from the darkened sky.
-<0210> Everyone out and about is using an umbrella.
-<0211> \{\m{B}}Do you have your umbrella?
-<0212> I'm a little curious, but it'd be embarrassing to follow in after her.
-<0213> I decide to leave her alone.
-<0214> \{\m{B}}Now, what should I do?
-<0215> Driven by the rain, I start walking.
-<0216> In the end, I daydream for an hour at a fast food place.
-<0217> It's not even late afternoon, but the street is already getting dark.
-<0218> The rain is becoming a downpour.
-<0219> \{\m{B}}I should go home...
-<0220> I stand up from my seat.
-<0221> The clear drops fall from the darkened sky.
-<0222> Everyone out and about is using an umbrella.
+<0203> \{\m{B}}ช่างเถอะ ไม่มีอะไรหรอก
+<0204> ลางสังหรณ์ของฉันคงจะถูกต้องแล้วล่ะ
+<0205> สายตาสงสัยของเธอทำให้ฉันรู้สึกเขินอายขึ้นมานิดหน่อย
+<0206> กว่าเธอจะจ่ายเงินค่าหนังสือเสร็จ เวลาผ่านไปประมาณหนึ่งชั่วโมงแล้ว
+<0207> เมื่อประตูอัตโนมัติเปิดออก ฉันก็ได้ยินเสียงหยดน้ำฝนกระทบกับพื้นทางเท้า
+<0208> ตอนนี้ฝนเริ่มตกหนักขึ้นมาแล้ว
+<0209> หยาดฝนใสแจ๋วร่วงหล่นลงมาจากท้องฟ้าอันมืดมิด
+<0210> ผู้คนที่เดินผ่านไปมาต่างก็กางร่มกันทุกคน
+<0211> \{\m{B}}เธอมีร่มไหม?
+<0212> ฉันอยากรู้ขึ้นมานิดหน่อย แต่จะให้เดินตามเธอไปก็คงจะดูน่าอายเกินไป
+<0213> ฉันตัดสินใจปล่อยเธอไปดีกว่า
+<0214> \{\m{B}}เอาล่ะ จะทำอะไรต่อดีนะ?
+<0215> ฉันเดินไปเรื่อยเปื่อยโดยมีสายฝนคอยไล่หลัง
+<0216> ลงเอยด้วยการนั่งเหม่อลอยอยู่ในร้านฟาสต์ฟู้ดอยู่เป็นชั่วโมง
+<0217> ยังไม่ทันจะพลบค่ำ ถนนหนทางก็เริ่มมืดลงแล้ว
+<0218> ฝนเริ่มตกกระหน่ำลงมาอย่างหนัก
+<0219> \{\m{B}}กลับบ้านดีกว่าแฮะ...
+<0220> ฉันลุกขึ้นจากที่นั่ง
+<0221> หยาดฝนใสแจ๋วร่วงหล่นลงมาจากท้องฟ้าอันมืดมิด
+<0222> ผู้คนที่เดินผ่านไปมาต่างก็กางร่มกันทุกคน
 <0223> \{声}
-<0224> -kun, good afternoon.
-<0225> I hear someone calling my name.
-<0226> When I turn around, Kotomi Ichinose is standing there.
-<0227> She's carrying her overstuffed schoolbag and a paper bag from the bookstore.
-<0228> \{\m{B}}Were you at the bookstore this whole time?
-<0229> \{ことみ}Yes.
-<0230> She nods as if it isn't anything special.
-<0231> I'm sure it's a natural thing for book lovers, but I have a hard time believing it.
-<0232> \{\m{B}}By the way, do you have an umbrella?
-<0233> I'm wondering for no reason and ask her.
+<0224> \ คุง สวัสดีค่ะ
+<0225> ฉันได้ยินเสียงใครบางคนเรียกชื่อของฉัน
+<0226> พอหันกลับไป อิจิโนเสะ โคโตมิ ก็ยืนอยู่ตรงนั้น
+<0227> เธอสะพายกระเป๋านักเรียนที่อัดแน่นจนตุง และถือถุงกระดาษจากร้านหนังสือไว้ด้วย
+<0228> \{\m{B}}นี่เธออยู่ที่ร้านหนังสือมาตลอดเลยเหรอ?
+<0229> \{ことみ}ค่ะ
+<0230> เธอพยักหน้าตอบเหมือนไม่ใช่เรื่องแปลกประหลาดอะไร
+<0231> ฉันมั่นใจว่ามันคงเป็นเรื่องปกติสำหรับคนรักหนังสือ แต่สำหรับฉันแล้วมันยากจะเชื่อจริง ๆ
+<0232> \{\m{B}}ว่าแต่ว่า เธอมีร่มไหมน่ะ?
+<0233> ฉันสงสัยขึ้นมาโดยไม่มีเหตุผลก็เลยเอ่ยถามเธอไป
 <0234> \{ことみ}?
-<0235> She has a confused look.
-<0236> Looking again, her bag is filled to the brim with the books she purchased.
-<0237> \{ことみ}If the books get wet, I'll be really sad.
-<0238> It seems she's more worried about the books than herself.
-<0239> Once she finishes stuffing the books into her bag, she takes an umbrella from a side pocket.
-<0240> I look at her belongings again.
-<0241> Her bag is not only stuffed with the books I just saw, but also bags from other bookstores.
-<0242> It might be too much for her to carry while holding an umbrella.
-<0243> I don't have an umbrella, but I don't mind if I get wet.
-<0244> What should I do?
-<0245> Part ways here
-<0246> Offer to walk her home
-<0247> I don't know where she lives, but I don't think I need to walk her home.
-<0248> \{\m{B}}See you. Be careful.
-<0249> \{ことみ}Yes.
-<0250> She answers me with an innocent, childlike smile.
-<0251> She must be looking forward to reading her books.
-<0252> \{\m{B}}What are you going to do now?
-<0253> \{\m{B}}If it's close, I'll see that you get there.
-<0254> \{ことみ}Um...
-<0255> \{ことみ}It's not too far, so it'd be a waste of money and I won't arrive until tomorrow.
-<0256> \{\m{B}}I didn't say I'd send you home by mail...
-<0257> \{ことみ}Parcel post would be even more expensive...
-<0258> \{ことみ}But if you use the discount shipping for books...
-<0259> \{\m{B}}I'm not sending the books. I'm sending you.
-<0260> \{ことみ}Oh, um...
-<0261> \{ことみ}But...
-<0262> \{ことみ}They'll get mad if you send something living.
-<0263> \{\m{B}}So it's okay to send something dead?
-<0264> \{ことみ}I don't think that's the point.
-<0265> \{ことみ}You'd have to cut it up into small pieces and box it up...
-<0266> \{\m{B}}In that case, what would you put in the description?
-<0267> \{ことみ}Dismembered corpse.
+<0235> เธอทำสีหน้างุนงง
+<0236> พอมองดูอีกที กระเป๋าของเธอก็อัดแน่นไปด้วยหนังสือที่เพิ่งซื้อมาจนล้นปรี่
+<0237> \{ことみ}ถ้าหนังสือเปียกฝน ฉันคงจะเสียใจมากแน่ ๆ เลยค่ะ
+<0238> ดูเหมือนเธอจะห่วงหนังสือมากกว่าตัวเองเสียอีก
+<0239> พอยัดหนังสือลงกระเป๋าเสร็จ เธอก็ดึงร่มคันหนึ่งออกมาจากช่องด้านข้าง
+<0240> ฉันมองดูสัมภาระของเธออีกครั้ง
+<0241> ในกระเป๋าของเธอไม่ได้มีแค่หนังสือที่ฉันเพิ่งเห็นเท่านั้น แต่ยังมีถุงจากร้านหนังสืออื่น ๆ อีกด้วย
+<0242> การจะแบกของหนักขนาดนั้นพร้อมกับกางร่มไปด้วย คงจะเกินกำลังของเธอไปหน่อย
+<0243> ฉันไม่มีร่มหรอก แต่ถึงจะเปียกฝนฉันก็ไม่ได้เดือดร้อนอะไรอยู่แล้ว
+<0244> เอาไงดีนะ?
+<0245> แยกย้ายกันตรงนี้
+<0246> เสนอตัวเดินไปส่งที่บ้าน
+<0247> ฉันไม่รู้ว่าบ้านเธออยู่ที่ไหน แต่คิดว่าคงไม่จำเป็นต้องเดินไปส่งหรอกมั้ง
+<0248> \{\m{B}}งั้นไว้เจอกันนะ เดินระวัง ๆ ด้วยล่ะ
+<0249> \{ことみ}ค่ะ
+<0250> เธอตอบฉันด้วยรอยยิ้มไร้เดียงสาราวกับเด็ก ๆ
+<0251> เธอคงกำลังตั้งตารอที่จะได้อ่านหนังสือพวกนั้นอย่างใจจดใจจ่อสินะ
+<0252> \{\m{B}}หลังจากนี้เธอจะทำอะไรต่อล่ะ?
+<0253> \{\m{B}}ถ้าอยู่แถวนี้ เดี๋ยวฉันไปส่งให้
+<0254> \{ことみ}คือว่า...
+<0255> \{ことみ}ระยะทางไม่ได้ไกลขนาดนั้น เปลืองเงินเปล่า ๆ แถมกว่าจะถึงก็ตั้งวันพรุ่งนี้แหน่ะค่ะ
+<0256> \{\m{B}}ฉันไม่ได้หมายถึงจะส่งเธอทางไปรษณีย์สักหน่อย...
+<0257> \{ことみ}ถ้าส่งแบบพัสดุก็ยิ่งแพงขึ้นไปอีกนะคะ...
+<0258> \{ことみ}แต่ถ้าใช้ส่วนลดสำหรับส่งสิ่งตีพิมพ์ล่ะก็...
+<0259> \{\m{B}}ฉันไม่ได้จะส่งหนังสือ ฉันจะไปส่งเธอนี่แหละ
+<0260> \{ことみ}อ๊ะ คือว่า...
+<0261> \{ことみ}แต่ว่า...
+<0262> \{ことみ}ส่งสิ่งมีชีวิตไปรษณีย์เขาจะดุเอานะคะ
+<0263> \{\m{B}}แล้วถ้าตายแล้วจะส่งได้รึไงฟะ?
+<0264> \{ことみ}คิดว่าประเด็นคงไม่ได้อยู่ตรงนั้นนะคะ
+<0265> \{ことみ}จะต้องหั่นเป็นชิ้นเล็ก ๆ แล้วบรรจุใส่กล่อง...
+<0266> \{\m{B}}แล้วในช่องระบุสิ่งของจะเขียนว่าอะไรฟะเนี่ย?
+<0267> \{ことみ}ชิ้นส่วนศพค่ะ
 <0268> \{\m{B}}...
-<0269> Someone, please call the police.
-<0270> \{\m{B}}I mean that I'd walk you back to your house.
-<0271> I point at myself and then at her, trying to explain each part of my sentence.
-<0272> \{\m{B}}I won't be using the postal service or cutting you up.
-<0273> \{\m{B}}I mean that I'll accompany you back home.
-<0274> \{\m{B}}And since I don't have an umbrella, we'll have to share yours.
-<0275> I feel like I'm saying something really embarrassing, but I don't care anymore.
-<0276> \{\m{B}}Is your house close enough that I can walk you back?
-<0277> \{ことみ}Oh.
-<0278> She finally understands.
-<0279> Her face turns bright red, as if it's on fire.
-<0280> The gap between her girlish reaction and the surreal conversation makes me dizzy.
-<0281> \{ことみ}Um, I...
-<0282> She starts off cheerfully, but cuts off suddenly.
-<0283> \{ことみ}I'm... going to the library now.
-<0284> She indirectly turns me down.
-<0285> \{\m{B}}Oh...
-<0286> \{\m{B}}Wait, you're going to the library now?!
-<0287> \{\m{B}}You bought so many books and it's still not enough?
-<0288> She nods.
-<0289> \{\m{B}}Do you eat books to stay alive?
+<0269> ใครก็ได้ช่วยโทรแจ้งตำรวจทีเถอะ
+<0270> \{\m{B}}ฉันหมายถึง จะเดินไปส่งเธอที่บ้านต่างหากเล่า
+<0271> ฉันชี้ที่ตัวเองแล้วชี้ไปที่เธอ พยายามอธิบายความหมายทีละคำ
+<0272> \{\m{B}}ไม่ได้จะใช้บริการไปรษณีย์ แล้วก็ไม่ได้จะหั่นเธอด้วย
+<0273> \{\m{B}}ฉันหมายถึงว่า ฉันจะเดินไปเป็นเพื่อนส่งเธอถึงบ้าน
+<0274> \{\m{B}}แล้วในเมื่อฉันไม่มีร่ม พวกเราก็เลยต้องกางร่มคันเดียวกันกลับ
+<0275> ฉันรู้สึกเหมือนตัวเองกำลังพูดเรื่องที่น่าอายชะมัด แต่ก็ช่างหัวมันแล้วล่ะ
+<0276> \{\m{B}}บ้านเธออยู่ใกล้พอที่ฉันจะเดินไปส่งได้ไหมล่ะ?
+<0277> \{ことみ}อ๊ะ
+<0278> ในที่สุดเธอก็เข้าใจสักที
+<0279> ใบหน้าของเธอแดงก่ำขึ้นมาราวกับเปลวไฟ
+<0280> ช่องว่างระหว่างท่าทีเขินอายแบบเด็กสาวกับบทสนทนาอันหลุดโลกเมื่อกี้ ทำเอาฉันถึงกับมึนตึ้บ
+<0281> \{ことみ}คือว่า ฉัน...
+<0282> เธอเริ่มพูดด้วยน้ำเสียงร่าเริง แต่แล้วก็ชะงักหยุดไปกะทันหัน
+<0283> \{ことみ}ฉัน... กำลังจะไปห้องสมุดต่อค่ะ
+<0284> เธอปฏิเสธฉันทางอ้อม
+<0285> \{\m{B}}อ้าว...
+<0286> \{\m{B}}เดี๋ยวนะ จะไปห้องสมุดต่อตอนนี้เนี่ยนะ?!
+<0287> \{\m{B}}ซื้อหนังสือมาตั้งเยอะขนาดนี้แล้ว ยังไม่พออีกเหรอ?
+<0288> เธอพยักหน้า
+<0289> \{\m{B}}นี่เธอกินหนังสือเป็นอาหารเพื่อประทังชีวิตรึไงกันเนี่ย?
 <0290> \{ことみ}???
-<0291> \{ことみ}So you ─DO─ eat paper?
-<0292> She cautiously throws the question back at me.
-<0293> \{\m{B}}Never mind. Looks like my joke was too complicated.
+<0291> \{ことみ}เธอ ─กิน─ กระดาษจริง ๆ เหรอคะ?
+<0292> เธอถามย้อนกลับมาอย่างระมัดระวัง
+<0293> \{\m{B}}ช่างมันเถอะ ดูเหมือนมุกของฉันมันจะซับซ้อนเกินไป
 <0294> \{ことみ}??
-<0295> \{ことみ}Um...
-<0296> \{ことみ}Explain, please.
-<0297> \{\m{B}}I mean, it's like you love books so much that you can't live without them, almost like they're food...
-<0298> I feel so stupid trying to explain, I could die.
-<0299> \{\m{B}}Sorry. Please forget it.
-<0300> But she continues trying to analyze it.
-<0301> \{ことみ}Oh, right.
-<0302> \{ことみ}It's very funny.
-<0303> \{\m{B}}Try looking more interested when you say that.
+<0295> \{ことみ}คือว่า...
+<0296> \{ことみ}ช่วยอธิบายหน่อยสิคะ
+<0297> \{\m{B}}ฉันหมายถึง เธอรักหนังสือมากจนขาดไม่ได้ ราวกับว่ามันเป็นอาหารยังไงยังงั้นแหละ...
+<0298> พอต้องมานั่งอธิบายแบบนี้ รู้สึกอับอายจนแทบอยากจะแทรกแผ่นดินหนีจริง ๆ
+<0299> \{\m{B}}ขอโทษทีนะ ช่วยลืม ๆ มันไปเถอะ
+<0300> แต่เธอก็ยังคงพยายามวิเคราะห์ต่อไป
+<0301> \{ことみ}อ๋อ เข้าใจแล้วค่ะ
+<0302> \{ことみ}ตลกมากเลยค่ะ
+<0303> \{\m{B}}เวลาพูดช่วยทำหน้าให้มันดูสนใจกว่านี้หน่อยได้ไหม
 <0304> \{ことみ}??
-<0305> \{\m{B}}*Sigh*
-<0306> I let out a sigh.
-<0307> But this doesn't feel half bad.
-<0308> Maybe I'm just used to it.
-<0309> The rain doesn't seem to be letting up.
-<0310> People on the road all pass by in silence.
-<0311> Raindrops falling from the eaves are dripping into her hair.
-<0312> \{\m{B}}Aren't those books heavy? Do you really have to go to the library today?
-<0313> \{ことみ}I have some books I need to return today...
-<0314> She cuts up pages without hesitation, but she diligently follows due dates. I don't get her.
-<0315> Then again, that weirdness is just like her.
-<0316> \{\m{B}}Oh...
-<0317> \{\m{B}}See you. Be careful.
-<0318> \{ことみ}Yes.
-<0319> She looks up at me with a worried look, but it soon turns into a soft smile.
-<0320> \{\m{B}}And stop taking out your scissors in the bookstore.
-<0321> \{\m{B}}You're lucky it was me who found you. If someone else had seen you, who knows what they'd do.
-<0322> \{ことみ}Yeah. It's okay.
-<0323> \{ことみ}I did it without thinking today.
-<0324> That's bad in its own way, but I let it slide.
-<0325> \{ことみ}And...
-<0326> \{ことみ}I don't have much left to cut anymore...
-<0327> Her face is tinged with sadness.
-<0328> But soon enough, she's smiling again.
-<0329> \{ことみ}See you tomorrow.
-<0330> \{\m{B}}Tomorrow is Sunday, so we won't see each other.
-<0331> \{ことみ}I know. But still, see you tomorrow.
-<0332> I guess she has to say it.
-<0333> \{\m{B}}See you.
-<0334> \{ことみ}Yes.
-<0335> She waves and then opens her umbrella with unsteady hands.
-<0336> She steps into the rainy darkness.
-<0337> Swallowed by the sea of umbrellas, I soon lose sight of her.
-<0338> She's used to going home alone. That's what it feels like.
+<0305> \{\m{B}}*เฮ้อ*
+<0306> ฉันถอนหายใจออกมา
+<0307> แต่มันก็ไม่ได้รู้สึกแย่อะไรขนาดนั้นหรอกนะ
+<0308> บางทีฉันอาจจะเริ่มชินชากับมันแล้วก็ได้
+<0309> สายฝนยังไม่มีทีท่าว่าจะซาลงเลย
+<0310> ผู้คนบนท้องถนนต่างเดินผ่านไปมาอย่างเงียบงัน
+<0311> หยดน้ำฝนที่ร่วงหล่นลงมาจากชายคาหยดลงบนเส้นผมของเธอ
+<0312> \{\m{B}}หนังสือพวกนั้นมันไม่หนักเหรอ? วันนี้จำเป็นต้องไปห้องสมุดจริง ๆ เหรอเนี่ย?
+<0313> \{ことみ}มีหนังสือที่ต้องเอาไปคืนภายในวันนี้น่ะค่ะ...
+<0314> ตัดกระดาษหน้าหนังสือได้โดยไม่ลังเล แต่กลับเคร่งครัดเรื่องกำหนดคืนหนังสือเนี่ยนะ ฉันไม่เข้าใจเธอจริง ๆ
+<0315> แต่ก็นะ ความพิลึกกึกกือแบบนั้นแหละคือตัวเธอ
+<0316> \{\m{B}}งั้นเหรอ...
+<0317> \{\m{B}}งั้นไว้เจอกันนะ เดินระวัง ๆ ด้วยล่ะ
+<0318> \{ことみ}ค่ะ
+<0319> เธอเงยหน้ามองฉันด้วยแววตากังวล แต่ไม่นานก็เปลี่ยนเป็นรอยยิ้มอันอ่อนโยน
+<0320> \{\m{B}}แล้วก็ เลิกเอากรรไกรออกมาในร้านหนังสือได้แล้วนะ
+<0321> \{\m{B}}โชคดีนะที่คนที่มาเจอคือฉัน ถ้าเป็นคนอื่นเห็นเข้า ไม่รู้ว่าจะโดนทำอะไรบ้าง
+<0322> \{ことみ}ค่ะ ไม่เป็นไรหรอกค่ะ
+<0323> \{ことみ}วันนี้ฉันแค่เผลอทำไปโดยไม่ทันคิดน่ะค่ะ
+<0324> นั่นมันก็แย่ในตัวของมันเองอยู่ดีแหละ แต่ฉันยอมปล่อยผ่านไปแล้วกัน
+<0325> \{ことみ}แล้วก็...
+<0326> \{ことみ}ส่วนที่ฉันต้องตัด มันเหลืออยู่อีกไม่มากแล้วล่ะค่ะ...
+<0327> ใบหน้าของเธอเจือไปด้วยความเศร้าสร้อย
+<0328> แต่เพียงไม่นาน เธอก็กลับมายิ้มได้อีกครั้ง
+<0329> \{ことみ}ไว้เจอกันพรุ่งนี้นะคะ
+<0330> \{\m{B}}พรุ่งนี้วันอาทิตย์นะ พวกเราไม่ได้เจอกันสักหน่อย
+<0331> \{ことみ}รู้ค่ะ แต่ก็ยังอยากบอกว่า ไว้เจอกันพรุ่งนี้นะคะ
+<0332> สงสัยเธอคงต้องพูดประโยคนี้ให้ได้สินะ
+<0333> \{\m{B}}ไว้เจอกันนะ
+<0334> \{ことみ}ค่ะ
+<0335> เธอโบกมือลาแล้วกางร่มออกด้วยมืออันเก้ ๆ กัง ๆ
+<0336> เธอก้าวเดินออกไปท่ามกลางความมืดมิดที่สายฝนโปรยปราย
+<0337> ร่างของเธอถูกกลืนหายไปในดงร่มจนฉันคลาดสายตาไปในที่สุด
+<0338> เธอชินกับการเดินกลับบ้านคนเดียวแล้ว... มันให้ความรู้สึกแบบนั้นจริง ๆ
 <0339> \{\m{B}}...
-<0340> With shoulders hunched, I walk off.
+<0340> ฉันห่อไหล่แล้วก้าวเดินต่อไป

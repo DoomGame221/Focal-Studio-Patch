@@ -13,752 +13,752 @@
 #character '公子'
 #character '幸村'
 
-<0000> May 11 (Sun.)
-<0001> And finally...
-<0002> The day of the Founder's Festival has arrived.
-<0003> I come to the Furukawas' house to pick up the two.
-<0004> \{\l{A}}Good morning, 
+<0000> 11 พฤษภาคม (อาทิตย์)
+<0001> และในที่สุด...
+<0002> วันงานเทศกาลก่อตั้งโรงเรียนก็มาถึง
+<0003> ผมเดินทางมาที่บ้านฟุรุคาวะเพื่อมารับทั้งสองคน
+<0004> \{\l{A}}อรุณสวัสดิ์ค่ะ คุณ 
 <0005> .
-<0006> \l{A} is standing all by herself.
-<0007> \{\m{B}}Yeah, morning. Where's Fuko?
-<0008> \{\l{A}}Fu-chan should come out soon, I think.
-<0009> As we are talking, Sanae-san and the old man walk out to greet us.
-<0010> Fuko is being carried on his back...
-<0011> \{風子}Zzzzz...
-<0012> ...still sleeping soundly.
-<0013> \{\l{A}}Fu-chan kept working on her carvings until morning.
-<0014> \{\m{B}}Are you sure she'll be okay...?
-<0015> \{\l{A}}That's why I want to let her sleep until the festival starts.
-<0016> \{\m{B}}Does that mean...
-<0017> \{\l{A}}Yes, we're counting on you, 
+<0006> \l{A} กำลังยืนอยู่ตรงนั้นเพียงลำพัง
+<0007> \{\m{B}}เออ อรุณสวัสดิ์ แล้วฟูโกะล่ะ?
+<0008> \{\l{A}}คิดว่าอีกเดี๋ยวฟูจังคงจะออกมาแล้วล่ะค่ะ
+<0009> ระหว่างที่พวกเรากำลังคุยกัน คุณซานาเอะกับตาแก่ก็เดินออกมาทักทายพวกเรา
+<0010> โดยมีฟูโกะกำลังขี่อยู่บนหลังของเขา...
+<0011> \{風子}ฟี้... ฟี้...
+<0012> ...ยังคงหลับสนิทอย่างสบายอารมณ์
+<0013> \{\l{A}}ฟูจังนั่งแกะสลักไม้จนถึงเช้าเลยน่ะค่ะ
+<0014> \{\m{B}}ยัยนั่นจะไหวแน่นะ...?
+<0015> \{\l{A}}เพราะแบบนั้น ฉันเลยอยากปล่อยให้เธอนอนพักจนกว่างานเทศกาลจะเริ่มน่ะค่ะ
+<0016> \{\m{B}}หมายความว่า...
+<0017> \{\l{A}}ค่ะ ฝากด้วยนะคะ คุณ 
 <0018> .
-<0019> \{\m{B}}Seriously...?
-<0020> \{秋生}Are you really a man? Just think of women as cue balls. How hard is it to carry one or two of them?
-<0021> \{\m{B}}That would break my spine.
-<0022> \{秋生}Tsk, what a spoiled brat...
-<0023> \{秋生}If it's come to this.
-<0024> \{秋生}Sanae, take care of the store while I'm gone.
-<0025> \{早苗}Sure!
-<0026> Leave it to the old man
-<0027> Be THE man
-<0028> \{\l{A}}Good morning, Sunohara-san.
-<0029> \{春原}Yeaaaah, morning.
-<0030> \{春原}Bah, I'm incredibly sleepy...
-<0031> \{秋生}Asshole, how dare you say that to my daughter who has come all the way here to pick you up?
-<0032> \{秋生}Are you picking a fight? Come at me!
-<0033> \{春原}Excuse me?!
-<0034> \{春原}...Who is this guy?!
-<0035> \{\m{B}}The old man.
-<0036> \{秋生}That's "Akio-sama" to you!! How dare you call me an old man? Your voice hasn't even broken yet!
-<0037> ...well, but it has.
-<0038> \{\l{A}}Dad, you're too loud! It's still early in the morning.
-<0039> \{秋生}Stop talking like a wimp! We need to be loud BECAUSE it's still early in the morning!
-<0040> \{秋生}Right, blondie?
-<0041> \{春原}Eeek! Y-Yes!
-<0042> \{秋生}What did you say? I couldn't hear at all!
-<0043> \{春原}Sir, yes, sir! It's exactly as you said!
-<0044> Now they're playing soldiers?
-<0045> \{秋生}Very good. Come buy some bread next time.
-<0046> \{春原}I will, sir! It would be my honor to!
-<0047> Isn't this some sort of extortion?
-<0048> \{秋生}Okay, I'm leaving now.
-<0049> \{\l{A}}Thank you, Dad. Be safe.
-<0050> \{秋生}Absolutely. Go enjoy the festival!
-<0051> The old man turns around and walks away...
-<0052> ...with Fuko still on his back.
-<0053> \{\l{A}}Dad, you forgot about Fu-chan!
-<0054> \{秋生}Hm... whoops.
-<0055> \{秋生}She's so light I couldn't tell.
-<0056> The old man entrusts the sleeping Fuko to \l{A} and leaves.
-<0057> \{春原}I almost shat myself...
-<0058> \{春原}Is he one of your acquaintances, Nagisa-chan? You sure know some scary people...
-<0059> \{\l{A}}I'm sorry my dad scared you.
-<0060> \{春原}Nah nah, it's fine.
+<0019> \{\m{B}}เอาจริงดิ...?
+<0020> \{秋生}แกเป็นลูกผู้ชายจริงหรือเปล่าวะ? ก็แค่คิดว่าผู้หญิงคือลูกบิลเลียดซะสิ จะแบกสักคนสองคนมันจะไปยากอะไรนักหนา?
+<0021> \{\m{B}}กระดูกสันหลังฉันได้หักพอดีสิฟะ
+<0022> \{秋生}ชิ ไอ้เด็กไม่เอาถ่านเอ๊ย...
+<0023> \{秋生}ถ้าเป็นแบบนี้ล่ะก็
+<0024> \{秋生}ซานาเอะ ฝากเฝ้าร้านตอนที่ฉันไม่อยู่ด้วยนะ
+<0025> \{早苗}ได้เลยค่ะ!
+<0026> ปล่อยให้ตาแก่เป็นคนแบกไป
+<0027> แสดงความเป็นลูกผู้ชาย
+<0028> \{\l{A}}อรุณสวัสดิ์ค่ะ คุณซุโนฮาระ
+<0029> \{春原}อา... อรุณสวัสดิ์
+<0030> \{春原}โอย ง่วงนอนเป็นบ้าเลย...
+<0031> \{秋生}ไอ้เวรนี่ กล้าดียังไงมาพูดแบบนั้นกับลูกสาวของฉันที่อุตส่าห์ถ่อมารับแกถึงที่นี่วะ?
+<0032> \{秋生}อยากมีเรื่องเหรอฮะ? เข้ามาเลยมา!
+<0033> \{春原}หา อะไรนะ?!
+<0034> \{春原}...ตาแก่นี่เป็นใครกันวะเนี่ย?!
+<0035> \{\m{B}}ตาแก่แถวนี้แหละ
+<0036> \{秋生}ต้องเรียกว่า "ท่านอากิโอะ" โว้ย!! กล้าดียังไงมาเรียกฉันว่าตาแก่? ขนหน้าแข้งแกเพิ่งจะงอกแท้ๆ!
+<0037> ...จะว่าไป มันก็งอกนานแล้วนะ
+<0038> \{\l{A}}คุณพ่อคะ เสียงดังเกินไปแล้วค่ะ! นี่ยังเช้าตรู่อยู่เลยนะคะ
+<0039> \{秋生}อย่ามาพูดจาปอดแหกแถวนี้! เพราะยังเช้าตรู่อยู่ต่างหากล่ะ เราถึงยิ่งต้องส่งเสียงดัง!
+<0040> \{秋生}ใช่ไหมล่ะ ไอ้หัวทอง?
+<0041> \{春原}เหวอ! ค-ครับผม!
+<0042> \{秋生}แกพูดว่าอะไรนะ? ฉันไม่ได้ยินเลยสักนิด!
+<0043> \{春原}รับทราบครับผม! ถูกต้องตรงเผงอย่างที่ท่านพูดเลยครับ!
+<0044> นี่พวกเอ็งเล่นเป็นทหารกันอยู่เรอะ?
+<0045> \{秋生}ดีมาก คราวหน้าอย่าลืมมาอุดหนุนขนมปังด้วยล่ะ
+<0046> \{春原}แน่นอนครับผม! ถือเป็นเกียรติอย่างยิ่งครับ!
+<0047> นี่มันเข้าข่ายขู่กรรโชกทรัพย์ชัดๆ ไม่ใช่เรอะ?
+<0048> \{秋生}เอาล่ะ ฉันจะไปแล้วนะ
+<0049> \{\l{A}}ขอบคุณนะคะคุณพ่อ เดินทางปลอดภัยนะคะ
+<0050> \{秋生}แน่นอน ไปเที่ยวงานเทศกาลให้สนุกนะ!
+<0051> ตาแก่หันหลังแล้วเดินจากไป...
+<0052> ...โดยที่ยังมีฟูโกะเกาะอยู่บนหลังของเขา
+<0053> \{\l{A}}คุณพ่อคะ ลืมฟูจังแล้วค่ะ!
+<0054> \{秋生}หืม... อุ๊บส์
+<0055> \{秋生}ตัวเบาเกินจนฉันไม่ทันรู้สึกเลยแฮะ
+<0056> ตาแก่ส่งฟูโกะที่กำลังหลับปุ๋ยให้ \l{A} แล้วเดินจากไป
+<0057> \{春原}เมื่อกี้เกือบฉี่ราดแหน่ะ...
+<0058> \{春原}คนรู้จักของนางิสะจังงั้นเหรอ? เธอรู้จักคนที่น่ากลัวขนาดนั้นด้วยเหรอเนี่ย...
+<0059> \{\l{A}}ขอโทษด้วยนะคะที่พ่อของฉันทำให้ตกใจ
+<0060> \{春原}ไม่หรอกๆ ไม่เป็นไร
 <0061> \{春原}
-<0062> WHAAAAAAAAAAT?! YOUR DAD─?!\size{}
-<0063> \{\m{B}}So your brain is equipped with a delayed reaction mechanism? How convenient.
-<0064> \{春原}Are you sure? I was talking about the gangster just now!
-<0065> \{\l{A}}He's my dad. He's a baker.
-<0066> \{春原}I knew your dad was a baker... but how can a person like him work in the service industry...
-<0067> \{\l{A}}He's pretty popular in the neighborhood.
-<0068> \{春原}Are you serious...?
-<0069> \{春原}More importantly...
-<0070> \{春原}You're dating Nagisa-chan, even with that guy always ready to ambush you...?
-<0071> \{春原}Aren't you risking your life...?
-<0072> \{春原}More importantly...
-<0073> \{春原}It must be hard on you.
-<0074> \{\m{B}}Don't look at me with these pitiful eyes!
-<0075> \{春原}But with a dad like that... How can you do anything?
-<0076> \{春原}You must be risking your life.
-<0077> Well... I wouldn't deny it.
-<0078> \{\l{A}}Ah, Fu-chan is waking up.
-<0079> \{\m{B}}I'm surprised she managed to sleep through all that ruckus we caused.
-<0080> Side by side, we walk up the slope heading to school.
-<0081> How I wish this were the last day we're climbing all this way \p
-<0082> so that we can work even harder later on...
-<0083> \{\m{B}}Wait, I didn't say I wouldn't carry her.
-<0084> \{\m{B}}I only said I couldn't carry her "like a cue ball" like you said.
-<0085> \{\m{B}}Holding too tight will just wake her up.
-<0086> \{\m{B}}Now, leave her to me.
-<0087> I turn my back on the old man and squat.
-<0088> \{秋生}Tsk... Always trying to impress the ladies...
-<0089> \{秋生}Here you go!
-<0090> Something warm is put on my back.
-<0091> It's a light year away from the definition of "heavy."
-<0092> The sleeping breaths softly make their way to my ear.
-<0093> I stand up slowly so as not to wake her up.
-<0094> \{秋生}Now squat-walk all the way to school.
-<0095> \{\m{B}}For what reason...
-<0096> \{\l{A}}We'll be going now.
-<0097> \{秋生}Yeah, get going.
-<0098> \{早苗}I'll be waiting. Make sure you do your best.
-<0099> \{\l{A}}Sure!
-<0100> \{\l{A}}Fu-chan is sleeping really comfortably.
-<0101> \{\l{A}}She seems to like 
-<0102> 's back.
-<0103> \{\m{B}}I can already see her saying "This is the worst..." the moment she wakes up.
-<0104> \{\l{A}}Of course not. I'm sure she won't even let you go.
-<0105> \{\m{B}}Is that because she will be biting my neck?
-<0106> \{\l{A}}
-<0107> , Fu-chan doesn't hate you that much.
-<0108> \{\m{B}}I sure hope so...
-<0109> \{\l{A}}There's nothing to worry about. I'm sure Fu-chan always has a lot of fun being with you.
-<0110> \{\m{B}}I wonder...
-<0111> \{\l{A}}If not, Fu-chan wouldn't be with you.
+<0062> หาาาาาาาาาาา?! พ่อของเธอเรอะ─?!\size{}
+<0063> \{\m{B}}สมองนายนี่ติดตั้งระบบประมวลผลดีเลย์ไว้ด้วยสินะ? สะดวกสบายดีจัง
+<0064> \{春原}จริงดิ? เมื่อกี้นี้ฉันนึกว่าเป็นพวกยากูซ่าซะอีกนะเนี่ย!
+<0065> \{\l{A}}คุณพ่อของฉันเองค่ะ เป็นคนอบขนมปังค่ะ
+<0066> \{春原}ฉันก็รู้อยู่หรอกว่าพ่อเธอเปิดร้านขนมปัง... แต่คนแบบนั้นทำงานสายบริการได้ยังไงกันวะเนี่ย...
+<0067> \{\l{A}}คุณพ่อค่อนข้างเป็นที่นิยมในหมู่คนแถวบ้านเลยนะคะ
+<0068> \{春原}พูดจริงดิเนี่ย...?
+<0069> \{春原}ที่สำคัญกว่านั้น...
+<0070> \{春原}นายกำลังคบกับนางิสะจังอยู่ ทั้งๆ ที่มีคนแบบนั้นคอยดักซุ่มเล่นงานอยู่นี่นะ...?
+<0071> \{春原}นี่นายกำลังเอาชีวิตไปเสี่ยงอยู่หรือเปล่าวะเนี่ย...?
+<0072> \{春原}ที่สำคัญกว่านั้น...
+<0073> \{春原}นายคงลำบากน่าดูเลยนะ
+<0074> \{\m{B}}อย่ามามองฉันด้วยสายตาสงสารแบบนั้นนะเว้ย!
+<0075> \{春原}แต่มีพ่อตาแบบนั้น... นายจะไปทำอะไรได้วะ?
+<0076> \{春原}นายต้องเอาชีวิตไปเดิมพันชัดๆ
+<0077> ก็นะ... ผมก็คงปฏิเสธไม่ได้เต็มปากหรอก
+<0078> \{\l{A}}อ๊ะ ฟูจังเริ่มตื่นแล้วค่ะ
+<0079> \{\m{B}}แปลกใจชะมัดที่ยัยนี่ยังอุตส่าห์หลับผ่านเสียงเอะอะโวยวายของพวกเรามาได้
+<0080> พวกเราเดินเคียงข้างกันขึ้นเนินมุ่งหน้าสู่โรงเรียน
+<0081> ผมหวังเหลือเกินว่านี่จะเป็นวันสุดท้ายที่พวกเราต้องเดินปีนเนินเขานี้ \p
+<0082> เพื่อที่พวกเราจะได้ทุ่มเทความพยายามให้หนักยิ่งขึ้นหลังจากนี้...
+<0083> \{\m{B}}เดี๋ยวสิ ฉันไม่ได้บอกสักหน่อยว่าจะไม่แบกยัยนี่น่ะ
+<0084> \{\m{B}}ฉันแค่บอกว่าแบก "เหมือนลูกบิลเลียด" แบบที่ลุงว่าไม่ได้ต่างหากล่ะ
+<0085> \{\m{B}}ขืนอุ้มแน่นเกินไป ยัยนี่ก็ตื่นกันพอดี
+<0086> \{\m{B}}เอาล่ะ ส่งยัยนี่มาให้ฉันเถอะ
+<0087> ผมหันหลังให้ตาแก่แล้วย่อตัวลง
+<0088> \{秋生}ชิ... ชอบทำเป็นเก๊กหล่อต่อหน้าสาวๆ เรื่อยเลยนะแก...
+<0089> \{秋生}เอ้า เอาไป!
+<0090> มีสัมผัสอันอบอุ่นทาบลงมาบนแผ่นหลังของผม
+<0091> น้ำหนักของเธอมันห่างไกลจากคำว่า "หนัก" เป็นปีแสงเลยล่ะ
+<0092> เสียงลมหายใจยามหลับใหลดังแผ่วเบาข้างหูของผม
+<0093> ผมค่อยๆ ลุกขึ้นยืนอย่างช้าๆ เพื่อไม่ให้เธอตื่น
+<0094> \{秋生}เอาล่ะ ก้มตัวเดินเป็ดไปจนถึงโรงเรียนซะ
+<0095> \{\m{B}}เพื่ออะไรวะครับ...
+<0096> \{\l{A}}พวกเราขอตัวก่อนนะคะ
+<0097> \{秋生}เออ ไปดีมาดีนะ
+<0098> \{早苗}ฉันจะรอนะคะ พยายามเข้าให้เต็มที่ล่ะ
+<0099> \{\l{A}}ค่ะ!
+<0100> \{\l{A}}ฟูจังหลับสบายจังเลยนะคะ
+<0101> \{\l{A}}ดูเหมือนเธอจะชอบแผ่นหลังของคุณ 
+<0102>  นะคะ
+<0103> \{\m{B}}ฉันเห็นภาพชัดเจนเลยว่า ทันทีที่ยัยนี่ตื่นขึ้นมาคงโวยวายว่า "แย่ที่สุดเลยค่ะ..." แน่นอน
+<0104> \{\l{A}}ไม่หรอกค่ะ ฉันมั่นใจว่าเธอคงไม่ยอมปล่อยมือจากคุณด้วยซ้ำ
+<0105> \{\m{B}}เพราะยัยนั่นจะกัดคอฉันงั้นเหรอ?
+<0106> \{\l{A}}คุณ 
+<0107>  ฟูจังไม่ได้เกลียดคุณขนาดนั้นหรอกค่ะ
+<0108> \{\m{B}}ขอให้มันจริงเถอะ...
+<0109> \{\l{A}}ไม่มีอะไรต้องเป็นห่วงหรอกค่ะ ฉันมั่นใจว่าฟูจังมีความสุขมากเวลาที่ได้อยู่กับคุณนะคะ
+<0110> \{\m{B}}งั้นเหรอ...
+<0111> \{\l{A}}ถ้าไม่ใช่แบบนั้น ฟูจังคงไม่อยู่กับคุณหรอกค่ะ
 <0112> \{\m{B}}...
-<0113> Now that she mentioned it... The image of Fuko running away from strangers flashes back in my mind.
-<0114> The first time I met her was no different.
-<0115> It must have been a miracle for us to get along so well now.
-<0116> \{\m{B}}If only... she could trust others more.
-<0117> \{\m{B}}You know how she's always been overly cautious wherever she is, like a small animal?
-<0118> \{\l{A}}I think Fu-chan is doing everything she can.
-<0119> \{\l{A}}Including that thing you just said.
-<0120> \{\m{B}}Maybe... I sure hope that's really the case.
-<0121> \{\m{B}}Then Kouko-san can stop worrying.
-<0122> \{\l{A}}That's right.
-<0123> \{\l{A}}Let us show her how hard Fuko's working today.
-<0124> \{\l{A}}And relieve her of all those negative feelings.
-<0125> \{\m{B}}Yeah.
-<0126> \{\l{A}}And then... all of us can congratulate her.
-<0127> \{\m{B}}Yeah.
-<0128> \{\l{A}}Good morning, Sunohara-san.
-<0129> \{春原}Yeaaaah, morning.
-<0130> \{春原}Bah, I'm incredibly sleepy...
-<0131> \{春原}More importantly, why is she still sleeping? I tried so hard to be here early in the morning for her sake!
-<0132> Sunohara seems unpleased with Fuko sleeping on my back.
-<0133> \{\l{A}}She worked really hard until morning.
-<0134> \{春原}I also tried really hard until morning!
-<0135> \{\m{B}}At what?
-<0136> \{春原}Staying up.
-<0137> \{\m{B}}Why didn't you just sleep?!
-<0138> \{春原}Well, I was thinking about something and it made me unable to sleep...
-<0139> \{\l{A}}Did you worry that much about Fu-chan?
-<0140> \{春原}No, I was thinking about you, Nagisa-chan.
-<0141> \{古河}Huh?
-<0142> \{春原}When I started thinking about you, my heart started pounding...
-<0143> \{古河}Why did your heart... start pounding?
-<0144> \{春原}Because I love you.
-<0145> \{古河}Thank you very much.
-<0146> \{古河}But I really think Sunohara-san deserves someone much better than me!
-<0147> \{春原}Gaaaaan.
-<0148> \{\m{B}}Just how many times does she have to turn you down until you're satisfied?
-<0149> \{春原}I wasn't turned down! I just wanted to convey to her this delicate loving heart of mine!
-<0150> \{\m{B}}Yeah, too bad it didn't get to make a single beat.
-<0151> \{古河}Today has nothing to do with me.
-<0152> \{古河}The one who is trying the hardest is Fu-chan.
-<0153> \{春原}No, I was worried about you, Nagisa-chan.
-<0154> \{渚}Huh?
-<0155> \{春原}When I started thinking about how the inhumane 
-<0156> \ might be making you cry, I couldn't...
-<0157> \{\m{B}}Stop worrying about other people's girlfriends!
-<0158> \{渚}Thank you very much, Sunohara-san.
-<0159> \{渚}But I trust 
-<0160> -kun. So no matter what he says to me, I know he doesn't mean anything bad.
-<0161> \{渚}And please don't forget that today has nothing to do with me.
-<0162> \{渚}The one who is trying the hardest is Fu-chan.
-<0163> \{春原}She's still sleeping.
-<0164> \{\l{A}}Please let her sleep for now.
-<0165> \{春原}Why?! It's the perfect chance to exact my revenge on her.
-<0166> \{春原}Let's try making her drink juice with her nose.
-<0167> Oh, man. He's on the same level as me.
-<0168> \{\l{A}}Please stop that. You'll wake her up.
-<0169> \{春原}Just joking. I won't do such a thing in front of Nagisa-chan.
-<0170> \{\l{A}}Please don't do it even when I'm not around!
-<0171> \{春原}Okay, okay, got it.
-<0172> \{春原}What a kind person you are. Can I kiss you?
-<0173> \{\l{A}}Please stop!
-<0174> This bastard...
-<0175> \{\l{A}}Let's get going already. It's getting late.
-<0176> \{\m{B}}Yeah.
-<0177> \{声}Mm...
-<0178> I hear a voice right next to my ear.
-<0179> Fuko's finally waking up.
-<0180> \{\m{B}}Seems like she's awakened.
-<0181> \{\l{A}}Good morning, Fu-chan.
-<0182> \{風子}Er...
-<0183> \{風子}It's warm.
-<0184> \{\m{B}}Obviously, I'm carrying you on my back.
-<0185> \{風子}Wah...
-<0186> \{風子}This is kind of the worst!
-<0187> \{\m{B}}See? She said it!
-<0188> \{\l{A}}No, she said "kind of," so I think she meant it's not that bad!
-<0189> \{\m{B}}Sounds bad enough for me!
-<0190> \{\m{B}}Darn. Get off my back already!
-<0191> I squat down in the middle of the slope to let Fuko off.
-<0192> \{風子}Sorry... Fuko said something rude to you without thinking, even though you've carried Fuko all the way here...
-<0193> \{\m{B}}Well, considering you had to add "kind of," I think you thought about it quite carefully.
-<0194> \{風子}It was a comfortable sleep.
-<0195> \{\m{B}}You are welcome.
-<0196> \{風子}So that's why Fuko was having this mysterious dream.
-<0197> \{\m{B}}Guess I don't need to ask, but is it about starfish?
-<0198> \{風子}Yes. It's about starfish.
-<0199> \{風子}Fuko was playing with starfish on the beach.
-<0200> \{風子}Then from afar...
-<0201> \{風子}A topless 
-<0202> -san came running while shouting "Yahooo!"
-<0203> \{\m{B}}For what reason...
-<0204> \{風子}Then you grabbed Fuko by the hand.
-<0205> \{風子}And said "What are you doing playing alone here? Today is the Starfish Festival!"
-<0206> \{風子}So...
-<0207> \{風子}What is the Starfish Festival?
-<0208> \{\m{B}}Why are you asking me about something in your dream?!
-<0209> \{風子}It sounded so exciting, Fuko decided to tag along, but the dream ended midway. It's so very disappointing...
-<0210> \{\m{B}}I'm glad the me in your dream was saved...
-<0211> \{\m{B}}If we'd gone all the way there, only God knows what I would be doing being topless...
-<0212> \{風子}The starfish dance.
-<0213> \{\m{B}}What kind of dance is that?!
-<0214> \{\l{A}}
-<0215> , I envy you so much.
-<0216> \{\m{B}}Why?
-<0217> \{\l{A}}You got to appear in Fu-chan's dream.
-<0218> \{\m{B}}I was talking right by her ear. She kept hearing my voice, so it's not that strange for her to dream about me...
-<0219> \{\m{B}}But seriously, how could you make me appear in such a weird fashion like that... Why was I running around topless?!
-<0220> \{風子}You looked like 
+<0113> พอเธอพูดขึ้นมา... ภาพของฟูโกะที่วิ่งหนีคนแปลกหน้าก็แวบเข้ามาในหัวของผม
+<0114> ตอนที่ผมเจอเธอครั้งแรกก็ไม่ต่างกันเลย
+<0115> การที่พวกเราสนิทสนมกันได้ขนาดนี้ในตอนนี้ มันคงเป็นปาฏิหาริย์จริงๆ นั่นแหละ
+<0116> \{\m{B}}ถ้าเพียงแต่... ยัยนั่นจะไว้ใจคนอื่นให้มากกว่านี้สักหน่อยนะ
+<0117> \{\m{B}}เธอก็รู้ใช่ไหมล่ะว่ายัยนั่นระแวดระวังตัวแจตลอดเวลาเหมือนสัตว์ตัวเล็กๆ เลยน่ะ?
+<0118> \{\l{A}}ฉันคิดว่าฟูจังพยายามทำทุกอย่างเท่าที่เธอทำได้แล้วล่ะค่ะ
+<0119> \{\l{A}}รวมถึงเรื่องที่คุณเพิ่งพูดเมื่อกี้นี้ด้วยนะคะ
+<0120> \{\m{B}}อาจจะใช่มั้ง... ฉันเองก็หวังว่าจะเป็นแบบนั้นจริงๆ
+<0121> \{\m{B}}ถ้าเป็นงั้น คุณโคโกะจะได้เลิกเป็นกังวลสักที
+<0122> \{\l{A}}นั่นสินะคะ
+<0123> \{\l{A}}วันนี้พวกเรามาทำให้เธอเห็นกันเถอะค่ะว่าฟูจังพยายามหนักแค่ไหน
+<0124> \{\l{A}}และช่วยปลดเปลื้องความรู้สึกเศร้าหมองพวกนั้นออกไปจากใจของเธอ
+<0125> \{\m{B}}อืม
+<0126> \{\l{A}}และหลังจากนั้น... พวกเราทุกคนก็จะได้ร่วมแสดงความยินดีกับเธอค่ะ
+<0127> \{\m{B}}อืม
+<0128> \{\l{A}}อรุณสวัสดิ์ค่ะ คุณซุโนฮาระ
+<0129> \{春原}อา... อรุณสวัสดิ์
+<0130> \{春原}โอย ง่วงนอนเป็นบ้าเลย...
+<0131> \{春原}ที่สำคัญกว่านั้น ทำไมยัยนั่นถึงยังหลับอยู่อีกเนี่ย? ฉันอุตส่าห์แหกขี้ตาตื่นแต่เช้ามาเพื่อยัยนั่นแท้ๆ นะ!
+<0132> ซุโนฮาระดูไม่ค่อยสบอารมณ์เท่าไหร่ที่เห็นฟูโกะนอนหลับอยู่บนหลังผม
+<0133> \{\l{A}}เธอพยายามอย่างหนักจนถึงเช้าเลยน่ะค่ะ
+<0134> \{春原}ฉันเองก็พยายามอย่างหนักจนถึงเช้าเหมือนกันนะเฟ้ย!
+<0135> \{\m{B}}พยายามทำอะไรของนายวะ?
+<0136> \{春原}พยายามอดนอนไงล่ะ
+<0137> \{\m{B}}แล้วทำไมไม่นอนเล่า?!
+<0138> \{春原}ก็แหม พอดีมีเรื่องให้คิดจนนอนไม่หลับน่ะสิ...
+<0139> \{\l{A}}เป็นห่วงฟูจังขนาดนั้นเลยเหรอคะ?
+<0140> \{春原}เปล่า ฉันคิดถึงเรื่องของเธอต่างหากล่ะ นางิสะจัง
+<0141> \{古河}เอ๊ะ?
+<0142> \{春原}พอเริ่มคิดถึงเรื่องของเธอ หัวใจฉันมันก็เต้นรัวขึ้นมา...
+<0143> \{古河}ทำไมหัวใจ... ถึงเต้นรัวล่ะคะ?
+<0144> \{春原}เพราะว่าฉันชอบเธอไงล่ะ
+<0145> \{古河}ขอบคุณมากนะคะ
+<0146> \{古河}แต่ฉันคิดว่าคุณซุโนฮาระคู่ควรกับคนที่ดีกว่าฉันมากจริงๆ ค่ะ!
+<0147> \{春原}เปรี้ยงงงง
+<0148> \{\m{B}}ต้องให้เธอปฏิเสธนายอีกกี่สิบรอบกันวะ นายถึงจะพอใจเนี่ย?
+<0149> \{春原}ไม่ได้โดนปฏิเสธสักหน่อยเฟ้ย! ฉันแค่ต้องการส่งต่อหัวใจรักอันบอบบางดวงนี้ไปให้เธอต่างหากเล่า!
+<0150> \{\m{B}}เออ เสียใจด้วยนะที่หัวใจดวงนั้นมันไม่ได้ทำงานแม้แต่จังหวะเดียว
+<0151> \{古河}วันนี้เรื่องของฉันไม่สำคัญหรอกค่ะ
+<0152> \{古河}คนที่กำลังพยายามมากที่สุดคือฟูจังต่างหากค่ะ
+<0153> \{春原}เปล่าหรอก ฉันเป็นห่วงเธอต่างหาก นางิสะจัง
+<0154> \{渚}เอ๊ะ?
+<0155> \{春原}พอฉันเริ่มคิดว่าไอ้คนไร้หัวใจอย่าง 
+<0156> \ อาจจะทำให้นางิสะจังต้องร้องไห้ ฉันก็ทนไม่ไหว...
+<0157> \{\m{B}}เลิกมาแส่เรื่องแฟนชาวบ้านเขาได้แล้วโว้ย!
+<0158> \{渚}ขอบคุณมากนะคะ คุณซุโนฮาระ
+<0159> \{渚}แต่ฉันเชื่อใจคุณ 
+<0160>  ค่ะ เพราะงั้นไม่ว่าเขาจะพูดอะไรกับฉัน ฉันก็รู้ดีว่าเขาไม่ได้มีเจตนาร้ายหรอกค่ะ
+<0161> \{渚}แล้วก็ ได้โปรดอย่าลืมนะคะว่า วันนี้เรื่องของฉันไม่สำคัญเลยค่ะ
+<0162> \{渚}คนที่กำลังพยายามมากที่สุดคือฟูจังต่างหากค่ะ
+<0163> \{春原}ยัยนั่นยังหลับอยู่เลย
+<0164> \{\l{A}}ตอนนี้ปล่อยให้เธอหลับไปก่อนเถอะค่ะ
+<0165> \{春原}ทำไมล่ะ?! นี่มันโอกาสทองที่จะได้แก้แค้นยัยนั่นเลยนะเว้ย
+<0166> \{春原}ลองเอาน้ำผลไม้กรอกรูจมูกยัยนั่นดูดีกว่า
+<0167> โอย ให้ตายสิ หมอนี่มันสมองระดับเดียวกับผมชัดๆ
+<0168> \{\l{A}}หยุดเถอะนะคะ เดี๋ยวฟูจังจะตื่นเอานะคะ
+<0169> \{春原}ล้อเล่นน่า ฉันไม่ทำเรื่องพรรค์นั้นต่อหน้านางิสะจังหรอก
+<0170> \{\l{A}}ถึงฉันไม่อยู่ ก็ห้ามทำนะคะ!
+<0171> \{春原}ครับๆ เข้าใจแล้วครับ
+<0172> \{春原}เธอช่างเป็นคนที่จิตใจดีจริงๆ เลยน้า ขอฉันจูบทีนึงได้ไหม?
+<0173> \{\l{A}}กรุณาหยุดเถอะค่ะ!
+<0174> ไอ้เวรนี่...
+<0175> \{\l{A}}พวกเรารีบไปกันเถอะค่ะ เดี๋ยวจะสายเอานะคะ
+<0176> \{\m{B}}เออ
+<0177> \{声}อืม...
+<0178> ผมได้ยินเสียงแผ่วเบาดังขึ้นข้างๆ หู
+<0179> ในที่สุดฟูโกะก็เริ่มตื่นแล้ว
+<0180> \{\m{B}}ดูเหมือนยัยนี่จะตื่นแล้วล่ะ
+<0181> \{\l{A}}อรุณสวัสดิ์จ้ะ ฟูจัง
+<0182> \{風子}เอ่อ...
+<0183> \{風子}อุ่นจังเลยค่ะ
+<0184> \{\m{B}}ก็แหงสิ ฉันแบกเธออยู่บนหลังนี่หว่า
+<0185> \{風子}หวา...
+<0186> \{風子}นี่มันแย่ที่สุดเลยค่ะ!
+<0187> \{\m{B}}เห็นไหมล่ะ? ยัยนั่นพูดออกมาแล้ว!
+<0188> \{\l{A}}เปล่าสักหน่อยค่ะ เธอพูดว่า "ค่อนข้างจะ" เพราะงั้นฉันคิดว่าเธอหมายถึงมันไม่ได้แย่ขนาดนั้นต่างหากค่ะ!
+<0189> \{\m{B}}แค่นั้นมันก็ฟังดูแย่พอแล้วเฟ้ย!
+<0190> \{\m{B}}โธ่เอ๊ย รีบๆ ลงไปจากหลังฉันได้แล้ว!
+<0191> ผมย่อตัวลงตรงกลางทางลาดเพื่อปล่อยให้ฟูโกะลงมา
+<0192> \{風子}ขอโทษนะคะ... ฟูโกะเผลอพูดจาเสียมารยาทออกไปโดยไม่ทันคิด ทั้งๆ ที่คุณอุตส่าห์แบกฟูโกะมาตั้งไกลแท้ๆ...
+<0193> \{\m{B}}แหม เมื่อกี้ยังมีแก่ใจเติมคำว่า "ค่อนข้างจะ" เข้าไปด้วย แสดงว่าคิดไตร่ตรองมาอย่างดีแล้วล่ะสิ
+<0194> \{風子}หลับสบายมากเลยค่ะ
+<0195> \{\m{B}}เออ ยินดีด้วยนะ
+<0196> \{風子}เพราะแบบนั้น ฟูโกะก็เลยฝันเห็นเรื่องประหลาดๆ น่ะค่ะ
+<0197> \{\m{B}}คงไม่ต้องเดาหรอกมั้ง แต่เกี่ยวกับปลาดาวใช่ไหมล่ะ?
+<0198> \{風子}ใช่แล้วค่ะ เกี่ยวกับปลาดาวค่ะ
+<0199> \{風子}ฟูโกะกำลังนั่งเล่นกับพวกปลาดาวอยู่ที่ริมชายหาด
+<0200> \{風子}แล้วจากที่ไกลๆ...
+<0201> \{風子}ก็มีคุณ 
+<0202>  ที่ไม่ใส่เสื้อ วิ่งตะโกน "ยาฮู้!" เข้ามาหาฟูโกะค่ะ
+<0203> \{\m{B}}เพื่ออะไรวะครับ...
+<0204> \{風子}จากนั้นคุณก็คว้ามือฟูโกะไว้
+<0205> \{風子}แล้วพูดว่า "มานั่งเล่นคนเดียวทำไมอยู่ตรงนี้ล่ะ? วันนี้เป็นวันงานเทศกาลปลาดาวนะ!"
+<0206> \{風子}เพราะงั้น...
+<0207> \{風子}เทศกาลปลาดาวมันคืออะไรเหรอคะ?
+<0208> \{\m{B}}ทำไมเธอต้องมาถามเรื่องในความฝันของเธอกับฉันด้วยฟะ?!
+<0209> \{風子}ฟังดูน่าตื่นเต้นมาก ฟูโกะก็เลยกะว่าจะตามไปด้วย แต่ความฝันดันตัดจบไปกลางคันซะก่อน น่าเสียดายจังเลยค่ะ...
+<0210> \{\m{B}}ฉันดีใจจริงๆ ที่ตัวฉันในความฝันรอดมาได้...
+<0211> \{\m{B}}ขืนตามไปถึงงานจริงๆ พระผู้เป็นเจ้าเท่านั้นแหละที่จะรู้ว่าฉันที่เปลือยท่อนบนจะต้องไปทำเรื่องบ้าบออะไรอีก...
+<0212> \{風子}ระบำปลาดาวค่ะ
+<0213> \{\m{B}}มันคือการเต้นบ้าบออะไรอีกล่ะนั่น?!
+<0214> \{\l{A}}คุณ 
+<0215>  ฉันอิจฉาคุณจังเลยค่ะ
+<0216> \{\m{B}}ทำไมล่ะ?
+<0217> \{\l{A}}คุณได้เข้าไปอยู่ในความฝันของฟูจังด้วยนี่คะ
+<0218> \{\m{B}}ก็ฉันพูดอยู่ข้างหูยัยนี่ตลอดเวลา ยัยนี่ได้ยินเสียงฉันเรื่อยๆ มันก็ไม่แปลกหรอกที่จะเก็บไปฝันน่ะ...
+<0219> \{\m{B}}แต่จริงจังนะ ทำไมต้องให้ฉันโผล่มาในสภาพพิลึกกึกกือแบบนั้นด้วยล่ะ... ทำไมฉันต้องวิ่งถอดเสื้อเปลือยท่อนบนด้วยวะ?!
+<0220> \{風子}คุณดูเหมือนกับ 
 <0221> .
-<0222> \{\m{B}}Who the hell is that...
-<0223> \{春原}Isn't it about time we got going?
-<0224> \{\l{A}}Huh? Ah, that's right. We're about to be late!
-<0225> \{\l{A}}Let's go!
-<0226> \{\m{B}}Yeah.
-<0227> Side by side, we walk up the slope heading to school.
-<0228> How I wish this were the last day we're climbing all this way \p
-<0229> so that we can work even harder later on...
-<0230> After homeroom, as soon as we make it out of the classroom, \l{A} and I head straight to the gym.
-<0231> \{\m{B}}Didn't I tell you? It's still too early. They haven't started anything yet.
-<0232> The cultural clubs' presentations are planned to be held on top of the platform.
-<0233> Only a few members of the committee are still working on it. No audience has arrived yet.
+<0222> \{\m{B}}นั่นมันใครกันวะนั่น...
+<0223> \{春原}พวกเราควรจะรีบไปกันได้หรือยังเนี่ย?
+<0224> \{\l{A}}เอ๊ะ? อ๊ะ จริงด้วยสิคะ พวกเราจะสายกันแล้วนะ!
+<0225> \{\l{A}}รีบไปกันเถอะค่ะ!
+<0226> \{\m{B}}เออ
+<0227> พวกเราเดินเคียงข้างกันขึ้นเนินมุ่งหน้าสู่โรงเรียน
+<0228> ผมหวังเหลือเกินว่านี่จะเป็นวันสุดท้ายที่พวกเราต้องเดินปีนเนินเขานี้ \p
+<0229> เพื่อที่พวกเราจะได้ทุ่มเทความพยายามให้หนักยิ่งขึ้นหลังจากนี้...
+<0230> หลังเสร็จจากการโฮมรูม ทันทีที่ก้าวพ้นห้องเรียน \l{A} กับผมก็มุ่งหน้าตรงไปยังโรงยิมทันที
+<0231> \{\m{B}}บอกแล้วไงล่ะว่ามันยังเช้าเกินไป พวกเขายังไม่ได้เริ่มจัดอะไรกันเลยสักอย่าง
+<0232> การนำเสนอผลงานของพวกชมรมสายวัฒนธรรม มีกำหนดจะจัดขึ้นบนเวทีด้านหน้า
+<0233> มีเพียงสมาชิกคณะกรรมการไม่กี่คนที่ยังคงง่วนอยู่กับการจัดเตรียมสถานที่ และยังไม่มีผู้ชมมาเลยสักคน
 <0234> \{\l{A}}...
-<0235> \l{A} stands still by an audience seat... and keeps gazing up at the stage.
-<0236> Even though nothing has even started yet.
-<0237> No... she's not waiting for something to happen.
-<0238> She's imagining herself standing there.
-<0239> Think about it... Her dream as a student here was never granted.
-<0240> There must be a lot of things she wants to talk about.
-<0241> Despite that, \l{A} never says a word; she just keeps on enduring...
-<0242> It pains me to watch her like this.
-<0243> If she was to cry... or even to vent it to others...
-<0244> How much easier it would be for her.
+<0235> \l{A} ยืนนิ่งอยู่ข้างแถวที่นั่งคนดู... พลางแหงนหน้ามองขึ้นไปบนเวทีอย่างไม่ละสายตา
+<0236> ทั้งๆ ที่ยังไม่มีอะไรเริ่มต้นขึ้นแท้ๆ
+<0237> เปล่าหรอก... เธอไม่ได้กำลังยืนรอให้มีอะไรเกิดขึ้น
+<0238> เธอกำลังจินตนาการเห็นภาพตัวเองกำลังยืนอยู่บนเวทีแห่งนั้นต่างหาก
+<0239> ลองคิดดูสิ... ความฝันในฐานะนักเรียนของที่นี่ ไม่เคยได้รับการเติมเต็มเลยสักครั้ง
+<0240> คงมีเรื่องราวมากมายที่เธออยากจะพูดออกไป
+<0241> ถึงกระนั้น \l{A} ก็ไม่เคยปริปากบ่นออกมาเลยสักคำเดียว เธอเอาแต่ก้มหน้าอดทนเรื่อยมา...
+<0242> เห็นเธอในสภาพนี้แล้ว มันทำให้ผมรู้สึกปวดใจชะมัด
+<0243> ถ้าหากเธอจะร้องไห้ออกมา... หรือระบายความอัดอั้นตันใจให้คนอื่นฟังบ้าง...
+<0244> มันคงจะช่วยให้เธอรู้สึกโล่งใจขึ้นกว่านี้แท้ๆ
 <0245> \{\m{B}}\l{A}...
-<0246> I put my hand on her shoulder.
-<0247> \{\l{A}}
-<0248> -kun...
+<0246> ผมวางมือลงบนไหล่ของเธอ
+<0247> \{\l{A}}คุณ 
+<0248> ...
 <0249> \{\l{A}}...
-<0250> From a distance, a little girl is running desperately toward us.
-<0251> It's Fuko.
-<0252> She's holding a bag in her hand.
-<0253> Stopping right next to the two of us, she takes a 
-<0254> \ from the bag and holds it out to \l{A}.
-<0255> \{風子}For you.
-<0256> \{\l{A}}Thank you very much, Fu-chan.
-<0257> \l{A} takes it with a smile.
-<0258> \{\m{B}}Where did you get the money from?
-<0259> \{風子}From the Bodyguards.
+<0250> จากที่ไกลๆ มีเด็กสาวตัวเล็กๆ คนหนึ่งกำลังวิ่งกระหืดกระหอบตรงมาทางพวกเรา
+<0251> ฟูโกะนั่นเอง
+<0252> ในมือของเธอถือถุงใบหนึ่งเอาไว้
+<0253> เธอหยุดยืนข้างๆ พวกเราสองคน แล้วหยิบ 
+<0254> \ ออกมาจากถุง ยื่นส่งให้ \l{A}
+<0255> \{風子}ให้ค่ะ
+<0256> \{\l{A}}ขอบคุณมากนะจ๊ะ ฟูจัง
+<0257> \l{A} รับมันมาด้วยรอยยิ้ม
+<0258> \{\m{B}}เธอเอาเงินมาจากไหนไปซื้อน่ะ?
+<0259> \{風子}ได้มาจากพวกบอดี้การ์ดค่ะ
 <0260> \{\m{B}}...
-<0261> The alarm in my head just went yellow.
-<0262> \{風子}
-<0263> -san can have one, too. You helped carry Fuko.
-<0264> \{\m{B}}I hope they didn't put anything "unusual" inside...
-<0265> \{風子}
-<0266> -san can have one, too. Just for some reason.
-<0267> \{\m{B}}You don't have to say that if there isn't one...
-<0268> \{\m{B}}But this is from those bodyguard guys, right? Are you sure they didn't put anything weird in?
-<0269> \{風子}They bought it right before Fuko's eyes, so don't worry.
-<0270> \{\m{B}}I guess this is safe, then...
-<0271> \{風子}But the person working in the booth was also a bodyguard.
-<0272> \{\m{B}}Guah...
-<0273> \{\m{B}}Wait, there are more of them now?
-<0274> \{風子}They seemed really glad that the number had reached two digits recently.
-<0275> \{\m{B}}That's quite a lot...
-<0276> Next to me, \l{A} is stuffing her face with 
-<0277> .
-<0278> \{\m{B}}How is it?
-<0279> \{\l{A}}It's really tasty.
-<0280> \{\m{B}}It's fine, then...
-<0281> \{\l{A}}Thank you for sharing it with us.
-<0282> \{風子}You're welcome.
-<0283> \{\l{A}}Well, then, let's do our best today, Fu-chan.
-<0284> \{風子}Sure!
-<0285> That's a very energetic reply from her.
-<0286> \l{A} takes the lead and starts walking. No turning back now.
-<0287> Fuko starts going around to hand out starfish now that the school's bustling with people.
-<0288> It's the time to approach the third-year students who never paid any attention to her.
-<0289> \{風子}Excuse me, please take this.
-<0290> Standing before Fuko is Mitsui, the only person who remembers her from two years ago.
+<0261> สัญญาณเตือนภัยในหัวผมเริ่มกะพริบเป็นสีเหลืองทันที
+<0262> \{風子}คุณ 
+<0263>  ก็เอาไปด้วยชิ้นหนึ่งนะคะ ถือเป็นรางวัลที่คุณช่วยแบกฟูโกะมาค่ะ
+<0264> \{\m{B}}หวังว่าพวกนั้นคงไม่ได้ใส่อะไร "แปลกๆ" ลงไปข้างในหรอกนะ...
+<0265> \{風子}คุณ 
+<0266>  ก็เอาไปด้วยชิ้นหนึ่งนะคะ ให้โดยไม่มีเหตุผลอะไรเป็นพิเศษค่ะ
+<0267> \{\m{B}}ถ้าไม่มีเหตุผลก็ไม่ต้องพูดออกมาก็ได้มั้ง...
+<0268> \{\m{B}}แต่ว่าของพวกนี้นายบอดี้การ์ดพวกนั้นให้มาใช่ไหมล่ะ? แน่ใจนะว่าไม่ได้แอบใส่อะไรประหลาดๆ ลงไปน่ะ?
+<0269> \{風子}พวกเขาซื้อต่อหน้าต่อตาฟูโกะเลยค่ะ เพราะงั้นไม่ต้องเป็นห่วงหรอกนะคะ
+<0270> \{\m{B}}งั้นก็คงปลอดภัยล่ะมั้ง...
+<0271> \{風子}แต่คนที่ขายอยู่ในซุ้มก็เป็นหนึ่งในบอดี้การ์ดเหมือนกันนะคะ
+<0272> \{\m{B}}อั่ก...
+<0273> \{\m{B}}เดี๋ยวสิ ตอนนี้พวกนั้นเพิ่มจำนวนขึ้นอีกแล้วเรอะ?
+<0274> \{風子}เมื่อกี้พวกเขาดูดีใจมากเลยล่ะค่ะ ที่จำนวนสมาชิกเพิ่มขึ้นแตะหลักสองหลักแล้ว
+<0275> \{\m{B}}เยอะขนาดนั้นเชียวเรอะ...
+<0276> ข้างๆ ผม \l{A} กำลังเคี้ยว 
+<0277>  ตุ้ยๆ เต็มปาก
+<0278> \{\m{B}}เป็นไงบ้าง อร่อยไหม?
+<0279> \{\l{A}}อร่อยมากเลยล่ะค่ะ
+<0280> \{\m{B}}งั้นก็ดีแล้วล่ะ...
+<0281> \{\l{A}}ขอบคุณที่เอามาแบ่งให้พวกเรานะจ๊ะ
+<0282> \{風子}ยินดีค่ะ
+<0283> \{\l{A}}เอาล่ะ วันนี้พวกเรามาพยายามให้เต็มที่กันเถอะนะจ๊ะ ฟูจัง
+<0284> \{風子}รับทราบค่ะ!
+<0285> เธอตอบรับด้วยน้ำเสียงที่เปี่ยมไปด้วยพลัง
+<0286> \l{A} เดินนำหน้าออกไป ตอนนี้คงถอยหลังกลับไม่ได้อีกแล้ว
+<0287> ฟูโกะเริ่มเดินแจกปลาดาวไปทั่ว ในขณะที่โรงเรียนเริ่มคราคร่ำไปด้วยผู้คน
+<0288> ถึงเวลาที่จะต้องเข้าไปคุยกับพวกนักเรียนปีสามที่ไม่เคยคิดจะชายตามองเธอแล้ว
+<0289> \{風子}ขอโทษนะคะ ช่วยรับสิ่งนี้ไว้หน่อยได้ไหมคะ
+<0290> คนที่กำลังยืนอยู่ตรงหน้าฟูโกะคือมิตสึอิ คนเพียงคนเดียวที่ยังจำเรื่องของเธอเมื่อสองปีก่อนได้
 <0291> \{三井}...
-<0292> \{三井}You never learn, do you?
-<0293> She looks at Fuko with ice cold eyes.
-<0294> \{風子}It's the festival day. You don't have to study today.
-<0295> \{三井}Even if that's the case...
-<0296> \{風子}Even so, is this a bother to you?
+<0292> \{三井}เธอไม่เคยรู้จักเข็ดหลาบเลยสินะ?
+<0293> เธอมองฟูโกะด้วยสายตาเย็นชาดุจน้ำแข็ง
+<0294> \{風子}วันนี้เป็นวันงานเทศกาลนะคะ ไม่จำเป็นต้องอ่านหนังสือหรอกค่ะ
+<0295> \{三井}ถึงจะเป็นแบบนั้นก็เถอะ...
+<0296> \{風子}ถึงอย่างนั้น สิ่งนี้ก็ยังเป็นเรื่องรบกวนคุณอยู่อีกเหรอคะ?
 <0297> \{三井}...
-<0298> The girl can't say anything in return.
-<0299> \{春原}How about you stop making excuses and just take it?
-<0300> Sunohara speaks from behind us.
-<0301> \{春原}Or are you trying to say that buying food from the stands is fine but taking Fuko-chan's ninja star isn't?
-<0302> \{風子}It's not a ninja star.
-<0303> \{春原}Really? What was it again?
+<0298> เด็กสาวคนนั้นไม่สามารถพูดอะไรตอบกลับมาได้
+<0299> \{春原}เลิกหาข้ออ้างแล้วรับๆ มันไปซะทีจะดีกว่าไหม?
+<0300> ซุโนฮาระเอ่ยขึ้นมาจากด้านหลังพวกเรา
+<0301> \{春原}หรือเธอจะบอกว่า การซื้อของกินตามซุ้มมันโอเค แต่การรับดาวกระจายของฟูโกะจังมันทำไม่ได้งั้นเหรอ?
+<0302> \{風子}ไม่ใช่ดาวกระจายสักหน่อยค่ะ
+<0303> \{春原}อ้าวเรอะ? แล้วตกลงมันคืออะไรล่ะนั่น?
 <0304> \{三井}...
-<0305> Mitsui is standing in silence.
-<0306> Her hand is stretched out toward Fuko.
-<0307> \{三井}Fine. I will take it.
-<0308> \{風子}Ah... Thank you very much.
-<0309> \{三井}Shouldn't I be doing the thanking?
-<0310> \{風子}Ah, that's right.
-<0311> \{風子}Here you go.
-<0312> She accepts the starfish.
-<0313> \{風子}Then, if you could, please...
-<0314> \{風子}Come and say congratulations at Fuko's sister's wedding.
-<0315> \{三井}Huh?
-<0316> \{風子}Fuko's sister. She's getting married.
-<0317> \{三井}Congratulations to your sister.
-<0318> \{三井}Is that all?
-<0319> \{風子}No... the wedding...
-<0320> \{三井}When is it?
-<0321> \{風子}Maybe sometime in the near future.
-<0322> \{三井}That's pretty vague.
-<0323> \{風子}Sorry...
-<0324> \{三井}It's fine. Please tell me when it's decided.
-<0325> \{三井}If I'm not busy with my studying then, I may think about it.
-<0326> \{風子}Ah...
-<0327> \{風子}Thank you very much.
-<0328> \{三井}Well, then.
-<0329> Mitsui walks away.
-<0330> \{\l{A}}Aren't you glad, Fu-chan?
-<0331> \{風子}Yeah!
-<0332> \{声}Yes!!!!
-<0333> Another voice comes from behind us.
-<0334> Then it goes up another level and becomes a loud shout of joy.
-<0335> We turn around and... there they are. The Bodyguard guys.
-<0336> \{春原}What the heck are you bastards looking at? Go away!
-<0337> Sunohara chases them away.
-<0338> \{\l{A}}Fu-chan, everyone is cheering for you.
-<0339> \{風子}Yes.
-<0340> I feel like the wind is on Fuko's side today.
-<0341> After today, everything will surely start going better.
-<0342> The hopeful hunch feels more real to me than ever.
-<0343> That's right. Kouko-san and Fuko's reunion will be the beginning of a new, happier chapter.
-<0344> Into the afternoon, our stock of starfish is running out steadily.
-<0345> Even Fuko, who didn't get to sleep much since yesterday, is dashing around the school tirelessly.
+<0305> มิตสึอิยืนนิ่งเงียบ
+<0306> มือของเธอยื่นออกไปหาฟูโกะ
+<0307> \{三井}ก็ได้ ฉันจะรับไว้แล้วกัน
+<0308> \{風子}อ๊ะ... ขอบคุณมากเลยนะคะ
+<0309> \{三井}คนที่ต้องขอบคุณมันควรจะเป็นฉันไม่ใช่เหรอ?
+<0310> \{風子}อ๊ะ จริงด้วยสินะคะ
+<0311> \{風子}นี่ค่ะ
+<0312> เธอรับปลาดาวไปไว้ในมือ
+<0313> \{風子}ถ้าเป็นไปได้ ได้โปรดเถอะนะคะ...
+<0314> \{風子}ช่วยมาร่วมแสดงความยินดีในงานแต่งงานของพี่สาวฟูโกะด้วยนะคะ
+<0315> \{三井}หา?
+<0316> \{風子}พี่สาวของฟูโกะ กำลังจะแต่งงานน่ะค่ะ
+<0317> \{三井}ยินดีกับพี่สาวของเธอด้วยแล้วกันนะ
+<0318> \{三井}มีแค่นี้ใช่ไหม?
+<0319> \{風子}เปล่าค่ะ... คืองานแต่งงาน...
+<0320> \{三井}จัดเมื่อไหร่ล่ะ?
+<0321> \{風子}อาจจะเป็นเร็วๆ นี้ในอนาคตอันใกล้นี้มั้งคะ
+<0322> \{三井}คลุมเครือชะมัด
+<0323> \{風子}ขอโทษนะคะ...
+<0324> \{三井}ช่างเถอะ ถ้าได้วันกำหนดที่แน่นอนแล้วก็มาบอกฉันแล้วกัน
+<0325> \{三井}ถ้าตอนนั้นฉันไม่ได้ยุ่งอยู่กับการเตรียมสอบ ฉันอาจจะลองเก็บไปคิดดู
+<0326> \{風子}อ๊ะ...
+<0327> \{風子}ขอบคุณมากจริงๆ นะคะ
+<0328> \{三井}งั้นฉันไปล่ะ
+<0329> มิตสึอิเดินจากไป
+<0330> \{\l{A}}ดีจังเลยนะจ๊ะ ฟูจัง?
+<0331> \{風子}ค่ะ!
+<0332> \{声}เยสสสสส!!!!
+<0333> มีอีกเสียงหนึ่งดังขึ้นมาจากด้านหลังพวกเรา
+<0334> ก่อนที่เสียงนั้นจะดังกระหึ่มขึ้นกลายเป็นเสียงโห่ร้องยินดีอย่างกึกก้อง
+<0335> พอพวกเราหันกลับไป... ก็เห็นพวกนั้นยืนอยู่ตรงนั้น พวกบอดี้การ์ดนั่นเอง
+<0336> \{春原}พวกมึงมายืนมองอะไรกันวะเนี่ย? ไสหัวไปได้แล้ว!
+<0337> ซุโนฮาระวิ่งไล่ตะเพิดพวกนั้นไป
+<0338> \{\l{A}}ฟูจัง ทุกคนกำลังเอาใจช่วยเธออยู่นะจ๊ะ
+<0339> \{風子}ค่ะ
+<0340> ผมรู้สึกเหมือนว่า วันนี้สายลมกำลังพัดหนุนอยู่ข้างฟูโกะ
+<0341> หลังจากวันนี้ ทุกสิ่งทุกอย่างจะต้องเริ่มดำเนินไปในทิศทางที่ดีขึ้นอย่างแน่นอน
+<0342> ลางสังหรณ์แห่งความหวังนี้ มันดูแจ่มชัดและสมจริงยิ่งกว่าครั้งไหนๆ
+<0343> ใช่แล้วล่ะ การได้พบกันอีกครั้งของคุณโคโกะกับฟูโกะ จะเป็นจุดเริ่มต้นของบทใหม่ที่เต็มไปด้วยความสุขอย่างแน่นอน
+<0344> ล่วงเลยเข้าสู่ช่วงบ่าย ปลาดาวในสต็อกของพวกเราก็ค่อยๆ ลดน้อยลงเรื่อยๆ อย่างต่อเนื่อง
+<0345> แม้แต่ฟูโกะที่แทบไม่ได้นอนมาตั้งแต่เมื่อวาน ก็ยังคงวิ่งวุ่นไปทั่วโรงเรียนอย่างไม่รู้จักเหน็ดเหนื่อย
 <0346> \{\m{B}}...
-<0347> I look at my watch.
-<0348> A few minutes until 3 pm.
-<0349> It's almost time for us to meet up with Kouko-san.
-<0350> I make a sign to \l{A} with my eyes.
-<0351> \{\l{A}}So it's time. What should we do now?
-<0352> She comes close to me and asks.
-<0353> \{\m{B}}I'll go there first to greet her...
-<0354> \{\m{B}}After that, you bring Fuko to the front gate. Try to act naturally.
-<0355> \{\m{B}}Then just let her do her starfish thing there. With that, we can show Kouko-san how hard she's working.
-<0356> \{\l{A}}Okay, I got it.
-<0357> I take a few steps toward the group.
-<0358> \{\m{B}}Listen, everyone.
-<0359> Once I'm sure I have their attention, I continue.
-<0360> \{\m{B}}I just remembered something I have to do. I won't be here for a while.
-<0361> \{春原}Did you hear that, Nagisa-chan? He's going to flirt with the girls.
-<0362> \{古河}Huh... is that true, 
-<0363> -san?
-<0364> \{古河}But... if you really want to do that, I have no means of stopping you...
-<0365> \{春原}Did you hear that, Nagisa-chan? He's going to meet with another girl. He's cheating on you.
-<0366> \{渚}Huh... is that true, 
-<0367> -kun?
-<0368> \{\m{B}}You already know who I'm going to meet, don't you?
-<0369> \{\l{A}}Ah... that's right. Sunohara-san, please stop making things up. I almost believed that.
-<0370> \{春原}Tsk...
-<0371> What was that tongue clicking for...?
-<0372> \{\m{B}}See you later, Fuko. Don't slack off.
-<0373> *Nod*
-<0374> Once I see Fuko give me a big nod, I head off.
-<0375> Even though there's still some distance to the front gate, I can already recognize the person waiting there.
-<0376> \{\m{B}}Kouko-san!
-<0377> I call out to her as I get closer.
-<0378> \{公子}Good afternoon, 
-<0379> -san!
-<0380> \{\m{B}}Good afternoon. Have you waited long?
-<0381> \{公子}Not really, I just arrived here.
-<0382> \{\m{B}}I see. It's okay, then.
-<0383> \{公子}I've been looking forward to spending today with you two.
-<0384> \{公子}I'm a little too old for running around, but I hope the two of you enjoy the festival together.
-<0385> \{公子}I'm happy enough just watching.
-<0386> \{\m{B}}I see.
-<0387> \{公子}So... where is Nagisa-chan?
-<0388> She looks behind me.
-<0389> \{\m{B}}Err...
-<0390> \{\m{B}}Yeah, she was talking with a friend...
-<0391> \{\m{B}}She should be here soon, though.
-<0392> \{公子}I hope I'm not being a bother to her.
-<0393> \{\m{B}}Kouko-san, she really likes you... There is absolutely no way she would think of you that way.
+<0347> ผมก้มมองนาฬิกาข้อมือ
+<0348> อีกไม่กี่นาทีจะบ่ายสามโมงแล้ว
+<0349> ใกล้ถึงเวลาที่พวกเรานัดพบกับคุณโคโกะแล้ว
+<0350> ผมส่งสัญญาณทางสายตาไปให้ \l{A}
+<0351> \{\l{A}}ถึงเวลาแล้วสินะคะ พวกเราต้องทำยังไงกันต่อดีคะ?
+<0352> เธอขยับเข้ามาใกล้ผมแล้วเอ่ยถาม
+<0353> \{\m{B}}ฉันจะไปที่นั่นก่อนเพื่อทักทายเธอน่ะ...
+<0354> \{\m{B}}หลังจากนั้น เธอค่อยพาฟูโกะมาที่ประตูหน้าโรงเรียนนะ พยายามทำตัวให้ดูเป็นธรรมชาติที่สุดล่ะ
+<0355> \{\m{B}}แล้วก็ปล่อยให้ยัยนั่นแจกปลาดาวไปตามปกติ แบบนั้นพวกเราถึงจะทำให้คุณโคโกะเห็นได้ว่ายัยนั่นพยายามหนักแค่ไหน
+<0356> \{\l{A}}ตกลงค่ะ เข้าใจแล้วค่ะ
+<0357> ผมก้าวเดินเข้าไปหากลุ่มของพวกเรา
+<0358> \{\m{B}}ทุกคน ฟังทางนี้หน่อย
+<0359> เมื่อแน่ใจว่าทุกคนหันมาสนใจแล้ว ผมจึงพูดต่อ
+<0360> \{\m{B}}พอดีฉันเพิ่งนึกขึ้นได้ว่ามีธุระต้องไปทำน่ะ คงจะไม่อยู่แถวนี้สักพักนะ
+<0361> \{春原}ได้ยินไหม นางิสะจัง? หมอนี่มันกำลังจะแอบไปหลีสาวว่ะ
+<0362> \{古河}เอ๊ะ... จริงเหรอคะ คุณ 
+<0363> ?
+<0364> \{古河}แต่ว่า... ถ้าคุณอยากจะไปทำแบบนั้นจริงๆ ฉันก็คงไม่มีสิทธิ์ไปห้ามคุณได้หรอกนะคะ...
+<0365> \{春原}ได้ยินไหม นางิสะจัง? หมอนี่มันกำลังจะไปหาผู้หญิงคนอื่น มันกำลังนอกใจเธอนะเว้ย
+<0366> \{渚}เอ๊ะ... จริงเหรอคะ คุณ 
+<0367> ?
+<0368> \{\m{B}}เธอก็รู้อยู่แก่ใจอยู่แล้วไม่ใช่หรือไงว่าฉันกำลังจะไปเจอใครน่ะ?
+<0369> \{\l{A}}อ๊ะ... นั่นสินะคะ คุณซุโนฮาระ กรุณาเลิกแต่งเรื่องเถอะค่ะ เมื่อกี้ฉันเกือบจะเชื่อไปแล้วนะคะเนี่ย
+<0370> \{春原}ชิ...
+<0371> จะจิ๊ปากหาพระแสงอะไรของเอ็งวะ...?
+<0372> \{\m{B}}เดี๋ยวเจอกันนะ ฟูโกะ อย่าอู้งานล่ะ
+<0373> *พยักหน้า*
+<0374> พอเห็นฟูโกะพยักหน้ารับอย่างหนักแน่น ผมก็ออกเดินทางทันที
+<0375> แม้จะยังอยู่ห่างจากประตูหน้าโรงเรียนพอสมควร แต่ผมก็จำคนที่กำลังยืนรออยู่ตรงนั้นได้ทันที
+<0376> \{\m{B}}คุณโคโกะ!
+<0377> ผมร้องทักเธอขณะก้าวเท้าเข้าไปใกล้
+<0378> \{公子}สวัสดีตอนบ่ายค่ะ คุณ 
+<0379> !
+<0380> \{\m{B}}สวัสดีตอนบ่ายครับ รอนานไหมครับ?
+<0381> \{公子}ไม่หรอกค่ะ ฉันเพิ่งมาถึงเมื่อกี้นี้เองค่ะ
+<0382> \{\m{B}}งั้นเหรอครับ ค่อยยังชั่วหน่อย
+<0383> \{公子}ฉันตั้งตารอที่จะได้มาใช้เวลาวันนี้ร่วมกับพวกคุณสองคนมากเลยล่ะค่ะ
+<0384> \{公子}ฉันคงแก่เกินไปที่จะไปวิ่งเล่นแล้วล่ะค่ะ แต่ก็หวังว่าพวกคุณสองคนจะสนุกกับงานเทศกาลด้วยกันนะคะ
+<0385> \{公子}แค่ได้มองดูพวกคุณ ฉันก็มีความสุขมากพอแล้วล่ะค่ะ
+<0386> \{\m{B}}งั้นเหรอครับ
+<0387> \{公子}ว่าแต่... นางิสะจังล่ะคะ?
+<0388> เธอมองเลยไปข้างหลังผม
+<0389> \{\m{B}}เอ่อคือ...
+<0390> \{\m{B}}ครับ พอดีเธอกำลังคุยกับเพื่อนอยู่น่ะครับ...
+<0391> \{\m{B}}แต่อีกเดี๋ยวก็คงจะมาถึงแล้วล่ะครับ
+<0392> \{公子}ฉันคงไม่ได้มารบกวนเธอใช่ไหมคะ
+<0393> \{\m{B}}คุณโคโกะครับ เธอชอบคุณมากจริงๆ นะครับ... ไม่มีทางที่เธอจะคิดแบบนั้นแน่นอนครับ
 <0394> \{公子}...
-<0395> In reply, Kouko-san just stands in silence.
-<0396> For a short while, I turn my attention to the hustle and bustle of other students.
-<0397> Now I only have to wait for \l{A} to bring Fuko here.
-<0398> Yeah... only a few minutes left and they'll be reunited.
-<0399> The thought makes blood rush through my chest.
-<0400> \{\m{B}}(Come quickly, \l{A}...)
-<0401> \{\m{B}}(Before Kouko-san changes her mind and leaves...)
-<0402> \{\m{B}}(Then again, I know for sure Kouko-san would never leave without seeing \l{A} first...)
+<0395> คุณโคโกะเพียงแค่ยืนนิ่งเงียบเป็นคำตอบ
+<0396> ชั่วครู่หนึ่ง ผมเบนความสนใจไปมองความวุ่นวายและคึกคักของเหล่านักเรียนคนอื่นๆ
+<0397> ตอนนี้ผมแค่ต้องรอให้ \l{A} พาฟูโกะมาที่นี่
+<0398> ใช่แล้ว... อีกแค่ไม่กี่นาที ทั้งสองคนก็จะได้พบกันอีกครั้ง
+<0399> แค่คิด หัวใจในอกของผมก็เต้นรัวขึ้นมา
+<0400> \{\m{B}}(รีบมาเร็วๆ เถอะนะ \l{A}...)
+<0401> \{\m{B}}(ก่อนที่คุณโคโกะจะเปลี่ยนใจแล้วกลับไปเสียก่อน...)
+<0402> \{\m{B}}(แต่ก็นะ ผมมั่นใจว่าคุณโคโกะไม่มีทางกลับไปโดยที่ยังไม่ได้เจอกับ \l{A} ก่อนแน่ๆ...)
 <0403> \{公子}...
-<0404> \{公子}Say... 
-<0405> -san.
-<0406> \{\m{B}}Yes?
-<0407> \{公子}Have you heard of the rumor?
-<0408> \{\m{B}}Rumor?
-<0409> \{公子}Yes...
-<0410> \{公子}At this very moment, inside this school, Fuko is...
-<0411> \{公子}Running around energetically...
-<0412> \{公子}And that... she's together with her friends.
-<0413> \{\m{B}}Kouko-san, that is...
-<0414> Just as I was about to tell her the truth...
-<0415> The sounds of footsteps coming from behind stop me.
-<0416> Kouko-san is still looking straight in front of her.
+<0404> \{公子}นี่ คุณ 
+<0405>  คะ
+<0406> \{\m{B}}ครับ?
+<0407> \{公子}คุณเคยได้ยินข่าวลือเรื่องนั้นไหมคะ?
+<0408> \{\m{B}}ข่าวลือเหรอครับ?
+<0409> \{公子}ค่ะ...
+<0410> \{公子}ในตอนนี้ ภายในโรงเรียนแห่งนี้ ฟูโกะกำลัง...
+<0411> \{公子}วิ่งไปมาอย่างร่าเริงแจ่มใส...
+<0412> \{公子}และที่สำคัญ... เธอกำลังอยู่ร่วมกับเพื่อนๆ ของเธอน่ะค่ะ
+<0413> \{\m{B}}คุณโคโกะครับ เรื่องนั้นน่ะ...
+<0414> ในจังหวะที่ผมกำลังจะบอกความจริงกับเธอ...
+<0415> เสียงฝีเท้าที่ดังมาจากด้านหลังก็หยุดผมเอาไว้
+<0416> คุณโคโกะยังคงมองตรงไปข้างหน้า
 <0417> \{公子}...
-<0418> \{公子}Of course I know such a thing cannot be true.
-<0419> \{公子}Because even this morning, I saw her sleeping so peacefully...
+<0418> \{公子}แน่นอนว่าฉันรู้ดีค่ะว่าเรื่องแบบนั้นมันไม่มีทางเป็นจริงไปได้
+<0419> \{公子}เพราะแม้แต่เมื่อเช้านี้ ฉันก็ยังเห็นเธอนอนหลับอย่างสงบนิ่งอยู่เลย...
 <0420> \{公子}...
-<0421> There she is...
-<0422> ...right in front of her.
-<0423> \{\m{B}}Kouko...-san...
-<0424> Then why...
-<0425> Just why...
-<0426> How can she be so calm...
-<0427> It's as if...
-<0428> She can't see Fuko...
-<0429> Even though she's right there...
-<0430> They should be able to talk now...
-<0431> About the feelings, the love forcefully restrained for the last two years...
-<0432> ──"Because Fuko cannot meet her..."
-<0433> ──"Fuko cannot make the words reach her..."
-<0434> ──"That's why Fuko is here..."
-<0435> Why is this even happening...?
-<0436> She's the person Fuko wants to see more than anyone else...
-<0437> The person with whom she wants to talk most of all...
-<0438> ...How can this be happening?
-<0439> Aah...
-<0440> If I had known reality was this cruel... I wouldn't have made them see each other.
-<0441> There's only pain.
-<0442> She knew...
-<0443> She knew this would happen...
-<0444> That's why she was always avoiding it...
-<0445> Yet, I have shoved this painful reality onto her...
-<0446> What an... idiot I am...
-<0447> \{公子}Even so, 
-<0448> -san...
-<0449> \{公子}My sleeping sister, in her long long dream...
-<0450> \{公子}She may have been playing inside this school...
-<0451> \{公子}That thought just came to me...
-<0452> \{公子}Even if it's just a dream...
-<0453> \{公子}If she could be together with so many friends...
-<0454> \{公子}I'm more than satisfied...
-<0455> \{公子}Because she... on the first day of school...
-<0456> \{公子}She said she would make a lot of friends...
-<0457> \{公子}...That was the last thing she said to me.
+<0421> เธออยู่ตรงนั้นแล้ว...
+<0422> ...อยู่ตรงหน้าเธอแท้ๆ
+<0423> \{\m{B}}คุณ... โคโกะ...
+<0424> แล้วทำไมล่ะ...
+<0425> ทำไมกัน...
+<0426> ทำไมเธอถึงได้ดูสงบนิ่งได้ขนาดนั้น...
+<0427> ราวกับว่า...
+<0428> เธอมองไม่เห็นฟูโกะ...
+<0429> ทั้งๆ ที่เธอก็ยืนอยู่ตรงนั้นแท้ๆ...
+<0430> พวกเธอน่าจะได้พูดคุยกันได้แล้วสิ...
+<0431> เกี่ยวกับความรู้สึก ความรักที่ถูกกักเก็บกดทับเอาไว้ตลอดสองปีที่ผ่านมา...
+<0432> ──"เพราะฟูโกะไปพบเธอไม่ได้..."
+<0433> ──"คำพูดของฟูโกะส่งไปไม่ถึงเธอ..."
+<0434> ──"ฟูโกะถึงได้มาอยู่ที่นี่ไงคะ..."
+<0435> ทำไมเรื่องแบบนี้ถึงเกิดขึ้นได้ล่ะ...?
+<0436> เธอคือคนที่ฟูโกะอยากพบมากกว่าใครทั้งหมด...
+<0437> คนที่ฟูโกะอยากพูดคุยด้วยมากที่สุดในโลก...
+<0438> ...เรื่องแบบนี้มันเกิดขึ้นได้ยังไงกัน?
+<0439> อา...
+<0440> ถ้ารู้ว่าความจริงมันจะโหดร้ายขนาดนี้... ผมคงไม่พยายามทำให้พวกเธอต้องมาเจอกันหรอก
+<0441> มันมีแต่ความเจ็บปวดทรมาน
+<0442> เธอรู้อยู่แล้ว...
+<0443> ยัยนั่นรู้อยู่แก่ใจอยู่แล้วว่าจะต้องเป็นแบบนี้...
+<0444> ถึงได้คอยพยายามหลบเลี่ยงมาตลอด...
+<0445> แต่ผมกลับเป็นคนยัดเยียดความจริงอันแสนเจ็บปวดนี้ให้กับเธอ...
+<0446> ผมมัน... โคตรโง่เง่าเลยจริงๆ...
+<0447> \{公子}ถึงอย่างนั้น คุณ 
+<0448>  คะ...
+<0449> \{公子}น้องสาวของฉันที่กำลังหลับใหล ในความฝันอันยาวนานของเธอ...
+<0450> \{公子}เธออาจจะกำลังวิ่งเล่นอยู่ภายในโรงเรียนแห่งนี้จริงๆ ก็ได้นะคะ...
+<0451> \{公子}จู่ๆ ความคิดนั้นก็ผุดขึ้นมาในใจฉันน่ะค่ะ...
+<0452> \{公子}แม้ว่ามันจะเป็นเพียงแค่ความฝัน...
+<0453> \{公子}แต่ถ้าเธอได้อยู่ร่วมกับเพื่อนๆ มากมายขนาดนั้นล่ะก็...
+<0454> \{公子}ฉันก็พึงพอใจมากแล้วล่ะค่ะ...
+<0455> \{公子}เพราะว่าเธอ... ในวันเปิดเทอมวันแรก...
+<0456> \{公子}เธอบอกกับฉันว่าจะหาเพื่อนให้ได้เยอะๆ...
+<0457> \{公子}...นั่นคือสิ่งสุดท้ายที่เธอพูดกับฉันค่ะ
 <0458> \{\m{B}}...
-<0459> ...Yes, we are here.
-<0460> We are her friends.
-<0461> But...
-<0462> \{\m{B}}But...
-<0463> \{\m{B}}Isn't it too sad if it's only inside a dream?
-<0464> \{\m{B}}How can it be only inside a dream...
-<0465> \{公子}
-<0466> -san...
-<0467> \{公子}My sister's condition suddenly changed three days ago...
-<0468> \{公子}Even after two years of stasis...
-<0469> \{\m{B}}...What do you mean...?
-<0470> \{公子}She...
-<0471> \{公子}...stopped breathing.
-<0472> \{公子}My sister will...
-<0473> \{公子}...never open her eyes again...
-<0474> \{公子}If dreams are all she could experience...
-<0475> \{公子}At least, in her dreams...
-<0476> \{公子}I want her to be able to enjoy the life at this school...
-<0477> \{公子}Together with all her friends.
-<0478> Standing next to Fuko, \l{A} is trying so hard to hold back her tears, her expression is crumbling.
-<0479> \{公子}But...
-<0480> \{公子}If that really's happening...
-<0481> \{公子}And she's been able to live her days here...
-<0482> \{公子}
-<0483> -san, Nagisa-chan, would you have become her friends...?
-<0484> \{\m{B}}Yes. We would... definitely.
-<0485> \{\l{A}}Of course we would...
-<0486> \{\m{B}}She's your sister, Kouko-san... I'm sure she's very adorable...
-<0487> \{\m{B}}Even though the things she says are almost the opposite of her appearance...
-<0488> \{\m{B}}She always tries so hard that...
-<0489> \{\m{B}}We can't leave her alone...
-<0490> \{\m{B}}And being with her is so much fun...
-<0491> \{\m{B}}Isn't that right... \l{A}?
-<0492> \l{A} is in no state to be able to say a single word.
-<0493> She just gives us a big firm nod.
-<0494> She's keeping her promise... not to cry in front of Kouko-san.
-<0495> \{公子}I'm so glad.
-<0496> \{公子}That's enough to make me feel like I've been saved...
-<0497> \{公子}Being so bad at socializing with people... 
-<0498> \{公子}She doesn't have many friends...
-<0499> \{公子}That's why... please be with her...
-<0500> \{公子}Please...
-<0501> until the end of her dream...
-<0502> My eyelids close.
-<0503> ...Fuko already knew about everything.
-<0504> Including her deteriorating condition...
-<0505> Even the fact that she would never open her eyes again...
-<0506> That's why she appeared in this school...
-<0507> In the utmost unnatural form of existence...
-<0508> To gather friends who could send her sister wishes in place of her...
-<0509> And at the end of the dream, Fuko will...
-<0510> Fuko will...
-<0511> \{\m{B}}Then...
-<0512> I open my eyes and look directly into Kouko-san's.
-<0513> \{\m{B}}Then please... listen to my request.
-<0514> \{\m{B}}Please marry your boyfriend!
-<0515> \{公子}Huh...?
-<0516> \{\m{B}}It's our request from us... as her friends.
-<0517> \{\m{B}}I'm sure that's what she wishes for.
-<0518> \{\m{B}}If she was to know that... because of her... you're thinking of abandoning your marriage...
-<0519> \{\m{B}}That would devastate her...
-<0520> \{\m{B}}That's why...
-<0521> \{\m{B}}Please become happy.
+<0459> ...ใช่แล้ว พวกเราอยู่ตรงนี้
+<0460> พวกเราคือเพื่อนของเธอ
+<0461> แต่ว่า...
+<0462> \{\m{B}}แต่ว่า...
+<0463> \{\m{B}}ถ้ามันมีอยู่แค่ในความฝัน มันไม่น่าเศร้าเกินไปหน่อยเหรอครับ?
+<0464> \{\m{B}}มันจะเป็นแค่ในความฝันได้ยังไงกัน...
+<0465> \{公子}คุณ 
+<0466>  คะ...
+<0467> \{公子}อาการของน้องสาวฉัน จู่ๆ ก็ทรุดหนักลงเมื่อสามวันก่อนค่ะ...
+<0468> \{公子}หลังจากที่นิ่งสงบมาตลอดสองปีแท้ๆ...
+<0469> \{\m{B}}...หมายความว่ายังไงกันครับ...?
+<0470> \{公子}เธอ...
+<0471> \{公子}...หยุดหายใจไปแล้วค่ะ
+<0472> \{公子}น้องสาวของฉันคง...
+<0473> \{公子}...ไม่มีวันลืมตาตื่นขึ้นมาได้อีกแล้วล่ะค่ะ...
+<0474> \{公子}ถ้าหากว่าความฝันคือสิ่งเดียวที่เธอสามารถสัมผัสได้ล่ะก็...
+<0475> \{公子}อย่างน้อยที่สุด ภายในความฝันของเธอ...
+<0476> \{公子}ฉันก็อยากให้เธอได้มีความสุขกับชีวิตในโรงเรียนแห่งนี้...
+<0477> \{公子}ร่วมกับเพื่อนๆ ทุกคนของเธอน่ะค่ะ
+<0478> ข้างๆ ฟูโกะ \l{A} กำลังพยายามอย่างสุดความสามารถที่จะกลั้นน้ำตาเอาไว้ จนสีหน้าเริ่มพังทลายลง
+<0479> \{公子}แต่ว่านะ...
+<0480> \{公子}ถ้าหากเรื่องนั้นเกิดขึ้นจริงขึ้นมาล่ะก็...
+<0481> \{公子}และเธอได้ใช้ชีวิตในแต่ละวันอยู่ที่นี่จริงๆ...
+<0482> \{公子}คุณ 
+<0483>  กับนางิสะจัง จะยอมเป็นเพื่อนกับเธอไหมคะ...?
+<0484> \{\m{B}}เป็นสิครับ พวกเรา... ต้องเป็นเพื่อนกับเธอแน่นอนครับ
+<0485> \{\l{A}}ต้องเป็นอยู่แล้วสิคะ...
+<0486> \{\m{B}}เธอเป็นน้องสาวของคุณโคโกะนี่ครับ... ผมมั่นใจว่าเธอต้องน่ารักมากแน่ๆ...
+<0487> \{\m{B}}ถึงคำพูดคำจาของเธอจะแทบตรงกันข้ามกับรูปลักษณ์ภายนอกก็เถอะ...
+<0488> \{\m{B}}แต่เธอก็มักจะพยายามอย่างเต็มที่จนกระทั่ง...
+<0489> \{\m{B}}พวกเราไม่สามารถปล่อยเธอไว้คนเดียวได้...
+<0490> \{\m{B}}และการได้อยู่กับเธอมันก็สนุกมากจริงๆ ครับ...
+<0491> \{\m{B}}ใช่ไหมล่ะ... \l{A}?
+<0492> \l{A} อยู่ในสภาพที่ไม่สามารถเปล่งเสียงออกมาได้แม้แต่คำเดียว
+<0493> เธอทำได้เพียงพยักหน้าให้พวกเราอย่างหนักแน่นและจริงจัง
+<0494> เธอรักษาสัญญาที่ให้ไว้... ว่าจะไม่ร้องไห้ต่อหน้าคุณโคโกะ
+<0495> \{公子}ดีจังเลยค่ะ
+<0496> \{公子}แค่นั้นก็ทำให้ฉันรู้สึกเหมือนได้รับการปลอบประโลมแล้วล่ะค่ะ...
+<0497> \{公子}เธอเป็นเด็กที่เข้าสังคมกับคนอื่นไม่เก่งเลย...
+<0498> \{公子}ก็เลยไม่ค่อยมีเพื่อนเท่าไหร่...
+<0499> \{公子}เพราะงั้น... ได้โปรดอยู่เคียงข้างเธอด้วยนะคะ...
+<0500> \{公子}ได้โปรดเถอะนะคะ...
+<0501> จนกระทั่งถึงจุดสิ้นสุดของความฝันของเธอ...
+<0502> เปลือกตาของผมปิดลง
+<0503> ...ฟูโกะรู้ทุกสิ่งทุกอย่างอยู่แล้ว
+<0504> รวมถึงเรื่องอาการที่ทรุดหนักลงของเธอ...
+<0505> แม้กระทั่งความจริงที่ว่า เธอคงไม่มีวันลืมตาตื่นขึ้นมาได้อีกแล้ว...
+<0506> เพราะแบบนั้น เธอถึงได้มาปรากฏตัวที่โรงเรียนแห่งนี้...
+<0507> ในรูปแบบของการมีตัวตนที่ผิดธรรมชาติที่สุด...
+<0508> เพื่อรวบรวมเพื่อนๆ ที่จะส่งคำอวยพรไปให้พี่สาวของเธอแทนตัวเธอ...
+<0509> และเมื่อถึงจุดสิ้นสุดของความฝัน ฟูโกะก็คง...
+<0510> ฟูโกะก็คง...
+<0511> \{\m{B}}ถ้าอย่างนั้น...
+<0512> ผมลืมตาขึ้นแล้วจ้องตรงเข้าไปในดวงตาของคุณโคโกะ
+<0513> \{\m{B}}ถ้าอย่างนั้น ได้โปรด... ฟังคำขอร้องของผมสักข้อเถอะครับ
+<0514> \{\m{B}}ได้โปรดแต่งงานกับแฟนของคุณเถอะนะครับ!
+<0515> \{公子}เอ๊ะ...?
+<0516> \{\m{B}}นี่คือคำขอร้องจากพวกเรา... ในฐานะเพื่อนของเธอครับ
+<0517> \{\m{B}}ผมมั่นใจว่านั่นคือสิ่งที่เธอปรารถนามากที่สุด
+<0518> \{\m{B}}ถ้าเธอรู้ว่า... เพราะตัวเธอ... คุณถึงคิดที่จะล้มเลิกการแต่งงานล่ะก็...
+<0519> \{\m{B}}เธอคงจะต้องเสียใจและแตกสลายแน่นอนครับ...
+<0520> \{\m{B}}เพราะฉะนั้นแล้ว...
+<0521> \{\m{B}}ได้โปรดมีความสุขเถอะนะครับ
 <0522> \{公子}...
-<0523> \{\l{A}}That's right. Please go on with your wedding...
-<0524> \{\l{A}}Fu-chan loves you so much that...
-<0525> \{\l{A}}She considers your happiness to be her own...
-<0526> \{\l{A}}I'm sure that's what she thinks...
-<0527> \{\l{A}}That's absolutely what Fu-chan is thinking...
-<0528> Very well said, \l{A}. \p
-<0529> You managed to hold your tears back.
-<0530> \{公子}Nagisa-chan...
+<0523> \{\l{A}}ถูกต้องแล้วค่ะ ได้โปรดจัดงานแต่งงานต่อไปเถอะนะคะ...
+<0524> \{\l{A}}ฟูจังรักคุณมากขนาดที่ว่า...
+<0525> \{\l{A}}เธอถือว่าความสุขของคุณคือความสุขของเธอเองนะคะ...
+<0526> \{\l{A}}ฉันมั่นใจว่าเธอต้องคิดแบบนั้นแน่นอนค่ะ...
+<0527> \{\l{A}}นั่นคือสิ่งที่ฟูจังกำลังคิดอยู่อย่างแน่นอนที่สุดค่ะ...
+<0528> พูดได้ดีมาก \l{A} \p
+<0529> เธอสามารถกลั้นน้ำตาเอาไว้ได้สำเร็จ
+<0530> \{公子}นางิสะจัง...
 <0531> \{公子}...
-<0532> Our seriousness must have been conveyed to her. Kouko-san raises her eyes to look at my face, then Nagisa's. 
-<0533> Again and again.
-<0534> And finally...
-<0535> \{公子}I wonder why...
-<0536> ...she started talking again.
-<0537> \{公子}There is something really magical about your words...
-<0538> \{公子}They make me feel like that's how she really thinks...
-<0539> \{公子}The thought never even occurred to me until today...
-<0540> \{公子}I have always believed that getting married only means leaving her for my own happiness...
-<0541> \{\m{B}}It's more selfish for you to keep holding on that belief!
-<0542> \{公子}You may be right...
-<0543> \{公子}There's no way she would be happy if I throw away my own happiness...
-<0544> \{公子}I understand now...
-<0545> \{公子}And I have decided.
-<0546> \{公子}I won't abandon my happiness.
-<0547> \{\m{B}}Yeah.
-<0548> That's for the best...
-<0549> ...isn't it, Fuko?
-<0550> The setting of the sun hurries everyone to clean up after the festival.
-<0551> And here I am running around the school looking for a certain person.
-<0552> \{\m{B}}Hey, where's the choral club set up?
-<0553> I wonder how many times I have repeated that question.
-<0554> \{幸村}It's so rare for you to join in a school event...
-<0555> \{幸村}I'm glad it didn't rain...
-<0556> Still gazing at the red-dyed sky, Koumura says to me.
-<0557> \{幸村}So what happened today...?
-<0558> \{\m{B}}Do you remember Ibuki-sensei?
-<0559> \{幸村}Hmm... Of course I remember...
-<0560> \{幸村}He had such a manly chest covered with hair...
-<0561> \{\m{B}}No! Not that one!
-<0562> \{幸村}Just kidding... I know who you are talking about.
-<0563> \{\m{B}}No one would think it's a joke coming from you...
-<0564> \{幸村}So what about Kouko-san?
-<0565> \{\m{B}}She's getting married.
-<0566> \{幸村}Hmm, very good news.
-<0567> The grandpop takes my hands in his.
-<0568> \{幸村}Congratu...
-<0569> \{\m{B}}I'm not the groom!
-<0570> I shake his hands away.
-<0571> \{幸村}Hmm... there I go, jumping to conclusions again.
-<0572> \{\m{B}}Yeah, she's marrying someone else.
-<0573> \{幸村}Hmm...
-<0574> \{\m{B}}And I have a proposal about that.
-<0575> \{\m{B}}What would you think of letting them hold the ceremony here in this school?
-<0576> \{幸村}Hmm... I see.
-<0577> \{\m{B}}How is it? Good idea, isn't it?
-<0578> \{幸村}I can't believe you thought that up with that empty head of yours...
-<0579> \{\m{B}}I don't want to hear that from you...
-<0580> \{幸村}Hmm... But...
-<0581> \{幸村}Many of Ibuki-sensei's students have already graduated...
-<0582> Well, not "many" so much as "everyone except \l{A}"...
-<0583> But he must have been trying to be kind by not saying that.
-<0584> \{\m{B}}You don't have to worry about that.
-<0585> \{幸村}Do you have... a plan?
-<0586> \{\m{B}}Fuko has been working very hard up until today.
-<0587> \{幸村}So what happened today...?
-<0588> \{\m{B}}There was an art teacher called Ibuki in this school until three years ago, right? Can that senile brain of yours still hold any memory?
-<0589> \{幸村}Hmm... Ibuki-sensei...
-<0590> \{幸村}Of course I remember...
-<0591> \{幸村}He had such a manly chest covered with hair...
-<0592> \{\m{B}}No! Not that one! I'm talking about a female teacher!
-<0593> \{幸村}Female...
-<0594> \{\m{B}}She has short hair. Well, I don't know how long her hair was three years ago, though...
-<0595> \{幸村}Hmmm...
-<0596> Grandpop is tilting his head with his hands folded.
-<0597> \{\m{B}}So your senile teacher brain has seriously gone rotten...
-<0598> \{幸村}It's hard if you can only tell me her name...
-<0599> \{\m{B}}Well, I think I have told you everything I know.
-<0600> \{\m{B}}Except for... let's say... pretty. She's very pretty.
-<0601> \{幸村}A pretty teacher...
-<0602> \{幸村}Hmm, I think I know her.
-<0603> \{\m{B}}Seriously...?
-<0604> \{幸村}There's only one female teacher I have seen in this school that could be described as "pretty"...
-<0605> \{\m{B}}I don't think you're supposed to say that...
-<0606> \{幸村}Hohoho... Don't tell the other ladies...
-<0607> \{幸村}So what about Kouko-san?
-<0608> I only told him "pretty" and he's recalled even her first name...
-<0609> \{\m{B}}She's getting married.
-<0610> \{幸村}Hmm, very good news.
-<0611> The grandpop takes my hands in his.
-<0612> \{幸村}Congratu...
-<0613> \{\m{B}}I'm not the groom!
-<0614> I shake his hands away.
-<0615> \{幸村}Hmm... there I go, jumping to conclusions again.
-<0616> \{\m{B}}Yeah, she's marrying someone else.
-<0617> \{幸村}Hmm...
-<0618> \{\m{B}}And I have a proposal about that.
-<0619> \{\m{B}}What would you think of letting them hold the ceremony here in this school?
-<0620> \{幸村}Hmm... I see.
-<0621> \{\m{B}}How is it? Good idea, isn't it?
-<0622> \{幸村}I can't believe you thought that up with that empty head of yours...
-<0623> \{\m{B}}I don't want to hear that from you...
-<0624> \{幸村}Hmm... But...
-<0625> \{幸村}Many of Ibuki-sensei's students have already graduated...
-<0626> Well, not "many" so much as "everyone except \l{A}"...
-<0627> But he must have been trying to be kind by not saying that.
-<0628> \{\m{B}}You don't have to worry about that.
-<0629> \{幸村}Do you have... a plan?
-<0630> \{\m{B}}Kouko-san's little sister has worked very hard until today.
-<0631> \{\m{B}}I'm sure many of the current students will come to her wedding.
-<0632> \{幸村}Hmm... I'm not sure I can make that call...
-<0633> \{幸村}I think I'll have to ask the vice-principal and the principal for permission...
-<0634> \{\m{B}}Yeah. Do what you have to. These two are like your underlings, right?
-<0635> \{幸村}Hmm, they are.
-<0636> \{幸村}But they have to protect their faces and the public appearance.
-<0637> \{幸村}There's no way to tell how it will turn out.
-<0638> \{\m{B}}I'm sure it will go well.
-<0639> \{幸村}Hmm... I guess so.
-<0640> \{\m{B}}Because, after all, it's Kouko-san's wedding ceremony, right?
-<0641> \{幸村}Hmm... Exactly.
-<0642> \{幸村}Because... it's Kouko-san.
-<0643> \{\m{B}}Listen, \l{A}.
-<0644> \{\m{B}}I have asked Koumura to let Kouko-san hold her wedding in this school.
-<0645> \{\l{A}}Ah, yes...
-<0646> \{\l{A}}That would be really nice if we can do that...
-<0647> I was expecting her to be more excited...
-<0648> \{\m{B}}What's wrong with you...?
+<0532> ความมุ่งมั่นจริงจังของพวกเราคงส่งไปถึงเธอแล้ว คุณโคโกะช้อนสายตาขึ้นมองหน้าผม สลับกับมองหน้านางิสะ
+<0533> ซ้ำแล้วซ้ำเล่า
+<0534> และในที่สุด...
+<0535> \{公子}ทำไมกันนะ...
+<0536> ...เธอก็เริ่มเอ่ยปากพูดขึ้นมาอีกครั้ง
+<0537> \{公子}มีเวทมนตร์อะไรบางอย่างซ่อนอยู่ในคำพูดของพวกคุณจริงๆ ด้วยสิคะ...
+<0538> \{公子}มันทำให้ฉันรู้สึกว่า เธอคงคิดแบบนั้นจริงๆ...
+<0539> \{公子}จนถึงวันนี้ ฉันไม่เคยฉุกคิดถึงเรื่องนี้มาก่อนเลยค่ะ...
+<0540> \{公子}ฉันเอาแต่เชื่อมาตลอดว่า การแต่งงานก็เท่ากับการทอดทิ้งเธอไปเพื่อแสวงหาความสุขของตัวเอง...
+<0541> \{\m{B}}การที่คุณยังดึงดันยึดติดกับความคิดนั้นต่างหากล่ะครับ ที่เป็นการเห็นแก่ตัวยิ่งกว่า!
+<0542> \{公子}อาจจะจริงอย่างที่คุณว่านะคะ...
+<0543> \{公子}ไม่มีทางที่เธอจะมีความสุขได้หรอก ถ้าหากฉันโยนความสุขของตัวเองทิ้งไป...
+<0544> \{公子}ตอนนี้ฉันเข้าใจแล้วล่ะค่ะ...
+<0545> \{公子}และฉันตัดสินใจแล้วค่ะ
+<0546> \{公子}ฉันจะไม่ละทิ้งความสุขของตัวเองค่ะ
+<0547> \{\m{B}}ครับ
+<0548> แบบนั้นแหละดีที่สุดแล้ว...
+<0549> ...ใช่ไหมล่ะ ฟูโกะ?
+<0550> ดวงตะวันคล้อยต่ำ เร่งเร้าให้ทุกคนเริ่มเก็บกวาดสถานที่หลังจบงานเทศกาล
+<0551> และตอนนี้ผมกำลังวิ่งวุ่นไปทั่วโรงเรียนเพื่อตามหาคนๆ หนึ่ง
+<0552> \{\m{B}}นี่ ซุ้มของชมรมขับร้องประสานเสียงตั้งอยู่ตรงไหนเหรอ?
+<0553> ผมไม่รู้เหมือนกันว่าตัวเองถามคำถามนี้ซ้ำไปกี่รอบแล้ว
+<0554> \{幸村}หายากจริงนะเนี่ยที่เธอจะมาร่วมงานกิจกรรมของโรงเรียนแบบนี้...
+<0555> \{幸村}ดีจังเลยนะที่ฝนไม่ตก...
+<0556> โควมุระเอ่ยกับผมพลางแหงนมองท้องฟ้าที่ถูกย้อมเป็นสีแดงชาด
+<0557> \{幸村}แล้ววันนี้มีเรื่องอะไรเกิดขึ้นงั้นเรอะ...?
+<0558> \{\m{B}}อาจารย์จำอาจารย์อิบุกิได้ไหมครับ?
+<0559> \{幸村}หืม... แน่นอนสิ จำได้สิ...
+<0560> \{幸村}เขาเป็นคนที่มีแผงอกดกหนาไปด้วยขนดูสมชายชาตรีมากเลยนี่นะ...
+<0561> \{\m{B}}ไม่ใช่ครับ! ไม่ใช่อิบุกิคนนั้นสักหน่อย!
+<0562> \{幸村}ล้อเล่นน่า... ฉันรู้อยู่แล้วล่ะว่าเธอหมายถึงใคร
+<0563> \{\m{B}}ถ้าหลุดออกมาจากปากอาจารย์ล่ะก็ ไม่มีใครคิดว่าเป็นมุกหรอกนะครับ...
+<0564> \{幸村}แล้ว คุณโคโกะมีเรื่องอะไรล่ะ?
+<0565> \{\m{B}}เธอกำลังจะแต่งงานครับ
+<0566> \{幸村}โฮ่ เป็นข่าวที่น่ายินดีจริงๆ
+<0567> อาจารย์เฒ่าเอื้อมมือมากุมมือผมไว้
+<0568> \{幸村}ขอแสดงความยิน...
+<0569> \{\m{B}}ผมไม่ใช่เจ้าบ่าวครับ!
+<0570> ผมสะบัดมือเขาออก
+<0571> \{幸村}โฮ่... ฉันนี่ชอบด่วนสรุปไปเองเรื่อยเลยนะ
+<0572> \{\m{B}}ครับ เธอจะแต่งงานกับคนอื่นต่างหาก
+<0573> \{幸村}หืม...
+<0574> \{\m{B}}แล้วผมก็มีข้อเสนอเกี่ยวกับเรื่องนั้นด้วยครับ
+<0575> \{\m{B}}อาจารย์คิดยังไงถ้าจะให้พวกเขามาจัดพิธีแต่งงานที่โรงเรียนนี้ครับ?
+<0576> \{幸村}หืม... อย่างนี้นี่เอง
+<0577> \{\m{B}}เป็นไงครับ? ความคิดดีใช่ไหมล่ะครับ?
+<0578> \{幸村}ไม่อยากจะเชื่อเลยนะว่าสมองกลวงๆ ของเธอจะคิดเรื่องแบบนี้ขึ้นมาได้...
+<0579> \{\m{B}}ผมไม่อยากได้ยินคำนั้นจากปากอาจารย์เลยแฮะ...
+<0580> \{幸村}หืม... แต่ว่านะ...
+<0581> \{幸村}ลูกศิษย์ของอาจารย์อิบุกิส่วนใหญ่ก็จบการศึกษาออกไปหมดแล้วนี่นะ...
+<0582> ที่จริง อย่าเรียกว่า "ส่วนใหญ่" เลย เรียกว่า "ทุกคนยกเว้น \l{A}" จะถูกกว่า...
+<0583> แต่อาจารย์คงพยายามที่จะรักษาน้ำใจโดยการไม่พูดออกมาตรงๆ สินะ
+<0584> \{\m{B}}เรื่องนั้นไม่ต้องเป็นห่วงหรอกครับ
+<0585> \{幸村}เธอมี... แผนการอะไรงั้นเรอะ?
+<0586> \{\m{B}}ฟูโกะพยายามอย่างหนักมากจนถึงวันนี้ครับ
+<0587> \{幸村}แล้ววันนี้มีเรื่องอะไรเกิดขึ้นงั้นเรอะ...?
+<0588> \{\m{B}}จนถึงเมื่อสามปีก่อน ที่โรงเรียนนี้มีอาจารย์สอนศิลปะชื่ออิบุกิอยู่ใช่ไหมครับ? สมองอันเลอะเลือนของอาจารย์ยังพอมีความทรงจำเหลืออยู่บ้างไหมครับ?
+<0589> \{幸村}หืม... อาจารย์อิบุกิ...
+<0590> \{幸村}แน่นอนสิ จำได้สิ...
+<0591> \{幸村}เขาเป็นคนที่มีแผงอกดกหนาไปด้วยขนดูสมชายชาตรีมากเลยนี่นะ...
+<0592> \{\m{B}}ไม่ใช่ครับ! ไม่ใช่คนนั้น! ผมหมายถึงอาจารย์ผู้หญิงต่างหาก!
+<0593> \{幸村}ผู้หญิงเรอะ...
+<0594> \{\m{B}}เธอไว้ผมสั้นครับ ถึงผมจะไม่รู้ว่าเมื่อสามปีก่อนเธอไว้ผมยาวแค่ไหนก็เถอะ...
+<0595> \{幸村}หืมมม...
+<0596> อาจารย์เฒ่าเอียงคอพลางกอดอก
+<0597> \{\m{B}}สมองอาจารย์วัยเกษียณนี่มันเสื่อมสภาพไปหมดแล้วจริงๆ สินะเนี่ย...
+<0598> \{幸村}บอกแค่ชื่อมาเฉยๆ มันก็นึกออกยากอยู่นา...
+<0599> \{\m{B}}ผมว่าผมบอกทุกอย่างที่ผมรู้ไปหมดแล้วนะ
+<0600> \{\m{B}}ยกเว้นเรื่อง... เอาเป็นว่า... สวยครับ เธอสวยมากเลยล่ะ
+<0601> \{幸村}อาจารย์ที่สวยเรอะ...
+<0602> \{幸村}หืมมม ฉันคิดว่าฉันพอจะนึกออกแล้วล่ะ
+<0603> \{\m{B}}เอาจริงดิ...?
+<0604> \{幸村}อาจารย์ผู้หญิงในโรงเรียนนี้ที่ฉันเคยเห็นแล้วเรียกได้ว่า "สวย" น่ะ มันมีอยู่แค่คนเดียวนี่แหละนะ...
+<0605> \{\m{B}}ผมว่าอาจารย์ไม่ควรพูดแบบนั้นออกมานะ...
+<0606> \{幸村}โฮะๆๆ... อย่าไปบอกอาจารย์ผู้หญิงคนอื่นเขาล่ะ...
+<0607> \{幸村}แล้ว คุณโคโกะมีเรื่องอะไรล่ะ?
+<0608> ผมแค่บอกว่า "สวย" คำเดียว แกถึงกับนึกชื่อจริงของเธอออกเลยเรอะ...
+<0609> \{\m{B}}เธอกำลังจะแต่งงานครับ
+<0610> \{幸村}โฮ่ เป็นข่าวที่น่ายินดีจริงๆ
+<0611> อาจารย์เฒ่าเอื้อมมือมากุมมือผมไว้
+<0612> \{幸村}ขอแสดงความยิน...
+<0613> \{\m{B}}ผมไม่ใช่เจ้าบ่าวครับ!
+<0614> ผมสะบัดมือเขาออก
+<0615> \{幸村}โฮ่... ฉันนี่ชอบด่วนสรุปไปเองเรื่อยเลยนะ
+<0616> \{\m{B}}ครับ เธอจะแต่งงานกับคนอื่นต่างหาก
+<0617> \{幸村}หืม...
+<0618> \{\m{B}}แล้วผมก็มีข้อเสนอเกี่ยวกับเรื่องนั้นด้วยครับ
+<0619> \{\m{B}}อาจารย์คิดยังไงถ้าจะให้พวกเขามาจัดพิธีแต่งงานที่โรงเรียนนี้ครับ?
+<0620> \{幸村}หืม... อย่างนี้นี่เอง
+<0621> \{\m{B}}เป็นไงครับ? ความคิดดีใช่ไหมล่ะครับ?
+<0622> \{幸村}ไม่อยากจะเชื่อเลยนะว่าสมองกลวงๆ ของเธอจะคิดเรื่องแบบนี้ขึ้นมาได้...
+<0623> \{\m{B}}ผมไม่อยากได้ยินคำนั้นจากปากอาจารย์เลยแฮะ...
+<0624> \{幸村}หืม... แต่ว่านะ...
+<0625> \{幸村}ลูกศิษย์ของอาจารย์อิบุกิส่วนใหญ่ก็จบการศึกษาออกไปหมดแล้วนี่นะ...
+<0626> ที่จริง อย่าเรียกว่า "ส่วนใหญ่" เลย เรียกว่า "ทุกคนยกเว้น \l{A}" จะถูกกว่า...
+<0627> แต่อาจารย์คงพยายามที่จะรักษาน้ำใจโดยการไม่พูดออกมาตรงๆ สินะ
+<0628> \{\m{B}}เรื่องนั้นไม่ต้องเป็นห่วงหรอกครับ
+<0629> \{幸村}เธอมี... แผนการอะไรงั้นเรอะ?
+<0630> \{\m{B}}น้องสาวของคุณโคโกะพยายามอย่างหนักมากจนถึงวันนี้ครับ
+<0631> \{\m{B}}ผมมั่นใจว่านักเรียนรุ่นปัจจุบันหลายคนจะต้องมาร่วมงานแต่งงานของเธอแน่นอนครับ
+<0632> \{幸村}หืม... ฉันก็ไม่แน่ใจว่าจะตัดสินใจเองได้ไหมนะ...
+<0633> \{幸村}คงต้องไปขออนุญาตจากท่านรองผู้อำนวยการกับท่านผู้อำนวยการดูก่อนล่ะนะ...
+<0634> \{\m{B}}ครับ ทำในสิ่งที่ต้องทำเถอะ สองคนนั้นก็เหมือนลูกน้องอาจารย์อยู่แล้วไม่ใช่เหรอครับ?
+<0635> \{幸村}หืม ก็นะ
+<0636> \{幸村}แต่พวกเขาก็ต้องรักษาหน้าตาและภาพลักษณ์ของทางโรงเรียนด้วยนี่สิ
+<0637> \{幸村}ก็คงบอกไม่ได้หรอกนะว่าผลลัพธ์มันจะออกมาเป็นยังไง
+<0638> \{\m{B}}ผมมั่นใจว่ามันจะต้องเป็นไปด้วยดีครับ
+<0639> \{幸村}หืม... ก็น่าจะเป็นแบบนั้นล่ะนะ
+<0640> \{\m{B}}เพราะยังไงซะ นี่ก็คืองานแต่งงานของคุณโคโกะนี่ครับ จริงไหม?
+<0641> \{幸村}หืม... ถูกต้องเลยล่ะ
+<0642> \{幸村}เพราะว่า... เป็นคุณโคโกะนี่นะ
+<0643> \{\m{B}}ฟังนะ \l{A}
+<0644> \{\m{B}}ฉันไปขอให้อาจารย์โควมุระช่วยเรื่องให้คุณโคโกะมาจัดงานแต่งงานที่โรงเรียนนี้แล้วนะ
+<0645> \{\l{A}}อ๊ะ ค่ะ...
+<0646> \{\l{A}}ถ้าทำแบบนั้นได้จริงๆ ก็คงจะดีมากเลยนะคะ...
+<0647> ผมคิดว่าเธอจะรู้สึกตื่นเต้นดีใจมากกว่านี้ซะอีก...
+<0648> \{\m{B}}เธอเป็นอะไรไปน่ะ...?
 <0649> \{\l{A}}...
-<0650> \{\l{A}}I feel like I'm going to cry and cry...
+<0650> \{\l{A}}ฉันรู้สึกเหมือนว่า... น้ำตามันจะไหลออกมาไม่หยุดเลยค่ะ...
 <0651> \{\m{B}}\l{A}...
-<0652> Her feelings are flowing out as if a dam inside her had broken.
-<0653> I would say it's been a wonder that she's stayed calm until now...
-<0654> \{\l{A}}I feel so sorry for Fu-chan...
-<0655> \{\l{A}}She is already...
-<0656> \{\m{B}}Don't say that...
-<0657> I embrace her from behind.
-<0658> \{\l{A}}Fu-chan... She must have known about that, because it's her body...
-<0659> \{\l{A}}We were the only ones who didn't know...
-<0660> \{\l{A}}Even though she has already...
-<0661> \{\l{A}}Fu-chan never acted any differently...
-<0662> \{\l{A}}She just kept on working hard...
-<0663> \{\l{A}}I should have been working hard with her, too...
-<0664> \{\l{A}}And yet, I...
-<0665> \{\l{A}}I can't do anything but cry...
-<0666> \{\l{A}}I can't accept this...
-<0667> \{\l{A}}This...
-<0668> \{\l{A}}This is just too cruel.
-<0669> \{\m{B}}Don't give up, \l{A}...
-<0670> \{\m{B}}For her sake...
-<0671> To \l{A}, the reality is too harsh, to the point of cruelty.
-<0672> Even more so because she always puts others before herself...
-<0673> That's why the pain she's feeling may be even worse than Fuko's own.
-<0674> ...\l{A}'s body is suddenly drained of all its strength.
+<0652> ความรู้สึกของเธอหลั่งไหลทะลักออกมา ราวกับเขื่อนในใจพังทลายลง
+<0653> ต้องบอกว่ามันเป็นเรื่องมหัศจรรย์มากแล้วที่เธอสามารถยืนสงบนิ่งมาได้จนถึงตอนนี้...
+<0654> \{\l{A}}ฉันสงสารฟูจังเหลือเกินค่ะ...
+<0655> \{\l{A}}เธออุตส่าห์...
+<0656> \{\m{B}}อย่าพูดแบบนั้นสิ...
+<0657> ผมดึงเธอเข้ามากอดไว้จากด้านหลัง
+<0658> \{\l{A}}ฟูจัง... เธอต้องรู้อยู่แก่ใจอยู่แล้วแน่ๆ เพราะนั่นคือร่างกายของเธอเองนี่คะ...
+<0659> \{\l{A}}มีแค่พวกเราเท่านั้นแหละค่ะที่ไม่เคยรู้อะไรเลย...
+<0660> \{\l{A}}ทั้งๆ ที่เธอเป็นแบบนั้นไปแล้วแท้ๆ...
+<0661> \{\l{A}}แต่ฟูจังก็ไม่เคยแสดงท่าทางแปลกไปเลยสักนิด...
+<0662> \{\l{A}}เธอยังคงก้มหน้าก้มตาพยายามอย่างหนักต่อไป...
+<0663> \{\l{A}}ฉันควรจะต้องพยายามร่วมไปกับเธอด้วยแท้ๆ...
+<0664> \{\l{A}}แต่ทว่า ตัวฉัน...
+<0665> \{\l{A}}ตัวฉันกลับทำอะไรไม่ได้เลยนอกจากร้องไห้...
+<0666> \{\l{A}}ฉันยอมรับเรื่องแบบนี้ไม่ได้หรอกค่ะ...
+<0667> \{\l{A}}เรื่องแบบนี้...
+<0668> \{\l{A}}มันช่างโหดร้ายเกินไปแล้วค่ะ
+<0669> \{\m{B}}อย่ายอมแพ้นะ \l{A}...
+<0670> \{\m{B}}เพื่อยัยนั่นนะ...
+<0671> สำหรับ \l{A} แล้ว ความเป็นจริงนี้มันรุนแรงเกินไป จนเข้าขั้นโหดร้ายทารุณ
+<0672> ยิ่งเธอเป็นคนที่นึกถึงคนอื่นก่อนตัวเองเสมอด้วยแล้ว...
+<0673> เพราะแบบนั้น ความเจ็บปวดที่เธอกำลังรู้สึกอยู่ อาจจะทรมานยิ่งกว่าตัวฟูโกะเองเสียอีก
+<0674> ...จู่ๆ เรี่ยวแรงทั้งหมดในร่างของ \l{A} ก็พลันมลายหายไปจนหมดสิ้น
 <0675> \{\m{B}}\l{A}...?
-<0676> Her face is swollen from crying...
-<0677> Even her cheeks have gone crimson.
-<0678> \{\m{B}}Silly girl...
-<0679> I hold her up in my arms and push my cheek against hers.
-<0680> I can feel her rough breath on the tip of my nose.
-<0681> Both her breath and forehead are burning.
-<0682> \{\m{B}}Is she okay, Sanae-san?
-<0683> \{早苗}She will be fine. Please calm down.
-<0684> \{\m{B}}I'm sorry... I must have made her run around too much.
-<0685> \{早苗}Please don't worry about that.
-<0686> \{早苗}Thanks to 
-<0687> -san, Nagisa has been having a lot of fun.
-<0688> \{\m{B}}But isn't it meaningless if she's become like this...
-<0689> \{早苗}Please don't think of it that way.
-<0690> \{早苗}It's like you're denying the good memories you've had together.
-<0691> \{早苗}She will be sad if you think like that.
-<0692> \{\m{B}}Sorry...
-<0693> \{早苗}No, I'm really happy you care so much about Nagisa.
-<0694> \{\m{B}}I'm glad you think so...
-<0695> \{早苗}She has always been a physically weak child... but please get along with her like you always have. That's all I wish for.
-<0696> \{\m{B}}I should be the one saying that. I still don't understand how she can like someone like me...
-<0697> \{早苗}It will be fine. You have all the help I can give.
-<0698> \{\m{B}}You are more than reliable.
-<0699> \{早苗}Please don't hold back so much. Isn't she your girlfriend?
-<0700> \{\m{B}}You... knew about that?
-<0701> \{早苗}Isn't it obvious? She's my daughter, after all.
-<0702> \{\m{B}}I'm a good-for-nothing boyfriend.
-<0703> \{早苗}That's not true.
-<0704> \{早苗}
-<0705> -san.
-<0706> \{\m{B}}Yes?
-<0707> \{早苗}Can I call you 
-<0708> -san?
-<0709> She's becoming more and more like Nagisa. Well, Nagisa uses "kun," though.
-<0710> \{\m{B}}Please do.
-<0711> \{早苗}Then, 
-<0712> -san.
-<0713> \{\m{B}}Yes?
-<0714> \{早苗}Nagisa has always been a physically weak child... but please be by her side as long as possible. That's all I wish for.
-<0715> \{\m{B}}I should be the one saying that. I still don't understand how she can like someone like me...
-<0716> \{早苗}It will be fine. You have all the help I can give.
-<0717> \{\m{B}}You are more than reliable.
-<0718> \{早苗}You must be tired already. Please just leave Nagisa to me and go home for the day.
-<0719> \{\m{B}}...I haven't been of any help.
-<0720> \{早苗}Please don't say that.
-<0721> \{\m{B}}Ah... Where is Fuko?
-<0722> \{早苗}She's with Akio-san.
-<0723> \{\m{B}}Is she...
-<0724> \{早苗}You must have your hands full just by helping Fuko-chan.
-<0725> \{\m{B}}Huh...?
-<0726> I wonder if Sanae-san knows about it...
-<0727> \{早苗}Is there anything I can do?
-<0728> \{\m{B}}You have done more than enough... letting her stay here and all...
-<0729> \{早苗}That's because I like Fuko-chan a lot.
-<0730> \{早苗}When I'd stroke her head, she would sit still, looking very satisfied. Can you imagine that?
-<0731> \{\m{B}}Yes, totally...
-<0732> \{早苗}She's pure like an angel.
-<0733> \{早苗}Normally, you don't get to keep that childlike innocence...
-<0734> \{\m{B}}Yeah...
-<0735> \{\m{B}}Then... please stay with her until she falls asleep.
-<0736> \{早苗}I've intended to do that all along.
-<0737> She tells me with a smile.
-<0738> \{\m{B}}(Seriously, this person...)
-<0739> \{\m{B}}(No, not just her, her whole family is...)
-<0740> Everyone of them is so... kind to strangers.
-<0741> Everyone is like a family member to them.
-<0742> Knowing that, I can put myself at ease and go home.
-<0743> \{\m{B}}Well, then, I'll be leaving for today...
-<0744> \{早苗}Are you going to stay over starting tomorrow?
-<0745> \{\m{B}}No, that would be too much...
-<0746> \{早苗}If you say so.
-<0747> \{\m{B}}Well, then.
-<0748> \{早苗}Good night.
+<0676> ใบหน้าของเธอบวมเป่งจากการร้องไห้...
+<0677> แม้กระทั่งพวงแก้มก็เปลี่ยนเป็นสีแดงก่ำ
+<0678> \{\m{B}}ยัยเด็กบ้าเอ๊ย...
+<0679> ผมประคองตัวเธอขึ้นมาไว้ในอ้อมแขน แล้วแนบแก้มของผมเข้ากับแก้มของเธอ
+<0680> ผมสัมผัสได้ถึงลมหายใจหอบเหนื่อยที่รดอยู่ตรงปลายจมูก
+<0681> ทั้งลมหายใจและหน้าผากของเธอร้อนผ่าวราวกับไฟ
+<0682> \{\m{B}}เธอไม่เป็นไรแน่นะครับ คุณซานาเอะ?
+<0683> \{早苗}ไม่เป็นไรหรอกค่ะ สบายใจได้แล้วนะคะ
+<0684> \{\m{B}}ขอโทษด้วยนะครับ... ผมคงพาเธอวิ่งวุ่นไปทั่วมากเกินไป
+<0685> \{早苗}อย่าคิดมากเรื่องนั้นเลยนะคะ
+<0686> \{早苗}ต้องขอบคุณ คุณ 
+<0687>  นะคะ ที่ทำให้นางิสะมีความสุขมากขนาดนี้
+<0688> \{\m{B}}แต่ถ้าเธอต้องมาป่วยแบบนี้ มันก็ไม่มีความหมายไม่ใช่เหรอครับ...
+<0689> \{早苗}อย่าคิดแบบนั้นสิคะ
+<0690> \{早苗}คิดแบบนั้นก็เหมือนกับคุณกำลังปฏิเสธความทรงจำดีๆ ที่มีร่วมกันมาเลยนะคะ
+<0691> \{早苗}ถ้านางิสะรู้ว่าคุณคิดแบบนั้น เธอคงจะเสียใจมากนะคะ
+<0692> \{\m{B}}ขอโทษครับ...
+<0693> \{早苗}ไม่หรอกค่ะ ฉันดีใจจริงๆ นะคะที่คุณเป็นห่วงและใส่ใจนางิสะขนาดนี้น่ะ
+<0694> \{\m{B}}ได้ยินแบบนั้นก็โล่งใจครับ...
+<0695> \{早苗}เด็กคนนี้ร่างกายอ่อนแอมาตั้งแต่ไหนแต่ไรแล้วล่ะค่ะ... แต่ได้โปรดสนิทสนมและอยู่เคียงข้างเธอเหมือนอย่างที่เคยเป็นมานะคะ นั่นคือสิ่งเดียวที่ฉันปรารถนาค่ะ
+<0696> \{\m{B}}ผมน่าจะเป็นฝ่ายพูดคำนั้นมากกว่าครับ จนถึงตอนนี้ผมยังไม่เข้าใจเลยว่าทำไมเธอถึงได้มาชอบคนแบบผมได้...
+<0697> \{早苗}ไม่เป็นไรหรอกค่ะ ฉันพร้อมจะช่วยเหลือคุณอย่างเต็มที่เสมอนะคะ
+<0698> \{\m{B}}คุณซานาเอะพึ่งพาได้เสมอจริงๆ ครับ
+<0699> \{早苗}ไม่ต้องเกรงใจขนาดนั้นหรอกค่ะ ก็นางิสะเป็นแฟนของคุณนี่คะ ใช่ไหมล่ะ?
+<0700> \{\m{B}}คุณ... รู้เรื่องนั้นด้วยเหรอครับ?
+<0701> \{早苗}มันก็แหงอยู่แล้วสิคะ ก็นางิสะเป็นลูกสาวของฉันนี่นา
+<0702> \{\m{B}}ผมเป็นแฟนที่ไม่ได้เรื่องเอาซะเลยครับ
+<0703> \{早苗}ไม่จริงหรอกค่ะ
+<0704> \{早苗}คุณ 
+<0705>  คะ
+<0706> \{\m{B}}ครับ?
+<0707> \{早苗}ฉันขอเรียกคุณว่า คุณ 
+<0708>  ได้ไหมคะ?
+<0709> เธอนี่เริ่มจะเหมือนนางิสะเข้าไปทุกทีแล้วแฮะ ถึงนางิสะจะเรียกว่า "คุง" ก็เถอะ
+<0710> \{\m{B}}ตามสบายเลยครับ
+<0711> \{早苗}ถ้าอย่างนั้น คุณ 
+<0712>  คะ
+<0713> \{\m{B}}ครับ?
+<0714> \{早苗}นางิสะเป็นเด็กที่ร่างกายอ่อนแอมาตลอด... แต่ได้โปรดอยู่เคียงข้างเธอให้นานที่สุดเท่าที่จะทำได้นะคะ นั่นคือสิ่งเดียวที่ฉันปรารถนาค่ะ
+<0715> \{\m{B}}ผมน่าจะเป็นฝ่ายพูดคำนั้นมากกว่าครับ จนถึงตอนนี้ผมยังไม่เข้าใจเลยว่าทำไมเธอถึงได้มาชอบคนแบบผมได้...
+<0716> \{早苗}ไม่เป็นไรหรอกค่ะ ฉันพร้อมจะช่วยเหลือคุณอย่างเต็มที่เสมอนะคะ
+<0717> \{\m{B}}คุณซานาเอะพึ่งพาได้เสมอจริงๆ ครับ
+<0718> \{早苗}คุณคงเหนื่อยมากแล้ว ปล่อยนางิสะไว้ให้ฉันดูแล แล้วคุณกลับบ้านไปพักผ่อนเถอะนะคะ
+<0719> \{\m{B}}...ผมไม่ได้ช่วยอะไรเลยแท้ๆ
+<0720> \{早苗}อย่าพูดแบบนั้นสิคะ
+<0721> \{\m{B}}อ๊ะ... แล้วฟูโกะล่ะครับ?
+<0722> \{早苗}อยู่กับคุณอากิโอะน่ะค่ะ
+<0723> \{\m{B}}ยัยนั่น...
+<0724> \{早苗}แค่ช่วยดูแลฟูจัง คุณก็คงเหนื่อยจนแทบไม่ไหวแล้วล่ะค่ะ
+<0725> \{\m{B}}เอ๊ะ...?
+<0726> สงสัยจังว่าคุณซานาเอะจะรู้เรื่องนั้นหรือเปล่านะ...
+<0727> \{早苗}มีอะไรที่ฉันพอจะช่วยได้บ้างไหมคะ?
+<0728> \{\m{B}}คุณซานาเอะช่วยไว้มากเกินพอแล้วครับ... ทั้งเรื่องที่ยอมให้ยัยนั่นพักอยู่ที่นี่ด้วย...
+<0729> \{早苗}ก็ฉันชอบฟูจังมากนี่คะ
+<0730> \{早苗}เวลาที่ฉันลูบหัว เธอจะนั่งนิ่งๆ ทำหน้าตาพึงพอใจมากเลยล่ะค่ะ พอนึกภาพออกไหมคะ?
+<0731> \{\m{B}}ครับ นึกออกเลยล่ะครับ...
+<0732> \{早苗}เธอช่างบริสุทธิ์ราวกับนางฟ้าตัวน้อยๆ เลยล่ะค่ะ
+<0733> \{早苗}ตามปกติแล้ว คนเรามักจะรักษาความไร้เดียงสาแบบเด็กๆ นั้นไว้ไม่ได้หรอกนะคะ...
+<0734> \{\m{B}}นั่นสิครับ...
+<0735> \{\m{B}}ถ้างั้น... ช่วยอยู่กับเธอจนกว่าเธอจะหลับไปด้วยนะครับ
+<0736> \{早苗}ฉันตั้งใจจะทำแบบนั้นอยู่แล้วล่ะค่ะ
+<0737> เธอบอกผมพร้อมกับรอยยิ้มอันอบอุ่น
+<0738> \{\m{B}}(ให้ตายสิ ผู้หญิงคนนี้...)
+<0739> \{\m{B}}(ไม่ใช่สิ ไม่ใช่แค่เธอหรอก ครอบครัวนี้ทั้งบ้านเลยต่างหาก...)
+<0740> ทุกคนล้วน... อ่อนโยนและใจดีกับคนแปลกหน้าเหลือเกิน
+<0741> พวกเขาปฏิบัติต่อทุกคนราวกับเป็นคนในครอบครัวเดียวกัน
+<0742> เมื่อรู้เช่นนั้น ผมจึงสามารถวางใจและกลับบ้านได้อย่างสบายใจ
+<0743> \{\m{B}}ถ้างั้น วันนี้ผมขอตัวกลับก่อนนะครับ...
+<0744> \{早苗}ตั้งแต่วันพรุ่งนี้ คุณจะมาค้างที่นี่ไหมคะ?
+<0745> \{\m{B}}ไม่ล่ะครับ แบบนั้นมันคงจะรบกวนเกินไปหน่อย...
+<0746> \{早苗}ถ้าคุณว่าอย่างนั้นล่ะก็นะคะ
+<0747> \{\m{B}}ถ้างั้น ขอตัวนะครับ
+<0748> \{早苗}ราตรีสวัสดิ์นะคะ

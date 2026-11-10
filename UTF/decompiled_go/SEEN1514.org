@@ -4,21 +4,44 @@
 #resource 'SEEN1514.utf'
 
 #val_0x2c 9
+#line 2
+#line 3
+#line 4
+#line 5
+#line 6
 #entrypoint 000
+#line 7
+#line 8
+#line 9
+#line 10
+#line 11
+#line 12
+#line 13
 intF[1108] = 0
+#line 14
 intF[1109] = 5
+#line 15
 intF[1110] = 14
+#line 16
 intF[1111] = 3
+#line 17
 intF[1112] = 0
+#line 18
 strS[1004] = 'SDTA0514'
 intA[1000] = strcmp (strS[1004], 'NONE')
 goto_unless (!intA[1000]) @1
 strclear (strS[1004])
+#line 19
 
   @1
 title (#res<0000>)
+#line 20
 Savepoint
 farcall (9053, 0)
+#line 21
+#line 22
+#line 23
+#line 24
 goto_unless (!0) @2
 strS[1000] = 'KURO'
 goto @4
@@ -49,6 +72,10 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 25
+#line 26
+#line 27
+#line 28
 strS[1000] = 'BG023'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @5
@@ -58,6 +85,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 29
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -72,8 +100,12 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 30
+#line 31
 bgmLoop ('BGM18A')
 intZ[329] = 1
+#line 32
+#line 33
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -88,37 +120,52 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 001 line 35 -}
+#line 34
+#line 35
+{- kidoku 001 -}
 #res<0001>
 pause
-{- kidoku 002 line 36 -}
+#line 36
+{- kidoku 002 -}
 #res<0002>
 pause
-{- kidoku 003 line 37 -}
+#line 37
+{- kidoku 003 -}
 #res<0003>
 pause
-{- kidoku 004 line 38 -}
+#line 38
+{- kidoku 004 -}
 #res<0004>
 pause
-{- kidoku 005 line 39 -}
+#line 39
+{- kidoku 005 -}
 #res<0005>
 pause
-{- kidoku 006 line 40 -}
+#line 40
+{- kidoku 006 -}
 #res<0006>
 pause
-{- kidoku 007 line 41 -}
+#line 41
+{- kidoku 007 -}
 #res<0007>
 pause
-{- kidoku 008 line 43 -}
+#line 42
+#line 43
+{- kidoku 008 -}
 #res<0008>
 pause
-farcall_with (9600, 0, special<0>(151400020), special<0>(4))
-{- kidoku 009 line 45 -}
+#line 44
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400020), special<0>(4))
+#line 45
+{- kidoku 009 -}
 #res<0009>
 pause
-{- kidoku 010 line 46 -}
+#line 46
+{- kidoku 010 -}
 #res<0010>
 pause
+#line 47
+#line 48
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -133,43 +180,67 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400040), special<0>(4))
-{- kidoku 011 line 51 -}
+#line 49
+#line 50
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400040), special<0>(4))
+#line 51
+{- kidoku 011 -}
 #res<0011>
 pause
-{- kidoku 012 line 52 -}
+#line 52
+{- kidoku 012 -}
 #res<0012>
 pause
-farcall_with (9600, 0, special<0>(151400060), special<0>(4))
-{- kidoku 013 line 54 -}
+#line 53
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400060), special<0>(4))
+#line 54
+{- kidoku 013 -}
 #res<0013>
 pause
-farcall_with (9600, 0, special<0>(151400080), special<0>(4))
-{- kidoku 014 line 56 -}
+#line 55
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400080), special<0>(4))
+#line 56
+{- kidoku 014 -}
 #res<0014>
 pause
-farcall_with (9600, 0, special<0>(151400100), special<0>(4))
-{- kidoku 015 line 58 -}
+#line 57
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400100), special<0>(4))
+#line 58
+{- kidoku 015 -}
 #res<0015>
 pause
-{- kidoku 016 line 59 -}
+#line 59
+{- kidoku 016 -}
 #res<0016>
 pause
-{- kidoku 017 line 60 -}
+#line 60
+{- kidoku 017 -}
 #res<0017>
 pause
-{- kidoku 018 line 61 -}
+#line 61
+{- kidoku 018 -}
 #res<0018>
 pause
-{- kidoku 019 line 62 -}
+#line 62
+{- kidoku 019 -}
 #res<0019>
 pause
-{- kidoku 020 line 63 -}
+#line 63
+{- kidoku 020 -}
 #res<0020>
 pause
-{- kidoku 021 line 64 -}
+#line 64
+{- kidoku 021 -}
 #res<0021>
 pause
+#line 65
+#line 66
+#line 67
+#line 68
+#line 69
+#line 70
+#line 71
+#line 72
 goto_unless (!0) @6
 strS[1000] = 'KURO'
 goto @8
@@ -200,6 +271,8 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 73
+#line 74
 strS[1000] = 'BG018Y'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @9
@@ -209,6 +282,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 75
 intF[1101] = 0
 intF[1102] = 2
 intF[1103] = 0
@@ -223,16 +297,24 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 76
+#line 77
 intF[1118] = 3
-{- kidoku 022 line 79 -}
+#line 78
+#line 79
+{- kidoku 022 -}
 #res<0022>
 pause
-{- kidoku 023 line 80 -}
+#line 80
+{- kidoku 023 -}
 #res<0023>
 pause
-{- kidoku 024 line 81 -}
+#line 81
+{- kidoku 024 -}
 #res<0024>
 pause
+#line 82
+#line 83
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -247,21 +329,30 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 025 line 86 -}
+#line 84
+#line 85
+#line 86
+{- kidoku 025 -}
 #res<0025>
 pause
-{- kidoku 026 line 87 -}
+#line 87
+{- kidoku 026 -}
 #res<0026>
 pause
-{- kidoku 027 line 88 -}
+#line 88
+{- kidoku 027 -}
 #res<0027>
 pause
-{- kidoku 028 line 89 -}
+#line 89
+{- kidoku 028 -}
 #res<0028>
 pause
-{- kidoku 029 line 90 -}
+#line 90
+{- kidoku 029 -}
 #res<0029>
 pause
+#line 91
+#line 92
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -276,9 +367,13 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 030 line 94 -}
+#line 93
+#line 94
+{- kidoku 030 -}
 #res<0030>
 pause
+#line 95
+#line 96
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -293,12 +388,17 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 031 line 98 -}
+#line 97
+#line 98
+{- kidoku 031 -}
 #res<0031>
 pause
-{- kidoku 032 line 99 -}
+#line 99
+{- kidoku 032 -}
 #res<0032>
 pause
+#line 100
+#line 101
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -313,11 +413,20 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400140), special<0>(4))
-{- kidoku 033 line 104 -}
+#line 102
+#line 103
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400140), special<0>(4))
+#line 104
+{- kidoku 033 -}
 #res<0033>
 pause
+#line 105
+#line 106
+#line 107
+#line 108
 bgmFadeOut (3000)
+#line 109
+#line 110
 goto_unless (!0) @10
 strS[1000] = 'KURO'
 goto @12
@@ -348,6 +457,8 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 111
+#line 112
 strS[1000] = 'BG015Y'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @13
@@ -357,6 +468,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 113
 intF[1101] = 0
 intF[1102] = 2
 intF[1103] = 0
@@ -371,9 +483,15 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 114
+#line 115
 intF[1118] = 3
+#line 116
+#line 117
 bgmLoop ('BGM08D')
 intZ[315] = 1
+#line 118
+#line 119
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -388,13 +506,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400160), special<0>(4))
-{- kidoku 034 line 122 -}
+#line 120
+#line 121
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400160), special<0>(4))
+#line 122
+{- kidoku 034 -}
 #res<0034>
 pause
-{- kidoku 035 line 123 -}
+#line 123
+{- kidoku 035 -}
 #res<0035>
 pause
+#line 124
+#line 125
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -409,23 +533,32 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400180), special<0>(4))
-{- kidoku 036 line 128 -}
+#line 126
+#line 127
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400180), special<0>(4))
+#line 128
+{- kidoku 036 -}
 #res<0036>
 farcall (9820, 41)
-{- kidoku 037 line 128 -}
+{- kidoku 037 -}
 #res<0037>
 pause
-{- kidoku 038 line 129 -}
+#line 129
+{- kidoku 038 -}
 #res<0038>
 pause
-farcall_with (9600, 0, special<0>(151400200), special<0>(4))
-{- kidoku 039 line 131 -}
+#line 130
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400200), special<0>(4))
+#line 131
+{- kidoku 039 -}
 #res<0039>
 pause
-{- kidoku 040 line 132 -}
+#line 132
+{- kidoku 040 -}
 #res<0040>
 pause
+#line 133
+#line 134
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -440,19 +573,34 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400220), special<0>(4))
-{- kidoku 041 line 137 -}
+#line 135
+#line 136
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400220), special<0>(4))
+#line 137
+{- kidoku 041 -}
 #res<0041>
 pause
+#line 138
+#line 139
 intF[800] = 0
+#line 140
+#line 141
+#line 142
 intF[800] = intF[108] + intF[109] + intF[110] + intF[111] + intF[112] + intF[113] + intF[114] + intF[115]
+#line 143
+#line 144
 goto_unless (!intF[800]) @16
-{- kidoku 042 line 146 -}
+#line 145
+#line 146
+{- kidoku 042 -}
 #res<0042>
 pause
-{- kidoku 043 line 147 -}
+#line 147
+{- kidoku 043 -}
 #res<0043>
 pause
+#line 148
+#line 149
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -467,14 +615,23 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400240), special<0>(4))
-{- kidoku 044 line 152 -}
+#line 150
+#line 151
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400240), special<0>(4))
+#line 152
+{- kidoku 044 -}
 #res<0044>
 pause
+#line 153
+#line 154
 goto_unless (intF[127] == 1) @14
-{- kidoku 045 line 156 -}
+#line 155
+#line 156
+{- kidoku 045 -}
 #res<0045>
 pause
+#line 157
+#line 158
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -489,28 +646,47 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400260), special<0>(4))
-{- kidoku 046 line 161 -}
+#line 159
+#line 160
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400260), special<0>(4))
+#line 161
+{- kidoku 046 -}
 #res<0046>
 pause
+#line 162
 goto @15
+#line 163
 
   @14
 goto_unless (!intF[127]) @15
+#line 164
+#line 165
 intF[148] = 1
+#line 166
+#line 167
 goto @19
+#line 168
+#line 169
+#line 170
+#line 171
 
   @15
 goto @18
+#line 172
 
   @16
 goto_unless ((intF[800] == 1) || (intF[800] == 2)) @17
-{- kidoku 047 line 174 -}
+#line 173
+#line 174
+{- kidoku 047 -}
 #res<0047>
 pause
-{- kidoku 048 line 175 -}
+#line 175
+{- kidoku 048 -}
 #res<0048>
 pause
+#line 176
+#line 177
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -525,23 +701,35 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400280), special<0>(4))
-{- kidoku 049 line 180 -}
+#line 178
+#line 179
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400280), special<0>(4))
+#line 180
+{- kidoku 049 -}
 #res<0049>
 pause
+#line 181
+#line 182
 goto @18
+#line 183
 
   @17
 goto_unless (intF[800] > 2) @18
-{- kidoku 050 line 185 -}
+#line 184
+#line 185
+{- kidoku 050 -}
 #res<0050>
 pause
-{- kidoku 051 line 186 -}
+#line 186
+{- kidoku 051 -}
 #res<0051>
 pause
-{- kidoku 052 line 187 -}
+#line 187
+{- kidoku 052 -}
 #res<0052>
 pause
+#line 188
+#line 189
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -556,15 +744,26 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400300), special<0>(4))
-{- kidoku 053 line 192 -}
+#line 190
+#line 191
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400300), special<0>(4))
+#line 192
+{- kidoku 053 -}
 #res<0053>
 pause
+#line 193
+#line 194
+#line 195
+#line 196
+#line 197
 
   @18
-{- kidoku 054 line 197 -}
+,
+{- kidoku 054 -}
 #res<0054>
 pause
+#line 198
+#line 199
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -579,16 +778,21 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400320), special<0>(4))
-{- kidoku 055 line 202 -}
+#line 200
+#line 201
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400320), special<0>(4))
+#line 202
+{- kidoku 055 -}
 #res<0055>
 farcall (9820, 41)
-{- kidoku 056 line 202 -}
+{- kidoku 056 -}
 #res<0056>
 farcall (9820, 41)
-{- kidoku 057 line 202 -}
+{- kidoku 057 -}
 #res<0057>
 pause
+#line 203
+#line 204
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -603,20 +807,29 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400340), special<0>(4))
-{- kidoku 058 line 207 -}
+#line 205
+#line 206
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400340), special<0>(4))
+#line 207
+{- kidoku 058 -}
 #res<0058>
 pause
-{- kidoku 059 line 208 -}
+#line 208
+{- kidoku 059 -}
 #res<0059>
 pause
-farcall_with (9600, 0, special<0>(151400360), special<0>(4))
-{- kidoku 060 line 210 -}
+#line 209
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400360), special<0>(4))
+#line 210
+{- kidoku 060 -}
 #res<0060>
 pause
-{- kidoku 061 line 211 -}
+#line 211
+{- kidoku 061 -}
 #res<0061>
 pause
+#line 212
+#line 213
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -631,13 +844,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400380), special<0>(4))
-{- kidoku 062 line 216 -}
+#line 214
+#line 215
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400380), special<0>(4))
+#line 216
+{- kidoku 062 -}
 #res<0062>
 pause
-{- kidoku 063 line 217 -}
+#line 217
+{- kidoku 063 -}
 #res<0063>
 pause
+#line 218
+#line 219
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -652,10 +871,15 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400400), special<0>(4))
-{- kidoku 064 line 222 -}
+#line 220
+#line 221
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400400), special<0>(4))
+#line 222
+{- kidoku 064 -}
 #res<0064>
 pause
+#line 223
+#line 224
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -670,13 +894,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400420), special<0>(4))
-{- kidoku 065 line 227 -}
+#line 225
+#line 226
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400420), special<0>(4))
+#line 227
+{- kidoku 065 -}
 #res<0065>
 pause
-{- kidoku 066 line 228 -}
+#line 228
+{- kidoku 066 -}
 #res<0066>
 pause
+#line 229
+#line 230
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -691,10 +921,15 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400440), special<0>(4))
-{- kidoku 067 line 233 -}
+#line 231
+#line 232
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400440), special<0>(4))
+#line 233
+{- kidoku 067 -}
 #res<0067>
 pause
+#line 234
+#line 235
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -709,15 +944,22 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400460), special<0>(4))
-{- kidoku 068 line 238 -}
+#line 236
+#line 237
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400460), special<0>(4))
+#line 238
+{- kidoku 068 -}
 #res<0068>
 farcall (9820, 41)
-{- kidoku 069 line 238 -}
+{- kidoku 069 -}
 #res<0069>
 pause
+#line 239
+#line 240
 
   @19
+#line 241
+#line 242
 strS[1000] = 'BG012Y'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @20
@@ -727,6 +969,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 243
 intF[1101] = 0
 intF[1102] = 2
 intF[1103] = 0
@@ -741,35 +984,51 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 244
+#line 245
 intF[1118] = 4
-{- kidoku 070 line 247 -}
+#line 246
+#line 247
+{- kidoku 070 -}
 #res<0070>
 pause
-{- kidoku 071 line 248 -}
+#line 248
+{- kidoku 071 -}
 #res<0071>
 pause
-farcall_with (9600, 0, special<0>(151400480), special<0>(25))
-{- kidoku 072 line 250 -}
+#line 249
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400480), special<0>(25))
+#line 250
+{- kidoku 072 -}
 #res<0072>
 farcall (9820, 41)
-{- kidoku 073 line 250 -}
+{- kidoku 073 -}
 #res<0073>
 pause
-{- kidoku 074 line 251 -}
+#line 251
+{- kidoku 074 -}
 #res<0074>
 pause
-farcall_with (9600, 0, special<0>(151400500), special<0>(25))
-{- kidoku 075 line 253 -}
+#line 252
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400500), special<0>(25))
+#line 253
+{- kidoku 075 -}
 #res<0075>
 pause
-{- kidoku 076 line 254 -}
+#line 254
+{- kidoku 076 -}
 #res<0076>
 pause
-{- kidoku 077 line 255 -}
+#line 255
+{- kidoku 077 -}
 #res<0077>
 pause
+#line 256
+#line 257
 bgmFadeOut (3000)
-{- kidoku 078 line 259 -}
+#line 258
+#line 259
+{- kidoku 078 -}
 #res<0078>
 intF[1101] = 0
 intF[1102] = 0
@@ -785,15 +1044,21 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 079 line 259 -}
+{- kidoku 079 -}
 #res<0079>
 pause
-{- kidoku 080 line 262 -}
+#line 260
+#line 261
+#line 262
+{- kidoku 080 -}
 #res<0080>
 pause
-{- kidoku 081 line 263 -}
+#line 263
+{- kidoku 081 -}
 #res<0081>
 pause
+#line 264
+#line 265
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -808,88 +1073,125 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400540), special<0>(25))
-{- kidoku 082 line 268 -}
+#line 266
+#line 267
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400540), special<0>(25))
+#line 268
+{- kidoku 082 -}
 #res<0082>
 farcall (9820, 41)
-{- kidoku 083 line 268 -}
+{- kidoku 083 -}
 #res<0083>
 pause
-{- kidoku 084 line 269 -}
+#line 269
+{- kidoku 084 -}
 #res<0084>
 pause
-{- kidoku 085 line 270 -}
+#line 270
+{- kidoku 085 -}
 #res<0085>
 pause
-{- kidoku 086 line 271 -}
+#line 271
+{- kidoku 086 -}
 #res<0086>
 pause
-{- kidoku 087 line 272 -}
+#line 272
+{- kidoku 087 -}
 #res<0087>
 pause
+#line 273
+#line 274
 bgmLoop ('BGM18A')
 intZ[329] = 1
-{- kidoku 088 line 276 -}
+#line 275
+#line 276
+{- kidoku 088 -}
 #res<0088>
 pause
-{- kidoku 089 line 277 -}
+#line 277
+{- kidoku 089 -}
 #res<0089>
 pause
-{- kidoku 090 line 278 -}
+#line 278
+{- kidoku 090 -}
 #res<0090>
 pause
-{- kidoku 091 line 280 -}
+#line 279
+#line 280
+{- kidoku 091 -}
 #res<0091>
 pause
-{- kidoku 092 line 281 -}
+#line 281
+{- kidoku 092 -}
 #res<0092>
 pause
-farcall_with (9600, 0, special<0>(151400580), special<0>(25))
-{- kidoku 093 line 283 -}
+#line 282
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400580), special<0>(25))
+#line 283
+{- kidoku 093 -}
 #res<0093>
 farcall (9820, 41)
-{- kidoku 094 line 283 -}
+{- kidoku 094 -}
 #res<0094>
 pause
-farcall_with (9600, 0, special<0>(151400600), special<0>(25))
-{- kidoku 095 line 285 -}
+#line 284
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400600), special<0>(25))
+#line 285
+{- kidoku 095 -}
 #res<0095>
 pause
-{- kidoku 096 line 286 -}
+#line 286
+{- kidoku 096 -}
 #res<0096>
 pause
-farcall_with (9600, 0, special<0>(151400620), special<0>(25))
-{- kidoku 097 line 288 -}
+#line 287
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400620), special<0>(25))
+#line 288
+{- kidoku 097 -}
 #res<0097>
 pause
-{- kidoku 098 line 289 -}
+#line 289
+{- kidoku 098 -}
 #res<0098>
 pause
-farcall_with (9600, 0, special<0>(151400640), special<0>(25))
-{- kidoku 099 line 291 -}
+#line 290
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400640), special<0>(25))
+#line 291
+{- kidoku 099 -}
 #res<0099>
 pause
-{- kidoku 100 line 292 -}
+#line 292
+{- kidoku 100 -}
 #res<0100>
 pause
-{- kidoku 101 line 293 -}
+#line 293
+{- kidoku 101 -}
 #res<0101>
 pause
-{- kidoku 102 line 294 -}
+#line 294
+{- kidoku 102 -}
 #res<0102>
 pause
-{- kidoku 103 line 295 -}
+#line 295
+{- kidoku 103 -}
 #res<0103>
 pause
-{- kidoku 104 line 296 -}
+#line 296
+{- kidoku 104 -}
 #res<0104>
 pause
-{- kidoku 105 line 297 -}
+#line 297
+{- kidoku 105 -}
 #res<0105>
 pause
-{- kidoku 106 line 298 -}
+#line 298
+{- kidoku 106 -}
 #res<0106>
 pause
+#line 299
+#line 300
+#line 301
+#line 302
 strS[1000] = 'KURO'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @21
@@ -899,6 +1201,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 303
 intF[1101] = 0
 intF[1102] = 2
 intF[1103] = 0
@@ -913,6 +1216,8 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 304
+#line 305
 strS[1000] = 'BG033Y'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @22
@@ -922,6 +1227,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 306
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -936,13 +1242,20 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 307
+#line 308
 intF[1118] = 4
-{- kidoku 107 line 310 -}
+#line 309
+#line 310
+{- kidoku 107 -}
 #res<0107>
 pause
-{- kidoku 108 line 311 -}
+#line 311
+{- kidoku 108 -}
 #res<0108>
 pause
+#line 312
+#line 313
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -957,42 +1270,67 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 109 line 315 -}
+#line 314
+#line 315
+{- kidoku 109 -}
 #res<0109>
 pause
-{- kidoku 110 line 316 -}
+#line 316
+{- kidoku 110 -}
 #res<0110>
 pause
-{- kidoku 111 line 317 -}
+#line 317
+{- kidoku 111 -}
 #res<0111>
 pause
-{- kidoku 112 line 318 -}
+#line 318
+{- kidoku 112 -}
 #res<0112>
 pause
-{- kidoku 113 line 320 -}
+#line 319
+#line 320
+{- kidoku 113 -}
 #res<0113>
 pause
-{- kidoku 114 line 321 -}
+#line 321
+{- kidoku 114 -}
 #res<0114>
 pause
-{- kidoku 115 line 322 -}
+#line 322
+{- kidoku 115 -}
 #res<0115>
 pause
-{- kidoku 116 line 323 -}
+#line 323
+{- kidoku 116 -}
 #res<0116>
 pause
-{- kidoku 117 line 325 -}
+#line 324
+#line 325
+{- kidoku 117 -}
 #res<0117>
 pause
-{- kidoku 118 line 326 -}
+#line 326
+{- kidoku 118 -}
 #res<0118>
 pause
-{- kidoku 119 line 327 -}
+#line 327
+{- kidoku 119 -}
 #res<0119>
 pause
-{- kidoku 120 line 328 -}
+#line 328
+{- kidoku 120 -}
 #res<0120>
 pause
+#line 329
+#line 330
+#line 331
+#line 332
+#line 333
+#line 334
+#line 335
+#line 336
+#line 337
+#line 338
 goto_unless (!0) @23
 strS[1000] = 'KURO'
 goto @25
@@ -1023,6 +1361,8 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 339
+#line 340
 strS[1000] = 'BG003Y'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @26
@@ -1032,6 +1372,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 341
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1046,66 +1387,95 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 342
+#line 343
 intF[1118] = 3
-{- kidoku 121 line 345 -}
+#line 344
+#line 345
+{- kidoku 121 -}
 #res<0121>
 pause
-{- kidoku 122 line 346 -}
+#line 346
+{- kidoku 122 -}
 #res<0122>
 pause
-{- kidoku 123 line 347 -}
+#line 347
+{- kidoku 123 -}
 #res<0123>
 pause
-farcall_with (9600, 0, special<0>(151400700), special<0>(0))
-{- kidoku 124 line 349 -}
+#line 348
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400700), special<0>(0))
+#line 349
+{- kidoku 124 -}
 #res<0124>
 pause
-{- kidoku 125 line 350 -}
+#line 350
+{- kidoku 125 -}
 #res<0125>
 pause
-{- kidoku 126 line 351 -}
+#line 351
+{- kidoku 126 -}
 #res<0126>
 pause
-{- kidoku 127 line 352 -}
+#line 352
+{- kidoku 127 -}
 #res<0127>
 pause
+#line 353
 strS[0] = GetLocalName(4)
 intA[1000] = strcmp (strS[0], 'Okazaki-san')
 intA[1001] = strcmp (strS[0], 'Tomoya-kun')
 goto_unless (!intA[1000]) @27
-farcall_with (9600, 0, special<0>(151400720), special<0>(0))
+#line 354
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400720), special<0>(0))
+#line 355
 goto @28
+#line 356
 
   @27
-farcall_with (9600, 0, special<0>(151400740), special<0>(0))
+#line 357
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400740), special<0>(0))
+#line 358
+#line 359
 
   @28
-{- kidoku 128 line 359 -}
+,
+{- kidoku 128 -}
 #res<0128>
 farcall (9820, 47)
-{- kidoku 129 line 359 -}
+{- kidoku 129 -}
 #res<0129>
 pause
-{- kidoku 130 line 360 -}
+#line 360
+{- kidoku 130 -}
 #res<0130>
 pause
-{- kidoku 131 line 361 -}
+#line 361
+{- kidoku 131 -}
 #res<0131>
 pause
-farcall_with (9600, 0, special<0>(151400760), special<0>(0))
-{- kidoku 132 line 363 -}
+#line 362
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400760), special<0>(0))
+#line 363
+{- kidoku 132 -}
 #res<0132>
 pause
-{- kidoku 133 line 364 -}
+#line 364
+{- kidoku 133 -}
 #res<0133>
 pause
-farcall_with (9600, 0, special<0>(151400780), special<0>(0))
-{- kidoku 134 line 366 -}
+#line 365
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400780), special<0>(0))
+#line 366
+{- kidoku 134 -}
 #res<0134>
 pause
-{- kidoku 135 line 367 -}
+#line 367
+{- kidoku 135 -}
 #res<0135>
 pause
+#line 368
+#line 369
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1120,20 +1490,29 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400800), special<0>(0))
-{- kidoku 136 line 372 -}
+#line 370
+#line 371
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400800), special<0>(0))
+#line 372
+{- kidoku 136 -}
 #res<0136>
 pause
-{- kidoku 137 line 373 -}
+#line 373
+{- kidoku 137 -}
 #res<0137>
 pause
-farcall_with (9600, 0, special<0>(151400820), special<0>(0))
-{- kidoku 138 line 375 -}
+#line 374
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400820), special<0>(0))
+#line 375
+{- kidoku 138 -}
 #res<0138>
 pause
-{- kidoku 139 line 376 -}
+#line 376
+{- kidoku 139 -}
 #res<0139>
 pause
+#line 377
+#line 378
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1148,18 +1527,26 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 140 line 381 -}
+#line 379
+#line 380
+#line 381
+{- kidoku 140 -}
 #res<0140>
 pause
-{- kidoku 141 line 382 -}
+#line 382
+{- kidoku 141 -}
 #res<0141>
 pause
-{- kidoku 142 line 383 -}
+#line 383
+{- kidoku 142 -}
 #res<0142>
 pause
-{- kidoku 143 line 384 -}
+#line 384
+{- kidoku 143 -}
 #res<0143>
 pause
+#line 385
+#line 386
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1174,29 +1561,42 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 387
+#line 388
 strS[0] = GetLocalName(4)
 intA[1000] = strcmp (strS[0], 'Okazaki-san')
 intA[1001] = strcmp (strS[0], 'Tomoya-kun')
 goto_unless (!intA[1000]) @29
-farcall_with (9600, 0, special<0>(151400860), special<0>(0))
+#line 389
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400860), special<0>(0))
+#line 390
 goto @30
+#line 391
 
   @29
-farcall_with (9600, 0, special<0>(151400880), special<0>(0))
+#line 392
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400880), special<0>(0))
+#line 393
+#line 394
 
   @30
-{- kidoku 144 line 394 -}
+,
+{- kidoku 144 -}
 #res<0144>
 farcall (9820, 47)
-{- kidoku 145 line 394 -}
+{- kidoku 145 -}
 #res<0145>
 pause
-{- kidoku 146 line 395 -}
+#line 395
+{- kidoku 146 -}
 #res<0146>
 pause
-{- kidoku 147 line 396 -}
+#line 396
+{- kidoku 147 -}
 #res<0147>
 pause
+#line 397
+#line 398
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1211,26 +1611,39 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 148 line 401 -}
+#line 399
+#line 400
+#line 401
+{- kidoku 148 -}
 #res<0148>
 pause
-{- kidoku 149 line 402 -}
+#line 402
+{- kidoku 149 -}
 #res<0149>
 pause
-{- kidoku 150 line 403 -}
+#line 403
+{- kidoku 150 -}
 #res<0150>
 pause
-farcall_with (9600, 0, special<0>(151400920), special<0>(4))
-{- kidoku 151 line 405 -}
+#line 404
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400920), special<0>(4))
+#line 405
+{- kidoku 151 -}
 #res<0151>
 pause
-{- kidoku 152 line 406 -}
+#line 406
+{- kidoku 152 -}
 #res<0152>
 pause
-{- kidoku 153 line 407 -}
+#line 407
+{- kidoku 153 -}
 #res<0153>
 pause
+#line 408
+#line 409
 goto_unless (!intF[136]) @31
+#line 410
+#line 411
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1245,23 +1658,32 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400940), special<0>(0))
-{- kidoku 154 line 414 -}
+#line 412
+#line 413
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400940), special<0>(0))
+#line 414
+{- kidoku 154 -}
 #res<0154>
 farcall (9820, 41)
-{- kidoku 155 line 414 -}
+{- kidoku 155 -}
 #res<0155>
 pause
-{- kidoku 156 line 415 -}
+#line 415
+{- kidoku 156 -}
 #res<0156>
 pause
-farcall_with (9600, 0, special<0>(151400960), special<0>(0))
-{- kidoku 157 line 417 -}
+#line 416
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400960), special<0>(0))
+#line 417
+{- kidoku 157 -}
 #res<0157>
 pause
-{- kidoku 158 line 418 -}
+#line 418
+{- kidoku 158 -}
 #res<0158>
 pause
+#line 419
+#line 420
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1276,23 +1698,32 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151400980), special<0>(0))
-{- kidoku 159 line 423 -}
+#line 421
+#line 422
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151400980), special<0>(0))
+#line 423
+{- kidoku 159 -}
 #res<0159>
 farcall (9820, 41)
-{- kidoku 160 line 423 -}
+{- kidoku 160 -}
 #res<0160>
 pause
-farcall_with (9600, 0, special<0>(151401000), special<0>(0))
-{- kidoku 161 line 425 -}
+#line 424
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401000), special<0>(0))
+#line 425
+{- kidoku 161 -}
 #res<0161>
 pause
-{- kidoku 162 line 426 -}
+#line 426
+{- kidoku 162 -}
 #res<0162>
 pause
-{- kidoku 163 line 427 -}
+#line 427
+{- kidoku 163 -}
 #res<0163>
 pause
+#line 428
+#line 429
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1307,13 +1738,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401020), special<0>(0))
-{- kidoku 164 line 432 -}
+#line 430
+#line 431
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401020), special<0>(0))
+#line 432
+{- kidoku 164 -}
 #res<0164>
 pause
-{- kidoku 165 line 433 -}
+#line 433
+{- kidoku 165 -}
 #res<0165>
 pause
+#line 434
+#line 435
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1328,16 +1765,22 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401040), special<0>(4))
-{- kidoku 166 line 438 -}
+#line 436
+#line 437
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401040), special<0>(4))
+#line 438
+{- kidoku 166 -}
 #res<0166>
 farcall (9820, 41)
-{- kidoku 167 line 438 -}
+{- kidoku 167 -}
 #res<0167>
 pause
-{- kidoku 168 line 439 -}
+#line 439
+{- kidoku 168 -}
 #res<0168>
 pause
+#line 440
+#line 441
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1352,13 +1795,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401060), special<0>(0))
-{- kidoku 169 line 444 -}
+#line 442
+#line 443
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401060), special<0>(0))
+#line 444
+{- kidoku 169 -}
 #res<0169>
 pause
-{- kidoku 170 line 445 -}
+#line 445
+{- kidoku 170 -}
 #res<0170>
 pause
+#line 446
+#line 447
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1373,17 +1822,24 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401080), special<0>(0))
-{- kidoku 171 line 450 -}
+#line 448
+#line 449
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401080), special<0>(0))
+#line 450
+{- kidoku 171 -}
 #res<0171>
 pause
-farcall_with (9600, 0, special<0>(151401100), special<0>(0))
-{- kidoku 172 line 452 -}
+#line 451
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401100), special<0>(0))
+#line 452
+{- kidoku 172 -}
 #res<0172>
 farcall (9820, 41)
-{- kidoku 173 line 452 -}
+{- kidoku 173 -}
 #res<0173>
 pause
+#line 453
+#line 454
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1398,12 +1854,17 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 174 line 456 -}
+#line 455
+#line 456
+{- kidoku 174 -}
 #res<0174>
 pause
-{- kidoku 175 line 457 -}
+#line 457
+{- kidoku 175 -}
 #res<0175>
 pause
+#line 458
+#line 459
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1418,18 +1879,27 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401120), special<0>(0))
-{- kidoku 176 line 462 -}
+#line 460
+#line 461
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401120), special<0>(0))
+#line 462
+{- kidoku 176 -}
 #res<0176>
 pause
-farcall_with (9600, 0, special<0>(151401140), special<0>(0))
-{- kidoku 177 line 464 -}
+#line 463
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401140), special<0>(0))
+#line 464
+{- kidoku 177 -}
 #res<0177>
 pause
-farcall_with (9600, 0, special<0>(151401160), special<0>(0))
-{- kidoku 178 line 466 -}
+#line 465
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401160), special<0>(0))
+#line 466
+{- kidoku 178 -}
 #res<0178>
 pause
+#line 467
+#line 468
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1444,18 +1914,28 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401180), special<0>(0))
-{- kidoku 179 line 471 -}
+#line 469
+#line 470
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401180), special<0>(0))
+#line 471
+{- kidoku 179 -}
 #res<0179>
 pause
-farcall_with (9600, 0, special<0>(151401200), special<0>(0))
-{- kidoku 180 line 473 -}
+#line 472
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401200), special<0>(0))
+#line 473
+{- kidoku 180 -}
 #res<0180>
 pause
+#line 474
+#line 475
 goto @32
+#line 476
 
   @31
 goto_unless (intF[136] == 1) @32
+#line 477
+#line 478
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1470,17 +1950,25 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401220), special<0>(0))
-{- kidoku 181 line 481 -}
+#line 479
+#line 480
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401220), special<0>(0))
+#line 481
+{- kidoku 181 -}
 #res<0181>
 pause
-{- kidoku 182 line 482 -}
+#line 482
+{- kidoku 182 -}
 #res<0182>
 pause
-farcall_with (9600, 0, special<0>(151401240), special<0>(0))
-{- kidoku 183 line 484 -}
+#line 483
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401240), special<0>(0))
+#line 484
+{- kidoku 183 -}
 #res<0183>
 pause
+#line 485
+#line 486
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1495,20 +1983,28 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401260), special<0>(0))
-{- kidoku 184 line 489 -}
+#line 487
+#line 488
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401260), special<0>(0))
+#line 489
+{- kidoku 184 -}
 #res<0184>
 farcall (9820, 42)
-{- kidoku 185 line 489 -}
+{- kidoku 185 -}
 #res<0185>
 pause
-farcall_with (9600, 0, special<0>(151401280), special<0>(0))
-{- kidoku 186 line 491 -}
+#line 490
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401280), special<0>(0))
+#line 491
+{- kidoku 186 -}
 #res<0186>
 pause
-{- kidoku 187 line 492 -}
+#line 492
+{- kidoku 187 -}
 #res<0187>
 pause
+#line 493
+#line 494
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1523,13 +2019,18 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401300), special<0>(0))
-{- kidoku 188 line 497 -}
+#line 495
+#line 496
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401300), special<0>(0))
+#line 497
+{- kidoku 188 -}
 #res<0188>
 farcall (9820, 42)
-{- kidoku 189 line 497 -}
+{- kidoku 189 -}
 #res<0189>
 pause
+#line 498
+#line 499
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1544,12 +2045,17 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 190 line 501 -}
+#line 500
+#line 501
+{- kidoku 190 -}
 #res<0190>
 pause
-{- kidoku 191 line 502 -}
+#line 502
+{- kidoku 191 -}
 #res<0191>
 pause
+#line 503
+#line 504
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1564,18 +2070,27 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401320), special<0>(0))
-{- kidoku 192 line 507 -}
+#line 505
+#line 506
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401320), special<0>(0))
+#line 507
+{- kidoku 192 -}
 #res<0192>
 pause
-farcall_with (9600, 0, special<0>(151401340), special<0>(0))
-{- kidoku 193 line 509 -}
+#line 508
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401340), special<0>(0))
+#line 509
+{- kidoku 193 -}
 #res<0193>
 pause
-farcall_with (9600, 0, special<0>(151401360), special<0>(0))
-{- kidoku 194 line 511 -}
+#line 510
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401360), special<0>(0))
+#line 511
+{- kidoku 194 -}
 #res<0194>
 pause
+#line 512
+#line 513
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1590,19 +2105,32 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401380), special<0>(0))
-{- kidoku 195 line 516 -}
+#line 514
+#line 515
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401380), special<0>(0))
+#line 516
+{- kidoku 195 -}
 #res<0195>
 pause
-farcall_with (9600, 0, special<0>(151401400), special<0>(0))
-{- kidoku 196 line 518 -}
+#line 517
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401400), special<0>(0))
+#line 518
+{- kidoku 196 -}
 #res<0196>
 pause
+#line 519
+#line 520
+#line 521
+#line 522
+#line 523
 
   @32
-{- kidoku 197 line 523 -}
+,
+{- kidoku 197 -}
 #res<0197>
 pause
+#line 524
+#line 525
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1617,12 +2145,17 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 198 line 527 -}
+#line 526
+#line 527
+{- kidoku 198 -}
 #res<0198>
 pause
-{- kidoku 199 line 528 -}
+#line 528
+{- kidoku 199 -}
 #res<0199>
 pause
+#line 529
+#line 530
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1637,23 +2170,34 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 531
+#line 532
 strS[0] = GetLocalName(4)
 intA[1000] = strcmp (strS[0], 'Okazaki-san')
 intA[1001] = strcmp (strS[0], 'Tomoya-kun')
 goto_unless (!intA[1000]) @33
-farcall_with (9600, 0, special<0>(151401420), special<0>(0))
+#line 533
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401420), special<0>(0))
+#line 534
 goto @34
+#line 535
 
   @33
-farcall_with (9600, 0, special<0>(151401440), special<0>(0))
+#line 536
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401440), special<0>(0))
+#line 537
+#line 538
 
   @34
-{- kidoku 200 line 538 -}
+,
+{- kidoku 200 -}
 #res<0200>
 farcall (9820, 47)
-{- kidoku 201 line 538 -}
+{- kidoku 201 -}
 #res<0201>
 pause
+#line 539
+#line 540
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1668,12 +2212,18 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 202 line 543 -}
+#line 541
+#line 542
+#line 543
+{- kidoku 202 -}
 #res<0202>
 pause
-{- kidoku 203 line 544 -}
+#line 544
+{- kidoku 203 -}
 #res<0203>
 pause
+#line 545
+#line 546
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1688,12 +2238,17 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 204 line 548 -}
+#line 547
+#line 548
+{- kidoku 204 -}
 #res<0204>
 pause
-{- kidoku 205 line 549 -}
+#line 549
+{- kidoku 205 -}
 #res<0205>
 pause
+#line 550
+#line 551
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1708,13 +2263,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401480), special<0>(4))
-{- kidoku 206 line 554 -}
+#line 552
+#line 553
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401480), special<0>(4))
+#line 554
+{- kidoku 206 -}
 #res<0206>
 pause
-{- kidoku 207 line 555 -}
+#line 555
+{- kidoku 207 -}
 #res<0207>
 pause
+#line 556
+#line 557
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1729,15 +2290,22 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 208 line 560 -}
+#line 558
+#line 559
+#line 560
+{- kidoku 208 -}
 #res<0208>
 pause
-{- kidoku 209 line 561 -}
+#line 561
+{- kidoku 209 -}
 #res<0209>
 pause
-{- kidoku 210 line 562 -}
+#line 562
+{- kidoku 210 -}
 #res<0210>
 pause
+#line 563
+#line 564
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1752,33 +2320,56 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 211 line 566 -}
+#line 565
+#line 566
+{- kidoku 211 -}
 #res<0211>
 pause
-farcall_with (9600, 0, special<0>(151401520), special<0>(0))
+#line 567
+#line 568
+#line 569
+#line 570
+#line 571
+#line 572
+#line 573
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401520), special<0>(0))
+#line 574
 goto_unless (intF[136] == 1) @35
+#line 575
 intF[1126] = 1
 strS[1017] = 'Nagisa'
 strS[1020] = 'Fu-chan!'
+#line 576
 goto @36
+#line 577
 
   @35
 goto_unless (!intF[136]) @36
+#line 578
 intF[1126] = 1
 strS[1017] = 'Furukawa'
 strS[1020] = 'Fu-chan!'
+#line 579
+#line 580
 
   @36
 intF[1127] = 3
 strS[1018] = ''
 strS[1021] = 'Fuko!'
+#line 581
 intF[1128] = 0
 strS[1019] = ''
 strS[1022] = ''
+#line 582
 farcall (9820, 31)
-{- kidoku 212 line 585 -}
+#line 583
+#line 584
+#line 585
+{- kidoku 212 -}
 #res<0212>
 pause
+#line 586
+#line 587
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1793,13 +2384,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401580), special<0>(4))
-{- kidoku 213 line 590 -}
+#line 588
+#line 589
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401580), special<0>(4))
+#line 590
+{- kidoku 213 -}
 #res<0213>
 pause
-{- kidoku 214 line 591 -}
+#line 591
+{- kidoku 214 -}
 #res<0214>
 pause
+#line 592
+#line 593
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1814,20 +2411,27 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 215 line 595 -}
+#line 594
+#line 595
+{- kidoku 215 -}
 #res<0215>
-{- kidoku 216 line 595 -}
+{- kidoku 216 -}
 #res<0216>
 pause
-{- kidoku 217 line 596 -}
+#line 596
+{- kidoku 217 -}
 #res<0217>
 pause
-{- kidoku 218 line 597 -}
+#line 597
+{- kidoku 218 -}
 #res<0218>
 pause
-{- kidoku 219 line 598 -}
+#line 598
+{- kidoku 219 -}
 #res<0219>
 pause
+#line 599
+#line 600
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1842,30 +2446,45 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 601
+#line 602
 strS[0] = GetLocalName(4)
 intA[1000] = strcmp (strS[0], 'Okazaki-san')
 intA[1001] = strcmp (strS[0], 'Tomoya-kun')
 goto_unless (!intA[1000]) @37
-farcall_with (9600, 0, special<0>(151401600), special<0>(0))
+#line 603
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401600), special<0>(0))
+#line 604
 goto @38
+#line 605
 
   @37
-farcall_with (9600, 0, special<0>(151401620), special<0>(0))
+#line 606
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401620), special<0>(0))
+#line 607
+#line 608
 
   @38
-{- kidoku 220 line 608 -}
+,
+{- kidoku 220 -}
 #res<0220>
 pause
-{- kidoku 221 line 609 -}
+#line 609
+{- kidoku 221 -}
 #res<0221>
 pause
-farcall_with (9600, 0, special<0>(151401640), special<0>(0))
-{- kidoku 222 line 611 -}
+#line 610
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401640), special<0>(0))
+#line 611
+{- kidoku 222 -}
 #res<0222>
 pause
-{- kidoku 223 line 612 -}
+#line 612
+{- kidoku 223 -}
 #res<0223>
 pause
+#line 613
+#line 614
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1880,10 +2499,15 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401660), special<0>(4))
-{- kidoku 224 line 617 -}
+#line 615
+#line 616
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401660), special<0>(4))
+#line 617
+{- kidoku 224 -}
 #res<0224>
 pause
+#line 618
+#line 619
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1898,14 +2522,28 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401680), special<0>(4))
-{- kidoku 225 line 622 -}
+#line 620
+#line 621
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401680), special<0>(4))
+#line 622
+{- kidoku 225 -}
 #res<0225>
 pause
-{- kidoku 226 line 623 -}
+#line 623
+{- kidoku 226 -}
 #res<0226>
 pause
+#line 624
+#line 625
+#line 626
+#line 627
+#line 628
+#line 629
+#line 630
+#line 631
 bgmFadeOut (3000)
+#line 632
+#line 633
 strS[1000] = 'KURO'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @39
@@ -1915,6 +2553,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 634
 intF[1101] = 0
 intF[1102] = 4
 intF[1103] = 0
@@ -1929,7 +2568,11 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 635
+#line 636
 intF[1118] = 0
+#line 637
+#line 638
 strS[1000] = 'BG034N'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @40
@@ -1939,6 +2582,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 639
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -1953,9 +2597,13 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 227 line 641 -}
+#line 640
+#line 641
+{- kidoku 227 -}
 #res<0227>
 pause
+#line 642
+#line 643
 strS[1000] = 'BG046N'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @41
@@ -1965,6 +2613,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 644
 intF[1101] = 0
 intF[1102] = 2
 intF[1103] = 0
@@ -1979,15 +2628,21 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-{- kidoku 228 line 646 -}
+#line 645
+#line 646
+{- kidoku 228 -}
 #res<0228>
 pause
-{- kidoku 229 line 647 -}
+#line 647
+{- kidoku 229 -}
 #res<0229>
 pause
-{- kidoku 230 line 648 -}
+#line 648
+{- kidoku 230 -}
 #res<0230>
 pause
+#line 649
+#line 650
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2002,41 +2657,59 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401700), special<0>(7))
-{- kidoku 231 line 653 -}
+#line 651
+#line 652
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401700), special<0>(7))
+#line 653
+{- kidoku 231 -}
 #res<0231>
 farcall (9820, 41)
-{- kidoku 232 line 653 -}
+{- kidoku 232 -}
 #res<0232>
 pause
+#line 654
+#line 655
 bgmLoop ('BGM01')
 intZ[303] = 1
-farcall_with (9600, 0, special<0>(151401720), special<0>(7))
-{- kidoku 233 line 658 -}
+#line 656
+#line 657
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401720), special<0>(7))
+#line 658
+{- kidoku 233 -}
 #res<0233>
 pause
-{- kidoku 234 line 659 -}
+#line 659
+{- kidoku 234 -}
 #res<0234>
-farcall_with (9820, 3, special<1>('kotatsu'))
-{- kidoku 235 line 659 -}
+op<0:Jmp:00018, 0> (9820, 3, special<1>('kotatsu'))
+{- kidoku 235 -}
 #res<0235>
-farcall_with (9820, 4, special<0>(46))
+op<0:Jmp:00018, 0> (9820, 4, special<0>(46))
 pause
-{- kidoku 236 line 660 -}
+#line 660
+{- kidoku 236 -}
 #res<0236>
 pause
-farcall_with (9600, 0, special<0>(151401740), special<0>(7))
-{- kidoku 237 line 662 -}
+#line 661
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401740), special<0>(7))
+#line 662
+{- kidoku 237 -}
 #res<0237>
 pause
-farcall_with (9600, 0, special<0>(151401760), special<0>(7))
-{- kidoku 238 line 664 -}
+#line 663
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401760), special<0>(7))
+#line 664
+{- kidoku 238 -}
 #res<0238>
 pause
-farcall_with (9600, 0, special<0>(151401780), special<0>(7))
-{- kidoku 239 line 666 -}
+#line 665
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401780), special<0>(7))
+#line 666
+{- kidoku 239 -}
 #res<0239>
 pause
+#line 667
+#line 668
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2051,14 +2724,21 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401800), special<0>(7))
-{- kidoku 240 line 671 -}
+#line 669
+#line 670
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401800), special<0>(7))
+#line 671
+{- kidoku 240 -}
 #res<0240>
 pause
-farcall_with (9600, 0, special<0>(151401820), special<0>(7))
-{- kidoku 241 line 673 -}
+#line 672
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401820), special<0>(7))
+#line 673
+{- kidoku 241 -}
 #res<0241>
 pause
+#line 674
+#line 675
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2073,17 +2753,25 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401840), special<0>(7))
-{- kidoku 242 line 678 -}
+#line 676
+#line 677
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401840), special<0>(7))
+#line 678
+{- kidoku 242 -}
 #res<0242>
 pause
-farcall_with (9600, 0, special<0>(151401860), special<0>(7))
-{- kidoku 243 line 680 -}
+#line 679
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401860), special<0>(7))
+#line 680
+{- kidoku 243 -}
 #res<0243>
 pause
-{- kidoku 244 line 681 -}
+#line 681
+{- kidoku 244 -}
 #res<0244>
 pause
+#line 682
+#line 683
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2098,25 +2786,37 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401880), special<0>(7))
-{- kidoku 245 line 686 -}
+#line 684
+#line 685
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401880), special<0>(7))
+#line 686
+{- kidoku 245 -}
 #res<0245>
 pause
-farcall_with (9600, 0, special<0>(151401900), special<0>(7))
-{- kidoku 246 line 688 -}
+#line 687
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401900), special<0>(7))
+#line 688
+{- kidoku 246 -}
 #res<0246>
 pause
-{- kidoku 247 line 689 -}
+#line 689
+{- kidoku 247 -}
 #res<0247>
 pause
-farcall_with (9600, 0, special<0>(151401920), special<0>(7))
-{- kidoku 248 line 691 -}
+#line 690
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401920), special<0>(7))
+#line 691
+{- kidoku 248 -}
 #res<0248>
 pause
-farcall_with (9600, 0, special<0>(151401940), special<0>(7))
-{- kidoku 249 line 693 -}
+#line 692
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401940), special<0>(7))
+#line 693
+{- kidoku 249 -}
 #res<0249>
 pause
+#line 694
+#line 695
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2131,13 +2831,19 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401960), special<0>(7))
-{- kidoku 250 line 698 -}
+#line 696
+#line 697
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401960), special<0>(7))
+#line 698
+{- kidoku 250 -}
 #res<0250>
 pause
-{- kidoku 251 line 699 -}
+#line 699
+{- kidoku 251 -}
 #res<0251>
 pause
+#line 700
+#line 701
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2152,55 +2858,76 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151401980), special<0>(7))
-{- kidoku 252 line 704 -}
+#line 702
+#line 703
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151401980), special<0>(7))
+#line 704
+{- kidoku 252 -}
 #res<0252>
 farcall (9820, 41)
-{- kidoku 253 line 704 -}
+{- kidoku 253 -}
 #res<0253>
 pause
-{- kidoku 254 line 705 -}
+#line 705
+{- kidoku 254 -}
 #res<0254>
 pause
-farcall_with (9600, 0, special<0>(151402000), special<0>(7))
-{- kidoku 255 line 707 -}
+#line 706
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402000), special<0>(7))
+#line 707
+{- kidoku 255 -}
 #res<0255>
 pause
-{- kidoku 256 line 708 -}
+#line 708
+{- kidoku 256 -}
 #res<0256>
 pause
-farcall_with (9600, 0, special<0>(151402020), special<0>(7))
-{- kidoku 257 line 710 -}
+#line 709
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402020), special<0>(7))
+#line 710
+{- kidoku 257 -}
 #res<0257>
 pause
-{- kidoku 258 line 711 -}
+#line 711
+{- kidoku 258 -}
 #res<0258>
 pause
-farcall_with (9600, 0, special<0>(151402040), special<0>(7))
-{- kidoku 259 line 713 -}
+#line 712
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402040), special<0>(7))
+#line 713
+{- kidoku 259 -}
 #res<0259>
 pause
-farcall_with (9600, 0, special<0>(151402060), special<0>(7))
-{- kidoku 260 line 715 -}
+#line 714
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402060), special<0>(7))
+#line 715
+{- kidoku 260 -}
 #res<0260>
 pause
-{- kidoku 261 line 716 -}
+#line 716
+{- kidoku 261 -}
 #res<0261>
 pause
-{- kidoku 262 line 717 -}
+#line 717
+{- kidoku 262 -}
 #res<0262>
 pause
-{- kidoku 263 line 718 -}
+#line 718
+{- kidoku 263 -}
 #res<0263>
-{- kidoku 264 line 718 -}
+{- kidoku 264 -}
 #res<0264>
 pause
-{- kidoku 265 line 719 -}
+#line 719
+{- kidoku 265 -}
 #res<0265>
 pause
-{- kidoku 266 line 720 -}
+#line 720
+{- kidoku 266 -}
 #res<0266>
 pause
+#line 721
+#line 722
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2215,32 +2942,44 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151402080), special<0>(7))
-{- kidoku 267 line 725 -}
+#line 723
+#line 724
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402080), special<0>(7))
+#line 725
+{- kidoku 267 -}
 #res<0267>
 farcall (9820, 41)
-{- kidoku 268 line 725 -}
+{- kidoku 268 -}
 #res<0268>
 pause
-{- kidoku 269 line 726 -}
+#line 726
+{- kidoku 269 -}
 #res<0269>
 pause
-{- kidoku 270 line 728 -}
+#line 727
+#line 728
+{- kidoku 270 -}
 #res<0270>
 farcall (9820, 41)
-{- kidoku 271 line 728 -}
+{- kidoku 271 -}
 #res<0271>
 pause
-farcall_with (9600, 0, special<0>(151402100), special<0>(7))
-{- kidoku 272 line 731 -}
+#line 729
+#line 730
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402100), special<0>(7))
+#line 731
+{- kidoku 272 -}
 #res<0272>
 farcall (9820, 41)
-{- kidoku 273 line 731 -}
+{- kidoku 273 -}
 #res<0273>
 pause
-{- kidoku 274 line 732 -}
+#line 732
+{- kidoku 274 -}
 #res<0274>
 pause
+#line 733
+#line 734
 intF[1101] = 0
 intF[1102] = 0
 intF[1103] = 0
@@ -2255,14 +2994,23 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
-farcall_with (9600, 0, special<0>(151402120), special<0>(7))
-{- kidoku 275 line 737 -}
+#line 735
+#line 736
+op<0:Jmp:00018, 0> (9600, 0, special<0>(151402120), special<0>(7))
+#line 737
+{- kidoku 275 -}
 #res<0275>
 pause
-{- kidoku 276 line 738 -}
+#line 738
+{- kidoku 276 -}
 #res<0276>
 pause
+#line 739
+#line 740
+#line 741
 bgmFadeOut (3000)
+#line 742
+#line 743
 strS[1000] = 'KURO'
 intA[1000] = strcmp (strS[1000], 'NONE')
 goto_unless (!intA[1000]) @42
@@ -2272,6 +3020,7 @@ strclear (strS[1000])
 intF[1107] = 1
 SET_WAIP_WINDOWCLOSE_ON
 SET_GRPCOM_WINDOWCLOSE_ON
+#line 744
 intF[1101] = 0
 intF[1102] = 4
 intF[1103] = 0
@@ -2286,6 +3035,12 @@ farcall (9050, 0)
 intF[1107] = 0
 SET_WAIP_WINDOWCLOSE_OFF
 SET_GRPCOM_WINDOWCLOSE_OFF
+#line 745
+#line 746
+#line 747
 jump (1515)
+#line 748
+#line 749
+#line 750
 eof
 halt

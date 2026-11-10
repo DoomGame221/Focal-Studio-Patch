@@ -12,424 +12,424 @@
 #character '合唱部員３'
 #character '合唱部員２、３'
 
-<0000> April 28 (Mon.)
-<0001> After school.
-<0002> I grab my empty bag and exit the classroom.
-<0003> \{\m{B}}Now then...
-<0004> I'd usually be meeting up with Kotomi, but we didn't make plans to see each other because of the commotion on Saturday.
-<0005> \{\m{B}}I should check out the drama club room.
-<0006> She might be talking with Furukawa or someone while picking up her lunch boxes.
-<0007> I go up the stairs and arrive on the third floor.
-<0008> The clubs may be off because we're between holidays. It's quieter than usual.
-<0009> \{\m{B}}(But Furukawa will probably still be there...)
-<0010> I open the sliding door to the drama club room as usual.
-<0011> *Rattle* *Rattle*
-<0012> \{ことみ}Well if it isn't Tomooooya-kun.
+<0000> 28 เมษายน (จันทร์)
+<0001> หลังเลิกเรียน
+<0002> ฉันคว้ากระเป๋าเรียนที่ว่างเปล่าแล้วเดินออกจากห้อง
+<0003> \{\m{B}}เอาล่ะ...
+<0004> ปกติเวลานี้ฉันคงไปเจอโคโตมิแล้ว แต่เพราะเรื่องวุ่นวายเมื่อวันเสาร์ พวกเราก็เลยไม่ได้นัดเจอกัน
+<0005> \{\m{B}}ลองแวะไปดูที่ห้องชมรมการแสดงหน่อยดีกว่า
+<0006> เธออาจจะกำลังคุยกับฟุรุคาวะหรือใครสักคนตอนไปเอาข้าวกล่องคืนอยู่ก็ได้
+<0007> ฉันเดินขึ้นบันไดมาจนถึงชั้นสาม
+<0008> อาจเป็นเพราะช่วงนี้อยู่กึ่งกลางระหว่างวันหยุดยาว กิจกรรมชมรมต่าง ๆ ก็เลยงด บรรยากาศจึงเงียบกว่าปกติ
+<0009> \{\m{B}}(แต่ฟุรุคาวะก็น่าจะยังอยู่ที่นั่นแหละนะ...)
+<0010> ฉันเลื่อนเปิดประตูห้องชมรมการแสดงตามปกติ
+<0011> *ครืด* *ครืด*
+<0012> \{ことみ}อ้าว นี่มันคุณโทโม๊~~ยะคุงไม่ใช่เหรอจ๊ะ
 <0013> \{\m{B}}...
-<0014> How do I respond to that?
-<0015> \{ことみ}That wasn't funny?
-<0016> \{\m{B}}You don't have to take it so hard.
-<0017> \{杏}I told you so. Your jokes are too old.
-<0018> \{杏}Your timing is bad and your setup is weak.
-<0019> \{杏}That's fatal for a comedian.
+<0014> จะให้ตอบกลับไปยังไงดีล่ะนั่น?
+<0015> \{ことみ}ไม่ตลกเหรอจ๊ะ?
+<0016> \{\m{B}}ไม่ต้องถึงกับทำหน้าเศร้าขนาดนั้นก็ได้น่า
+<0017> \{杏}ก็บอกแล้วไงล่ะย่ะ มุกของเธอมันโบราณเกินไปแล้ว
+<0018> \{杏}จังหวะก็แย่ แถมการปูมุกก็ยังอ่อนหัดอีกต่างหาก
+<0019> \{杏}สำหรับดาวตลกแล้ว ถือเป็นข้อผิดพลาดร้ายแรงถึงชีวิตเลยนะยะ
 <0020> \{ことみ}...
-<0021> \{杏}Now go and practice your swing in the corner.
-<0022> *Nod*
-<0023> *Trudge* *Trudge*
-<0024> \{ことみ}Whatcha talking 'bout?
-<0025> \ Whatcha talking 'bout?
-<0026> \ Whatcha talking 'bout?
-<0027> Kotomi practices her backhand chop with a serious face.
-<0028> I have no idea what's going on.
-<0029> \{\m{B}}So, what were you talking about before I got here?
-<0030> \{杏}We were talking about our dreams for the future.
-<0031> \{\m{B}}How did that turn into a skit taking place at a comedian school?
-<0032> \{杏}That's what I want to know.
-<0033> Kyou says that glumly.
-<0034> She must have been sucked into the Kotomi dimension before she knew it.
-<0035> \{\m{B}}Sorry... I don't get it either.
-<0036> \{杏}Whatever. Just make sure you train her well. You're her handler, you know?
-<0037> \{\m{B}}Yeah, I'll be careful... \p
-<0038> Wait, who are you calling a handler?!
-<0039> \{ことみ}Whatcha talking 'bout?
-<0040> \ Whatcha talking 'bout?
-<0041> \ Whatcha talking 'bout?
-<0042> \{杏}It's okay. You don't have to be shy. I heard lots of things both true and untrue about you while you were gone.
-<0043> \{\m{B}}Don't ask about untrue stuff!
-<0044> \{ことみ}Whatcha talking 'bout?!
-<0045> \ Whatcha talking 'bout?!
-<0046> \ Whatcha talking 'bout?!
-<0047> \{杏}Geez, you're distracting! Can't you practice more quietly?!
-<0048> *Nod*
-<0049> *Slap* \p
-<0050> *Slap* \p
-<0051> *Slap*
-<0052> The trainee focuses entirely on her swing, just as the strict instructor told her.
-<0053> A journey of a thousand miles starts with a single step. Good luck.
-<0054> \{\m{B}}Anyway, the others aren't here yet?
-<0055> \{杏}Seems like it.
-<0056> That means they were alone until I dropped in.
-<0057> Setting aside their discussion, considering how Kotomi didn't run away...
-<0058> \ they're probably getting along quite well.
-<0059> I hear footsteps in the hallway.
-<0060> \{\m{B}}Looks like someone's here.
-<0061> *Rattle* *Rattle*
-<0062> \{椋}Is Kotomi-chan here?
-<0063> \{ことみ}Oh...
-<0064> Kotomi stops her swinging and jumps to the door as if she had been waiting for it.
-<0065> \{ことみ}Well if it isn't Ryoooou-chan~
-<0066> \{椋}Oh, thank goodness.
-<0067> \{椋}Um... sorry. I washed the lunch boxes, but it took me a while to bring them...
-<0068> \{ことみ}Well if it isn't Ryoooou-chan~
-<0069> \{椋}I was afraid that you had already gone home. Here you go.
-<0070> She hands over the layered lunch boxes in a plastic bag.
-<0071> \{椋}I think I cleaned them well.
+<0021> \{杏}เอาล่ะ ไปยืนซ้อมตบมุกอยู่ตรงมุมห้องนู่นไป๊
+<0022> *พยักหน้า*
+<0023> *ต้วมเตี้ยม* *ต้วมเตี้ยม*
+<0024> \{ことみ}พูดเรื่องอะไรกันน่ะ?
+<0025> \ พูดเรื่องอะไรกันน่ะ?
+<0026> \ พูดเรื่องอะไรกันน่ะ?
+<0027> โคโตมิตั้งอกตั้งใจซ้อมฟาดสันมือตบมุกด้วยสีหน้าจริงจังสุดขีด
+<0028> ฉันไม่เข้าใจเลยจริง ๆ ว่ามันเกิดเรื่องบ้าอะไรขึ้นที่นี่
+<0029> \{\m{B}}แล้ว ก่อนที่ฉันจะมาถึง พวกเธอคุยเรื่องอะไรกันอยู่ล่ะนั่น?
+<0030> \{杏}พวกเราคุยกันเรื่องความฝันในอนาคตน่ะสิ
+<0031> \{\m{B}}แล้วทำไมมันถึงกลายมาเป็นละครสั้นในโรงเรียนฝึกดาวตลกไปได้ล่ะฟะ?
+<0032> \{杏}นั่นคือสิ่งที่ฉันเองก็อยากจะรู้เหมือนกันย่ะ
+<0033> เคียวพูดออกมาด้วยสีหน้าเซ็งจัด
+<0034> เธอคงเผลอหลุดเข้าไปในมิติโคโตมิโดยไม่รู้ตัวแหง ๆ
+<0035> \{\m{B}}โทษทีนะ... ฉันเองก็ไม่เก็ตเหมือนกัน
+<0036> \{杏}ช่างเถอะน่า ยังไงนายก็ช่วยฝึกยัยนี่ให้ดี ๆ หน่อยสิ นายเป็นคนดูแลยัยนี่ไม่ใช่เรอะ?
+<0037> \{\m{B}}เออ จะระวังไว้ละกัน... \p
+<0038> เดี๋ยวสิ ใครเป็นคนดูแลสัตว์เลี้ยงกันหา?!
+<0039> \{ことみ}พูดเรื่องอะไรกันน่ะ?
+<0040> \ พูดเรื่องอะไรกันน่ะ?
+<0041> \ พูดเรื่องอะไรกันน่ะ?
+<0042> \{杏}ไม่เป็นไรหรอกน่า ไม่ต้องเขินไปหรอก ตอนนายไม่อยู่ ฉันได้ยินเรื่องของนายมาเพียบ ทั้งเรื่องจริงแล้วก็เรื่องไม่จริงเลยล่ะ
+<0043> \{\m{B}}อย่าไปฟังไอ้เรื่องไม่จริงสิเฟ้ย!
+<0044> \{ことみ}พูดเรื่องอะไรกันน่ะ?!
+<0045> \ พูดเรื่องอะไรกันน่ะ?!
+<0046> \ พูดเรื่องอะไรกันน่ะ?!
+<0047> \{杏}โธ่เอ๊ย น่ารำคาญจริง! ซ้อมให้มันเงียบ ๆ กว่านี้หน่อยไม่ได้หรือไงยะ?!
+<0048> *พยักหน้า*
+<0049> *ฟึ่บ* \p
+<0050> *ฟึ่บ* \p
+<0051> *ฟึ่บ*
+<0052> เด็กฝึกงานจดจ่ออยู่กับการซ้อมฟาดมืออย่างเต็มที่ ตามคำสั่งของครูฝึกสุดโหด
+<0053> หนทางหมื่นลี้เริ่มต้นที่ก้าวแรกเสมอ... พยายามเข้านะ
+<0054> \{\m{B}}ว่าแต่ คนอื่น ๆ ยังไม่มากันอีกเหรอ?
+<0055> \{杏}ดูเหมือนจะยังนะ
+<0056> นั่นหมายความว่าพวกเธออยู่ด้วยกันสองคนจนกระทั่งฉันโผล่เข้ามาสินะ
+<0057> ตัดเรื่องบทสนทนานั่นทิ้งไป การที่โคโตมิไม่ได้วิ่งหนีเตลิดไปไหน...
+<0058> \ ก็แปลว่าพวกเธอน่าจะเข้ากันได้ดีพอสมควรเลยล่ะ
+<0059> ฉันได้ยินเสียงฝีเท้าดังมาจากโถงทางเดิน
+<0060> \{\m{B}}ดูเหมือนจะมีคนมาแล้วแฮะ
+<0061> *ครืด* *ครืด*
+<0062> \{椋}โคโตมิจังอยู่ที่นี่หรือเปล่าจ๊ะ?
+<0063> \{ことみ}อ๊ะ...
+<0064> โคโตมิหยุดซ้อมฟาดมือแล้วกระโดดผลุงไปที่ประตูราวกับรอเวลานี้มานาน
+<0065> \{ことみ}อ้าว นี่มันคุณเรียว๊~~จังไม่ใช่เหรอจ๊ะ~
+<0066> \{椋}อ๊ะ โล่งอกไปที
+<0067> \{椋}เอ่อคือ... ขอโทษด้วยนะจ๊ะ พอดีฉันล้างกล่องข้าวเสร็จแล้วแต่ใช้เวลานานไปหน่อยกว่าจะเอามาคืนให้น่ะ...
+<0068> \{ことみ}อ้าว นี่มันคุณเรียว๊~~จังไม่ใช่เหรอจ๊ะ~
+<0069> \{椋}ฉันกลัวว่าเธอจะกลับบ้านไปก่อนน่ะจ้ะ เอ้านี่จ้ะ
+<0070> เธอยื่นส่งกล่องข้าวหลายชั้นที่ใส่ไว้ในถุงพลาสติกคืนให้
+<0071> \{椋}ฉันคิดว่าล้างทำความสะอาดอย่างดีแล้วล่ะจ้ะ
 <0072> \{ことみ}...
-<0073> \{ことみ}Well if I didn't thank you, Ryoooou-chan...
-<0074> \{\m{B}}Your joke is getting weird.
-<0075> \{古河}Sorry I'm late...
-<0076> The club president enters the room in a rather undignified way.
-<0077> This is your chance to make up for the past screwups, Kotomi Ichinose!
-<0078> \{ことみ}Well if it isn't Nagiiiisa-chan.
-<0079> \{古河}Well if it isn't Kotoooomi-chan.
+<0073> \{ことみ}ถ้าฉันไม่ขอบคุณเธอล่ะก็ คุณเรียว๊~~จัง...
+<0074> \{\m{B}}มุกเริ่มจะเพี้ยนไปกันใหญ่แล้วนะ
+<0075> \{古河}ขอโทษด้วยนะคะที่มาช้า...
+<0076> ประธานชมรมเดินเข้ามาในห้องด้วยท่าทางที่ไม่ค่อยจะสง่าผ่าเผยเท่าไรนัก
+<0077> นี่เป็นโอกาสแก้ตัวของเธอแล้วนะ อิจิโนเสะ โคโตมิ!
+<0078> \{ことみ}อ้าว นี่มันคุณนางิ๊~~สะจังไม่ใช่เหรอจ๊ะ
+<0079> \{古河}อ้าว นี่มันคุณโคโต๊~~มิจังไม่ใช่เหรอคะ
 <0080> \{ことみ}...
-<0081> \{\m{B}}That was a great attack, Evil Drama Club President.
-<0082> \{古河}What? Did... I say something wrong?
-<0083> \{ことみ}You and I are here.
-<0084> \{ことみ}Where to now?
-<0085> \{ことみ}So smelly.
-<0086> \{\m{B}}These one-liners are all out of order.
-<0087> \{ことみ}Totally out of whack.
-<0088> Our relaxing time together begins.
-<0089> \{ことみ}I like any book.
-<0090> \{椋}I prefer... fortune telling books, I think...
-<0091> \{古河}I should study more about acting and drama...
-<0092> I sit in a chair by the window and watch as the three of them laugh.
-<0093> They look like they've been friends forever.
-<0094> I think summer is on the way.
-<0095> \{杏}So what are you up to?
-<0096> \{\m{B}}As you can see, I'm enjoying this elegant afternoon.
-<0097> \{杏}You're so inconsiderate.
-<0098> \{\m{B}}What's that supposed to mean?
-<0099> \{杏}I'm telling you to stop doing nothing and help make everyone here happier.
-<0100> \{\m{B}}Tell me specifically how I'm supposed to do that.
-<0101> \{杏}Specifically? Well in my case, I want some fruit milk.
-<0102> \{杏}Hey, people. Go ahead and tell him what you want.
-<0103> \{\m{B}}Fine...
-<0104> The moment I say that, Kyou looks surprised.
-<0105> \{杏}You're really going to treat me?
-<0106> \{\m{B}}It's okay once in a while.
-<0107> I stretch out my arm and stand up from the chair.
-<0108> *Clunk* *Clunk* *Clunk* *Clunk* *Clunk*
-<0109> I get five juice boxes and carry them back down the hallway.
-<0110> If Sunohara sees me, I know he'll give me crap for this.
-<0111> After thinking about it, I'm actually surprised to find that I don't mind doing this.
-<0112> I feel like I was more on edge when I first started 3rd year.
-<0113> That must mean I've changed.
-<0114> Furukawa, Kyou, Fujibayashi, and Kotomi.
-<0115> It's only the third day since that group started meeting in the drama club room.
-<0116> Aside from Furukawa, none of the others are even drama club members.
-<0117> An outside observer wouldn't have any idea what kind of group this is.
-<0118> Things always change like that, I think.
-<0119> Rather than wait for things to change on their own, you have to take matters into your own hands. Otherwise, things will never change for the better.
-<0120> As I approach the drama club...
-<0121> I hear a noise.
-<0122> A ticklish yet familiar noise...
-<0123> \{\m{B}}A violin?
-<0124> I stop and listen.
-<0125> I don't hear anything.
-<0126> \{\m{B}}Maybe it was my imagination.
-<0127> *Rattle* *Rattle*
-<0128> \{\m{B}}Whoa!
-<0129> The door opens on its own.
-<0130> \{椋}Oh, 
-<0131> -kun. Welcome back.
-<0132> It's just Fujibayashi opening the door.
-<0133> \{杏}You're late!
-<0134> \{\m{B}}Don't say that. I came straight back.
-<0135> \{杏}I was about to send Ryou out to get you.
-<0136> \{\m{B}}What am I, some kid lost while running an errand?
-<0137> \{椋}Um... but... I thought it'd be hard to carry all of it on your own.
-<0138> \{椋}Huh?
-<0139> \{杏}Hm? What's wrong?
-<0140> \{椋}Onee-chan, can you hear that?
-<0141> Everyone stops talking and listens to the sound coming from beyond the open door.
-<0142> \{古河}It sounds like... a violin.
-<0143> \{杏}Yeah... it's not coming from a radio or a speaker.
-<0144> \{椋}Maybe it's coming from the music room.
-<0145> \{\m{B}}No, it sounds like it's coming from another club room.
-<0146> I heard a noise earlier, but now I can hear an actual tune.
-<0147> It sounds like a piece from a famous classical tune. The melody flows smoothly.
-<0148> \{古河}I wonder who's playing.
-<0149> \{\m{B}}Beats me...
-<0150> I notice that Kotomi is acting strangely.
-<0151> She's completely motionless and concentrating on the faraway sound.
-<0152> \{\m{B}}Kotomi?
-<0153> She suddenly stands up and darts off like a rabbit.
-<0154> \{\m{B}}Hey!
-<0155> I run after the hypnotized Kotomi.
-<0156> The sound of the violin is coming from inside a club room.
-<0157> Kotomi opens the door without hesitation and heads in.
-<0158> I have no choice but to follow her.
-<0159> I glance up and find a plate that reads "Choral Club" above the door.
-<0160> It must have been founded recently since the inside doesn't look much different from a regular classroom.
-<0161> A 2nd year girl is standing in the middle of the room.
-<0162> She's staring at Kotomi while holding her violin.
-<0163> There are two other 2nd year girls in the room, for a total of three.
-<0164> \{ことみ}Huh?
-<0165> Kotomi turns to me, looking bewitched.
-<0166> It seems like she doesn't know why she ran all the way here.
-<0167> \{合唱部員}Um...
-<0168> The 2nd year holding the violin cautiously opens her mouth.
-<0169> \{ことみ}Um...
-<0170> \{ことみ}Smell you later.
+<0081> \{\m{B}}เคาน์เตอร์แอทแทกได้ยอดเยี่ยมมาก ท่านประธานชมรมการแสดงจอมมาร
+<0082> \{古河}เอ๊ะ? ฉัน... พูดอะไรผิดไปเหรอคะ?
+<0083> \{ことみ}เธอกับฉันอยู่ที่นี่
+<0084> \{ことみ}จากนี้จะไปไหนกันดีล่ะ?
+<0085> \{ことみ}เหม็นจังเลยนะ
+<0086> \{\m{B}}มุกเด็ดแต่ละอันสลับตำแหน่งกันมั่วซั่วไปหมดแล้วเฟ้ย
+<0087> \{ことみ}เพี้ยนไปหมดเลยจ้ะ
+<0088> ช่วงเวลาพักผ่อนอันแสนสบายของพวกเราได้เริ่มต้นขึ้น
+<0089> \{ことみ}ฉันชอบหนังสือทุกประเภทเลยจ้ะ
+<0090> \{椋}ฉันชอบ... หนังสือดูดวงมากกว่าล่ะมั้งคะ...
+<0091> \{古河}ฉันควรจะศึกษาเรื่องการแสดงและบทละครให้มากกว่านี้...
+<0092> ฉันนั่งบนเก้าอี้ริมหน้าต่าง มองดูทั้งสามคนหัวเราะคุยกันอย่างสนุกสนาน
+<0093> ดูราวกับว่าพวกเธอเป็นเพื่อนสนิทกันมาตั้งแต่ชาติปางก่อน
+<0094> รู้สึกเหมือนว่าฤดูร้อนกำลังใกล้เข้ามาแล้วแฮะ
+<0095> \{杏}แล้วนายกำลังทำอะไรอยู่น่ะ?
+<0096> \{\m{B}}อย่างที่เห็น กำลังเพลิดเพลินกับยามบ่ายอันแสนสง่างามอยู่
+<0097> \{杏}นายนี่ไม่รู้จักเอาอกเอาใจคนอื่นเอาซะเลยนะ
+<0098> \{\m{B}}หมายความว่าไงของเธอล่ะนั่น?
+<0099> \{杏}ฉันกำลังบอกให้นายเลิกนั่งเฉย ๆ แล้วช่วยทำอะไรให้ทุกคนที่นี่มีความสุขขึ้นหน่อยไงเล่า
+<0100> \{\m{B}}ช่วยบอกวิธีที่มันเป็นรูปธรรมหน่อยสิว่าฉันต้องทำยังไงน่ะ
+<0101> \{杏}รูปธรรมเหรอ? ถ้าเป็นฉันล่ะก็ ฉันอยากดื่มนมรสผลไม้น่ะ
+<0102> \{杏}นี่ทุกคน ใครอยากได้อะไรก็บอกหมอนี่ไปได้เลยนะ
+<0103> \{\m{B}}เออ ๆ ก็ได้...
+<0104> ทันทีที่ฉันพูดแบบนั้น เคียวก็ทำหน้าประหลาดใจ
+<0105> \{杏}นายจะเลี้ยงจริง ๆ เหรอเนี่ย?
+<0106> \{\m{B}}นาน ๆ ทีก็ไม่เห็นเป็นไรนี่นา
+<0107> ฉันบิดขี้เกียจแล้วลุกขึ้นจากเก้าอี้
+<0108> *ตึง* *ตึง* *ตึง* *ตึง* *ตึง*
+<0109> ฉันกดกล่องน้ำผลไม้มาห้ากล่องแล้วเดินถือกลับมาตามโถงทางเดิน
+<0110> ถ้าสึโนฮาระมาเห็นเข้าล่ะก็ หมอนั่นคงเอาไปแซวจนหูชาแน่ ๆ
+<0111> พอลองมาคิดดูดี ๆ แล้ว ฉันเองก็ประหลาดใจเหมือนกันที่ไม่ได้รู้สึกรังเกียจที่จะทำเรื่องแบบนี้เลย
+<0112> ตอนเพิ่งเปิดเทอม ม.6 ฉันรู้สึกเหมือนตัวเองเคยทำตัวต่อต้านคนอื่นมากกว่านี้แท้ ๆ
+<0113> นั่นคงแปลว่าฉันเปลี่ยนไปแล้วสินะ
+<0114> ทั้งฟุรุคาวะ เคียว ฟูจิบายาชิ แล้วก็โคโตมิ
+<0115> นี่เพิ่งจะเป็นวันที่สามเท่านั้นนับตั้งแต่ที่กลุ่มนี้เริ่มมารวมตัวกันในห้องชมรมการแสดง
+<0116> นอกจากฟุรุคาวะแล้ว คนอื่น ๆ ก็ไม่ได้เป็นสมาชิกชมรมการแสดงด้วยซ้ำ
+<0117> คนนอกที่มองเข้ามาคงไม่มีทางรู้เลยว่านี่มันกลุ่มอะไรกันแน่
+<0118> สิ่งต่าง ๆ มักจะเปลี่ยนแปลงไปแบบนี้แหละ ฉันคิดว่านะ
+<0119> แทนที่จะรอให้สิ่งต่าง ๆ เปลี่ยนแปลงไปเอง เราต้องลงมือทำด้วยตัวเอง ไม่อย่างนั้นเรื่องราวก็คงไม่มีวันเปลี่ยนไปในทางที่ดีขึ้นได้หรอก
+<0120> ขณะที่ฉันกำลังเดินเข้าไปใกล้ห้องชมรมการแสดง...
+<0121> ฉันก็ได้ยินเสียงอะไรบางอย่าง
+<0122> เป็นเสียงที่ฟังดูคันหู แต่ทว่าก็คุ้นเคยอย่างน่าประหลาด...
+<0123> \{\m{B}}ไวโอลินงั้นเหรอ?
+<0124> ฉันหยุดฝีเท้าแล้วเงี่ยหูฟัง
+<0125> แต่กลับไม่ได้ยินเสียงอะไรเลย
+<0126> \{\m{B}}สงสัยจะหูฝาดไปเองล่ะมั้ง
+<0127> *ครืด* *ครืด*
+<0128> \{\m{B}}เหวอ!
+<0129> จู่ ๆ ประตูก็เลื่อนเปิดออกเอง
+<0130> \{椋}อ๊ะ คุณ 
+<0131>  คุง ยินดีต้อนรับกลับนะคะ
+<0132> ที่แท้ก็แค่ฟูจิบายาชิเป็นคนเปิดประตูนี่เอง
+<0133> \{杏}มาช้าจริงนะยะ!
+<0134> \{\m{B}}อย่าพูดงั้นสิเฟ้ย ฉันซื้อเสร็จก็ตรงดิ่งกลับมาเลยนะ
+<0135> \{杏}ฉันกำลังจะส่งเรียวออกไปตามนายอยู่พอดีเลยเนี่ย
+<0136> \{\m{B}}ฉันเป็นเด็กหลงทางตอนออกไปซื้อของหรือไงฟะ?
+<0137> \{椋}เอ่อคือ... แต่หนูคิดว่ามันคงจะถือลำบากถ้าต้องถือคนเดียวน่ะค่ะ
+<0138> \{椋}เอ๊ะ?
+<0139> \{杏}หืม? มีอะไรเหรอ?
+<0140> \{椋}พี่คะ ได้ยินเสียงนั้นไหมคะ?
+<0141> ทุกคนหยุดคุยแล้วตั้งใจฟังเสียงที่ลอยมาจากนอกประตูที่เปิดอ้าอยู่
+<0142> \{古河}ฟังดูเหมือน... เสียงไวโอลินเลยค่ะ
+<0143> \{杏}อืม... ไม่ได้ดังมาจากวิทยุหรือลำโพงด้วยสิ
+<0144> \{椋}อาจจะดังมาจากห้องดนตรีก็ได้นะคะ
+<0145> \{\m{B}}เปล่าหรอก ฟังดูเหมือนมาจากห้องชมรมอื่นมากกว่า
+<0146> เมื่อกี้ฉันได้ยินแค่เสียงแว่ว ๆ แต่ตอนนี้เริ่มได้ยินเป็นท่วงทำนองชัดเจนแล้ว
+<0147> ฟังดูเหมือนบทเพลงคลาสสิกชื่อดังสักเพลง ท่วงทำนองไหลลื่นไพเราะ
+<0148> \{古河}ใครเป็นคนเล่นกันนะ?
+<0149> \{\m{B}}จะไปรู้เรอะ...
+<0150> ฉันสังเกตเห็นว่าโคโตมิมีท่าทีแปลกไป
+<0151> เธอยืนนิ่งสนิทและจดจ่ออยู่กับเสียงที่ดังมาจากระยะไกล
+<0152> \{\m{B}}โคโตมิ?
+<0153> จู่ ๆ เธอก็ผุดลุกขึ้นแล้วพุ่งพรวดออกไปราวกับกระต่ายตื่นตูม
+<0154> \{\m{B}}เฮ้ย!
+<0155> ฉันรีบวิ่งตามโคโตมิที่ดูเหมือนโดนสะกดจิตออกไปทันที
+<0156> เสียงไวโอลินดังออกมาจากภายในห้องชมรมห้องหนึ่ง
+<0157> โคโตมิเปิดประตูเข้าไปโดยไม่ลังเลแม้แต่น้อย
+<0158> ฉันไม่มีทางเลือกอื่นนอกจากต้องตามเธอเข้าไป
+<0159> ฉันเหลือบมองป้ายเหนือประตูที่เขียนไว้ว่า "ชมรมขับร้องประสานเสียง"
+<0160> คงเพิ่งก่อตั้งได้ไม่นาน สภาพข้างในจึงแทบไม่ต่างจากห้องเรียนทั่วไปเลย
+<0161> มีเด็กสาวชั้นปี 2 คนหนึ่งยืนอยู่กลางห้อง
+<0162> เธอกำลังถือไวโอลินพลางจ้องมองโคโตมิด้วยความตกใจ
+<0163> และยังมีเด็กสาวปี 2 อีกสองคนอยู่ในห้องด้วย รวมเป็นสามคน
+<0164> \{ことみ}เอ๊ะ?
+<0165> โคโตมิหันมามองฉันด้วยสีหน้างงงัน
+<0166> ดูเหมือนว่าเธอจะไม่รู้ตัวด้วยซ้ำว่าทำไมตัวเองถึงวิ่งพรวดพราดมาถึงที่นี่
+<0167> \{合唱部員}เอ่อคือ...
+<0168> เด็กสาวปี 2 ที่ถือไวโอลินเอ่ยปากถามอย่างระแวดระวัง
+<0169> \{ことみ}เอ่อคือ...
+<0170> \{ことみ}แล้วเจอกันใหม่นะจ๊ะ
 <0171> \{合唱部員一同}...
 <0172> \{ことみ}...
-<0173> \{ことみ}No one's tripping for me.
-<0174> \{\m{B}}You're asking for too much. And stop using that comedian's jokes.
-<0175> \{杏}What happened all of a sudden?!
-<0176> Kyou arrives late.
-<0177> Behind her are Fujibayashi and Furukawa, craning their necks to see inside.
-<0178> \{合唱部員}Oh, sorry.
-<0179> \{合唱部員}Were we too loud?
-<0180> \{合唱部員}I'll put it away right now...
-<0181> \{杏}No, we didn't think it was noisy or anything.
-<0182> Kyou quickly tries to ease the situation.
-<0183> \{椋}Um... you were very good.
-<0184> \{古河}It's amazing that you can play the violin.
-<0185> \{合唱部員}Um... thank you.
-<0186> She smiles bashfully.
-<0187> The other choral club members are still nervous.
-<0188> I don't blame them. A bunch of random 3rd years just barged into their club.
-<0189> And the cause of all the commotion...
-<0190> \{ことみ}Violin.
-<0191> She points at it like a child.
-<0192> \{\m{B}}Yeah, it's a violin.
-<0193> \{杏}But I didn't know the choir used a violin.
-<0194> \{合唱部員}No... it's not that.
-<0195> \{合唱部員}This violin was left in the music room.
-<0196> \{合唱部員}A graduate of the orchestra club left it behind, I heard...
-<0197> \{合唱部員}So an acquaintance from the orchestra asked me to check to see if it's worth anything.
-<0198> \{杏}Oh, you know about those kinds of things?
-<0199> \{合唱部員}Not really, but a bit more than others, I think.
-<0200> \{杏}So is it expensive?
-<0201> \{\m{B}}I knew you'd ask.
-<0202> \{杏}Come on, who wouldn't?
-<0203> \{合唱部員}Um... it's a beginner's violin, and it's damaged here and there...
-<0204> Now that she mentions it, I notice that the violin is covered in dust and discolored in more than a few spots.
-<0205> \{合唱部員}I wanted to fix it and make it usable again, but...
-<0206> While she's talking, Kotomi continues to stare fixedly at the violin.
-<0207> Her sense of curiosity is stronger than most people's, but I've never seen her so interested in something.
-<0208> \{\m{B}}You've never seen a violin before?
+<0173> \{ことみ}ไม่มีใครสะดุดล้มตบมุกให้เลยแฮะ
+<0174> \{\m{B}}เธอหวังสูงเกินไปแล้วเฟ้ย แล้วก็เลิกเอามุกของตลกคนนั้นมาเล่นสักทีเถอะ
+<0175> \{杏}จู่ ๆ มันเกิดอะไรขึ้นเนี่ย?!
+<0176> เคียววิ่งตามมาถึงทีหลัง
+<0177> ข้างหลังเธอมีฟูจิบายาชิกับฟุรุคาวะชะเง้อคอมองเข้ามาในห้อง
+<0178> \{合唱部員}อ๊ะ ขอโทษด้วยนะคะ
+<0179> \{合唱部員}พวกเราส่งเสียงดังเกินไปเหรอคะ?
+<0180> \{合唱部員}เดี๋ยวฉันจะรีบเก็บเดี๋ยวนี้แหละค่ะ...
+<0181> \{杏}เปล่าหรอกจ้ะ พวกเราไม่ได้คิดว่าหนวกหูหรืออะไรหรอกนะ
+<0182> เคียวรีบช่วยคลี่คลายสถานการณ์อย่างรวดเร็ว
+<0183> \{椋}เอ่อคือ... เล่นเก่งมากเลยนะคะ
+<0184> \{古河}เล่นไวโอลินได้เนี่ย สุดยอดไปเลยนะคะ
+<0185> \{合唱部員}เอ่อ... ขอบคุณมากค่ะ
+<0186> เธอยิ้มออกมาอย่างเขินอาย
+<0187> สมาชิกชมรมขับร้องคนอื่น ๆ ยังคงดูประหม่าอยู่
+<0188> ก็ไม่แปลกหรอก จู่ ๆ ก็มีพวกรุ่นพี่ปี 3 กรูเข้ามาในห้องชมรมแบบนี้
+<0189> และต้นเหตุของความวุ่นวายทั้งหมด...
+<0190> \{ことみ}ไวโอลิน
+<0191> เธอชี้นิ้วไปที่มันเหมือนเด็กไร้เดียงสา
+<0192> \{\m{B}}เออ ไวโอลินไงล่ะ
+<0193> \{杏}แต่ฉันไม่ยักรู้แฮะว่าชมรมขับร้องใช้ไวโอลินด้วย
+<0194> \{合唱部員}เปล่าค่ะ... ไม่ใช่แบบนั้นหรอกค่ะ
+<0195> \{合唱部員}ไวโอลินตัวนี้ถูกทิ้งไว้ในห้องดนตรีน่ะค่ะ
+<0196> \{合唱部員}ได้ยินว่าเป็นของรุ่นพี่ชมรมออร์เคสตราที่จบการศึกษาไปแล้วทิ้งเอาไว้...
+<0197> \{合唱部員}คนรู้จักในชมรมออร์เคสตราก็เลยวานให้ฉันช่วยดูให้หน่อยว่ามันพอจะมีราคาค่างวดอะไรไหม
+<0198> \{杏}เห เธอรู้เรื่องพวกนี้ด้วยเหรอเนี่ย?
+<0199> \{合唱部員}ก็ไม่ถึงขนาดนั้นหรอกค่ะ แค่พอรู้มากกว่าคนทั่วไปนิดหน่อยเท่านั้นเองค่ะ
+<0200> \{杏}แล้วสรุปว่ามันแพงไหมล่ะ?
+<0201> \{\m{B}}กะแล้วว่าเธอต้องถามเรื่องนี้
+<0202> \{杏}แหม ใครบ้างจะไม่อยากรู้ล่ะยะ?
+<0203> \{合唱部員}เอ่อคือ... มันเป็นไวโอลินสำหรับผู้เริ่มต้นน่ะค่ะ แถมยังมีรอยชำรุดตรงนู้นตรงนี้อยู่ด้วย...
+<0204> พอเธอพูดขึ้นมา ฉันถึงสังเกตเห็นว่าตัวไวโอลินมีฝุ่นเกาะหนาเตอะ แถมสีก็ซีดจางไปหลายจุด
+<0205> \{合唱部員}ฉันเองก็อยากจะซ่อมให้มันกลับมาใช้เล่นได้อีกครั้งอยู่หรอกนะคะ แต่ว่า...
+<0206> ระหว่างที่เธอกำลังพูด โคโตมิก็ยังคงจ้องมองไวโอลินตัวนั้นตาไม่กะพริบ
+<0207> ปกติความอยากรู้อยากเห็นของเธอก็มากกว่าคนทั่วไปอยู่แล้ว แต่ฉันไม่เคยเห็นเธอสนใจอะไรขนาดนี้มาก่อนเลย
+<0208> \{\m{B}}เธอไม่เคยเห็นไวโอลินมาก่อนเหรอ?
 <0209> \{ことみ}?
-<0210> \{合唱部員}Um, you can try playing it if you'd like.
-<0211> She holds the violin out to Kotomi.
+<0210> \{合唱部員}เอ่อ ถ้าอยากลองเล่นดูก็ได้นะคะ
+<0211> เธอยื่นไวโอลินส่งมาให้โคโตมิ
 <0212> \{ことみ}??
-<0213> \{\m{B}}It's not something you can play right off the bat though.
+<0213> \{\m{B}}ของแบบนี้มันไม่ได้เล่นกันได้ง่าย ๆ ทันทีหรอกนะเฟ้ย
 <0214> \{ことみ}???
-<0215> \{\m{B}}Why are you giving me three question marks with your blank face?
-<0216> She's looking to me for some reason.
-<0217> \{ことみ}Um...
-<0218> She whispers to me.
-<0219> \{ことみ}I can play it.
-<0220> \{合唱部員}Then go right ahead.
+<0215> \{\m{B}}ทำหน้าตายแล้วส่งเครื่องหมายคำถามมาสามอันทำไมฟะเนี่ย?
+<0216> ไม่รู้ทำไม เธอถึงหันมามองหน้าฉันเหมือนขอความเห็น
+<0217> \{ことみ}เอ่อคือ...
+<0218> เธอกระซิบกับฉันเบา ๆ
+<0219> \{ことみ}ฉันเล่นเป็นนะจ๊ะ
+<0220> \{合唱部員}งั้นก็เชิญตามสบายเลยค่ะ
 <0221> \{ことみ}...
-<0222> \{杏}Kotomi, they're talking to you. Go ahead.
-<0223> I grab Kotomi's head and turn it to face the violin.
-<0224> \{ことみ}Are... you sure?
-<0225> \{杏}Just accept their generosity and borrow it. You've got "I wanna play it" written all over your face.
+<0222> \{杏}โคโตมิ เขาคุยกับเธอน่ะ ลองดูสิ
+<0223> ฉันจับหัวโคโตมิหันไปทางไวโอลิน
+<0224> \{ことみ}จะ... ดีเหรอจ๊ะ?
+<0225> \{杏}เขามีน้ำใจให้ยืมก็รับไว้เถอะน่า หน้าเธอมันฟ้องชัดเจนเลยว่า "อยากเล่นจังเลย" น่ะ
 <0226> \{ことみ}?!?
-<0227> She frantically starts rubbing her cheeks.
-<0228> \{合唱部員}Um...
-<0229> \{\m{B}}She might look stupid at first glance, but she's actually making a really complicated joke.
-<0230> I explain for her.
-<0231> She takes the violin with her left hand and cautiously positions the chin rest as if handling glass.
-<0232> She holds up the bow.
-<0233> \{杏}You really look the part.
-<0234> Despite what Kyou said, Kotomi is too nervous to respond.
-<0235> We watch her and can feel her nervousness and hesitation.
-<0236> The fingers of her right hand clutching the bow are quivering in short bursts.
-<0237> \{ことみ}Um...
-<0238> \{\m{B}}Take a deep breath.
-<0239> \{ことみ}Yeah...
-<0240> \{ことみ}*Ssss* *Phew* *Ssss*
-<0241> She inhales deeply and holds it for a second.
-<0242> The bow delicately touches the strings.
-<0243> *Screeeeeeeeeech*
+<0227> เธอเริ่มเอามือถูแก้มตัวเองอย่างลนลาน
+<0228> \{合唱部員}เอ่อ...
+<0229> \{\m{B}}มองแวบแรกอาจจะดูเหมือนคนเอ๋อนะครับ แต่จริง ๆ เธอกำลังเล่นมุกที่ซับซ้อนมาก ๆ อยู่น่ะครับ
+<0230> ฉันช่วยแก้ต่างให้เธอ
+<0231> เธอใช้มือซ้ายประคองไวโอลินขึ้นมาอย่างระมัดระวัง แล้วแนบคางลงกับที่รองคางอย่างทะนุถนอมราวกับกำลังจับต้องแก้วบาง ๆ
+<0232> เธอยกคันชักขึ้นมา
+<0233> \{杏}ท่าทางดูเข้าท่าแฮะ
+<0234> แม้เคียวจะเอ่ยชม แต่โคโตมิก็ประหม่าเกินกว่าจะตอบรับอะไรได้
+<0235> พวกเราที่เฝ้ามองดูอยู่สัมผัสได้ถึงความตื่นเต้นและความลังเลของเธอได้อย่างชัดเจน
+<0236> นิ้วมือขวาของเธอที่จับคันชักสั่นระริกเป็นจังหวะสั้น ๆ
+<0237> \{ことみ}เอ่อคือ...
+<0238> \{\m{B}}สูดหายใจเข้าลึก ๆ สิ
+<0239> \{ことみ}จ้ะ...
+<0240> \{ことみ}*ฟู่* *ฮ่า* *ฟู่*
+<0241> เธอสูดหายใจเข้าลึก ๆ แล้วกลั้นหายใจไว้ชั่วครู่
+<0242> คันชักแตะลงบนสายไวโอลินอย่างแผ่วเบา
+<0243> *เอี๊ยดดดดดดดดดดด*
 <0244> \{全員}...?!?!
-<0245> A timbre difficult to describe resonates through the entire room.
-<0246> This is music to no one's ears.
-<0247> It feels like all the gods in the heavens are holding a concert, but the instruments never arrived and they're all taking a saw to a chalkboard out of spite.
-<0248> It's a gruesome, otherworldly screeching.
-<0249> \{合唱部員}You're pressing too hard. Try to relax a bit...
-<0250> *Screech* *Scratch* *Screeeeeeeeeech*
-<0251> \{\m{B}}She's not listening!
-<0252> \{杏}Why is the one playing totally fine?!
-<0253> \{古河}I think she's entered her own world!
-<0254> Suddenly, the noise stops.
-<0255> \{ことみ}Swoon...
-<0256> \{椋}Wow... she actually said "swoon."
-<0257> \{ことみ}I'll try to play an actual song correctly this time.
-<0258> \{杏}Do you even understand the word "correctly"?
-<0259> \{椋}Kotomi-chan! Kotomi-chan! Can you keep the volume down until you get used to it...?
-<0260> \{古河}Oh no, she's going for it!
-<0261> \{\m{B}}The second wave is coming! Everyone, brace yourselves!
-<0262> The choral club room is in chaos.
-<0263> Everyone plugs their ears so hard that it feels like we'll crush our skulls.
-<0264> *Screee* *Shrriieeeeeek* *Reeeeee*
-<0265> *Screech* *Screech* *Screeeeeeeeech*
-<0266> *Vreeeee* *Blaaaaare*
-<0267> *Slam*
-<0268> The torture masquerading as a recital ends.
-<0269> The reverberations of the roaring noise disappear and serenity returns to the room.
-<0270> I cautiously take my hands off my ears.
-<0271> \{\m{B}}I...
-<0272> \{杏}I thought I was a goner...
-<0273> \{古河}My ears are still ringing...
-<0274> \{椋}Mine too...
-<0275> \{合唱部員２}Were those actually killer sound waves?
-<0276> \{合唱部員３}That's not the violin I know...
-<0277> In the middle of it all, Kotomi looks ecstatic.
-<0278> \{ことみ}Swoon...
-<0279> \{椋}She's still swooning over herself.
-<0280> \{ことみ}I'll try a longer tune this time.
-<0281> \{\m{B}}Gaaah! Stop it!!!
-<0282> *Screeeeeeeeeech*
+<0245> สุ้มเสียงที่ยากจะหาคำใดมาบรรยายดังก้องกังวานไปทั่วทั้งห้อง
+<0246> นี่มันไม่ใช่เสียงดนตรีที่จะทำให้ใครรื่นรมย์ได้เลยสักนิด
+<0247> มันให้ความรู้สึกราวกับเหล่าทวยเทพบนสวรรค์กำลังเปิดคอนเสิร์ต แต่เครื่องดนตรีมาส่งไม่ทัน พวกท่านก็เลยเอาเลื่อยมาขูดกับกระดานดำประชดซะอย่างนั้น
+<0248> มันคือเสียงกรีดร้องอันน่าสะพรึงกลัวที่หลุดมาจากต่างมิติชัด ๆ
+<0249> \{合唱部員}เธอกดแรงเกินไปแล้วค่ะ ลองผ่อนคลายลงหน่อย...
+<0250> *เอี๊ยด* *แควก* *เอี๊ยดดดดดดด*
+<0251> \{\m{B}}ยัยนี่ไม่ได้ฟังเลยสักนิด!
+<0252> \{杏}ทำไมคนเล่นถึงทำหน้าชิลอยู่คนเดียวได้ล่ะยะ?!
+<0253> \{古河}ฉันคิดว่าเธอน่าจะหลุดเข้าไปในโลกส่วนตัวของเธอแล้วล่ะค่ะ!
+<0254> จู่ ๆ เสียงมลพิษนั้นก็หยุดลงกะทันหัน
+<0255> \{ことみ}เคลิบเคลิ้มจังเลย...
+<0256> \{椋}โห... เธอพูดคำว่า "เคลิบเคลิ้ม" ออกมาจริง ๆ ด้วยแฮะ
+<0257> \{ことみ}คราวนี้ฉันจะลองเล่นเพลงจริง ๆ ให้ถูกต้องดูนะจ๊ะ
+<0258> \{杏}เธอยังเข้าใจความหมายของคำว่า "ถูกต้อง" อยู่หรือเปล่ายะ?!
+<0259> \{椋}โคโตมิจัง! โคโตมิจัง! ช่วยเบาเสียงลงหน่อยจนกว่าจะคุ้นมือก่อนไม่ได้เหรอจ๊ะ...?
+<0260> \{古河}แย่แล้วค่ะ เธอจะเอาจริงแล้ว!
+<0261> \{\m{B}}ระลอกสองกำลังจะมาแล้ว! ทุกคน เตรียมตัวรับแรงกระแทก!
+<0262> ห้องชมรมขับร้องตกอยู่ในความโกลาหลขั้นสุด
+<0263> ทุกคนต่างเอามืออุดหูตัวเองแน่นจนรู้สึกเหมือนกะโหลกศีรษะจะแหลกสลาย
+<0264> *แคว่ก* *กรี๊ดดดดดด* *แอ๊ดดดด*
+<0265> *เอี๊ยด* *เอี๊ยด* *เอี๊ยดดดดดดด*
+<0266> *วี้ดดดด* *แว้ดดดดด*
+<0267> *โครม*
+<0268> การทรมานผู้คนภายใต้หน้ากากของการแสดงดนตรีได้สิ้นสุดลงในที่สุด
+<0269> เสียงสะท้อนอันกึกก้องจางหายไป และความเงียบสงบก็หวนคืนสู่ห้องอีกครั้ง
+<0270> ฉันค่อย ๆ เอามือออกจากหูอย่างระมัดระวัง
+<0271> \{\m{B}}ฉัน...
+<0272> \{杏}ฉันนึกว่าฉันจะไปเฝ้ายมบาลซะแล้ว...
+<0273> \{古河}หูของฉันยังวิ้ง ๆ อยู่เลยค่ะ...
+<0274> \{椋}หนูก็เหมือนกันค่ะ...
+<0275> \{合唱部員２}เมื่อกี้นี้มันคลื่นเสียงสังหารมนุษย์หรือเปล่าคะเนี่ย?
+<0276> \{合唱部員３}นั่นไม่ใช่ไวโอลินที่ฉันรู้จักแน่ ๆ...
+<0277> ท่ามกลางความพินาศย่อยยับนั้น โคโตมิกลับดูปลาบปลื้มใจอย่างยิ่ง
+<0278> \{ことみ}เคลิบเคลิ้มจังเลย...
+<0279> \{椋}ยังจะเคลิ้มกับตัวเองอยู่อีกแฮะ
+<0280> \{ことみ}คราวนี้จะลองเล่นท่อนที่ยาวขึ้นดูนะจ๊ะ
+<0281> \{\m{B}}ม่ายยยยย! หยุดเดี๋ยวนี้น้าาาา!!!
+<0282> *เอี๊ยดดดดดดดดดดด*
 <0283> .........
 <0284> ......
 <0285> ...
-<0286> It's finally over.
-<0287> \{ことみ}Phew...
-<0288> She takes her chin off the violin and sighs in satisfaction.
-<0289> \{ことみ}That was really, really fun.
-<0290> \{ことみ}Thank you so much for listening.
-<0291> She curtsies as if finishing a concert.
-<0292> \{ことみ}Huh?
-<0293> She looks at the pile of corpses that is her audience and tilts her head in confusion.
-<0294> \{ことみ}Is everyone asleep?
-<0295> \{\m{B}}We're dead.
+<0286> ในที่สุดมันก็จบลงจนได้
+<0287> \{ことみ}ฟู่...
+<0288> เธอละคางออกจากไวโอลินแล้วถอนหายใจออกมาอย่างพึงพอใจ
+<0289> \{ことみ}สนุกมากจริง ๆ เลยจ้ะ
+<0290> \{ことみ}ขอบคุณทุกท่านมากนะคะที่ตั้งใจฟัง
+<0291> เธอถอนสายบัวคำนับเหมือนจบการแสดงคอนเสิร์ตใหญ่
+<0292> \{ことみ}เอ๊ะ?
+<0293> เธอมองดูกองซากศพของเหล่าผู้ฟังที่นอนเกลื่อนกลาดแล้วเอียงคอด้วยความสงสัย
+<0294> \{ことみ}ทุกคนหลับกันหมดแล้วเหรอจ๊ะ?
+<0295> \{\m{B}}พวกเราตายไปแล้วต่างหากเล่า
 <0296> \{ことみ}???
-<0297> Confirming that peace has returned, everyone gets up.
+<0297> เมื่อแน่ใจแล้วว่าความสงบสุขกลับคืนมา ทุกคนก็ค่อย ๆ ยันตัวลุกขึ้นมา
 <0298> \{合唱部員２、３}...
-<0299> The original inhabitants of the room, the victims of the flames of war, are glaring at us.
-<0300> \{\m{B}}Hahaha, uhh... sorry.
-<0301> I know it isn't my fault, but I apologize anyway.
-<0302> The person who had lent the violin doesn't know how to react.
-<0303> \{合唱部員}I'm sorry. It wasn't tuned correctly...
-<0304> \{\m{B}}I don't think that's the problem.
-<0305> \{合唱部員}I actually wanted to switch out the strings, too...
-<0306> \{\m{B}}I think we have to switch out the performer for sure.
-<0307> \{椋}Nagisa-chan, are you okay?
-<0308> \{古河}I-I'm fine...
-<0309> \{ことみ}How was my violin playing?
-<0310> \{古河}Um... how do I describe it...? It has a mysterious quality.
-<0311> \{古河}It's like a fine mixture of glass cracking, blackboard scratching, and forks being drawn across dishes.
-<0312> It's a destructive psychological weapon.
-<0313> \{ことみ}Thank you for the compliments.
-<0314> \{杏}Nobody \shake{0}
-<0315> is complimenting \shake{3}
-<0316> you!!
-<0317> Kyou Fujibayashi revives and shouts that out.
-<0318> But Kotomi is so happy, she doesn't hear it.
-<0319> She touches the body of the violin as if to feel the warmth of the wood.
-<0320> It's like she's been reunited with a friend from a long time ago.
-<0321> \{\m{B}}Are you sure you learned how to play the violin?
-<0322> \{ことみ}Um...
-<0323> She's hesitating again.
-<0324> \{ことみ}Just a bit when I was little...
-<0325> \{合唱部員}I can tell. Your stance was perfect.
-<0326> \{合唱部員}Did you like taking lessons?
-<0327> She nods in response to the question.
-<0328> \{合唱部員}Lucky. I totally hated it.
-<0329> She jokingly smiles as she says that.
-<0330> \{ことみ}Thank you very much. It was very fun.
-<0331> Kotomi neatly holds out the violin and bow.
-<0332> After taking it back, she returns the violin to a case sitting open on the podium.
-<0333> She then turns to Kotomi.
-<0334> \{合唱部員}If you'd like, you can use it for a few days.
-<0335> \{合唱部員}I'll explain the situation to the orchestra club.
-<0336> \{ことみ}But...
-<0337> \{合唱部員}This violin was abandoned for a really long time...
-<0338> \{合唱部員}I think it was waiting for someone to play it.
-<0339> \{合唱部員}I'm sure it wanted to play music one more time, even if it was only for a short while.
-<0340> She says that as she slowly closes the case.
-<0341> I can tell how much she likes violins from the way she moves her hands.
-<0342> She holds out the violin case to Kotomi as if bestowing a magic sword upon her.
-<0343> \{合唱部員}Here you go...
-<0344> And...
-<0345> Kotomi timidly holds out both hands and accepts it.
-<0346> \{ことみ}Thank you...
-<0347> She looks down at the aged case and then looks up again.
-<0348> \{ことみ}Thank you.
-<0349> She smiles happily as if the best thing in the world has happened to her.
-<0350> After returning to the drama club room, Kotomi starts doing maintenance on the violin.
-<0351> Using a piece of cloth Furukawa gave her, she wipes down the violin's exterior.
-<0352> \{\m{B}}Looking at it more closely, it really is beat up...
-<0353> \{ことみ}But it's a very wonderful violin.
-<0354> She says that with a straight face without stopping her hands.
-<0355> Kotomi will borrow the violin until lunchtime on Friday.
-<0356> She was told that she can take it and play it wherever she wants.
-<0357> \{\m{B}}It's a proper violin for beginners...
-<0358> Considering that the previous owner left it behind, it probably isn't worth much.
-<0359> After Kotomi returns it, it'll probably never be played again...
-<0360> I stare at Kotomi's fingers moving happily while thinking that.
-<0361> \{杏}Let's not play it anymore today, all right?
-<0362> \{ことみ}Yeah...
-<0363> \{杏}Phew. That's good.
-<0364> \{\m{B}}Don't make your relief so obvious.
-<0365> \{ことみ}All done.
-<0366> After cleaning the violin, Kotomi turns to the bow.
-<0367> \{ことみ}Um... there it is.
-<0368> She takes something out of the violin case.
-<0369> It's a round, amber-colored thing that's smaller than her palm.
-<0370> \{古河}What's that?
-<0371> \{ことみ}It's rosin.
-<0372> \{ことみ}You have to rub this on the bow hairs for it to make music.
-<0373> \{椋}It's pretty. It's almost transparent...
-<0374> \{古河}It looks like a very expensive bar of soap.
-<0375> With the chunk of rosin in her hand, she slides it across the bow.
-<0376> It makes me realize what a delicate instrument it is.
-<0377> \{ことみ}Nagisa-chan, um...
-<0378> \{古河}Yes? What is it?
-<0379> \{ことみ}Can I leave the violin here until Friday?
-<0380> \{\m{B}}Why? You can take it home and practice as much as you want.
-<0381> \{杏}Do you know what "public nuisance" means?
-<0382> \{\m{B}}I know that phrase doesn't exist in your dictionary.
-<0383> \{杏}"Going easy on you" isn't in there either.
-<0384> \{\m{B}}Please learn both right now, or else my life will be in danger.
-<0385> \{ことみ}Um...
-<0386> \{ことみ}I don't really want to play it at home.
-<0387> \{古河}Then just play it here.
-<0388> \{杏}Club President! Are you sane?!
-<0389> \{古河}Yes.
-<0390> \{古河}The sounds from your violin were kind of familiar, Kotomi-chan.
-<0391> \{\m{B}}Her technique is the same as an infant, so maybe that's why you thought it felt familiar.
-<0392> \{古河}That's not all.
-<0393> She unexpectedly says it outright.
-<0394> \{古河}I was surprised because you played it so suddenly earlier.
-<0395> \{古河}I think I'd be okay as long as I was prepared for it.
-<0396> \{\m{B}}You really can't call what happened earlier "listening to music."
-<0397> \{杏}Still...
-<0398> Kyou is about to say something but is interrupted by Fujibayashi.
-<0399> \{椋}Um... I feel the same way.
-<0400> \{椋}Kotomi chan... you looked so happy back there.
-<0401> \{椋}It makes me think that you loved playing the violin when you were small.
-<0402> \{椋}I wish you'll play exactly how you did back then...
-<0403> Kotomi stops moving her hands and looks at the two of them.
-<0404> \{ことみ}Nagisa-chan, Ryou-chan...
-<0405> \{ことみ}I'll try.
-<0406> \{ことみ}I'll practice a lot...
-<0407> \{古河}Yes. I'm sure you'll become much, much better as you practice.
-<0408> \{椋}I'll be cheering you on too. Let's all three of us work hard.
-<0409> \{ことみ}Nagisa-chan, Ryou-chan. Thank you so, so much.
-<0410> The three girls further strengthen their friendship through the old violin.
-<0411> It's a touching sight to behold.
-<0412> If only I hadn't heard that monstrosity of a tune earlier.
-<0413> \{\m{B}}*Sigh*\r
-<0414> \{杏}Oh, geez.
-<0415> Kyou and I look at each other.
-<0416> \{杏}I'll remember to bring ear plugs next time.
-<0417> \{\m{B}}Considering how that's not stopping you from coming, you're a huge softie.
-<0418> When I say that, she gives a huge, smug grin.
-<0419> \{杏}Not as much as you.
+<0299> เจ้าของห้องดั้งเดิม ซึ่งเป็นเหยื่อเคราะห์ร้ายจากสงคราม กำลังจ้องเขม็งมาที่พวกเรา
+<0300> \{\m{B}}ฮะๆๆ เอ่อ... ขอโทษด้วยนะครับ
+<0301> ฉันรู้ดีว่ามันไม่ใช่ความผิดของฉัน แต่ก็ต้องเอ่ยปากขอโทษไปก่อนอยู่ดี
+<0302> เด็กสาวที่เป็นคนให้ยืมไวโอลินทำตัวไม่ถูกว่าจะตอบสนองยังไงดี
+<0303> \{合唱部員}ขอโทษด้วยนะคะ พอดีมันยังไม่ได้ตั้งสายให้ถูกต้องน่ะค่ะ...
+<0304> \{\m{B}}ผมว่าปัญหามันไม่ได้อยู่ที่ตรงนั้นหรอกครับ
+<0305> \{合唱部員}จริง ๆ ฉันก็อยากจะเปลี่ยนสายใหม่ให้อยู่ด้วยเหมือนกันค่ะ...
+<0306> \{\m{B}}ผมว่าสิ่งที่ต้องเปลี่ยนให้ไวที่สุดน่าจะเป็นคนเล่นมากกว่านะครับ
+<0307> \{椋}นางิสะจัง เป็นอะไรรึเปล่าจ๊ะ?
+<0308> \{古河}ม-ไม่เป็นไรค่ะ...
+<0309> \{ことみ}การเล่นไวโอลินของฉันเป็นยังไงบ้างเหรอจ๊ะ?
+<0310> \{古河}เอ่อคือ... จะพูดยังไงดีล่ะคะ...? มันมีเอกลักษณ์อันลึกลับซ่อนอยู่น่ะค่ะ
+<0311> \{古河}เหมือนกับส่วนผสมที่ลงตัวระหว่างแก้วแตก กระดานดำโดนขูด แล้วก็ส้อมครูดกับจานน่ะค่ะ
+<0312> นั่นมันอาวุธทำลายล้างทางจิตวิทยาชัด ๆ
+<0313> \{ことみ}ขอบคุณสำหรับคำชมนะจ๊ะ
+<0314> \{杏}ไม่มีใคร \shake{0}
+<0315> เขาชมเธอสักหน่อย \shake{3}
+<0316> ย่ะ!!
+<0317> ฟูจิบายาชิ เคียว ฟื้นคืนชีพขึ้นมาแล้วตะโกนลั่นห้อง
+<0318> แต่โคโตมิมีความสุขมากจนไม่ได้ยินคำพูดนั้นเลยสักนิด
+<0319> เธอลูบคลำตัวบอดี้ของไวโอลินราวกับจะสัมผัสถึงไออุ่นของเนื้อไม้
+<0320> ดูเหมือนกับคนที่ได้กลับมาพบกับเพื่อนเก่าแก่ที่พลัดพรากจากกันไปนาน
+<0321> \{\m{B}}นี่เธอแน่ใจนะว่าเคยเรียนวิธีเล่นไวโอลินมาน่ะ?
+<0322> \{ことみ}เอ่อคือ...
+<0323> เธอเริ่มลังเลอีกครั้ง
+<0324> \{ことみ}เคยเรียนแค่นิดหน่อยตอนเด็ก ๆ น่ะจ้ะ...
+<0325> \{合唱部員}ฉันพอมองออกอยู่นะคะ ท่าทางการจับของเธอน่ะเป๊ะมากเลย
+<0326> \{合唱部員}ตอนนั้นชอบเรียนดนตรีเหรอคะ?
+<0327> เธอพยักหน้ารับคำถามนั้นอย่างว่าง่าย
+<0328> \{合唱部員}โชคดีจังนะ ฉันน่ะเกลียดการเรียนดนตรีสุด ๆ ไปเลยล่ะ
+<0329> เธอพูดติดตลกพลางส่งยิ้มให้
+<0330> \{ことみ}ขอบคุณมากจริง ๆ นะคะ สนุกมากเลยค่ะ
+<0331> โคโตมิยื่นไวโอลินและคันชักส่งคืนให้อย่างเรียบร้อย
+<0332> หลังจากรับคืนมา เธอก็เก็บไวโอลินลงในกล่องที่เปิดอ้าอยู่บนแท่นยืน
+<0333> จากนั้นเธอก็หันกลับมาหาโคโตมิ
+<0334> \{合唱部員}ถ้าเธออยากเล่น จะยืมไปใช้สักสองสามวันก็ได้นะคะ
+<0335> \{合唱部員}เดี๋ยวฉันจะช่วยอธิบายเรื่องนี้กับชมรมออร์เคสตราให้เองค่ะ
+<0336> \{ことみ}แต่ว่า...
+<0337> \{合唱部員}ไวโอลินตัวนี้ถูกทิ้งไว้คนเดียวมานานมากแล้วล่ะค่ะ...
+<0338> \{合唱部員}ฉันคิดว่ามันคงกำลังรอคอยให้ใครสักคนมาเล่นมันอยู่เหมือนกัน
+<0339> \{合唱部員}มันคงอยากจะบรรเลงบทเพลงอีกสักครั้ง แม้ว่าจะเป็นเพียงแค่ช่วงเวลาสั้น ๆ ก็ตามค่ะ
+<0340> เธอพูดพลางค่อย ๆ ปิดฝากล่องลงอย่างนุ่มนวล
+<0341> ฉันพอมองออกเลยจากท่าทางการขยับมือของเธอ ว่าเธอรักไวโอลินมากขนาดไหน
+<0342> เธอยื่นกล่องไวโอลินส่งมาให้โคโตมิ ราวกับกำลังมอบดาบวิเศษให้
+<0343> \{合唱部員}รับไปสิคะ...
+<0344> และแล้ว...
+<0345> โคโตมิก็ค่อย ๆ ยื่นสองมือออกไปรับมันมาอย่างกล้า ๆ กลัว ๆ
+<0346> \{ことみ}ขอบคุณนะคะ...
+<0347> เธอก้มมองกล่องเก่าคร่ำครึในมือแล้วเงยหน้าขึ้นมาอีกครั้ง
+<0348> \{ことみ}ขอบคุณมากจริง ๆ ค่ะ
+<0349> เธอแย้มยิ้มออกมาอย่างมีความสุข ราวกับว่าสิ่งที่ดีที่สุดในโลกได้เกิดขึ้นกับเธอแล้ว
+<0350> หลังจากกลับมาที่ห้องชมรมการแสดง โคโตมิก็เริ่มลงมือดูแลรักษาไวโอลินทันที
+<0351> เธอใช้เศษผ้าที่ฟุรุคาวะให้มา ค่อย ๆ เช็ดทำความสะอาดผิวด้านนอกของไวโอลินอย่างบรรจง
+<0352> \{\m{B}}พอลองดูใกล้ ๆ แล้ว สภาพมันเยินพิลึกเลยแฮะ...
+<0353> \{ことみ}แต่มันเป็นไวโอลินที่วิเศษมากเลยนะจ๊ะ
+<0354> เธอพูดด้วยสีหน้าจริงจังโดยที่มือยังคงไม่หยุดเช็ด
+<0355> โคโตมิจะยืมไวโอลินตัวนี้ไปจนถึงช่วงพักเที่ยงของวันศุกร์
+<0356> เธอได้รับอนุญาตให้นำมันไปเล่นที่ไหนก็ได้ตามใจชอบ
+<0357> \{\m{B}}มันเป็นไวโอลินสำหรับผู้เริ่มต้นแบบทั่ว ๆ ไปสินะ...
+<0358> เมื่อพิจารณาจากการที่เจ้าของคนก่อนทิ้งมันไว้ มันคงไม่มีมูลค่าอะไรมากมายหรอก
+<0359> หลังจากโคโตมิเอาไปคืนแล้ว มันก็คงไม่มีใครหยิบขึ้นมาเล่นอีกตลอดกาล...
+<0360> ฉันจ้องมองนิ้วมือของโคโตมิที่กำลังขยับไปมาอย่างมีความสุขพลางคิดเรื่องนั้นอยู่ในใจ
+<0361> \{杏}วันนี้อย่าเพิ่งเล่นมันอีกเลยนะ เข้าใจไหม?
+<0362> \{ことみ}จ้ะ...
+<0363> \{杏}เฮ้อ ค่อยโล่งอกหน่อย
+<0364> \{\m{B}}ไม่ต้องแสดงความโล่งอกออกนอกหน้าขนาดนั้นก็ได้น่า
+<0365> \{ことみ}เสร็จเรียบร้อยแล้วจ้ะ
+<0366> หลังจากทำความสะอาดตัวไวโอลินเสร็จ โคโตมิก็หันมาจัดการกับคันชักต่อ
+<0367> \{ことみ}เอ่อคือ... อยู่นี่ไง
+<0368> เธอหยิบอะไรบางอย่างออกมาจากกล่องไวโอลิน
+<0369> มันเป็นก้อนกลม ๆ สีอำพันขนาดเล็กกว่าฝ่ามือของเธอ
+<0370> \{古河}นั่นคืออะไรเหรอคะ?
+<0371> \{ことみ}ยางสนจ้ะ
+<0372> \{ことみ}ต้องเอาเจ้านี่ถูกับขนหางม้าของคันชัก มันถึงจะมีเสียงเพลงออกมาได้น่ะจ้ะ
+<0373> \{椋}สวยจังเลยนะคะ เกือบจะโปร่งแสงเลยด้วยซ้ำ...
+<0374> \{古河}ดูเหมือนก้อนสบู่ราคาแพงมากเลยนะคะ
+<0375> เธอถือก้อนยางสนไว้ในมือแล้วค่อย ๆ รูดมันไปตามคันชักอย่างช้า ๆ
+<0376> มันทำให้ฉันตระหนักได้เลยว่าไวโอลินเป็นเครื่องดนตรีที่บอบบางและประณีตขนาดไหน
+<0377> \{ことみ}นางิสะจัง เอ่อคือว่า...
+<0378> \{古河}คะ? มีอะไรเหรอคะ?
+<0379> \{ことみ}ฉันขอฝากไวโอลินไว้ที่นี่จนถึงวันศุกร์ได้ไหมจ๊ะ?
+<0380> \{\m{B}}ทำไมล่ะ? เอากลับไปซ้อมที่บ้านให้หนำใจไม่ดีกว่าเรอะ?
+<0381> \{杏}นายรู้จักคำว่า "สร้างความเดือดร้อนให้ชาวบ้าน" ไหมยะ?
+<0382> \{\m{B}}ฉันรู้แค่ว่าคำนั้นมันไม่มีอยู่ในพจนานุกรมของเธอหรอกน่า
+<0383> \{杏}คำว่า "ปรานีปราศรัยกับนาย" ก็ไม่มีอยู่ในนั้นเหมือนกันย่ะ
+<0384> \{\m{B}}ช่วยรีบเรียนรู้ทั้งสองคำนั้นเดี๋ยวนี้เลยนะเฟ้ย ไม่งั้นชีวิตฉันได้ตกอยู่ในอันตรายแน่
+<0385> \{ことみ}เอ่อคือว่า...
+<0386> \{ことみ}ฉันไม่อยากเล่นมันที่บ้านเท่าไรน่ะจ้ะ
+<0387> \{古河}ถ้าอย่างนั้นก็เล่นที่นี่ได้เลยค่ะ
+<0388> \{杏}ท่านประธานชมรม! สติดียังอยู่หรือเปล่ายะ?!
+<0389> \{古河}ค่ะ อยู่ดีค่ะ
+<0390> \{古河}เสียงจากไวโอลินของโคโตมิจัง มันให้ความรู้สึกคุ้นเคยอย่างน่าประหลาดน่ะค่ะ
+<0391> \{\m{B}}ฝีมือเธอเทียบเท่ากับเด็กทารก เธอถึงได้รู้สึกคุ้นเคยเหมือนตอนตัวเองเป็นเด็กไงล่ะ
+<0392> \{古河}ไม่ใช่แค่นั้นหรอกค่ะ
+<0393> เธอพูดออกมาอย่างตรงไปตรงมาอย่างไม่น่าเชื่อ
+<0394> \{古河}เมื่อกี้ฉันแค่ตกใจเพราะจู่ ๆ โคโตมิจังก็เล่นขึ้นมากะทันหันน่ะค่ะ
+<0395> \{古河}ฉันคิดว่าถ้าเตรียมใจไว้ก่อนล่ะก็ ฉันคงไม่เป็นไรหรอกค่ะ
+<0396> \{\m{B}}ไอ้ที่เกิดขึ้นเมื่อกี้นี้ มันไม่คู่ควรจะเรียกว่า "การฟังดนตรี" สักนิดเลยนะ
+<0397> \{杏}ถึงอย่างนั้นก็เถอะ...
+<0398> เคียวกำลังจะเอ่ยปากพูดอะไรบางอย่าง แต่ก็โดนฟูจิบายาชิพูดแทรกขึ้นมา
+<0399> \{椋}เอ่อคือ... หนูก็รู้สึกแบบเดียวกับนางิสะจังเหมือนกันค่ะ
+<0400> \{椋}โคโตมิจัง... เมื่อกี้เธอดูมีความสุขมากจริง ๆ นะจ๊ะ
+<0401> \{椋}มันทำให้ฉันคิดว่า ตอนเด็ก ๆ เธอคงจะชอบเล่นไวโอลินมากจริง ๆ
+<0402> \{椋}ฉันอยากให้เธอลองเล่นแบบเดียวกับที่เคยเล่นในตอนนั้นดูจ้ะ...
+<0403> โคโตมิหยุดมือที่กำลังขยับแล้วเงยหน้ามองดูทั้งสองคน
+<0404> \{ことみ}นางิสะจัง เรียวจัง...
+<0405> \{ことみ}ฉันจะพยายามนะจ๊ะ
+<0406> \{ことみ}ฉันจะซ้อมให้เยอะ ๆ เลย...
+<0407> \{古河}ค่ะ ฉันมั่นใจว่ายิ่งซ้อม เธอก็จะยิ่งเล่นเก่งขึ้นมาก ๆ แน่นอนค่ะ
+<0408> \{椋}ฉันเองก็จะคอยเป็นกำลังใจให้ด้วยนะคะ พวกเราทั้งสามคนมาพยายามด้วยกันนะ
+<0409> \{ことみ}นางิสะจัง เรียวจัง ขอบพระคุณมาก ๆ จริง ๆ เลยนะจ๊ะ
+<0410> เด็กสาวทั้งสามคนยิ่งกระชับมิตรภาพให้แน่นแฟ้นยิ่งขึ้นผ่านไวโอลินตัวเก่า
+<0411> ช่างเป็นภาพที่น่าประทับใจจริง ๆ
+<0412> ถ้าหากว่าเมื่อกี้ฉันไม่ได้ยินท่วงทำนองมหาประลัยนั่นเข้าซะก่อนล่ะก็นะ
+<0413> \{\m{B}}*เฮ้อ*\r
+<0414> \{杏}ให้ตายสิ
+<0415> ฉันกับเคียวหันมาสบตากัน
+<0416> \{杏}คราวหน้าฉันต้องจำไว้เลยว่าจะพกที่อุดหูมาด้วย
+<0417> \{\m{B}}ขนาดรู้แบบนั้นแล้วยังไม่คิดจะเลิกมาเนี่ย เธอนี่ใจอ่อนจริง ๆ เลยนะ
+<0418> พอฉันทักแบบนั้น เธอก็แสยะยิ้มกริ่มอย่างภาคภูมิใจ
+<0419> \{杏}ยังไม่เท่าครึ่งของนายหรอกย่ะ
 <0420> \{\m{B}}...
