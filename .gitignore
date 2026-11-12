@@ -32,6 +32,7 @@ __pycache__/
 Dsound-dll/*.obj
 Dsound-dll/*.exp
 Dsound-dll/*.lib
+/Images/
 
 # Local full-tree snapshots - git history already serves this purpose
 /BackUp/
