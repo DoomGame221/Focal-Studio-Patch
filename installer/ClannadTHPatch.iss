@@ -1,5 +1,5 @@
 ; =====================================================================
-;  Clannad Thai Patch V10.5 - Inno Setup Installer Script
+;  Clannad Thai Patch V10.6 - Inno Setup Installer Script
 ;  (เวอร์ชันภาษาไทยเต็มรูปแบบ พร้อมหน้าข้อตกลงก่อนติดตั้ง และภาพประกอบ)
 ; =====================================================================
 ;  วิธีใช้:
@@ -19,7 +19,7 @@
 ; =====================================================================
 
 #define MyAppName "Clannad Thai Patch"
-#define MyAppVersion "10.5"
+#define MyAppVersion "10.6"
 #define MyAppPublisher "Focal Studio"
 #define MyAppAuthor "Focalors Tsubasa"
 #define SteamAppID "324160"
@@ -32,9 +32,9 @@ AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 AppCopyright=Copyright (C) 2026 {#MyAppPublisher} - {#MyAppAuthor}
 ; Windows shows this on the setup .exe's Properties > Details tab. It needs the
-; four-part x.x.x.x form, which MyAppVersion ("10.5") is not, so it is spelled out.
-VersionInfoVersion=10.5.0.0
-VersionInfoProductVersion=10.5.0.0
+; four-part x.x.x.x form, which MyAppVersion ("10.6") is not, so it is spelled out.
+VersionInfoVersion=10.6.0.0
+VersionInfoProductVersion=10.6.0.0
 VersionInfoProductName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription={#MyAppName} V{#MyAppVersion} Setup
