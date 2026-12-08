@@ -4,11 +4,17 @@
 //! vector font shaping, Thai PUA Gaiji 2-byte encoding, and translation extraction/injection.
 
 pub mod archive;
+pub mod bytecode;
 pub mod compiler;
 pub mod font;
+pub mod g00;
+pub mod game_rules;
 pub mod pipeline;
 pub mod pua;
+pub mod resource_audit;
+pub mod scene_tools;
 pub mod translation;
+pub mod ui;
 
 pub use pipeline::{
     compile_all_to_archive, compile_all_to_dir, compile_scenario_with_translation,
@@ -46,18 +52,18 @@ pub use archive::{
 
 pub use font::{
     build_cmap_format12_subtable, build_cmap_format4_subtable, build_complete_cmap, build_name_table,
-    calc_table_checksum, compose_cluster_glyph, draw_subglyph_contours, encode_simple_glyph,
-    find_smart_mapping_path, is_upper_mark_gid, patch_font_file, patch_name_table_family,
-    scan_base_fonts, scan_thai_fonts, ComposedGlyph, ContourCollector, DiscoveredBaseFont,
-    DiscoveredFont, FontError, FontPatcher, GlyphPoint, ASCENDER_CONSONANTS, CUT_BASE_CONSONANTS,
-    MAX_GLYPH_ASCENT, ON_CURVE_POINT, REPEAT_FLAG, SfntFont, TableRecord, THAI_UPPER_MARKS,
-    UNIFORM_ADVANCE_WIDTH, X_IS_SAME_OR_POSITIVE_X_SHORT, X_SHORT_VECTOR,
-    Y_IS_SAME_OR_POSITIVE_Y_SHORT, Y_SHORT_VECTOR,
+    calc_table_checksum, calibrate_scale, compose_cluster_glyph, compose_single_unicode_glyph,
+    draw_subglyph_contours, encode_simple_glyph, find_smart_mapping_path, is_upper_mark_gid,
+    patch_font_file, patch_name_table_family, scan_base_fonts, scan_thai_fonts, ComposedGlyph,
+    ContourCollector, DiscoveredBaseFont, DiscoveredFont, FontError, FontPatcher, GlyphPoint,
+    PatchedFontOutput, ASCENDER_CONSONANTS, CUT_BASE_CONSONANTS, MAX_GLYPH_ASCENT, ON_CURVE_POINT,
+    REPEAT_FLAG, SfntFont, TableRecord, THAI_UPPER_MARKS, UNIFORM_ADVANCE_WIDTH,
+    X_IS_SAME_OR_POSITIVE_X_SHORT, X_SHORT_VECTOR, Y_IS_SAME_OR_POSITIVE_Y_SHORT, Y_SHORT_VECTOR,
 };
 
 pub use pua::{
     decompose_sara_am, decode_gaiji_to_text, encode_text_to_gaiji, gaiji_to_pua, pua_code_to_gaiji,
-    pua_to_gaiji, segment_thai_clusters, ThaiCluster, ThaiPuaMapper, PUA_END, PUA_START,
+    pua_to_gaiji, segment_thai_clusters, ThaiCluster, ThaiPuaMapper, PUA_END, PUA_MAX, PUA_START,
 };
 
 pub use translation::{

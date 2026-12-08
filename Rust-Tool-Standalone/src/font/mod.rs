@@ -15,13 +15,15 @@ pub use builder::{
 };
 
 pub use composer::{
-    compose_cluster_glyph, draw_subglyph_contours, encode_simple_glyph, is_upper_mark_gid,
-    ComposedGlyph, ContourCollector, GlyphPoint, ASCENDER_CONSONANTS, CUT_BASE_CONSONANTS,
-    MAX_GLYPH_ASCENT, ON_CURVE_POINT, REPEAT_FLAG, THAI_UPPER_MARKS, UNIFORM_ADVANCE_WIDTH,
-    X_IS_SAME_OR_POSITIVE_X_SHORT, X_SHORT_VECTOR, Y_IS_SAME_OR_POSITIVE_Y_SHORT, Y_SHORT_VECTOR,
+    calibrate_scale, compose_cluster_glyph, compose_single_unicode_glyph, draw_subglyph_contours,
+    encode_simple_glyph, is_upper_mark_gid, ComposedGlyph, ContourCollector, GlyphPoint,
+    ASCENDER_CONSONANTS, CUT_BASE_CONSONANTS, MAX_GLYPH_ASCENT, ON_CURVE_POINT, REPEAT_FLAG,
+    THAI_UPPER_MARKS, UNIFORM_ADVANCE_WIDTH, X_IS_SAME_OR_POSITIVE_X_SHORT, X_SHORT_VECTOR,
+    Y_IS_SAME_OR_POSITIVE_Y_SHORT, Y_SHORT_VECTOR,
 };
 
 pub use patcher::{
-    find_smart_mapping_path, patch_font_file, scan_base_fonts, scan_thai_fonts, DiscoveredBaseFont,
-    DiscoveredFont, FontError, FontPatcher,
+    find_smart_mapping_path, patch_font_file, scan_base_fonts, scan_thai_fonts,
+    select_base_font_interactive, select_thai_font_interactive, update_font_interactive,
+    DiscoveredBaseFont, DiscoveredFont, FontError, FontPatcher, PatchedFontOutput,
 };

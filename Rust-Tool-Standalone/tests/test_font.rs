@@ -19,10 +19,10 @@
 
 use clannad_tool_standalone::font::{
     build_cmap_format12_subtable, build_cmap_format4_subtable, build_complete_cmap,
-    build_name_table, calc_table_checksum, compose_cluster_glyph, encode_simple_glyph,
-    patch_name_table_family, ContourCollector, FontPatcher, GlyphPoint,
-    SfntFont, ASCENDER_CONSONANTS, CUT_BASE_CONSONANTS, MAX_GLYPH_ASCENT,
-    UNIFORM_ADVANCE_WIDTH,
+    build_name_table, calc_table_checksum, calibrate_scale, compose_cluster_glyph,
+    compose_single_unicode_glyph, encode_simple_glyph, patch_name_table_family, scan_thai_fonts,
+    ContourCollector, FontPatcher, GlyphPoint, SfntFont, ASCENDER_CONSONANTS,
+    CUT_BASE_CONSONANTS, MAX_GLYPH_ASCENT, UNIFORM_ADVANCE_WIDTH,
 };
 use clannad_tool_standalone::pua::{ThaiPuaMapper, PUA_START};
 use std::collections::BTreeMap;
@@ -65,6 +65,8 @@ fn load_test_base_font() -> Option<Vec<u8>> {
 fn load_test_thai_font() -> Option<Vec<u8>> {
     let root = get_project_root();
     let candidates = [
+        root.join("Fonts").join("FukoFont-Regular.ttf"),
+        root.join("Fonts").join("FukoFont-Bold.ttf"),
         root.join("Build-Font").join("NotoSansThai-Medium.ttf"),
         root.join("NotoSansThai-Medium.ttf"),
     ];
@@ -241,7 +243,7 @@ fn tier2_test_ascender_consonants_inventory() {
     assert_eq!(ASCENDER_CONSONANTS, &['ป', 'ฝ', 'ฟ', 'ฬ']);
     assert_eq!(CUT_BASE_CONSONANTS, &['ญ', 'ฐ']);
     assert_eq!(UNIFORM_ADVANCE_WIDTH, 667);
-    assert_eq!(MAX_GLYPH_ASCENT, 1140);
+    assert_eq!(MAX_GLYPH_ASCENT, 1350);
 }
 
 #[test]
@@ -249,14 +251,15 @@ fn tier2_test_vector_shaping_ascender_clusters() {
     if let (Some(base_data), Some(thai_data)) = (load_test_base_font(), load_test_thai_font()) {
         let thai_face = Face::parse(&thai_data, 0).expect("Parse thai font");
         let base_face = Face::parse(&base_data, 0).expect("Parse base font");
+        let cal = calibrate_scale(&thai_face);
 
         let ascender_clusters = ["ปี่", "ปี้", "ฝี่", "ฟี่", "ฬี่"];
         for cl in &ascender_clusters {
-            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), 1.0);
+            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), cal);
             assert!(composed.is_some(), "Shaping cluster '{cl}' failed");
             let comp = composed.unwrap();
-            assert_eq!(comp.advance_width, UNIFORM_ADVANCE_WIDTH);
-            assert!(comp.y_max <= MAX_GLYPH_ASCENT, "yMax {} exceeds max ascent 1140 for '{cl}'", comp.y_max);
+            assert!(comp.advance_width > 0 && comp.advance_width <= 1600);
+            assert!(comp.y_max <= MAX_GLYPH_ASCENT, "yMax {} exceeds max ascent {MAX_GLYPH_ASCENT} for '{cl}'", comp.y_max);
             assert!(!comp.raw_glyf_data.is_empty());
         }
     }
@@ -267,13 +270,14 @@ fn tier2_test_vector_shaping_cut_base_clusters() {
     if let (Some(base_data), Some(thai_data)) = (load_test_base_font(), load_test_thai_font()) {
         let thai_face = Face::parse(&thai_data, 0).expect("Parse thai font");
         let base_face = Face::parse(&base_data, 0).expect("Parse base font");
+        let cal = calibrate_scale(&thai_face);
 
         let cut_base_clusters = ["ญุ", "ญู", "ฐุ", "ฐู"];
         for cl in &cut_base_clusters {
-            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), 1.0);
+            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), cal);
             assert!(composed.is_some(), "Shaping cut-base cluster '{cl}' failed");
             let comp = composed.unwrap();
-            assert_eq!(comp.advance_width, UNIFORM_ADVANCE_WIDTH);
+            assert!(comp.advance_width > 0 && comp.advance_width <= 1600);
             assert!(!comp.raw_glyf_data.is_empty());
         }
     }
@@ -284,10 +288,11 @@ fn tier2_test_double_stacked_tone_marks_height_clamping() {
     if let (Some(base_data), Some(thai_data)) = (load_test_base_font(), load_test_thai_font()) {
         let thai_face = Face::parse(&thai_data, 0).expect("Parse thai font");
         let base_face = Face::parse(&base_data, 0).expect("Parse base font");
+        let cal = calibrate_scale(&thai_face);
 
         let stacked_clusters = ["กิ่", "กิ้", "กั้", "ดื่ม", "ขึ้น", "หนึ่ง", "น้ํ"];
         for cl in &stacked_clusters {
-            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), 1.0);
+            let composed = compose_cluster_glyph(cl, &thai_face, &thai_data, base_face.units_per_em(), cal);
             assert!(composed.is_some(), "Shaping stacked cluster '{cl}' failed");
             let comp = composed.unwrap();
             assert!(
@@ -328,10 +333,9 @@ fn tier3_test_font_patcher_initialization_and_table_assembly() {
         let face = Face::parse(&patched_font_bytes, 0).expect("Parse patched TTF font");
         let orig_face = Face::parse(&base_data, 0).expect("Parse base TTF font");
 
-        assert_eq!(
-            face.number_of_glyphs(),
-            orig_face.number_of_glyphs() + (test_clusters.len() as u16),
-            "Number of glyphs must increase exactly by injected cluster count"
+        assert!(
+            face.number_of_glyphs() >= orig_face.number_of_glyphs() + (test_clusters.len() as u16),
+            "Number of glyphs must increase by at least injected cluster count"
         );
 
         // Verify PUA codepoint lookups in patched cmap
@@ -341,7 +345,40 @@ fn tier3_test_font_patcher_initialization_and_table_assembly() {
             assert!(gid.is_some(), "PUA codepoint {cp:#X} must map to valid GlyphId");
             assert!(gid.unwrap().0 >= orig_face.number_of_glyphs());
         }
+
+        // Verify ASCII & symbol overrides come from newly appended GIDs
+        for ch in ['G', 'i', 'r', 'l', '…'] {
+            let gid = face.glyph_index(ch).expect("ASCII/symbol gid");
+            assert!(gid.0 >= orig_face.number_of_glyphs(), "'{ch}' should override base GID");
+        }
     }
+}
+
+#[test]
+fn tier3_test_fukofont_regular_priority_and_proportional_metrics() {
+    let root = get_project_root();
+    let fuko_reg = root.join("Fonts").join("FukoFont-Regular.ttf");
+    if !fuko_reg.is_file() {
+        return;
+    }
+    let discovered = scan_thai_fonts(&root);
+    assert!(!discovered.is_empty());
+    assert_eq!(
+        discovered[0].path.file_name().and_then(|n| n.to_str()),
+        Some("FukoFont-Regular.ttf"),
+        "expected FukoFont-Regular.ttf #1, got {:?}",
+        discovered[0].path
+    );
+    let thai_bytes = std::fs::read(&fuko_reg).unwrap();
+    let thai_face = Face::parse(&thai_bytes, 0).unwrap();
+    let cal = calibrate_scale(&thai_face);
+    let g_lv = compose_cluster_glyph("เ", &thai_face, &thai_bytes, 1000, cal).unwrap();
+    let g_ko = compose_cluster_glyph("ก", &thai_face, &thai_bytes, 1000, cal).unwrap();
+    let g_pa = compose_cluster_glyph("พา", &thai_face, &thai_bytes, 1000, cal).unwrap();
+    assert!(g_lv.advance_width < g_ko.advance_width);
+    assert!(g_ko.advance_width < g_pa.advance_width);
+    let g_dot = compose_single_unicode_glyph('．', &thai_face, 1000, cal).unwrap();
+    assert!(g_dot.advance_width < 450);
 }
 
 // ============================================================================

@@ -1,9 +1,14 @@
+#ifndef NOMINMAX
+#define NOMINMAX
+#endif
 #include <windows.h>
 #include <shlwapi.h>
 #include <stdio.h>
+#include <stdint.h>
 #include <string>
 #include <vector>
 #include <map>
+#include <tuple>
 #include <utility>
 #include <algorithm>
 #include <set>
@@ -149,6 +154,7 @@ void* InstallInlineHook(void* targetFunc, void* detourFunc, size_t patchSize) {
     intptr_t jmpToDetourOffset = (intptr_t)detourFunc - ((intptr_t)targetFunc + 5);
     *(int*)(targetBytes + 1) = (int)jmpToDetourOffset;
     VirtualProtect(targetFunc, patchSize, oldProtect, &oldProtect);
+    FlushInstructionCache(GetCurrentProcess(), targetFunc, patchSize);
 
     // Save metadata
     HookInfo info = { targetFunc, detourFunc, trampoline, patchSize };
@@ -220,23 +226,18 @@ void LogAlways(const std::wstring& msg) {
     OutputDebugStringW(line.c_str());
 }
 
-// Font handle cache, keyed by (face name, height) - mirrors the reference
-// decompiles' FUN_1001cee0 (lookup) / FUN_1001cf90 (store) pair, which both the
-// Italian and Vietnamese dsound.dll builds use around their font-substitution
-// call. Without this, every single GetTextMetricsA call (extremely frequent -
-// routine Win32 layout code calls this constantly) and every PUA-range
-// GetGlyphOutlineA call (once per Thai character rendered) was calling
-// CreateFontIndirectW to make a BRAND NEW HFONT and never releasing the
-// previous one - an unbounded GDI handle leak. Windows caps a process at 10,000
-// GDI handles by default; once a long play session leaks past that ceiling,
-// EVERY module in the process (including RealLiveSteam.dll) silently fails to
-// create any further GDI objects, which is a very plausible root cause for
-// dangopedia/achievements becoming unresponsive only after playing for a while
-// rather than immediately on launch.
-std::map<std::pair<std::wstring, int>, HFONT> g_FontCache;
+// Font handle cache, keyed by (face name, height, weight, italic, quality)
+// so bold/italic/quality variants never collide while preventing GDI handle leaks.
+std::map<std::tuple<std::wstring, int, LONG, BYTE, BYTE>, HFONT> g_FontCache;
 
 HFONT GetOrCreateCachedFont(const std::wstring& faceName, const LOGFONTW& templateLf) {
-    auto key = std::make_pair(faceName, (int)templateLf.lfHeight);
+    auto key = std::make_tuple(
+        faceName,
+        (int)templateLf.lfHeight,
+        templateLf.lfWeight,
+        templateLf.lfItalic,
+        templateLf.lfQuality
+    );
     auto it = g_FontCache.find(key);
     if (it != g_FontCache.end()) {
         return it->second;
@@ -251,80 +252,44 @@ HFONT GetOrCreateCachedFont(const std::wstring& faceName, const LOGFONTW& templa
     return h;
 }
 
-// Helper function to dynamically swap active font in HDC to the custom translation font
-void ApplyCustomFont(HDC hdc) {
+// Helper function to dynamically swap active font in HDC to the custom translation font.
+// Returns the previous HFONT if a swap occurred (caller must restore it via SelectObject), or nullptr.
+HFONT ApplyCustomFont(HDC hdc) {
     HFONT currentFont = (HFONT)GetCurrentObject(hdc, OBJ_FONT);
     if (currentFont) {
         LOGFONTW lf;
         GetObjectW(currentFont, sizeof(LOGFONTW), &lf);
-        // Same early-out as the reference: if this HDC's font is already our
-        // target font, there's nothing to do - skip the cache lookup entirely.
         if (_wcsicmp(lf.lfFaceName, g_FontName.c_str()) == 0) {
-            return;
+            return nullptr;
         }
         HFONT hNewFont = GetOrCreateCachedFont(g_FontName, lf);
         if (hNewFont) {
-            SelectObject(hdc, hNewFont);
+            return (HFONT)SelectObject(hdc, hNewFont);
         }
     }
+    return nullptr;
 }
 
-// Same as ApplyCustomFont, but only substitutes when g_TargetFontNames is
-// configured AND the HDC's CURRENTLY selected font matches an entry in it -
-// otherwise it's a no-op and the caller's own font is left completely alone.
-// If g_TargetFontNames is empty (the default/unconfigured state), this falls
-// back to the old unconditional ApplyCustomFont() behavior so nothing changes
-// unless deliberately opted in.
-//
-// Reference comparison: neither the Italian nor the Vietnamese decompiled
-// dsound.dll blanket-substitutes fonts anywhere - both rely entirely on
-// AddFontResourceExW + patching the engine's own internal font-name buffer so
-// CreateFontIndirectW naturally resolves to their custom font by name, and
-// touch nothing else. This project's ApplyCustomFont() (called unconditionally
-// from DetourGetTextMetricsA below) is the most likely of our two remaining
-// substitution points to be hijacking fonts process-wide (broader trigger than
-// GetGlyphOutlineA, which is already gated to PUA-range characters only), since
-// GetTextMetricsA is routinely called by ordinary Win32 layout code for almost
-// any window - including RealLiveSteam.dll's own dangopedia/achievements UI.
-// Return value: true if this call actually swapped hdc's selected font to our
-// Thai-capable g_FontName (either because it matched g_TargetFontNames, or
-// because g_TargetFontNames is unconfigured and we fell back to blanket
-// substitution). false means hdc's font was left completely alone - callers
-// (e.g. DetourGetTextMetricsA) MUST use this to scope any metric adjustments
-// (like the tmAveCharWidth spacing compensation) to only the substituted
-// font, instead of applying them to every window in the process. Confirmed
-// against the Vietnamese reference (FUN_1001d4b0/FUN_1001d090): it never
-// applies any width scaling regardless of match, so any such adjustment on
-// our side must be strictly narrower than "every GetTextMetricsA call" or it
-// silently corrupts hit-testing/layout metrics for unrelated engine UI (this
-// is the confirmed root cause of Dangopedia/Achievements clicks not
-// registering - see 2026-07-16 investigation).
-bool ApplyCustomFontIfTargeted(HDC hdc) {
+bool ApplyCustomFontIfTargeted(HDC hdc, HFONT* outOldFont = nullptr) {
+    if (outOldFont) *outOldFont = nullptr;
     HFONT currentFont = (HFONT)GetCurrentObject(hdc, OBJ_FONT);
     if (!currentFont) return false;
     LOGFONTW lf;
     GetObjectW(currentFont, sizeof(LOGFONTW), &lf);
 
-    // Same early-out as ApplyCustomFont: nothing to do if already correct.
-    // Note this counts as "substituted" for the caller's purposes - the HDC's
-    // font IS our target font, whether we just set it or it already was.
     if (_wcsicmp(lf.lfFaceName, g_FontName.c_str()) == 0) {
         return true;
     }
 
     if (g_TargetFontNames.empty()) {
-        // Unconfigured: preserve the exact prior behavior (always substitute),
-        // now going through the cache instead of leaking a fresh HFONT.
         HFONT hNewFont = GetOrCreateCachedFont(g_FontName, lf);
-        if (hNewFont) SelectObject(hdc, hNewFont);
+        if (hNewFont) {
+            HFONT prev = (HFONT)SelectObject(hdc, hNewFont);
+            if (outOldFont) *outOldFont = prev;
+        }
         return hNewFont != nullptr;
     }
 
-    // Diagnostic: log every DISTINCT face name seen selected in an HDC that
-    // reaches GetTextMetricsA, exactly once each - same idea as the
-    // DetourCreateFontA logging, but this catches fonts created via
-    // CreateFontIndirectW/CreateFontW too (anything already selected into the
-    // DC), which the CreateFontA-only log can miss entirely.
     std::wstring currentName = lf.lfFaceName;
     if (!currentName.empty() && g_SeenMetricsFontNames.insert(currentName).second) {
         Log(L"ApplyCustomFontIfTargeted: HDC's current font is \"" + currentName + L"\"");
@@ -333,11 +298,13 @@ bool ApplyCustomFontIfTargeted(HDC hdc) {
     for (const auto& target : g_TargetFontNames) {
         if (_wcsicmp(currentName.c_str(), target.c_str()) == 0) {
             HFONT hNewFont = GetOrCreateCachedFont(g_FontName, lf);
-            if (hNewFont) SelectObject(hdc, hNewFont);
+            if (hNewFont) {
+                HFONT prev = (HFONT)SelectObject(hdc, hNewFont);
+                if (outOldFont) *outOldFont = prev;
+            }
             return hNewFont != nullptr;
         }
     }
-    // No match: leave hdc's font exactly as the caller set it.
     return false;
 }
 
@@ -522,7 +489,7 @@ std::wstring Utf8ToWide(const std::string& s) {
 // shape of this file (see Rust-Tool's own writer), so a full JSON library
 // dependency isn't worth it for one flat string->string table.
 void LoadPuaToThaiMap() {
-    std::wstring path = L".\\thai_pua_mapping.json";
+    std::wstring path = (g_DllDir.empty() ? L"." : g_DllDir) + L"\\thai_pua_mapping.json";
     FILE* f = nullptr;
     if (_wfopen_s(&f, path.c_str(), L"rb") != 0 || !f) {
         Log(L"LoadPuaToThaiMap: FAILED to open " + path + L" - caption text with Thai will show as tofu");
@@ -666,23 +633,23 @@ HFONT WINAPI DetourCreateFontA(
     // engine caches a font handle once at startup and never calls CreateFontA
     // again for later screens, this hook won't catch that case the way the
     // original's memory patch would.
-    int wideLen = MultiByteToWideChar(932, 0, pszFaceName, -1, nullptr, 0);
-    std::wstring faceNameW(wideLen, L'\0');
-    MultiByteToWideChar(932, 0, pszFaceName, -1, &faceNameW[0], wideLen);
-
-    // Diagnostic (harmless, always on): log every DISTINCT face name any part of
-    // the process asks CreateFontA for, exactly once each. Use DebugView to
-    // capture these on a fresh launch - the game's own dialogue font request
-    // (probably something like "MS Gothic"/"MS PGothic" or the original bundled
-    // private font's real internal name) is the one to put in g_TargetFontNames
-    // once identified, to narrow substitution away from everything else
-    // (RealLiveSteam.dll's own UI in particular).
-    if (pszFaceName && pszFaceName[0] != '\0' && g_SeenFontNames.insert(faceNameW).second) {
-        Log(L"DetourCreateFontA: first time seeing requested face name \"" + faceNameW + L"\"");
+    std::wstring faceNameW;
+    if (pszFaceName && pszFaceName[0] != '\0') {
+        int wideLen = MultiByteToWideChar(932, 0, pszFaceName, -1, nullptr, 0);
+        if (wideLen > 0) {
+            faceNameW.resize(wideLen, L'\0');
+            MultiByteToWideChar(932, 0, pszFaceName, -1, &faceNameW[0], wideLen);
+            if (!faceNameW.empty() && faceNameW.back() == L'\0') {
+                faceNameW.pop_back();
+            }
+        }
+        if (!faceNameW.empty() && g_SeenFontNames.insert(faceNameW).second) {
+            Log(L"DetourCreateFontA: first time seeing requested face name \"" + faceNameW + L"\"");
+        }
     }
 
-    LPCWSTR finalFaceName = faceNameW.c_str();
-    if (pszFaceName && strlen(pszFaceName) > 0) {
+    LPCWSTR finalFaceName = faceNameW.empty() ? nullptr : faceNameW.c_str();
+    if (!faceNameW.empty()) {
         if (g_TargetFontNames.empty()) {
             // No allow-list configured: preserve the original blanket-substitution
             // behavior exactly (safe default - nothing changes unless opted in).
@@ -923,6 +890,622 @@ HANDLE WINAPI DetourCreateFileA(
 // The variable/ini key are left in place, unused, in case a future hook
 // (e.g. one that intercepts the actual text-layout call, once found) needs a
 // tunable compression factor - but as of now nothing reads this value.
+// --- True Runtime VWF Engine (Phase 2) ---
+// SiglusEngine_Steam.exe (CLANNAD HD) computes cursor X step for each character in
+// FUN_0057f4b0 AFTER calling FUN_004c6f70 -> GetGlyphOutlineA, reading DAT_00f8d2ec[win]
+// directly. By verifying SiglusEngine's MAT2 identity signature in .data and computing
+// proportional pixel advances from GetGlyphOutlineW's gmCellIncX, we achieve exact
+// Variable Width Font spacing for Thai clusters & spaces without modifying any .text code.
+bool g_EnableVwf = true;
+bool g_EnableNameBoxVwf = true;
+bool g_EnableBacklogVwf = true;
+int g_VwfSpacingAdjust = 0;
+int g_VwfMinAdvance = 6;
+
+static uintptr_t g_ExeBase = 0;
+static const MAT2* g_EngineMat2 = nullptr;
+static bool g_VwfInitDone = false;
+static bool g_VwfVerified = false;
+static bool g_BacklogVwfReady = false;
+
+constexpr uintptr_t RVA_MAT2_IDENTITY        = 0x0023E78C; // DAT_0063e78c (MAT2 identity)
+constexpr uintptr_t RVA_ACTIVE_WIN           = 0x0032D6A8; // DAT_0072d6a8 (uint32_t 0..63)
+constexpr uintptr_t RVA_WIN_MOJI_SIZE        = 0x004FCADC; // DAT_008fcadc (stride 0x2D0)
+constexpr uintptr_t RVA_WIN_BUF_BASE         = 0x00B89AFC; // DAT_00f89afc (stride 0x3920; +0x3C=nameBoxW, +0x44=nameBoxActive, +0x48=MOJIDATA)
+constexpr uintptr_t RVA_WIN_WIDTH            = 0x00B89B0C; // DAT_00f89b0c (stride 0x3920)
+constexpr uintptr_t RVA_WIN_STEP_X           = 0x00B8D2EC; // DAT_00f8d2ec (stride 0x3920)
+constexpr uintptr_t RVA_WIN_OPEN_FLAG        = 0x00B8D308; // DAT_00f8d308 (stride 0x3920, uint8_t)
+constexpr uintptr_t RVA_WIN_NAME_ALIGN       = 0x00C90B34; // DAT_01090b34 (stride 0x1D4; 0=left, 1=center, 2=right)
+constexpr uintptr_t RVA_WIN_NAME_MOJI_SIZE   = 0x00C90B40; // DAT_01090b40 (stride 0x1D4; int32_t NAME_MOJI_SIZE)
+constexpr uintptr_t RVA_SHADOW_FLAG          = 0x00F740AC; // DAT_013740ac (int32_t; non-zero doubles glyph bitmap buffer in FUN_0045e020)
+constexpr uintptr_t RVA_CUR_QUALITY          = 0x018041FC; // DAT_01c041fc (int32_t: 0,1,2)
+constexpr uintptr_t RVA_CUR_MOJI_SIZE        = 0x01804200; // DAT_01c04200 (int32_t: 8..256)
+constexpr uintptr_t RVA_GLYPH_CACHE_FONTNAME = 0x01CAE920; // DAT_020ae920 (cached font name string; clearing byte 0 flushes FUN_004c5b60 cache on next draw)
+
+// Fullscreen Backlog (FULLSCREEN_MSGBK) RVAs in SiglusEngine_Steam.exe
+constexpr uintptr_t RVA_MSGBK_ACTIVE      = 0x00F125B4; // DAT_013125b4 (int32_t != 0 when backlog is open)
+constexpr uintptr_t RVA_MSGBK_ENTRY_COUNT = 0x00F126E0; // DAT_013126e0 (int32_t 0..1000)
+constexpr uintptr_t RVA_MSGBK_MOJI_SIZE   = 0x00F126E8; // DAT_013126e8 (int32_t 32..56, default 40)
+constexpr uintptr_t RVA_MSGBK_NAME_MOD    = 0x00F126EC; // DAT_013126ec (int32_t 0=inline, 1=above)
+constexpr uintptr_t RVA_MSGBK_LEFT_X      = 0x00F126F0; // DAT_013126f0 (int32_t left margin X)
+constexpr uintptr_t RVA_MSGBK_RIGHT_X     = 0x00F126F8; // DAT_013126f8 (int32_t right margin X)
+constexpr uintptr_t RVA_MSGBK_RING_START  = 0x00F701B0; // DAT_013701b0 (int32_t 0..999)
+constexpr uintptr_t RVA_MSGBK_HANDLE_BUF  = 0x00F701CC; // DAT_013701cc (uint32_t ptr to 1000*8 handle table)
+
+struct NameBoxVwfState {
+    uintptr_t lastBasePtr = 0;
+    int32_t lastCharCount = -1;
+    uint32_t lastUsedBytes = 0;
+    int32_t firstX = 6;
+    int32_t curX = 6;
+};
+static NameBoxVwfState g_NameBoxVwf[64];
+
+struct BacklogGlyphInfo {
+    int32_t origX;
+    int32_t origY;
+    int32_t advPx;
+    bool isSpace;
+};
+
+struct BacklogVwfState {
+    uintptr_t activeBasePtr = 0;
+    int32_t totalGlyphs = 0;
+    int32_t recSize = 0;
+    int32_t mojiSize = 0;
+    int32_t lineHeight = 0;
+    int32_t nameCharCount = 0;
+    int32_t rightX = 1244;
+    int32_t lastIdx = -1;
+    int32_t glyphCount = 0;
+    int32_t lastMojiSize = 0;
+    int32_t lastNameMod = -1;
+    BacklogGlyphInfo glyphs[512];
+    uintptr_t doneRing[256] = {};
+    int doneHead = 0;
+};
+static BacklogVwfState g_BacklogVwf;
+
+bool IsRangeAccessible(uintptr_t addr, size_t len, bool requireWrite) {
+    if (len == 0) return true;
+    uintptr_t cur = addr;
+    uintptr_t end = addr + len;
+    if (end < addr) return false; // overflow guard
+    while (cur < end) {
+        MEMORY_BASIC_INFORMATION mbi;
+        if (VirtualQuery((LPCVOID)cur, &mbi, sizeof(mbi)) == 0) return false;
+        if (mbi.State != MEM_COMMIT) return false;
+        if (mbi.Protect & (PAGE_GUARD | PAGE_NOACCESS)) return false;
+        DWORD prot = mbi.Protect & 0xFF;
+        bool ok = requireWrite
+            ? (prot == PAGE_READWRITE || prot == PAGE_WRITECOPY ||
+               prot == PAGE_EXECUTE_READWRITE || prot == PAGE_EXECUTE_WRITECOPY)
+            : (prot == PAGE_READONLY || prot == PAGE_READWRITE || prot == PAGE_WRITECOPY ||
+               prot == PAGE_EXECUTE_READ || prot == PAGE_EXECUTE_READWRITE || prot == PAGE_EXECUTE_WRITECOPY);
+        if (!ok) return false;
+        uintptr_t next = (uintptr_t)mbi.BaseAddress + mbi.RegionSize;
+        if (next <= cur) return false;
+        cur = next;
+    }
+    return true;
+}
+
+bool EnsureEngineVwfReady() {
+    if (g_VwfInitDone) return g_VwfVerified;
+    g_VwfInitDone = true;
+
+    uintptr_t base = (uintptr_t)GetModuleHandleW(nullptr);
+    if (!base) {
+        LogAlways(L"VWF disabled: GetModuleHandleW(nullptr) failed");
+        Log(L"VWF disabled: GetModuleHandleW(nullptr) failed");
+        return false;
+    }
+
+    uintptr_t mat2Addr = base + RVA_MAT2_IDENTITY;
+    uintptr_t curSizeAddr = base + RVA_CUR_MOJI_SIZE;
+    uintptr_t curQualAddr = base + RVA_CUR_QUALITY;
+    uintptr_t stepArrayAddr = base + RVA_WIN_STEP_X;
+    uintptr_t mojiSizeArrayAddr = base + RVA_WIN_MOJI_SIZE;
+    uintptr_t widthArrayAddr = base + RVA_WIN_WIDTH;
+    uintptr_t openFlagArrayAddr = base + RVA_WIN_OPEN_FLAG;
+    uintptr_t activeWinAddr = base + RVA_ACTIVE_WIN;
+    uintptr_t cacheNameAddr = base + RVA_GLYPH_CACHE_FONTNAME;
+    uintptr_t winBufAddr = base + RVA_WIN_BUF_BASE;
+    uintptr_t nameAlignAddr = base + RVA_WIN_NAME_ALIGN;
+    uintptr_t nameMojiAddr = base + RVA_WIN_NAME_MOJI_SIZE;
+    uintptr_t shadowFlagAddr = base + RVA_SHADOW_FLAG;
+
+    wchar_t hexBuf[32] = { 0 };
+    _snwprintf_s(hexBuf, 32, _TRUNCATE, L"0x%08X", (unsigned int)base);
+
+    const wchar_t* failedCheck = nullptr;
+    if (!IsRangeAccessible(mat2Addr, sizeof(MAT2), false)) failedCheck = L"mat2";
+    else if (!IsRangeAccessible(curQualAddr, sizeof(int32_t), false)) failedCheck = L"curQual";
+    else if (!IsRangeAccessible(curSizeAddr, sizeof(int32_t), false)) failedCheck = L"curSize";
+    else if (!IsRangeAccessible(activeWinAddr, sizeof(uint32_t), false)) failedCheck = L"activeWin";
+    else if (!IsRangeAccessible(mojiSizeArrayAddr, 64 * 0x2D0, false)) failedCheck = L"mojiSizeArr";
+    else if (!IsRangeAccessible(widthArrayAddr, 64 * 0x3920, false)) failedCheck = L"widthArr";
+    else if (!IsRangeAccessible(openFlagArrayAddr, 64 * 0x3920, false)) failedCheck = L"openFlagArr";
+    else if (!IsRangeAccessible(stepArrayAddr, 64 * 0x3920, true)) failedCheck = L"stepArr";
+    else if (!IsRangeAccessible(cacheNameAddr, 1, true)) failedCheck = L"cacheName";
+    else if (!IsRangeAccessible(winBufAddr, 64 * 0x3920, false)) failedCheck = L"winBufArr";
+    else if (!IsRangeAccessible(nameAlignAddr, 64 * 0x1D4, false)) failedCheck = L"nameAlignArr";
+    else if (!IsRangeAccessible(nameMojiAddr, 64 * 0x1D4, false)) failedCheck = L"nameMojiArr";
+    else if (!IsRangeAccessible(shadowFlagAddr, sizeof(int32_t), false)) failedCheck = L"shadowFlag";
+
+    if (failedCheck != nullptr) {
+        std::wstring msg = std::wstring(L"VWF disabled: memory region check failed (") + failedCheck + L", base=" + hexBuf + L")";
+        LogAlways(msg);
+        Log(msg);
+        return false;
+    }
+
+    const MAT2* m = (const MAT2*)mat2Addr;
+    bool mat2Ok = (m->eM11.fract == 0 && m->eM11.value == 1 &&
+                   m->eM12.fract == 0 && m->eM12.value == 0 &&
+                   m->eM21.fract == 0 && m->eM21.value == 0 &&
+                   m->eM22.fract == 0 && m->eM22.value == 1);
+    if (!mat2Ok) {
+        std::wstring msg = std::wstring(L"VWF disabled: SiglusEngine MAT2 signature mismatch (mat2Signature, base=") + hexBuf + L")";
+        LogAlways(msg);
+        Log(msg);
+        return false;
+    }
+
+    g_ExeBase = base;
+    g_EngineMat2 = m;
+    g_VwfVerified = true;
+    g_BacklogVwfReady =
+        IsRangeAccessible(base + RVA_MSGBK_ACTIVE, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_ENTRY_COUNT, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_MOJI_SIZE, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_NAME_MOD, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_LEFT_X, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_RIGHT_X, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_RING_START, 4, false) &&
+        IsRangeAccessible(base + RVA_MSGBK_HANDLE_BUF, 4, false);
+    LogAlways(L"VWF active: SiglusEngine signature verified (MAT2 + .data layout RVAs)");
+    Log(L"VWF active: SiglusEngine signature verified (MAT2 + .data layout RVAs)");
+    return true;
+}
+
+bool TryApplyNameBoxVwf(int32_t curMojiSize, int32_t charAdvPx, UINT uChar, wchar_t unicodeChar) {
+    int32_t iVar1 = curMojiSize + 2;
+    int32_t iVar3 = iVar1 * iVar1 * 4;
+    int32_t shadowFlag = *(const int32_t*)(g_ExeBase + RVA_SHADOW_FLAG);
+    int32_t expectedRecSize = iVar3 + 100 + (shadowFlag != 0 ? iVar3 : 0);
+
+    for (uint32_t w = 0; w < 64; ++w) {
+        if (*(const int32_t*)(g_ExeBase + RVA_WIN_NAME_MOJI_SIZE + w * 0x1D4) != curMojiSize) {
+            continue;
+        }
+        uintptr_t winBase = g_ExeBase + RVA_WIN_BUF_BASE + w * 0x3920;
+        if (*(const uint8_t*)(winBase + 0x44) == 0) {
+            continue;
+        }
+        uint32_t allocSize = *(const uint32_t*)(winBase + 0x48);
+        uint32_t usedBytes = *(const uint32_t*)(winBase + 0x4C);
+        uintptr_t basePtr = (uintptr_t)(*(const uint32_t*)(winBase + 0x54));
+        int32_t charCount = *(const int32_t*)(winBase + 0x58);
+
+        if (basePtr == 0 || charCount < 0 || charCount >= 256) continue;
+        if (expectedRecSize < 100 || usedBytes > allocSize || (uint32_t)expectedRecSize > allocSize - usedBytes) continue;
+
+        int32_t* rec = (int32_t*)(basePtr + usedBytes);
+        if (!IsRangeAccessible((uintptr_t)rec, 100, true)) continue;
+
+        if (rec[0] != expectedRecSize ||
+            rec[1] != iVar1 || rec[2] != iVar1 ||
+            rec[4] != 6 || rec[5] != -1 || rec[6] != 0 ||
+            rec[7] != iVar3 ||
+            rec[13] != -1 || rec[14] != -1 || rec[15] != -1 || rec[16] != -1) {
+            continue;
+        }
+
+        NameBoxVwfState& st = g_NameBoxVwf[w];
+        if (st.lastBasePtr == basePtr && st.lastCharCount == charCount && st.lastUsedBytes == usedBytes) {
+            return true;
+        }
+
+        if (charCount == 0 || !(st.lastBasePtr == basePtr && st.lastCharCount == charCount - 1 && usedBytes > st.lastUsedBytes)) {
+            st.firstX = 6;
+            rec[3] = 6;
+            st.curX = 6 + charAdvPx;
+        } else {
+            rec[3] = st.curX;
+            st.curX += charAdvPx;
+        }
+        st.lastBasePtr = basePtr;
+        st.lastCharCount = charCount;
+        st.lastUsedBytes = usedBytes;
+
+        int32_t alignMode = *(const int32_t*)(g_ExeBase + RVA_WIN_NAME_ALIGN + w * 0x1D4);
+        int32_t nameBoxW = *(const int32_t*)(winBase + 0x3C);
+        int32_t totalW = st.curX - st.firstX;
+        int32_t desiredStart = 6;
+        if (alignMode == 1 && totalW < nameBoxW) {
+            desiredStart = (std::max)((int32_t)6, (nameBoxW - totalW) / 2);
+        } else if (alignMode == 2 && totalW < nameBoxW) {
+            desiredStart = (std::max)((int32_t)6, nameBoxW - totalW - 8);
+        }
+
+        int32_t dx = desiredStart - st.firstX;
+        if (dx != 0 && IsRangeAccessible(basePtr, usedBytes + (uint32_t)expectedRecSize, true)) {
+            uintptr_t p = basePtr;
+            for (int32_t i = 0; i <= charCount; ++i) {
+                if (p + 100 > basePtr + allocSize) break;
+                int32_t* r = (int32_t*)p;
+                if (r[0] < 100) break;
+                r[3] += dx;
+                p += (uint32_t)r[0];
+            }
+            st.firstX += dx;
+            st.curX += dx;
+        }
+
+        static int s_nbLogCount = 0;
+        if (g_VerboseFileLog && s_nbLogCount < 30) {
+            ++s_nbLogCount;
+            wchar_t dbg[256] = { 0 };
+            _snwprintf_s(
+                dbg, 256, _TRUNCATE,
+                L"NameBox VWF: win=%u uChar=0x%X U+%04X idx=%d adv=%d recX=%d totalW=%d boxW=%d align=%d",
+                w, uChar, (unsigned int)unicodeChar, charCount, charAdvPx, rec[3], totalW, nameBoxW, alignMode
+            );
+            Log(dbg);
+        }
+        return true;
+    }
+    return false;
+}
+
+int32_t CountBacklogNameChars(const int32_t* entry, int32_t maxGlyphs) {
+    uintptr_t namePtr = (uintptr_t)(uint32_t)entry[2];
+    uint8_t showName = *(const uint8_t*)(&entry[4]);
+    if (namePtr == 0 || showName == 0 || !IsRangeAccessible(namePtr, 1, false)) {
+        return 0;
+    }
+    int32_t count = 0;
+    const uint8_t* p = (const uint8_t*)namePtr;
+    while (count < maxGlyphs) {
+        if (!IsRangeAccessible((uintptr_t)p, 1, false)) break;
+        uint8_t b = *p;
+        if (b == 0) break;
+        if (b < 0x80 || (b >= 0xA0 && b < 0xE0) || b > 0xFD) {
+            p += 1;
+        } else {
+            if (!IsRangeAccessible((uintptr_t)p, 2, false) || p[1] == 0) break;
+            p += 2;
+        }
+        ++count;
+    }
+    return count;
+}
+
+static int BacklogDoneIndex(uintptr_t ptr) {
+    for (int i = 0; i < 256; ++i) {
+        if (g_BacklogVwf.doneRing[i] == ptr) return i;
+    }
+    return -1;
+}
+
+static void MarkBacklogDone(uintptr_t ptr) {
+    if (BacklogDoneIndex(ptr) >= 0) return;
+    g_BacklogVwf.doneRing[g_BacklogVwf.doneHead] = ptr;
+    g_BacklogVwf.doneHead = (g_BacklogVwf.doneHead + 1) % 256;
+}
+
+static void ResetBacklogTracking() {
+    g_BacklogVwf.activeBasePtr = 0;
+    g_BacklogVwf.totalGlyphs = 0;
+    g_BacklogVwf.lastIdx = -1;
+    g_BacklogVwf.glyphCount = 0;
+    memset(g_BacklogVwf.doneRing, 0, sizeof(g_BacklogVwf.doneRing));
+    g_BacklogVwf.doneHead = 0;
+}
+
+bool TryApplyBacklogVwf(int32_t curMojiSize, int32_t charAdvPx, UINT uChar, wchar_t unicodeChar) {
+    if (!g_BacklogVwfReady) return false;
+    if (*(const int32_t*)(g_ExeBase + RVA_MSGBK_ACTIVE) == 0) {
+        if (g_BacklogVwf.activeBasePtr != 0 || g_BacklogVwf.doneHead != 0 || g_BacklogVwf.lastMojiSize != 0) {
+            ResetBacklogTracking();
+            g_BacklogVwf.lastMojiSize = 0;
+            g_BacklogVwf.lastNameMod = -1;
+        }
+        return false;
+    }
+
+    int32_t bkMojiSize = *(const int32_t*)(g_ExeBase + RVA_MSGBK_MOJI_SIZE);
+    if (bkMojiSize != curMojiSize || curMojiSize < 8 || curMojiSize > 256) return false;
+
+    int32_t nameMod = *(const int32_t*)(g_ExeBase + RVA_MSGBK_NAME_MOD);
+    if (bkMojiSize != g_BacklogVwf.lastMojiSize || nameMod != g_BacklogVwf.lastNameMod) {
+        ResetBacklogTracking();
+        g_BacklogVwf.lastMojiSize = bkMojiSize;
+        g_BacklogVwf.lastNameMod = nameMod;
+    }
+
+    int32_t entryCount = *(const int32_t*)(g_ExeBase + RVA_MSGBK_ENTRY_COUNT);
+    int32_t ringStart  = *(const int32_t*)(g_ExeBase + RVA_MSGBK_RING_START);
+    int32_t leftX      = *(const int32_t*)(g_ExeBase + RVA_MSGBK_LEFT_X);
+    int32_t rightX     = *(const int32_t*)(g_ExeBase + RVA_MSGBK_RIGHT_X);
+    uintptr_t handleBuf = (uintptr_t)(*(const uint32_t*)(g_ExeBase + RVA_MSGBK_HANDLE_BUF));
+
+    if (entryCount <= 0 || entryCount > 1000 || ringStart < 0 || ringStart >= 1000 || handleBuf == 0) {
+        return false;
+    }
+
+    int32_t pb6 = curMojiSize + 2;
+    int32_t iVar3 = pb6 * pb6;
+    int32_t expectedRecSize = iVar3 * 8 + 0x2c;
+    int32_t expectedLineHeight = curMojiSize + curMojiSize / 8;
+    int32_t expectedShadowOff = iVar3 * 4;
+    int32_t effectiveRightX = (rightX > leftX + curMojiSize) ? rightX : 1244;
+
+    uintptr_t chosenBasePtr = 0;
+    int32_t chosenTotal = 0;
+    int32_t curIdx = -1;
+
+    // 1. O(1) Fast path for the currently active Backlog entry (only while incomplete)
+    if (g_BacklogVwf.activeBasePtr != 0 &&
+        g_BacklogVwf.recSize == expectedRecSize &&
+        g_BacklogVwf.mojiSize == curMojiSize &&
+        g_BacklogVwf.lastIdx >= 0 &&
+        g_BacklogVwf.lastIdx < g_BacklogVwf.totalGlyphs - 1 &&
+        g_BacklogVwf.totalGlyphs > 0 &&
+        g_BacklogVwf.totalGlyphs <= 512) {
+        uintptr_t basePtr = g_BacklogVwf.activeBasePtr;
+        int32_t total = g_BacklogVwf.totalGlyphs;
+        if (IsRangeAccessible(basePtr, (size_t)total * (size_t)expectedRecSize, true)) {
+            int32_t li = g_BacklogVwf.lastIdx;
+            const int32_t* lastRec = (const int32_t*)(basePtr + (size_t)li * (size_t)expectedRecSize);
+            if (lastRec[0] == expectedRecSize && lastRec[1] == pb6 && lastRec[2] == pb6 &&
+                lastRec[6] == expectedLineHeight && lastRec[9] == expectedShadowOff) {
+                bool nextEmpty = (((const int32_t*)(basePtr + (size_t)(li + 1) * (size_t)expectedRecSize))[0] == 0);
+                if (nextEmpty) {
+                    // Second GetGlyphOutlineA call (cbBuffer > 0) for the exact same glyph
+                    return true;
+                }
+                int32_t highest = li;
+                for (int32_t k = li + 1; k < total; ++k) {
+                    const int32_t* rk = (const int32_t*)(basePtr + (size_t)k * (size_t)expectedRecSize);
+                    if (rk[0] == expectedRecSize && rk[1] == pb6 && rk[2] == pb6) {
+                        highest = k;
+                    } else {
+                        break;
+                    }
+                }
+                if (highest > li) {
+                    chosenBasePtr = basePtr;
+                    chosenTotal = total;
+                    curIdx = highest;
+                }
+            }
+        }
+    }
+
+    // 2. Discovery path when transitioning to a new Backlog entry (prefer actively filling entries)
+    if (chosenBasePtr == 0) {
+        if (!IsRangeAccessible(handleBuf, 8000, false)) return false;
+
+        uintptr_t fallbackBasePtr = 0;
+        int32_t fallbackTotal = 0;
+        int32_t fallbackIdx = -1;
+        const int32_t* fallbackEntry = nullptr;
+
+        for (int32_t i = 0; i < entryCount; ++i) {
+            int32_t slot = (ringStart + i) % 1000;
+            const int32_t* entry = (const int32_t*)(uintptr_t)(*(const uint32_t*)(handleBuf + 4 + (size_t)slot * 8));
+            if (!entry || !IsRangeAccessible((uintptr_t)entry, 0x54, false)) continue;
+
+            uintptr_t basePtr = (uintptr_t)(uint32_t)entry[0x12];
+            int32_t allocBytes = entry[0x13];
+            int32_t total = entry[0x14];
+            if (basePtr == 0 || total <= 0 || total > 512) continue;
+            if (allocBytes < total * expectedRecSize) continue;
+            if (!IsRangeAccessible(basePtr, (size_t)total * (size_t)expectedRecSize, true)) continue;
+
+            const int32_t* r0 = (const int32_t*)basePtr;
+            if (r0[0] != expectedRecSize || r0[1] != pb6 || r0[2] != pb6 ||
+                r0[6] != expectedLineHeight || r0[9] != expectedShadowOff) {
+                continue;
+            }
+
+            // Detect reused heap address: if last record is still 0, this buffer is freshly filling
+            const int32_t* rLast = (const int32_t*)(basePtr + (size_t)(total - 1) * (size_t)expectedRecSize);
+            int donePos = BacklogDoneIndex(basePtr);
+            if (donePos >= 0) {
+                if (rLast[0] == 0) {
+                    g_BacklogVwf.doneRing[donePos] = 0;
+                } else {
+                    continue;
+                }
+            }
+
+            int32_t highest = -1;
+            for (int32_t k = 0; k < total; ++k) {
+                const int32_t* rk = (const int32_t*)(basePtr + (size_t)k * (size_t)expectedRecSize);
+                if (rk[0] == expectedRecSize && rk[1] == pb6 && rk[2] == pb6) {
+                    highest = k;
+                } else {
+                    break;
+                }
+            }
+            if (highest < 0) continue;
+
+            if (highest < total - 1) {
+                chosenBasePtr = basePtr;
+                chosenTotal = total;
+                curIdx = highest;
+                g_BacklogVwf.activeBasePtr = basePtr;
+                g_BacklogVwf.totalGlyphs = total;
+                g_BacklogVwf.recSize = expectedRecSize;
+                g_BacklogVwf.mojiSize = curMojiSize;
+                g_BacklogVwf.lineHeight = expectedLineHeight;
+                g_BacklogVwf.nameCharCount = CountBacklogNameChars(entry, total);
+                g_BacklogVwf.rightX = effectiveRightX;
+                g_BacklogVwf.lastIdx = -1;
+                g_BacklogVwf.glyphCount = 0;
+                break;
+            } else if (fallbackBasePtr == 0) {
+                fallbackBasePtr = basePtr;
+                fallbackTotal = total;
+                fallbackIdx = highest;
+                fallbackEntry = entry;
+            }
+        }
+
+        if (chosenBasePtr == 0 && fallbackBasePtr != 0) {
+            chosenBasePtr = fallbackBasePtr;
+            chosenTotal = fallbackTotal;
+            curIdx = fallbackIdx;
+            g_BacklogVwf.activeBasePtr = fallbackBasePtr;
+            g_BacklogVwf.totalGlyphs = fallbackTotal;
+            g_BacklogVwf.recSize = expectedRecSize;
+            g_BacklogVwf.mojiSize = curMojiSize;
+            g_BacklogVwf.lineHeight = expectedLineHeight;
+            g_BacklogVwf.nameCharCount = CountBacklogNameChars(fallbackEntry, fallbackTotal);
+            g_BacklogVwf.rightX = effectiveRightX;
+            g_BacklogVwf.lastIdx = -1;
+            g_BacklogVwf.glyphCount = 0;
+        }
+    }
+
+    if (chosenBasePtr == 0 || curIdx < 0 || curIdx >= 512) return false;
+
+    // 3. Record newly populated glyphs [lastIdx + 1 .. curIdx]
+    for (int32_t m = g_BacklogVwf.lastIdx + 1; m <= curIdx; ++m) {
+        const int32_t* rm = (const int32_t*)(chosenBasePtr + (size_t)m * (size_t)expectedRecSize);
+        g_BacklogVwf.glyphs[m].origX = rm[3];
+        g_BacklogVwf.glyphs[m].origY = rm[4];
+        if (m < curIdx) {
+            g_BacklogVwf.glyphs[m].advPx = std::clamp(rm[5], 4, curMojiSize);
+            g_BacklogVwf.glyphs[m].isSpace = false;
+        } else {
+            g_BacklogVwf.glyphs[m].advPx = charAdvPx;
+            g_BacklogVwf.glyphs[m].isSpace = (uChar == 0x20 || uChar == 0x8140);
+        }
+    }
+    g_BacklogVwf.lastIdx = curIdx;
+    g_BacklogVwf.glyphCount = curIdx + 1;
+    g_BacklogVwf.rightX = effectiveRightX;
+
+    // 4. Reflow speaker prefix + dialogue body using actual VWF widths
+    auto recAt = [&](int32_t idx) -> int32_t* {
+        return (int32_t*)(chosenBasePtr + (size_t)idx * (size_t)expectedRecSize);
+    };
+
+    int32_t nameCount = (std::min)(g_BacklogVwf.nameCharCount, curIdx + 1);
+    int32_t nameX = g_BacklogVwf.glyphs[0].origX;
+    int32_t nameY = g_BacklogVwf.glyphs[0].origY;
+    for (int32_t i = 0; i < nameCount; ++i) {
+        int32_t* r = recAt(i);
+        r[3] = nameX;
+        r[4] = nameY;
+        r[5] = g_BacklogVwf.glyphs[i].advPx;
+        nameX += g_BacklogVwf.glyphs[i].advPx;
+    }
+
+    int32_t bodyStart = g_BacklogVwf.nameCharCount;
+    if (curIdx >= bodyStart) {
+        bool inlineAfterName = (g_BacklogVwf.nameCharCount > 0 &&
+            g_BacklogVwf.glyphs[bodyStart].origY == g_BacklogVwf.glyphs[0].origY);
+        int32_t bodyStartX = g_BacklogVwf.glyphs[bodyStart].origX;
+        int32_t bodyWrapX = bodyStartX;
+        int32_t curX = inlineAfterName ? (nameX + curMojiSize / 2) : bodyStartX;
+        int32_t curY = g_BacklogVwf.glyphs[bodyStart].origY;
+        int32_t lineHeight = g_BacklogVwf.lineHeight;
+        int32_t maxX = g_BacklogVwf.rightX;
+        int32_t lineStartIdx = bodyStart;
+        int32_t lastSpaceIdx = -1;
+
+        for (int32_t i = bodyStart; i <= curIdx; ++i) {
+            // Preserve engine's leading narration indent glyph (entry[11] != 0)
+            if (i == bodyStart && g_BacklogVwf.nameCharCount == 0 && g_BacklogVwf.glyphs[i].isSpace) {
+                int32_t indent = curMojiSize / 2;
+                int32_t* r = recAt(i);
+                r[3] = bodyStartX;
+                r[4] = curY;
+                r[5] = indent;
+                curX = bodyStartX + indent;
+                bodyWrapX = curX;
+                lineStartIdx = bodyStart + 1;
+                continue;
+            }
+
+            // Swallow leading spaces at soft-wrapped line starts
+            if (i > bodyStart && curX == bodyWrapX && g_BacklogVwf.glyphs[i].isSpace) {
+                int32_t* r = recAt(i);
+                r[3] = curX;
+                r[4] = curY;
+                r[5] = 0;
+                continue;
+            }
+
+            if (curX > bodyWrapX && curX + g_BacklogVwf.glyphs[i].advPx > maxX) {
+                bool wrappedAtSpace = false;
+                if (lastSpaceIdx > lineStartIdx) {
+                    int32_t tailW = 0;
+                    for (int32_t t = lastSpaceIdx + 1; t < i; ++t) {
+                        tailW += g_BacklogVwf.glyphs[t].advPx;
+                    }
+                    if (tailW > 0 && tailW <= (maxX - bodyWrapX) / 2) {
+                        curY += lineHeight;
+                        int32_t rx = bodyWrapX;
+                        for (int32_t t = lastSpaceIdx + 1; t < i; ++t) {
+                            int32_t* rt = recAt(t);
+                            rt[3] = rx;
+                            rt[4] = curY;
+                            rt[5] = g_BacklogVwf.glyphs[t].advPx;
+                            rx += g_BacklogVwf.glyphs[t].advPx;
+                        }
+                        curX = rx;
+                        lineStartIdx = lastSpaceIdx + 1;
+                        lastSpaceIdx = -1;
+                        wrappedAtSpace = true;
+                    }
+                }
+                if (!wrappedAtSpace) {
+                    curY += lineHeight;
+                    curX = bodyWrapX;
+                    lineStartIdx = i;
+                    lastSpaceIdx = -1;
+                }
+            }
+
+            int32_t* r = recAt(i);
+            r[3] = curX;
+            r[4] = curY;
+            r[5] = g_BacklogVwf.glyphs[i].advPx;
+            if (g_BacklogVwf.glyphs[i].isSpace) {
+                lastSpaceIdx = i;
+            }
+            curX += g_BacklogVwf.glyphs[i].advPx;
+        }
+    }
+
+    if (curIdx == chosenTotal - 1) {
+        MarkBacklogDone(chosenBasePtr);
+        g_BacklogVwf.activeBasePtr = 0;
+        g_BacklogVwf.lastIdx = -1;
+    }
+
+    static int s_bkLogCount = 0;
+    if (g_VerboseFileLog && s_bkLogCount < 30) {
+        ++s_bkLogCount;
+        int32_t* rCur = recAt(curIdx);
+        wchar_t dbg[256] = { 0 };
+        _snwprintf_s(
+            dbg, 256, _TRUNCATE,
+            L"Backlog VWF: idx=%d/%d nameLen=%d uChar=0x%X U+%04X adv=%d -> pos=(%d,%d) rightX=%d",
+            curIdx, chosenTotal, g_BacklogVwf.nameCharCount,
+            uChar, (unsigned int)unicodeChar, charAdvPx, rCur[3], rCur[4], effectiveRightX
+        );
+        Log(dbg);
+    }
+    return true;
+}
+
 double g_FontSpacingScale = 0.78;
 
 typedef DWORD(WINAPI* GetGlyphOutlineA_t)(HDC, UINT, UINT, LPGLYPHMETRICS, DWORD, LPVOID, const MAT2*);
@@ -933,36 +1516,117 @@ DWORD WINAPI DetourGetGlyphOutlineA(
     DWORD cbBuffer, LPVOID lpvBuffer, const MAT2* lpmat2
 ) {
     unsigned char ansiChar[4] = { 0 };
+    int srcLen = 1;
     if (uChar > 0xFF) {
         ansiChar[0] = (uChar >> 8) & 0xFF;
         ansiChar[1] = uChar & 0xFF;
+        srcLen = 2;
     } else {
         ansiChar[0] = uChar & 0xFF;
+        srcLen = 1;
     }
 
     wchar_t unicodeChar = L'\0';
-    MultiByteToWideChar(932, 0, (LPCSTR)ansiChar, -1, &unicodeChar, 1);
+    int wlen = MultiByteToWideChar(932, 0, (LPCSTR)ansiChar, srcLen, &unicodeChar, 1);
+    if (wlen <= 0) {
+        unicodeChar = (wchar_t)uChar;
+    }
 
     bool isPua = (unicodeChar >= 0xE000 && unicodeChar <= 0xF8FF);
+    HFONT oldFont = nullptr;
     if (isPua) {
-        ApplyCustomFont(hdc);
+        oldFont = ApplyCustomFont(hdc);
     }
 
     DWORD result = GetGlyphOutlineW(hdc, unicodeChar, uFormat, lpgm, cbBuffer, lpvBuffer, lpmat2);
 
-    // NOTE: previously scaled gmCellIncX/gmBlackBoxX by g_FontSpacingScale here.
-    // Confirmed by testing (screenshot showed glyphs rendering visibly THINNER
-    // with zero change in spacing) that this was actively harmful and not
-    // helpful: gmBlackBoxX controls the bitmap's target box, so shrinking it
-    // squeezes the glyph horizontally without touching layout at all - and
-    // gmCellIncX had no visible effect on spacing whatsoever, meaning the
-    // engine does not consult GetGlyphOutlineA's metrics for character
-    // positioning in the first place. Removed both. The spacing issue is not
-    // fixable from this hook - see the comment above g_FontSpacingScale for
-    // where the real fix needs to happen (script/text-encoding level).
+    if (oldFont) {
+        SelectObject(hdc, oldFont);
+    }
 
-    if (lpgm && lpgm->gmptGlyphOrigin.x < 0) {
-        lpgm->gmptGlyphOrigin.x = 0;
+    if (result != GDI_ERROR && lpgm) {
+        if (lpgm->gmptGlyphOrigin.x < 0) {
+            lpgm->gmptGlyphOrigin.x = 0;
+        }
+
+        if (g_EnableVwf && EnsureEngineVwfReady() && lpmat2 == g_EngineMat2) {
+            int32_t quality = *(const int32_t*)(g_ExeBase + RVA_CUR_QUALITY);
+            int32_t curMojiSize = *(const int32_t*)(g_ExeBase + RVA_CUR_MOJI_SIZE);
+            if (curMojiSize >= 8 && curMojiSize <= 256) {
+                int ssFactor = (quality == 2) ? 4 : (quality == 1 ? 2 : 1);
+                int canvasW = curMojiSize * ssFactor;
+
+                // Prevent horizontal row wrap-around corruption in FUN_004c6f70
+                if (canvasW > 0 && lpgm->gmBlackBoxX > 0 &&
+                    lpgm->gmptGlyphOrigin.x + (LONG)lpgm->gmBlackBoxX > canvasW) {
+                    lpgm->gmptGlyphOrigin.x = (std::max)((LONG)0, (LONG)canvasW - (LONG)lpgm->gmBlackBoxX);
+                }
+
+                int advPx = (lpgm->gmCellIncX + ssFactor / 2) / ssFactor;
+                int newStep = curMojiSize;
+                if (isPua) {
+                    newStep = std::clamp(advPx + g_VwfSpacingAdjust, g_VwfMinAdvance, (std::max)(curMojiSize + 4, 56));
+                } else if (uChar <= 0xFF) {
+                    int asciiPx = (uChar == 0x20)
+                        ? (std::min)((std::max)(4, advPx), (std::max)(6, curMojiSize / 5))
+                        : (std::max)(4, advPx);
+                    newStep = asciiPx * 2;
+                } else {
+                    newStep = std::clamp(advPx + g_VwfSpacingAdjust, g_VwfMinAdvance, curMojiSize);
+                }
+
+                int updatedWins = 0;
+                for (uint32_t w = 0; w < 64; ++w) {
+                    int32_t winSize = *(const int32_t*)(g_ExeBase + RVA_WIN_MOJI_SIZE + w * 0x2D0);
+                    int32_t winWidth = *(const int32_t*)(g_ExeBase + RVA_WIN_WIDTH + w * 0x3920);
+                    if (winSize == curMojiSize && winWidth > 0) {
+                        *(int32_t*)(g_ExeBase + RVA_WIN_STEP_X + w * 0x3920) = newStep;
+                        ++updatedWins;
+                    }
+                }
+
+                if (g_EnableNameBoxVwf) {
+                    int nameCharAdvPx = isPua ? newStep : ((uChar <= 0xFF) ? (newStep / 2) : newStep);
+                    TryApplyNameBoxVwf(curMojiSize, nameCharAdvPx, uChar, unicodeChar);
+                }
+
+                bool backlogOpen = g_EnableBacklogVwf && g_BacklogVwfReady &&
+                    (*(const int32_t*)(g_ExeBase + RVA_MSGBK_ACTIVE) != 0);
+                if (backlogOpen) {
+                    int backlogCharAdvPx = newStep;
+                    if (isPua) {
+                        backlogCharAdvPx = newStep;
+                    } else if (uChar == 0x20) {
+                        backlogCharAdvPx = (std::min)((std::max)(5, advPx), (std::max)(8, curMojiSize / 4));
+                    } else if (uChar <= 0xFF) {
+                        backlogCharAdvPx = (std::max)(4, advPx);
+                    } else if (uChar == 0x8140) {
+                        backlogCharAdvPx = (std::max)(8, curMojiSize / 3);
+                    }
+                    TryApplyBacklogVwf(curMojiSize, backlogCharAdvPx, uChar, unicodeChar);
+                }
+
+                // Invalidate SiglusEngine's 16..48px glyph cache for cacheable ASCII/fullwidth chars
+                // (and whenever Backlog is open) so repeated chars never skip GetGlyphOutlineA and inherit stale metrics.
+                if (curMojiSize >= 16 && curMojiSize <= 48 &&
+                    (backlogOpen || uChar < 0x80 || (uChar >= 0x8140 && uChar < 0x83D7))) {
+                    *(uint8_t*)(g_ExeBase + RVA_GLYPH_CACHE_FONTNAME) = 0;
+                }
+
+                static int s_vwfLogCount = 0;
+                if (g_VerboseFileLog && s_vwfLogCount < 25) {
+                    ++s_vwfLogCount;
+                    wchar_t dbg[256] = { 0 };
+                    _snwprintf_s(
+                        dbg, 256, _TRUNCATE,
+                        L"VWF update: uChar=0x%X U+%04X pua=%d curMoji=%d qual=%d cellIncX=%d advPx=%d newStep=%d wins=%d",
+                        uChar, (unsigned int)unicodeChar, isPua ? 1 : 0,
+                        curMojiSize, quality, (int)lpgm->gmCellIncX, advPx, newStep, updatedWins
+                    );
+                    Log(dbg);
+                }
+            }
+        }
     }
 
     return result;
@@ -1124,7 +1788,7 @@ BOOL WINAPI DetourSetDlgItemTextA(HWND hDlg, int nIDDlgItem, LPCSTR lpString) {
             L" nIDDlgItem=" + std::to_wstring(nIDDlgItem) +
             L" text=\"" + (lpString ? std::wstring(lpString, lpString + strlen(lpString)) : L"") + L"\"");
     }
-    std::wstring translated = ConvertAndTranslate(lpString);
+    std::wstring translated = DecodePuaForCaption(ConvertAndTranslate(lpString));
     return SetDlgItemTextW(hDlg, nIDDlgItem, translated.c_str());
 }
 
@@ -1160,18 +1824,18 @@ std::wstring CP932ToWide(const std::string& s) {
 // Parses the "#KEY=value" / "#KEY=\"value\"" Gameexe.ini line format (RealLive/
 // Siglus engine style, distinct from standard Windows [section] ini files).
 void LoadGameExeIni() {
-    // Hardcoded path, matching the original exactly - not built from
-    // g_ModPath/g_FolderRedirect, since the original doesn't build it that way
-    // either. If your layout ever moves off "vn\data", this line (not the ini
-    // keys above) is what needs to change.
-    std::wstring path = L".\\vn\\data\\Gameexe.ini";
+    std::wstring path = (g_DllDir.empty() ? L"." : g_DllDir) + L"\\" + g_ModPath + L"\\" + g_FolderRedirect + L"\\Gameexe.ini";
 
     FILE* f = nullptr;
     if (_wfopen_s(&f, path.c_str(), L"rb") != 0 || !f) {
-        wchar_t cwd[MAX_PATH] = {0};
-        GetCurrentDirectoryW(MAX_PATH, cwd);
-        Log(L"LoadGameExeIni: FAILED to open " + path + L" (cwd=" + cwd + L")");
-        return; // matches original: DAT_1007cee4 stays null, hook below just passes through
+        std::wstring fallbackPath = (g_DllDir.empty() ? L"." : g_DllDir) + L"\\vn\\data\\Gameexe.ini";
+        if (fallbackPath == path || _wfopen_s(&f, fallbackPath.c_str(), L"rb") != 0 || !f) {
+            wchar_t cwd[MAX_PATH] = {0};
+            GetCurrentDirectoryW(MAX_PATH, cwd);
+            Log(L"LoadGameExeIni: FAILED to open " + path + L" (cwd=" + cwd + L")");
+            return;
+        }
+        path = fallbackPath;
     }
     Log(L"LoadGameExeIni: opened " + path + L" successfully");
 
@@ -1393,8 +2057,8 @@ int WINAPI DetourMessageBoxA(HWND hWnd, LPCSTR lpText, LPCSTR lpCaption, UINT uT
         Log(L"DetourMessageBoxA: text=\"" + (lpText ? std::wstring(lpText, lpText + strlen(lpText)) : L"") +
             L"\" caption=\"" + (lpCaption ? std::wstring(lpCaption, lpCaption + strlen(lpCaption)) : L"") + L"\"");
     }
-    std::wstring text = ConvertAndTranslate(lpText);
-    std::wstring caption = ConvertAndTranslate(lpCaption);
+    std::wstring text = DecodePuaForCaption(ConvertAndTranslate(lpText));
+    std::wstring caption = DecodePuaForCaption(ConvertAndTranslate(lpCaption));
 
     // Previously missing: if this is the engine's native "confirm exit game" box
     // (identified by its text matching Gameexe.ini's own #GAME_END_MESS_STR,
@@ -1549,53 +2213,22 @@ typedef BOOL(WINAPI* GetTextMetricsA_t)(HDC, LPTEXTMETRICA);
 GetTextMetricsA_t OriginalGetTextMetricsA = nullptr;
 
 BOOL WINAPI DetourGetTextMetricsA(HDC hdc, LPTEXTMETRICA lptm) {
-    bool substituted = ApplyCustomFontIfTargeted(hdc);
-    
+    HFONT oldFont = nullptr;
+    ApplyCustomFontIfTargeted(hdc, &oldFont);
+
     TEXTMETRICW tmW;
     BOOL res = GetTextMetricsW(hdc, &tmW);
-    if (res) {
+    if (oldFont) {
+        SelectObject(hdc, oldFont);
+    }
+    if (res && lptm) {
         lptm->tmHeight = tmW.tmHeight;
         lptm->tmAscent = tmW.tmAscent;
         lptm->tmDescent = tmW.tmDescent;
         lptm->tmInternalLeading = tmW.tmInternalLeading;
         lptm->tmExternalLeading = tmW.tmExternalLeading;
-        // EXPERIMENTAL FIX for the "characters too far apart" issue: previously
-        // this passed tmAveCharWidth/tmMaxCharWidth straight through from the real
-        // (Thai) font. DetourGetGlyphOutlineA was confirmed (see comment above
-        // g_FontSpacingScale further down the file) NOT to affect on-screen
-        // spacing at all - the engine doesn't consult glyph-outline metrics for
-        // layout. GetTextMetrics is the only remaining metrics source the engine
-        // could be using for a fixed per-character advance/cell width, which is a
-        // common technique in RealLive-era engines built for fixed-pitch
-        // double-byte Japanese text. Thai glyphs (needing room for stacked
-        // vowels/tone marks) report a much wider tmAveCharWidth than the original
-        // Japanese font did, which would explain excess spacing if the engine
-        // steps the cursor by this value per character. Scaling it down by the
-        // same adv_scale_factor (0.78) already used in thai_pua_mapping.json is
-        // the first thing to test here - if this doesn't visibly tighten spacing,
-        // it means GetTextMetricsA isn't the source either and the real fix is
-        // elsewhere (possibly a hardcoded cell-width constant inside RealLive.exe
-        // itself, not reachable via any GDI hook).
-        //
-        // FIX (2026-07-16): this scaling was being applied unconditionally to
-        // EVERY GetTextMetricsA call in the process, not just the dialogue
-        // textbox's font. The Vietnamese reference (FUN_1001d4b0) never scales
-        // these fields at all under any circumstance. Confirmed root cause of
-        // Dangopedia/Achievements clicks not registering: those screens are
-        // native engine UI that compute button/list hit-test regions from
-        // GetTextMetricsA's character width, and shrinking that by 22% process-
-        // wide desyncs the clickable area from what's actually drawn on screen,
-        // while the drawn graphics themselves are untouched. Now gated so the
-        // scaling only ever applies to the HDC we actually swapped to the Thai
-        // font - every other window's metrics pass through unmodified, matching
-        // the reference architecture.
-        if (substituted) {
-            lptm->tmAveCharWidth = (LONG)(tmW.tmAveCharWidth * g_FontSpacingScale);
-            lptm->tmMaxCharWidth = (LONG)(tmW.tmMaxCharWidth * g_FontSpacingScale);
-        } else {
-            lptm->tmAveCharWidth = tmW.tmAveCharWidth;
-            lptm->tmMaxCharWidth = tmW.tmMaxCharWidth;
-        }
+        lptm->tmAveCharWidth = tmW.tmAveCharWidth;
+        lptm->tmMaxCharWidth = tmW.tmMaxCharWidth;
         lptm->tmWeight = tmW.tmWeight;
         lptm->tmOverhang = tmW.tmOverhang;
         lptm->tmDigitizedAspectX = tmW.tmDigitizedAspectX;
@@ -1631,24 +2264,36 @@ void LoadTranslationTable() {
     }
 }
 
-// Automatically scan and register font files (.ttf, .otf, .ttc) in vn/Font (FUN_1001f850)
-void LoadFonts() {
-    std::wstring fontDir = g_DllDir + L"\\" + g_ModPath + L"\\" + g_FolderExFont + L"\\*";
+// Automatically scan and register font files (.ttf, .otf, .ttc) in a directory
+void LoadFontsFromDir(const std::wstring& dir) {
+    std::wstring pattern = dir + L"\\*";
     WIN32_FIND_DATAW findData;
-    HANDLE hFind = FindFirstFileW(fontDir.c_str(), &findData);
+    HANDLE hFind = FindFirstFileW(pattern.c_str(), &findData);
     if (hFind != INVALID_HANDLE_VALUE) {
         do {
             if (!(findData.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY)) {
                 std::wstring fileName = findData.cFileName;
-                std::wstring ext = fileName.substr(fileName.find_last_of(L".") + 1);
+                size_t dotPos = fileName.find_last_of(L'.');
+                if (dotPos == std::wstring::npos) continue;
+                std::wstring ext = fileName.substr(dotPos + 1);
                 std::transform(ext.begin(), ext.end(), ext.begin(), ::tolower);
                 if (ext == L"ttf" || ext == L"otf" || ext == L"ttc") {
-                    std::wstring fontPath = g_DllDir + L"\\" + g_ModPath + L"\\" + g_FolderExFont + L"\\" + fileName;
+                    std::wstring fontPath = dir + L"\\" + fileName;
                     AddFontResourceExW(fontPath.c_str(), FR_PRIVATE, nullptr);
                 }
             }
         } while (FindNextFileW(hFind, &findData));
         FindClose(hFind);
+    }
+}
+
+void LoadFonts() {
+    std::wstring base = g_DllDir.empty() ? L"." : g_DllDir;
+    std::wstring modFontDir = base + L"\\" + g_ModPath + L"\\" + g_FolderExFont;
+    std::wstring rootFontDir = base + L"\\Fonts";
+    LoadFontsFromDir(modFontDir);
+    if (_wcsicmp(modFontDir.c_str(), rootFontDir.c_str()) != 0) {
+        LoadFontsFromDir(rootFontDir);
     }
 }
 
@@ -1739,6 +2384,21 @@ bool LoadProxyDLL(HMODULE hModule) {
     GetPrivateProfileStringW(L"Initial", L"FontSpacingScale", L"0.78", buffer, MAX_PATH, configPath.c_str());
     g_FontSpacingScale = _wtof(buffer);
     if (g_FontSpacingScale <= 0.0) g_FontSpacingScale = 0.78;
+
+    GetPrivateProfileStringW(L"Initial", L"EnableVWF", L"1", buffer, MAX_PATH, configPath.c_str());
+    g_EnableVwf = (buffer[0] != L'0');
+
+    GetPrivateProfileStringW(L"Initial", L"EnableNameBoxVWF", L"1", buffer, MAX_PATH, configPath.c_str());
+    g_EnableNameBoxVwf = (buffer[0] != L'0');
+
+    GetPrivateProfileStringW(L"Initial", L"EnableBacklogVWF", L"1", buffer, MAX_PATH, configPath.c_str());
+    g_EnableBacklogVwf = (buffer[0] != L'0');
+
+    GetPrivateProfileStringW(L"Initial", L"VwfSpacingAdjust", L"0", buffer, MAX_PATH, configPath.c_str());
+    g_VwfSpacingAdjust = _wtoi(buffer);
+
+    GetPrivateProfileStringW(L"Initial", L"VwfMinAdvance", L"6", buffer, MAX_PATH, configPath.c_str());
+    g_VwfMinAdvance = std::clamp(_wtoi(buffer), 2, 24);
 
     // Previously missing: exit-confirmation dialog button text (see the CBT
     // hook comment above ExitDialogCbtHookProc). Original hardcodes Italian

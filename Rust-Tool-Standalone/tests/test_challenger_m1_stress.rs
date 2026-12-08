@@ -283,7 +283,7 @@ fn test_stress_placeholders_permutations() {
 fn find_workspace_root() -> PathBuf {
     let mut dir = std::env::current_dir().unwrap();
     loop {
-        if dir.join("PROJECT.md").exists() {
+        if dir.join("PROJECT.md").exists() || (dir.join("UTF").is_dir() && dir.join("Rust-Tool-Standalone").is_dir()) {
             return dir;
         }
         if !dir.pop() {

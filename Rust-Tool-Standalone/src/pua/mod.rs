@@ -12,6 +12,9 @@ pub const PUA_START: u32 = 0xE000;
 /// End of CLANNAD standard Thai PUA cluster range.
 pub const PUA_END: u32 = 0xE430;
 
+/// Full Unicode BMP Private Use Area upper limit (`0xF8FF`).
+pub const PUA_MAX: u32 = 0xF8FF;
+
 /// Shift-JIS Gaiji lead byte range start.
 pub const GAIJI_LEAD_START: u8 = 0xF0;
 /// Shift-JIS Gaiji lead byte range end.
@@ -20,8 +23,8 @@ pub const GAIJI_LEAD_END: u8 = 0xFC;
 /// Number of valid trail bytes per Gaiji lead byte in Shift-JIS (63 + 125 = 188).
 pub const TRAILS_PER_LEAD: u32 = 188;
 
-/// Embedded canonical Thai PUA mapping JSON definitions (from root `thai_pua_mapping.json`).
-static EMBEDDED_MAPPING_JSON: &str = include_str!("../../../thai_pua_mapping.json");
+/// Embedded canonical Thai PUA mapping JSON definitions (from bundled `assets/thai_pua_mapping.json`).
+static EMBEDDED_MAPPING_JSON: &str = include_str!("../../assets/thai_pua_mapping.json");
 
 /// Converts a Unicode PUA character (`0xE000..=0xF8FF`) into a 2-byte CP932 Gaiji sequence `[lead, trail]`.
 ///
@@ -324,6 +327,11 @@ impl ThaiPuaMapper {
     /// Maps a Unicode PUA `char` back to its original Thai cluster string.
     pub fn map_pua_to_cluster(&self, pua: char) -> Option<&str> {
         self.pua_to_cluster.get(&pua).map(|s| s.as_str())
+    }
+
+    /// Returns the full PUA-to-cluster mapping table (covering extended mappings beyond `0xE430`).
+    pub fn pua_to_cluster_map(&self) -> &HashMap<char, String> {
+        &self.pua_to_cluster
     }
 
     /// Maps a Thai text string into a string of PUA characters.

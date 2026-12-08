@@ -1,29 +1,82 @@
 ; =====================================================================
-;  Clannad Thai Patch V10.6 - Inno Setup Installer Script
+;  Clannad Thai Patch V10.7 - Inno Setup Installer Script
 ;  (เวอร์ชันภาษาไทยเต็มรูปแบบ พร้อมหน้าข้อตกลงก่อนติดตั้ง และภาพประกอบ)
 ; =====================================================================
+;  รองรับทั้งการ compile จากใน repo (Clannad-Experimental-Lab\installer\)
+;  และการวางไฟล์แพตช์ไว้ระดับเดียวกับ .iss แบบ standalone:
+;    - dsound.dll            <- ..\Dsound-dll\dsound_new.dll (หรือ dsound.dll)
+;    - thai_pua_mapping.json <- ..\thai_pua_mapping.json (หรือ thai_pua_mapping.json)
+;    - vn\data\Gameexe.ini   <- ..\Gameexe.ini (หรือ vn\data\Gameexe.ini)
+;    - vn\data\Seen.txt      <- vn\data\Seen.txt (หรือ ..\Seen.txt)
+;    - vn\Font\DFRule71.ttf  <- vn\Font\DFRule71.ttf (หรือ ..\DFRule71.ttf)
+;    - PatchConfig.ini, License.txt, vn\data\g00\*, Images\* (ในโฟลเดอร์นี้)
 ;  วิธีใช้:
-;   1) วางไฟล์ .iss นี้ไว้ในโฟลเดอร์เดียวกับที่แตก zip ออกมา ให้โครงสร้างเป็น
-;        <โฟลเดอร์นี้>\ClannadTHPatch.iss
-;        <โฟลเดอร์นี้>\License.txt
-;        <โฟลเดอร์นี้>\PatchConfig.ini
-;        <โฟลเดอร์นี้>\dsound.dll
-;        <โฟลเดอร์นี้>\thai_pua_mapping.json
-;        <โฟลเดอร์นี้>\vn\...
-;        <โฟลเดอร์นี้>\Images\CLANNAD-LOGO-2.bmp
-;        <โฟลเดอร์นี้>\Images\WizardSmallImage.bmp
-;        <โฟลเดอร์นี้>\Images\InstallerIcon.ico  <-- (วางไฟล์ไอคอน .ico ของคุณตรงนี้)
-;      (คือให้ .iss อยู่ระดับเดียวกับไฟล์/โฟลเดอร์ที่อยู่ในไฟล์ zip ที่แตกออกมา)
-;   2) เปิดไฟล์นี้ด้วยโปรแกรม Inno Setup Compiler (ISCC) แล้วกด Compile (F9)
-;   3) จะได้ไฟล์ติดตั้ง .exe ออกมาในโฟลเดอร์ Output
+;    เปิดไฟล์นี้ด้วย Inno Setup 6 / 7 (ISCC.exe) แล้วกด Compile (F9)
+;    จะได้ไฟล์ติดตั้ง .exe ออกมาในโฟลเดอร์ Output
 ; =====================================================================
 
 #define MyAppName "Clannad Thai Patch"
-#define MyAppVersion "10.6"
+#define MyAppVersion "10.7"
+#define MyAppVersionFull "10.7.0.0"
 #define MyAppPublisher "Focal Studio"
 #define MyAppAuthor "Focalors Tsubasa"
 #define SteamAppID "324160"
 #define GameExeName "SiglusEngine_Steam.exe"
+
+; อ้างอิงตำแหน่งไฟล์เทียบกับโฟลเดอร์ของสคริปต์ (SourcePath) เพื่อ compile ได้จากทุก cwd
+#define ScriptDir AddBackslash(SourcePath)
+
+#if FileExists(ScriptDir + "..\Dsound-dll\dsound_new.dll")
+  #define SrcDsound "..\Dsound-dll\dsound_new.dll"
+#elif FileExists(ScriptDir + "dsound.dll")
+  #define SrcDsound "dsound.dll"
+#else
+  #error "Missing dsound.dll (checked ..\Dsound-dll\dsound_new.dll and dsound.dll)"
+#endif
+
+#if FileExists(ScriptDir + "..\thai_pua_mapping.json")
+  #define SrcPuaMap "..\thai_pua_mapping.json"
+#elif FileExists(ScriptDir + "thai_pua_mapping.json")
+  #define SrcPuaMap "thai_pua_mapping.json"
+#else
+  #error "Missing thai_pua_mapping.json (checked ..\thai_pua_mapping.json and thai_pua_mapping.json)"
+#endif
+
+#if FileExists(ScriptDir + "..\Gameexe.ini")
+  #define SrcGameexe "..\Gameexe.ini"
+  #define UseRootGameexe 1
+#elif FileExists(ScriptDir + "vn\data\Gameexe.ini")
+  #define SrcGameexe "vn\data\Gameexe.ini"
+  #define UseRootGameexe 0
+#else
+  #error "Missing Gameexe.ini (checked ..\Gameexe.ini and vn\data\Gameexe.ini)"
+#endif
+
+#if FileExists(ScriptDir + "vn\data\Seen.txt")
+  #define SrcSeen "vn\data\Seen.txt"
+  #define UseRootSeen 0
+#elif FileExists(ScriptDir + "..\Seen.txt")
+  #define SrcSeen "..\Seen.txt"
+  #define UseRootSeen 1
+#else
+  #error "Missing Seen.txt (checked vn\data\Seen.txt and ..\Seen.txt)"
+#endif
+
+#if FileExists(ScriptDir + "vn\Font\DFRule71.ttf")
+  #define SrcFont "vn\Font\DFRule71.ttf"
+  #define UseRootFont 0
+#elif FileExists(ScriptDir + "..\DFRule71.ttf")
+  #define SrcFont "..\DFRule71.ttf"
+  #define UseRootFont 1
+#else
+  #error "Missing DFRule71.ttf (checked vn\Font\DFRule71.ttf and ..\DFRule71.ttf)"
+#endif
+
+#pragma message "Resolved dsound.dll            <- " + SrcDsound
+#pragma message "Resolved thai_pua_mapping.json <- " + SrcPuaMap
+#pragma message "Resolved Gameexe.ini           <- " + SrcGameexe
+#pragma message "Resolved Seen.txt              <- " + SrcSeen
+#pragma message "Resolved DFRule71.ttf          <- " + SrcFont
 
 [Setup]
 AppId={{E4985919-3794-45AF-B206-3F1857C5FC6E}
@@ -32,16 +85,20 @@ AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 AppCopyright=Copyright (C) 2026 {#MyAppPublisher} - {#MyAppAuthor}
 ; Windows shows this on the setup .exe's Properties > Details tab. It needs the
-; four-part x.x.x.x form, which MyAppVersion ("10.6") is not, so it is spelled out.
-VersionInfoVersion=10.6.0.0
-VersionInfoProductVersion=10.6.0.0
+; four-part x.x.x.x form, which MyAppVersion ("10.7") is not, so it is spelled out.
+VersionInfoVersion={#MyAppVersionFull}
+VersionInfoProductVersion={#MyAppVersionFull}
 VersionInfoProductName={#MyAppName}
 VersionInfoCompany={#MyAppPublisher}
 VersionInfoDescription={#MyAppName} V{#MyAppVersion} Setup
 VersionInfoCopyright=Copyright (C) 2026 {#MyAppPublisher} - {#MyAppAuthor}
 ; ไฟล์ทั้งหมดในแพตช์นี้เป็นไฟล์ใหม่ ไม่ทับไฟล์เกมต้นฉบับ จึงสามารถถอนการติดตั้งได้ตามปกติ
 Uninstallable=yes
+UninstallDisplayName={#MyAppName} V{#MyAppVersion}
 UninstallDisplayIcon={app}\{#GameExeName}
+CloseApplications=yes
+CloseApplicationsFilter=*.exe,*.dll
+RestartApplications=no
 DisableProgramGroupPage=yes
 ; ---- เปิดหน้า Main (Welcome Page) เพื่อให้แสดงหน้าแรกและภาพประกอบ ----
 DisableWelcomePage=no
@@ -70,58 +127,187 @@ WizardImageFile=Images\CLANNAD-LOGO-2.bmp
 WizardSmallImageFile=Images\WizardSmallImage.bmp
 
 [Languages]
-; ใช้ภาษาไทยเป็นภาษาเดียวของตัวติดตั้ง (ข้อความปุ่ม/หัวข้อ/คำอธิบายแปลไว้ทั้งหมดด้านล่าง)
+; ใช้ไฟล์ภาษาไทยของ Inno Setup (ถ้ามี) และ override ข้อความหลักด้วยชุดภาษาไทยด้านล่าง
+#if FileExists(AddBackslash(CompilerPath) + "Languages\Thai.isl")
+Name: "thai"; MessagesFile: "compiler:Languages\Thai.isl"
+#else
 Name: "thai"; MessagesFile: "compiler:Default.isl"
+#endif
 
 [Files]
 ; ===== เนื้อหาแพตช์ทั้งหมดเป็นไฟล์ใหม่ ไม่ทับไฟล์เกมเดิม จึงวางเพิ่มเข้าไปในโฟลเดอร์เกมได้เลย =====
-; Excludes กัน "Source-code" ทุกที่ที่อาจติดมาในโฟลเดอร์ vn (ไม่ว่าจะซ้อนอยู่ระดับไหนก็ตาม)
-Source: "vn\*"; DestDir: "{app}\vn"; Flags: recursesubdirs createallsubdirs ignoreversion; Excludes: "Source-code\*;Source-code;\Source-code\*"
-Source: "dsound.dll"; DestDir: "{app}"; Flags: ignoreversion
-Source: "thai_pua_mapping.json"; DestDir: "{app}"; Flags: ignoreversion
+; Excludes กัน "Source-code", ไฟล์สำรอง, log และ config ของเครื่องมือ build ที่อาจติดมาใน vn
+#if UseRootGameexe == 1
+Source: "vn\*"; DestDir: "{app}\vn"; Flags: recursesubdirs createallsubdirs ignoreversion; Excludes: "Source-code\*;Source-code;\Source-code\*;*.bak;*.bak-*;*.log;clannad_tool_config.json;data\Gameexe.ini"
+Source: "{#SrcGameexe}"; DestDir: "{app}\vn\data"; DestName: "Gameexe.ini"; Flags: ignoreversion
+#else
+Source: "vn\*"; DestDir: "{app}\vn"; Flags: recursesubdirs createallsubdirs ignoreversion; Excludes: "Source-code\*;Source-code;\Source-code\*;*.bak;*.bak-*;*.log;clannad_tool_config.json"
+#endif
+#if UseRootSeen == 1
+Source: "{#SrcSeen}"; DestDir: "{app}\vn\data"; DestName: "Seen.txt"; Flags: ignoreversion
+#endif
+#if UseRootFont == 1
+Source: "{#SrcFont}"; DestDir: "{app}\vn\Font"; DestName: "DFRule71.ttf"; Flags: ignoreversion
+#endif
+Source: "{#SrcDsound}"; DestDir: "{app}"; DestName: "dsound.dll"; Flags: ignoreversion
+Source: "{#SrcPuaMap}"; DestDir: "{app}"; DestName: "thai_pua_mapping.json"; Flags: ignoreversion
 Source: "PatchConfig.ini"; DestDir: "{app}"; Flags: ignoreversion
 
+[UninstallDelete]
+; ลบเฉพาะไฟล์ log ที่ dsound.dll อาจสร้างขึ้นตอนเปิด VerboseFileLog (ไม่แตะไฟล์เกมหรือเซฟ)
+Type: files; Name: "{app}\ThaiPatch_debug.log"
+
 [Code]
-
-// พยายามหาโฟลเดอร์ติดตั้ง Clannad จาก Steam registry โดยอัตโนมัติ
-function GetClannadDir(Param: String): String;
-var
-  SteamPath: String;
-  GuessPath: String;
-begin
-  Result := '';
-
-  // ลองอ่านตำแหน่งติดตั้งของเกมโดยตรงจาก Steam App Manifest key ก่อน (แม่นยำที่สุด)
-  if RegQueryStringValue(HKLM, 'SOFTWARE\WOW6432Node\Valve\Steam\Apps\{#SteamAppID}', 'InstallLocation', Result) then
-  begin
-    if Result <> '' then Exit;
-  end;
-  if RegQueryStringValue(HKLM, 'SOFTWARE\Valve\Steam\Apps\{#SteamAppID}', 'InstallLocation', Result) then
-  begin
-    if Result <> '' then Exit;
-  end;
-
-  // เผื่อไว้: เดาจาก Steam library หลัก (ใช้ได้เฉพาะกรณีติดตั้งไว้ที่ library หลัก)
-  if RegQueryStringValue(HKLM, 'SOFTWARE\WOW6432Node\Valve\Steam', 'InstallPath', SteamPath) or
-     RegQueryStringValue(HKLM, 'SOFTWARE\Valve\Steam', 'InstallPath', SteamPath) then
-  begin
-    GuessPath := SteamPath + '\steamapps\common\CLANNAD';
-    if FileExists(GuessPath + '\{#GameExeName}') then
-    begin
-      Result := GuessPath;
-      Exit;
-    end;
-  end;
-
-  // หาไม่เจอเลยจริง ๆ ให้ลองเดาตำแหน่งมาตรฐานของ Steam ไว้เป็นค่าเริ่มต้น
-  // (ผู้ใช้ยังสามารถกด Browse เพื่อเลือกโฟลเดอร์จริงเองได้เสมอ)
-  Result := ExpandConstant('{autopf}') + '\Steam\steamapps\common\CLANNAD';
-end;
 
 // ตรวจสอบว่าโฟลเดอร์ที่เลือก คือโฟลเดอร์เกม Clannad จริง ๆ (มี exe ของเกมอยู่)
 function IsValidClannadDir(Dir: String): Boolean;
 begin
-  Result := FileExists(AddBackslash(Dir) + '{#GameExeName}');
+  Result := (Dir <> '') and FileExists(AddBackslash(Dir) + '{#GameExeName}');
+end;
+
+function NormalizeSteamPath(Raw: String): String;
+begin
+  Result := Trim(Raw);
+  StringChangeEx(Result, '\\', '\', True);
+  StringChangeEx(Result, '/', '\', True);
+end;
+
+// อ่าน libraryfolders.vdf เพื่อหาโฟลเดอร์เกมใน Steam Library อื่น (เช่น D:\SteamLibrary)
+function FindClannadInLibraryFoldersVdf(VdfPath: String): String;
+var
+  Lines: TArrayOfString;
+  I, QuotePos: Integer;
+  Line, Rest, LibPath, Candidate: String;
+begin
+  Result := '';
+  if not FileExists(VdfPath) then Exit;
+  if not LoadStringsFromFile(VdfPath, Lines) then Exit;
+
+  for I := 0 to GetArrayLength(Lines) - 1 do
+  begin
+    Line := Trim(Lines[I]);
+    if Copy(Line, 1, 6) = '"path"' then
+    begin
+      Rest := Trim(Copy(Line, 7, Length(Line) - 6));
+      if (Length(Rest) >= 2) and (Rest[1] = '"') then
+      begin
+        Delete(Rest, 1, 1);
+        QuotePos := Pos('"', Rest);
+        if QuotePos > 1 then
+        begin
+          LibPath := NormalizeSteamPath(Copy(Rest, 1, QuotePos - 1));
+          if LibPath <> '' then
+          begin
+            Candidate := AddBackslash(LibPath) + 'steamapps\common\CLANNAD';
+            if IsValidClannadDir(Candidate) then
+            begin
+              Result := Candidate;
+              Exit;
+            end;
+          end;
+        end;
+      end;
+    end;
+  end;
+end;
+
+// พยายามหาโฟลเดอร์ติดตั้ง Clannad จาก Steam registry และ libraryfolders.vdf โดยอัตโนมัติ
+function GetClannadDir(Param: String): String;
+var
+  SteamPath, Candidate: String;
+begin
+  Result := '';
+
+  // 1) ลองอ่านจาก Windows Uninstall key ของ Steam App (แม่นยำที่สุด)
+  if IsWin64 then
+  begin
+    if RegQueryStringValue(HKLM64, 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App {#SteamAppID}', 'InstallLocation', Candidate) then
+    begin
+      Candidate := NormalizeSteamPath(Candidate);
+      if IsValidClannadDir(Candidate) then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+    end;
+  end;
+  if RegQueryStringValue(HKLM32, 'SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App {#SteamAppID}', 'InstallLocation', Candidate) then
+  begin
+    Candidate := NormalizeSteamPath(Candidate);
+    if IsValidClannadDir(Candidate) then
+    begin
+      Result := Candidate;
+      Exit;
+    end;
+  end;
+
+  // 2) สำรอง: คีย์เดิมของ Steam Apps
+  if RegQueryStringValue(HKLM32, 'SOFTWARE\Valve\Steam\Apps\{#SteamAppID}', 'InstallLocation', Candidate) then
+  begin
+    Candidate := NormalizeSteamPath(Candidate);
+    if IsValidClannadDir(Candidate) then
+    begin
+      Result := Candidate;
+      Exit;
+    end;
+  end;
+  if IsWin64 then
+  begin
+    if RegQueryStringValue(HKLM64, 'SOFTWARE\Valve\Steam\Apps\{#SteamAppID}', 'InstallLocation', Candidate) then
+    begin
+      Candidate := NormalizeSteamPath(Candidate);
+      if IsValidClannadDir(Candidate) then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+    end;
+  end;
+
+  // 3) หา base path ของ Steam แล้วตรวจทั้ง library หลัก และ libraryfolders.vdf
+  if RegQueryStringValue(HKCU, 'Software\Valve\Steam', 'SteamPath', SteamPath) then
+  begin
+    SteamPath := NormalizeSteamPath(SteamPath);
+    if SteamPath <> '' then
+    begin
+      Candidate := AddBackslash(SteamPath) + 'steamapps\common\CLANNAD';
+      if IsValidClannadDir(Candidate) then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+      Candidate := FindClannadInLibraryFoldersVdf(AddBackslash(SteamPath) + 'steamapps\libraryfolders.vdf');
+      if Candidate <> '' then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+    end;
+  end;
+
+  if RegQueryStringValue(HKLM32, 'SOFTWARE\Valve\Steam', 'InstallPath', SteamPath) or
+     (IsWin64 and RegQueryStringValue(HKLM64, 'SOFTWARE\Valve\Steam', 'InstallPath', SteamPath)) then
+  begin
+    SteamPath := NormalizeSteamPath(SteamPath);
+    if SteamPath <> '' then
+    begin
+      Candidate := AddBackslash(SteamPath) + 'steamapps\common\CLANNAD';
+      if IsValidClannadDir(Candidate) then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+      Candidate := FindClannadInLibraryFoldersVdf(AddBackslash(SteamPath) + 'steamapps\libraryfolders.vdf');
+      if Candidate <> '' then
+      begin
+        Result := Candidate;
+        Exit;
+      end;
+    end;
+  end;
+
+  // 4) หาไม่เจอจริง ๆ ให้ใช้ตำแหน่งมาตรฐานของ Steam (32-bit Program Files)
+  Result := ExpandConstant('{commonpf32}') + '\Steam\steamapps\common\CLANNAD';
 end;
 
 function NextButtonClick(CurPageID: Integer): Boolean;

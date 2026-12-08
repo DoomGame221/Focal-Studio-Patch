@@ -75,21 +75,20 @@ jobs:
       - name: ⚡ Cache Cargo Dependencies
         uses: Swatinem/rust-cache@v2
         with:
-          workspaces: "Rust-Tool -> Rust-Tool/target"
+          workspaces: "Rust-Tool-Standalone -> Rust-Tool-Standalone/target"
 
-      - name: 🔨 Build clannad-thai-tool-rs Binary
+      - name: 🔨 Build clannad-tool-standalone Binary
         shell: bash
         run: |
-          cd Rust-Tool
+          cd Rust-Tool-Standalone
           cargo build --release
-          cp target/release/clannad-thai-tool-rs.exe ./
-          cp target/release/clannad-thai-tool-rs.exe ../
-          echo "Built clannad-thai-tool-rs binary successfully."
+          cp target/release/clannad-tool-standalone.exe ../
+          echo "Built clannad-tool-standalone binary successfully."
 
       - name: 🌸 Build CLANNAD Thai Patch (Font & Seen.txt) via --github
         shell: bash
         run: |
-          ./clannad-thai-tool-rs.exe --github
+          ./clannad-tool-standalone.exe --github
           echo "Built Seen.txt and DFRule71.ttf via --github successfully."
 
       - name: 📦 Create Release Zip Package
@@ -112,14 +111,13 @@ jobs:
           cp DFRule71.ttf    "${PKG_NAME}/vn/Font/"
           cp Dsound-dll/dsound_new.dll "${PKG_NAME}/dsound.dll"
           cp installer/PatchConfig.ini "${PKG_NAME}/"
-          cp Rust-Tool/thai_pua_mapping.json "${PKG_NAME}/"
+          cp thai_pua_mapping.json "${PKG_NAME}/"
 
           # Reference copies - handy for rebuilding, not required to play.
-          cp clannad-thai-tool-rs.exe "${PKG_NAME}/" || true
+          cp clannad-tool-standalone.exe "${PKG_NAME}/" || true
           cp README.md    "${PKG_NAME}/" || true
-          cp README.en.md "${PKG_NAME}/" || true
+          cp README-en.md "${PKG_NAME}/" || true
           cp LICENSE    "${PKG_NAME}/" || true
-          cp Rust-Tool/FONT-LICENSE-Sainaka.txt "${PKG_NAME}/" || true
           cp docs/INSTALL_THAI.txt "${PKG_NAME}/วิธีติดตั้ง_INSTALL.txt" || true
 
           # Fail loudly if anything the patch cannot run without is missing,
