@@ -1,4 +1,0 @@
-1. sudo apt update
-sudo apt install -y g++-mingw-w64-i686
-
-2. i686-w64-mingw32-g++ -std=c++17 -O2 -shared -static -static-libgcc -static-libstdc++ -o dsound.dll dsound.cpp dsound.def -lshlwapi -lgdi32 -luser32 -lversion
